@@ -1,0 +1,276 @@
+{
+  "note": "ColBase 由来の事実情報のみ（作品解説文・画像・音声は除外）。キーは raw_records の entity_key。",
+  "fetched_at": "2026-12-03T14:46:59+09:00",
+  "items": {
+    "shozokan:SZK002942": {
+      "list_no": 4,
+      "colbase_id": 147822,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/shozokan/SZK002942",
+      "organization_item_key": "SZK002942",
+      "match_confidence": "high",
+      "facts": {
+        "title": "蒙古襲来絵詞",
+        "bunkazai": "国宝",
+        "bunrui": "絵画",
+        "insuu": "2巻",
+        "sakusha": null,
+        "shozousha": "皇居三の丸尚蔵館",
+        "jidai_seiki": "鎌倉時代・13世紀",
+        "hinshitu_keijo": "紙本着色",
+        "houryo": "（上巻）35.9～39.5×2368.0　（下巻）36.0～39.5×2033.5"
+      }
+    },
+    "shozokan:SZK002943": {
+      "list_no": 5,
+      "colbase_id": 147821,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/shozokan/SZK002943",
+      "organization_item_key": "SZK002943",
+      "match_confidence": "high",
+      "facts": {
+        "title": "春日権現験記絵",
+        "bunkazai": "国宝",
+        "bunrui": "絵画",
+        "insuu": "20巻",
+        "sakusha": "高階隆兼",
+        "shozousha": "皇居三の丸尚蔵館",
+        "jidai_seiki": "鎌倉時代・延慶2年(1309)頃",
+        "hinshitu_keijo": "絹本着色",
+        "houryo": "（巻1）41.7×981.5　（巻2）41.9×964.4　（巻3）41.8×1021.7　（巻4）41.9×1016.6　（巻5）42.0×1054.3　（巻6）42.2×1100.9　（巻7）42.0×886.6　（巻8）41.9×945.8　（巻9）42.0×1024.9　（巻10）41.9×1006.5　（巻11）42.1×1037.9　（巻12）40.9×798.4　（巻13）40.9×921.7　（巻14）41.8×894.1　（巻15）42.0×972.9　（巻16）40.9×1193.5　（巻17）42.3×800.5　（巻18）42.0×691.9　（巻19）40.7×1269.8　（巻20）42.1×729.9　（目録）33.8×262.8"
+      }
+    },
+    "shozokan:SZK004735": {
+      "list_no": 7,
+      "colbase_id": 147872,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/shozokan/SZK004735",
+      "organization_item_key": "SZK004735",
+      "match_confidence": "medium",
+      "facts": {
+        "title": "天子摂関御影",
+        "bunkazai": null,
+        "bunrui": "絵画",
+        "insuu": "4巻",
+        "sakusha": "藤原為信・豪信",
+        "shozousha": "皇居三の丸尚蔵館",
+        "jidai_seiki": "鎌倉時代(14世紀)",
+        "hinshitu_keijo": "紙本着色",
+        "houryo": ""
+      }
+    },
+    "tnm:A-1065": {
+      "list_no": 9,
+      "colbase_id": 9806,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1065",
+      "organization_item_key": "A-1065",
+      "match_confidence": "medium",
+      "facts": {
+        "title": "日月山水図屏風",
+        "bunkazai": "重要文化財",
+        "bunrui": "絵画",
+        "insuu": "6曲1双",
+        "sakusha": null,
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "室町時代・16世紀",
+        "hinshitu_keijo": "紙本着色",
+        "houryo": " 148.1x312.0"
+      }
+    },
+    "shozokan:SZK002944": {
+      "list_no": 10,
+      "colbase_id": 147819,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/shozokan/SZK002944",
+      "organization_item_key": "SZK002944",
+      "match_confidence": "high",
+      "facts": {
+        "title": "唐獅子図屏風",
+        "bunkazai": "国宝",
+        "bunrui": "絵画",
+        "insuu": "6曲1双",
+        "sakusha": "狩野永徳 、狩野常信",
+        "shozousha": "皇居三の丸尚蔵館",
+        "jidai_seiki": "右：桃山時代(16世紀)／左：江戸時代(17世紀)",
+        "hinshitu_keijo": "紙本金地着色",
+        "houryo": "右隻223.6×451.8、左隻224.0×453.5"
+      }
+    },
+    "tnm:A-1069": {
+      "list_no": 11,
+      "colbase_id": 9810,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1069",
+      "organization_item_key": "A-1069",
+      "match_confidence": "high",
+      "facts": {
+        "title": "檜図屏風",
+        "bunkazai": "国宝",
+        "bunrui": "絵画",
+        "insuu": "4曲1双",
+        "sakusha": "狩野永徳筆",
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "安土桃山時代・天正18年(1590)",
+        "hinshitu_keijo": "紙本金地着色",
+        "houryo": "各 縦170.0 横230.4"
+      }
+    },
+    "shozokan:SZK002339": {
+      "list_no": 12,
+      "colbase_id": 147826,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/shozokan/SZK002339",
+      "organization_item_key": "SZK002339",
+      "match_confidence": "high",
+      "facts": {
+        "title": "南蛮人渡来図屏風",
+        "bunkazai": "重要文化財",
+        "bunrui": "絵画",
+        "insuu": "6曲1双",
+        "sakusha": null,
+        "shozousha": "皇居三の丸尚蔵館",
+        "jidai_seiki": "桃山~江戸時代・17世紀",
+        "hinshitu_keijo": "紙本金地着色",
+        "houryo": "各151.8×334.2"
+      }
+    },
+    "shozokan:SZK002967": {
+      "list_no": 14,
+      "colbase_id": 147828,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/shozokan/SZK002967",
+      "organization_item_key": "SZK002967",
+      "match_confidence": "high",
+      "facts": {
+        "title": "萬国絵図屏風",
+        "bunkazai": "重要文化財",
+        "bunrui": "絵画",
+        "insuu": "8曲1双",
+        "sakusha": null,
+        "shozousha": "皇居三の丸尚蔵館",
+        "jidai_seiki": "江戸時代・17世紀",
+        "hinshitu_keijo": "紙本着色",
+        "houryo": "（各）178.6×486.3"
+      }
+    },
+    "tnm:N-5": {
+      "list_no": 52,
+      "colbase_id": 88893,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/N-5",
+      "organization_item_key": "N-5",
+      "match_confidence": "high",
+      "facts": {
+        "title": "法隆寺献物帳",
+        "bunkazai": "国宝",
+        "bunrui": "法隆寺宝物",
+        "insuu": "1巻",
+        "sakusha": null,
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "奈良時代・天平勝宝8年(756)",
+        "hinshitu_keijo": "紙本墨書",
+        "houryo": "縦27.8　横70.6"
+      }
+    },
+    "tnm:N-191": {
+      "list_no": 53,
+      "colbase_id": 89058,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/N-191",
+      "organization_item_key": "N-191",
+      "match_confidence": "high",
+      "facts": {
+        "title": "摩耶夫人および天人像",
+        "bunkazai": "重要文化財",
+        "bunrui": "法隆寺宝物",
+        "insuu": "4軀",
+        "sakusha": null,
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "飛鳥時代・7世紀",
+        "hinshitu_keijo": "銅製鋳造鍍金",
+        "houryo": "像高（摩耶夫人）16.5　（天人）各11.5～13.0"
+      }
+    },
+    "tnm:N-80": {
+      "list_no": 54,
+      "colbase_id": 88952,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/N-80",
+      "organization_item_key": "N-80",
+      "match_confidence": "high",
+      "facts": {
+        "title": "墨台",
+        "bunkazai": "国宝",
+        "bunrui": "法隆寺宝物",
+        "insuu": "1基",
+        "sakusha": null,
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "唐時代または奈良時代・8世紀",
+        "hinshitu_keijo": "銅製鍛造鍍金",
+        "houryo": "全高3.9　上面径8.9　底径7.4"
+      }
+    },
+    "tnm:TG-407": {
+      "list_no": 55,
+      "colbase_id": 117281,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/TG-407",
+      "organization_item_key": "TG-407",
+      "match_confidence": "medium",
+      "facts": {
+        "title": "水注",
+        "bunkazai": null,
+        "bunrui": "東洋陶磁",
+        "insuu": "1合",
+        "sakusha": null,
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": null,
+        "hinshitu_keijo": null,
+        "houryo": "高12.1"
+      }
+    },
+    "tnm:N-243": {
+      "list_no": 57,
+      "colbase_id": 89110,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/N-243",
+      "organization_item_key": "N-243",
+      "match_confidence": "high",
+      "facts": {
+        "title": "竜首水瓶",
+        "bunkazai": "国宝",
+        "bunrui": "法隆寺宝物",
+        "insuu": "1口",
+        "sakusha": null,
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "飛鳥時代・7世紀",
+        "hinshitu_keijo": "銅製鋳造鍍金・鍍銀",
+        "houryo": "全高49.9　胴径18.9"
+      }
+    },
+    "tnm:N-2": {
+      "list_no": 65,
+      "colbase_id": 88890,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/N-2",
+      "organization_item_key": "N-2",
+      "match_confidence": "high",
+      "facts": {
+        "title": "聖徳太子絵伝",
+        "bunkazai": "重要文化財",
+        "bunrui": "法隆寺宝物",
+        "insuu": "4面",
+        "sakusha": "上野法橋・但馬房筆",
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "鎌倉時代・嘉元3年(1305)",
+        "hinshitu_keijo": "絹本着色",
+        "houryo": "各縦179.0～180.0　各横85.7～86.8"
+      }
+    },
+    "tnm:A-863": {
+      "list_no": 147,
+      "colbase_id": 9624,
+      "colbase_url": "https://colbase.nich.go.jp/collection_items/tnm/A-863",
+      "organization_item_key": "A-863",
+      "match_confidence": "high",
+      "facts": {
+        "title": "瓶花",
+        "bunkazai": null,
+        "bunrui": "絵画",
+        "insuu": "1面",
+        "sakusha": "黒田清輝筆",
+        "shozousha": "東京国立博物館",
+        "jidai_seiki": "明治45年(1912)",
+        "hinshitu_keijo": "カンバス・油彩",
+        "houryo": "78.8×71.2"
+      }
+    }
+  }
+}
