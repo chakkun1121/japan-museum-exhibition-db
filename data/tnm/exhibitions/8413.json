@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8413",
+  "exhibition_id": 8413,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 12室"
+  },
+  "default_start_date": "2026-11-25",
+  "default_end_date": "2026-12-20",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "竹斎読書図",
+      "count": "1幅",
+      "artist": "伝周文筆、竺雲等連序・江西龍派ら五僧賛",
+      "era": "室町時代・文安4年(1447)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1164",
+      "catalog_id": "A-1164",
+      "entity_key": "tnm:A-1164",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}
