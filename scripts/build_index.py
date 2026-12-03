@@ -33,6 +33,23 @@ DIST = ROOT / "dist"
 
 INSTITUTION_CODE = "tnm"
 VENUE = "東京国立博物館"
+REPO_URL = "https://github.com/chakkun1121/japan-museum-exhibition-db"
+
+# dist/ のルートにアクセスされたとき GitHub リポジトリへ転送するページ
+REDIRECT_HTML = """<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url={url}">
+<link rel="canonical" href="{url}">
+<title>museum-exhibition-db</title>
+</head>
+<body>
+<p>このAPIのドキュメントは <a href="{url}">GitHub リポジトリ</a> を参照してください。</p>
+<script>location.replace("{url}");</script>
+</body>
+</html>
+"""
 JST = dt.timezone(dt.timedelta(hours=9))
 
 # 末尾に巻番号（-数字）が付いた管理番号: A-11871-2 → base=A-11871, volume=2
@@ -218,6 +235,9 @@ def main() -> int:
                 "exhibitions": exhibitions,
             })
             counts["by_alias"] += 1
+
+    # ルートへのアクセスは GitHub リポジトリへ転送（dist/ は毎回作り直すので、ここで書き出す）
+    (DIST / "index.html").write_text(REDIRECT_HTML.format(url=REPO_URL), encoding="utf-8")
 
     print(f"built dist from {len(records)} works: {counts}", file=sys.stderr)
     return 0
