@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8398",
+  "exhibition_id": 8398,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2026-09-15",
+  "default_end_date": "2027-03-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "瓦経",
+      "count": "3枚",
+      "artist": "鳥取県倉吉市桜 大日寺経塚出土",
+      "era": "平安時代・延久3年(1071)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36659",
+      "catalog_id": "J-36659",
+      "entity_key": "tnm:J-36659",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "滑石経",
+      "count": "1個",
+      "artist": "福岡県筑後市若菜 若菜八幡宮出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2155",
+      "catalog_id": "B-2155",
+      "entity_key": "tnm:B-2155",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "銅板経",
+      "count": "1枚",
+      "artist": "伝大分県豊後高田市加礼川 長安寺出土",
+      "era": "平安時代・保延7年(1141)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-19821",
+      "catalog_id": "E-19821",
+      "entity_key": "tnm:E-19821",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

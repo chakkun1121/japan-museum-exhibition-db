@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8394",
+  "exhibition_id": 8394,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2026-09-15",
+  "default_end_date": "2027-03-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "塑像残欠",
+      "count": "4個",
+      "artist": "奈良県明日香村 橘寺出土",
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1046",
+      "catalog_id": "C-1046",
+      "entity_key": "tnm:C-1046",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "塑像残片",
+      "count": "一括",
+      "artist": "京都市 北野廃寺跡出土",
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:塑像残片:京都市 北野廃寺跡出土:0",
+      "entity_key_hash": "5d70b0e80eca",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "塑像残片（台座）",
+      "count": "1個",
+      "artist": "奈良県橿原市大軽町 軽寺跡出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-25359-323",
+      "catalog_id": "J-25359-323",
+      "entity_key": "tnm:J-25359-323",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "塑像残片（台座）",
+      "count": "1個",
+      "artist": "奈良県橿原市大軽町 軽寺跡出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-25359-320",
+      "catalog_id": "J-25359-320",
+      "entity_key": "tnm:J-25359-320",
+      "start_date": "2026-09-15",
+      "end_date": "2027-03-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}
