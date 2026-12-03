@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1054",
+  "exhibition_id": 1054,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2004-03-16",
+  "default_end_date": "2004-04-11",
+  "items": [
+    {
+      "designation": "none",
+      "title": "樹下人物図",
+      "count": "1面",
+      "artist": "アスターナ墳墓",
+      "era": "唐時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-149",
+      "catalog_id": "TA-149",
+      "entity_key": "tnm:TA-149",
+      "start_date": "2004-03-16",
+      "end_date": "2004-04-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "樹下美人図",
+      "count": "1幅",
+      "artist": "川面義雄模写 原本＝アスターナ墳墓",
+      "era": "原品=8世紀",
+      "raw_note": null,
+      "holder": "現品=MOA美術館蔵",
+      "raw_catalog_id": "A-11139",
+      "catalog_id": "A-11139",
+      "entity_key": "tnm:A-11139",
+      "start_date": "2004-03-16",
+      "end_date": "2004-04-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "樹下美人図",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝アスターナ墳墓第3区4号墓",
+      "era": "原品=8世紀",
+      "raw_note": null,
+      "holder": "現品=ニューデリー国立博物館蔵",
+      "raw_catalog_id": "A-8395-1",
+      "catalog_id": "A-8395-1",
+      "entity_key": "tnm:A-8395-1",
+      "start_date": "2004-03-16",
+      "end_date": "2004-04-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "樹下美人図",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝アスターナ墳墓第3区4号墓",
+      "era": "原品=8世紀",
+      "raw_note": null,
+      "holder": "現品=ニューデリー国立博物館蔵",
+      "raw_catalog_id": "A-8395-2",
+      "catalog_id": "A-8395-2",
+      "entity_key": "tnm:A-8395-2",
+      "start_date": "2004-03-16",
+      "end_date": "2004-04-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

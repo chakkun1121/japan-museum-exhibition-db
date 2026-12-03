@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1066",
+  "exhibition_id": 1066,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": null
+  },
+  "default_start_date": "2004-05-11",
+  "default_end_date": "2004-06-30",
+  "items": [
+    {
+      "designation": "none",
+      "title": "浜松図真形釜",
+      "count": "1口",
+      "artist": "芦屋",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-19998",
+      "catalog_id": "E-19998",
+      "entity_key": "tnm:E-19998",
+      "start_date": "2004-05-11",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "八橋蒔絵螺鈿硯箱",
+      "count": "1合",
+      "artist": "尾形光琳作",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "H-86",
+      "catalog_id": "H-86",
+      "entity_key": "tnm:H-86",
+      "start_date": "2004-05-11",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "繍箔 紅白段草花短冊八橋模様",
+      "count": "1領",
+      "artist": null,
+      "era": "桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "I-2904",
+      "catalog_id": "I-2904",
+      "entity_key": "tnm:I-2904",
+      "start_date": "2004-05-11",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

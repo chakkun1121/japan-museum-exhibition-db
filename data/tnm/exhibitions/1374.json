@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1374",
+  "exhibition_id": 1374,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2007-03-13",
+  "default_end_date": "2007-04-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "縄暖簾図屏風",
+      "count": "2曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・アルカンシェール美術財団蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・アルカンシェール美術財団蔵:縄暖簾図屏風:筆者不詳:0",
+      "entity_key_hash": "139fcc2f9d9b",
+      "start_date": "2007-03-13",
+      "end_date": "2007-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "犬追物図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-9867",
+      "catalog_id": "A-9867",
+      "entity_key": "tnm:A-9867",
+      "start_date": "2007-03-13",
+      "end_date": "2007-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "彭城百川筆",
+      "era": "江戸時代・延享4年(1747)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11142",
+      "catalog_id": "A-11142",
+      "entity_key": "tnm:A-11142",
+      "start_date": "2007-03-13",
+      "end_date": "2007-04-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1401",
+  "exhibition_id": 1401,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2007-02-20",
+  "default_end_date": "2007-04-01",
+  "items": [
+    {
+      "designation": "none",
+      "title": "地蔵菩薩像幡",
+      "count": "1面",
+      "artist": "中国敦煌莫高窟蔵経洞",
+      "era": "唐時代・9世紀",
+      "raw_note": null,
+      "holder": "TA-158 ギメ国立東洋美術館交換品",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:TA-158 ギメ国立東洋美術館交換品:地蔵菩薩像幡:中国敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "565fd18d70d3",
+      "start_date": "2007-02-20",
+      "end_date": "2007-04-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "二菩薩立像",
+      "count": "1面",
+      "artist": "中国敦煌莫高窟蔵経洞",
+      "era": "五代～北宋時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-160",
+      "catalog_id": "TA-160",
+      "entity_key": "tnm:TA-160",
+      "start_date": "2007-02-20",
+      "end_date": "2007-04-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蓮華手菩薩立像幡（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本=中国敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": "A-8391-11 原本=大英博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8391-11 原本=大英博物館蔵:蓮華手菩薩立像幡(模本):長谷川路可模写 原本=中国敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "bcd95ee92046",
+      "start_date": "2007-02-20",
+      "end_date": "2007-04-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "不空羂索観音立像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝五代時代・顕徳3年(956)",
+      "raw_note": null,
+      "holder": "A-8391-3 原本=ギメ国立東洋美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8391-3 原本=ギメ国立東洋美術館蔵:不空羂索観音立像(模本):長谷川路可模写 原本=敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "354c95e5f23c",
+      "start_date": "2007-02-20",
+      "end_date": "2007-04-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "引路菩薩立像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐～五代時代・10世紀",
+      "raw_note": null,
+      "holder": "A-8391-7 原本=大英博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8391-7 原本=大英博物館蔵:引路菩薩立像(模本):長谷川路可模写 原本=敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "cc103ae4c749",
+      "start_date": "2007-02-20",
+      "end_date": "2007-04-01",
+      "date_overridden_by_note": false
+    }
+  ]
+}

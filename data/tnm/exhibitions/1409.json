@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1409",
+  "exhibition_id": 1409,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第3室"
+  },
+  "default_start_date": "2006-09-26",
+  "default_end_date": "2007-04-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "ナーガ上の仏坐像",
+      "count": "1躯",
+      "artist": "カンボジア、アンコール・トム東南部のテラスNo.61 材質＝砂岩",
+      "era": "アンコール時代・12世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-378",
+      "catalog_id": "TC-378",
+      "entity_key": "tnm:TC-378",
+      "start_date": "2006-09-26",
+      "end_date": "2007-04-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "獅子頭部",
+      "count": "1個",
+      "artist": "アンコール 材質＝砂岩",
+      "era": "アンコール時代・12世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-387",
+      "catalog_id": "TC-387",
+      "entity_key": "tnm:TC-387",
+      "start_date": "2006-09-26",
+      "end_date": "2007-04-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "人物浮彫断片",
+      "count": "1個",
+      "artist": "カンボジア、バイヨン 材質＝砂岩",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-405",
+      "catalog_id": "TC-405",
+      "entity_key": "tnm:TC-405",
+      "start_date": "2006-09-26",
+      "end_date": "2007-04-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "如来倚像",
+      "count": "1躯",
+      "artist": "インドネシア 材質＝青銅",
+      "era": "中部ジャワ時代・8世紀頃",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-746",
+      "catalog_id": "TC-746",
+      "entity_key": "tnm:TC-746",
+      "start_date": "2006-09-26",
+      "end_date": "2007-04-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

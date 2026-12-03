@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1186",
+  "exhibition_id": 1186,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2005-06-21",
+  "default_end_date": "2006-01-09",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鎮壇具(輪宝)",
+      "count": "1組",
+      "artist": "東京都千代田区 江戸城本丸跡出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-14461",
+      "catalog_id": "E-14461",
+      "entity_key": "tnm:E-14461",
+      "start_date": "2005-06-21",
+      "end_date": "2006-01-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "延金",
+      "count": "4枚",
+      "artist": "東京都千代田区 江戸城本丸跡出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-4301",
+      "catalog_id": "E-4301",
+      "entity_key": "tnm:E-4301",
+      "start_date": "2005-06-21",
+      "end_date": "2006-01-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "延銀",
+      "count": "4枚",
+      "artist": "東京都千代田区 江戸城本丸跡出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-4302",
+      "catalog_id": "E-4302",
+      "entity_key": "tnm:E-4302",
+      "start_date": "2005-06-21",
+      "end_date": "2006-01-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "葵形延金",
+      "count": "1個",
+      "artist": "東京都千代田区 江戸城本丸跡出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-4310",
+      "catalog_id": "E-4310",
+      "entity_key": "tnm:E-4310",
+      "start_date": "2005-06-21",
+      "end_date": "2006-01-09",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1460",
+  "exhibition_id": 1460,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第5室"
+  },
+  "default_start_date": "2007-02-27",
+  "default_end_date": "2007-04-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "犀角山水人物文杯",
+      "count": "1口",
+      "artist": null,
+      "era": "清時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-153",
+      "catalog_id": "TH-153",
+      "entity_key": "tnm:TH-153",
+      "start_date": "2007-02-27",
+      "end_date": "2007-04-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

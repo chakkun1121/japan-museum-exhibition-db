@@ -1,0 +1,91 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1396",
+  "exhibition_id": 1396,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2006-07-25",
+  "default_end_date": "2006-09-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "有翼天使像",
+      "count": "1面",
+      "artist": "ミーラン",
+      "era": "3～4世紀",
+      "raw_note": null,
+      "holder": "大谷探検隊将来品",
+      "raw_catalog_id": "TC-556",
+      "catalog_id": "TC-556",
+      "entity_key": "tnm:TC-556",
+      "start_date": "2006-07-25",
+      "end_date": "2006-09-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "光背部分",
+      "count": "1面",
+      "artist": "ダンダン・ウイリク",
+      "era": "8世紀",
+      "raw_note": null,
+      "holder": "大谷探検隊将来品",
+      "raw_catalog_id": "TA-155",
+      "catalog_id": "TA-155",
+      "entity_key": "tnm:TA-155",
+      "start_date": "2006-07-25",
+      "end_date": "2006-09-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "樹下人物図（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝アスターナ墳墓第3区4号墓",
+      "era": "原本＝高昌国時代・8世紀",
+      "raw_note": null,
+      "holder": "A-8395 原本=ニューデリー国立博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8395 原本=ニューデリー国立博物館蔵:樹下人物図(模本):江村隆夫模写 原本=アスターナ墳墓第3区4号墓:0",
+      "entity_key_hash": "d58b84ac00fc",
+      "start_date": "2006-07-25",
+      "end_date": "2006-09-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "樹下人物図（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝アスターナ墳墓第3区4号墓",
+      "era": "原本＝高昌国時代・8世紀",
+      "raw_note": null,
+      "holder": "A-8395 原本=ニューデリー国立博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8395 原本=ニューデリー国立博物館蔵:樹下人物図(模本):江村隆夫模写 原本=アスターナ墳墓第3区4号墓:0",
+      "entity_key_hash": "d58b84ac00fc",
+      "start_date": "2006-07-25",
+      "end_date": "2006-09-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "バラモン坐像図（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝センギム",
+      "era": "原本＝高昌ウイグル期・10世紀",
+      "raw_note": null,
+      "holder": "A-8391 原本=ベルリン民俗学博物館旧蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8391 原本=ベルリン民俗学博物館旧蔵:バラモン坐像図(模本):長谷川路可模写 原本=センギム:0",
+      "entity_key_hash": "a90368e4dc7d",
+      "start_date": "2006-07-25",
+      "end_date": "2006-09-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

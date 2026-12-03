@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1378",
+  "exhibition_id": 1378,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-12-26",
+  "default_end_date": "2007-01-28",
+  "items": [
+    {
+      "designation": "none",
+      "title": "松図屏風",
+      "count": "8曲1隻",
+      "artist": "対青軒印",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:松図屏風:対青軒印:0",
+      "entity_key_hash": "4b26aeff2c66",
+      "start_date": "2006-12-26",
+      "end_date": "2007-01-28",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "狩野興以筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-754",
+      "catalog_id": "A-754",
+      "entity_key": "tnm:A-754",
+      "start_date": "2006-12-26",
+      "end_date": "2007-01-28",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "楼閣山水図屏風",
+      "count": "6曲1双",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "団伊能氏寄贈",
+      "raw_catalog_id": "A-10430",
+      "catalog_id": "A-10430",
+      "entity_key": "tnm:A-10430",
+      "start_date": "2006-12-26",
+      "end_date": "2007-01-28",
+      "date_overridden_by_note": false
+    }
+  ]
+}

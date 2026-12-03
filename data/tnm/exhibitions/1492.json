@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1492",
+  "exhibition_id": 1492,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2005-12-27",
+  "default_end_date": "2006-02-05",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蜀江錦褥残欠",
+      "count": "1枚",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-43",
+      "catalog_id": "N-43",
+      "entity_key": "tnm:N-43",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蜀江錦帯",
+      "count": "1条(4条)",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-47",
+      "catalog_id": "N-47",
+      "entity_key": "tnm:N-47",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白氈",
+      "count": "1枚",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-54-1",
+      "catalog_id": "N-54-1",
+      "entity_key": "tnm:N-54-1",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

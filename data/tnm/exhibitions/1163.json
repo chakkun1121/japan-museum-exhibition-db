@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1163",
+  "exhibition_id": 1163,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 20室"
+  },
+  "default_start_date": "2005-07-05",
+  "default_end_date": "2005-10-02",
+  "items": [
+    {
+      "designation": "none",
+      "title": "菅公像",
+      "count": "1躯",
+      "artist": "山崎朝雲作",
+      "era": "昭和時代・20世紀",
+      "raw_note": null,
+      "holder": "山崎朝雲氏寄贈",
+      "raw_catalog_id": "C-522",
+      "catalog_id": "C-522",
+      "entity_key": "tnm:C-522",
+      "start_date": "2005-07-05",
+      "end_date": "2005-10-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図大花瓶",
+      "count": "1口",
+      "artist": "鈴木長吉作",
+      "era": "大正元年(1912)",
+      "raw_note": null,
+      "holder": "鈴木長吉氏寄贈",
+      "raw_catalog_id": "E-13106",
+      "catalog_id": "E-13106",
+      "entity_key": "tnm:E-13106",
+      "start_date": "2005-07-05",
+      "end_date": "2005-10-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "聖徳太子坐像",
+      "count": "1躯",
+      "artist": "高村光雲作",
+      "era": "大正元年(1912)",
+      "raw_note": null,
+      "holder": "高村光雲氏寄贈",
+      "raw_catalog_id": "C-438",
+      "catalog_id": "C-438",
+      "entity_key": "tnm:C-438",
+      "start_date": "2005-07-05",
+      "end_date": "2005-10-02",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1050",
+  "exhibition_id": 1050,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第5室"
+  },
+  "default_start_date": "2004-03-16",
+  "default_end_date": "2004-06-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "彫竹蟹",
+      "count": "2個",
+      "artist": null,
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-165",
+      "catalog_id": "TH-165",
+      "entity_key": "tnm:TH-165",
+      "start_date": "2004-03-16",
+      "end_date": "2004-06-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "彫竹太師少師",
+      "count": "1個",
+      "artist": null,
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-160",
+      "catalog_id": "TH-160",
+      "entity_key": "tnm:TH-160",
+      "start_date": "2004-03-16",
+      "end_date": "2004-06-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

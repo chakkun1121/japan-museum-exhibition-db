@@ -1,0 +1,76 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1346",
+  "exhibition_id": 1346,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2005-10-12",
+  "default_end_date": "2005-11-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "衆人奏楽図",
+      "count": "1面",
+      "artist": "ベゼクリク石窟",
+      "era": "高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": "大谷探検隊将来品",
+      "raw_catalog_id": "TC-554",
+      "catalog_id": "TC-554",
+      "entity_key": "tnm:TC-554",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "持盤菩薩立像",
+      "count": "1幅",
+      "artist": "日下喜一模写 原本＝ベゼクリク石窟第4窟",
+      "era": "原本＝高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": "A-8457 原本=韓国・国立中央博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8457 原本=韓国・国立中央博物館蔵:持盤菩薩立像:日下喜一模写 原本=ベゼクリク石窟第4窟:0",
+      "entity_key_hash": "aac97a33902a",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "供養者立像",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝ベゼクリク石窟第6窟",
+      "era": "高昌ウイグル期・12世紀",
+      "raw_note": null,
+      "holder": "A-8391 原本=ベルリン民俗学博物館旧蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8391 原本=ベルリン民俗学博物館旧蔵:供養者立像:長谷川路可模写 原本=ベゼクリク石窟第6窟:0",
+      "entity_key_hash": "383d46ad5aba",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白描地獄図",
+      "count": "1幅",
+      "artist": "森田亀太郎模写 原本＝ベゼクリク石窟第8窟",
+      "era": "高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": "A-8392 原本=インド美術館",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8392 原本=インド美術館:白描地獄図:森田亀太郎模写 原本=ベゼクリク石窟第8窟:0",
+      "entity_key_hash": "36fd8e079c66",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

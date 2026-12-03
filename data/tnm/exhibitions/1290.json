@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1290",
+  "exhibition_id": 1290,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2005-10-12",
+  "default_end_date": "2005-11-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "万里集九賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11916",
+      "catalog_id": "A-11916",
+      "entity_key": "tnm:A-11916",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白衣観音図",
+      "count": "1幅",
+      "artist": "能阿弥筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:白衣観音図:能阿弥筆:0",
+      "entity_key_hash": "61ce6a0b0715",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "永明智覚寿禅師垂誡",
+      "count": "2幅",
+      "artist": "性海霊見筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "京都・退耕庵蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・退耕庵蔵:永明智覚寿禅師垂誡:性海霊見筆:0",
+      "entity_key_hash": "9da1f024b60f",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "杜甫騎驢図賛",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2900",
+      "catalog_id": "B-2900",
+      "entity_key": "tnm:B-2900",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "伝雪舟等楊筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12335",
+      "catalog_id": "A-12335",
+      "entity_key": "tnm:A-12335",
+      "start_date": "2005-10-12",
+      "end_date": "2005-11-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1133",
+  "exhibition_id": 1133,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第3室"
+  },
+  "default_start_date": "2005-10-18",
+  "default_end_date": "2006-03-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "ナーガ上の仏坐像",
+      "count": "1躯",
+      "artist": "カンボジア、アンコール・トム 材質＝砂岩",
+      "era": "アンコール時代・12世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-378",
+      "catalog_id": "TC-378",
+      "entity_key": "tnm:TC-378",
+      "start_date": "2005-10-18",
+      "end_date": "2006-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仏教の三尊像",
+      "count": "1具",
+      "artist": "カンボジア・アンコール 材質＝砂岩",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-380",
+      "catalog_id": "TC-380",
+      "entity_key": "tnm:TC-380",
+      "start_date": "2005-10-18",
+      "end_date": "2006-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "棒とプサニ",
+      "count": "2個",
+      "artist": "北クレアン 材質＝石造",
+      "era": "アンコール時代",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-392",
+      "catalog_id": "TC-392",
+      "entity_key": "tnm:TC-392",
+      "start_date": "2005-10-18",
+      "end_date": "2006-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "ハヌマーン立像",
+      "count": "1躯",
+      "artist": "カンボジア 材質＝青銅",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-763",
+      "catalog_id": "TC-763",
+      "entity_key": "tnm:TC-763",
+      "start_date": "2005-10-18",
+      "end_date": "2006-03-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

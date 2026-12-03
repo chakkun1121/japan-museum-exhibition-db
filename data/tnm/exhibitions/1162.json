@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1162",
+  "exhibition_id": 1162,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 20室"
+  },
+  "default_start_date": "2005-04-05",
+  "default_end_date": "2005-07-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "神鹿",
+      "count": "1基",
+      "artist": "竹内久一作",
+      "era": "大正元年(1912)",
+      "raw_note": null,
+      "holder": "竹内久一氏寄贈",
+      "raw_catalog_id": "C-439",
+      "catalog_id": "C-439",
+      "entity_key": "tnm:C-439",
+      "start_date": "2005-04-05",
+      "end_date": "2005-07-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図大花瓶",
+      "count": "1口",
+      "artist": "鈴木長吉作",
+      "era": "大正元年(1912)",
+      "raw_note": null,
+      "holder": "鈴木長吉氏寄贈",
+      "raw_catalog_id": "E-13106",
+      "catalog_id": "E-13106",
+      "entity_key": "tnm:E-13106",
+      "start_date": "2005-04-05",
+      "end_date": "2005-07-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "野猪",
+      "count": "1点",
+      "artist": "石川光明作",
+      "era": "大正元年(1912)頃",
+      "raw_note": null,
+      "holder": "石川光明氏寄贈",
+      "raw_catalog_id": "C-440",
+      "catalog_id": "C-440",
+      "entity_key": "tnm:C-440",
+      "start_date": "2005-04-05",
+      "end_date": "2005-07-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

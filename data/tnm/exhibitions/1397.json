@@ -1,0 +1,75 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1397",
+  "exhibition_id": 1397,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2006-09-05",
+  "default_end_date": "2006-10-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "持幢菩薩立像",
+      "count": "1面",
+      "artist": "ベゼクリク石窟",
+      "era": "高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": "TC-552 大谷探検隊将来品",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:TC-552 大谷探検隊将来品:持幢菩薩立像:ベゼクリク石窟:0",
+      "entity_key_hash": "f4f5631575a5",
+      "start_date": "2006-09-05",
+      "end_date": "2006-10-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仏説法部分",
+      "count": "1面",
+      "artist": "ベゼクリク石窟",
+      "era": "高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": "TA-170 大谷探検隊将来品",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:TA-170 大谷探検隊将来品:仏説法部分:ベゼクリク石窟:0",
+      "entity_key_hash": "aa17733adfc8",
+      "start_date": "2006-09-05",
+      "end_date": "2006-10-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "竜図（模本）",
+      "count": "1幅",
+      "artist": "森田亀太郎模写 原本＝ベゼクリク石窟第19窟",
+      "era": "原本＝高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8394",
+      "catalog_id": "A-8394",
+      "entity_key": "tnm:A-8394",
+      "start_date": "2006-09-05",
+      "end_date": "2006-10-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "供養者立像（模本）",
+      "count": "1幅",
+      "artist": "森田亀太郎模写 原本＝ベゼクリク石窟第6窟",
+      "era": "原本＝高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8403",
+      "catalog_id": "A-8403",
+      "entity_key": "tnm:A-8403",
+      "start_date": "2006-09-05",
+      "end_date": "2006-10-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

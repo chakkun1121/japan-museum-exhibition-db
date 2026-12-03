@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1359",
+  "exhibition_id": 1359,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-08-08",
+  "default_end_date": "2006-09-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "夏秋草図屏風",
+      "count": "2曲1双",
+      "artist": "酒井抱一筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11189",
+      "catalog_id": "A-11189",
+      "entity_key": "tnm:A-11189",
+      "start_date": "2006-08-08",
+      "end_date": "2006-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "周茂叔林和靖図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1161",
+      "catalog_id": "A-1161",
+      "entity_key": "tnm:A-1161",
+      "start_date": "2006-08-08",
+      "end_date": "2006-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鷹狩図屏風",
+      "count": "8曲1双",
+      "artist": "久隅守景筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "2006年8月22日（火）～2006年9月18日（月）",
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:鷹狩図屏風:久隅守景筆:0",
+      "entity_key_hash": "b3cf46f332c3",
+      "start_date": "2006-08-08",
+      "end_date": "2006-09-18",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "納涼図屏風",
+      "count": "2曲1隻",
+      "artist": "久隅守景筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "2006年8月8日（火）～2006年8月20日（日）",
+      "holder": null,
+      "raw_catalog_id": "A-11878",
+      "catalog_id": "A-11878",
+      "entity_key": "tnm:A-11878",
+      "start_date": "2006-08-08",
+      "end_date": "2006-08-20",
+      "date_overridden_by_note": true
+    }
+  ]
+}

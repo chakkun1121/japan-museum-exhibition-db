@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1123",
+  "exhibition_id": 1123,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2005-03-23",
+  "default_end_date": "2005-04-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "和漢朗詠集 巻下(益田本)",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2764",
+      "catalog_id": "B-2764",
+      "entity_key": "tnm:B-2764",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "浜松図屏風",
+      "count": "6曲1双",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11533",
+      "catalog_id": "A-11533",
+      "entity_key": "tnm:A-11533",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "日月山水図屏風のうち右隻",
+      "count": "6曲1隻",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": "2隻のうち",
+      "holder": null,
+      "raw_catalog_id": "A-1065-1",
+      "catalog_id": "A-1065-1",
+      "entity_key": "tnm:A-1065-1",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "梅蒔絵手箱内容品",
+      "count": "1具",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "静岡・三嶋大社蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・三嶋大社蔵:梅蒔絵手箱内容品:作者不詳:0",
+      "entity_key_hash": "0765300a17af",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

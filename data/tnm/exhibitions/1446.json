@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1446",
+  "exhibition_id": 1446,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2006-12-05",
+  "default_end_date": "2007-06-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "火焔土器",
+      "count": "1個",
+      "artist": "伝新潟県長岡市馬高出土",
+      "era": "縄文時代(中期)・前3000～前2000年",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-39036",
+      "catalog_id": "J-39036",
+      "entity_key": "tnm:J-39036",
+      "start_date": "2006-12-05",
+      "end_date": "2007-06-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅鐸",
+      "count": "1個",
+      "artist": "伝香川県出土",
+      "era": "弥生時代(中期)・前2～前1世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37433",
+      "catalog_id": "J-37433",
+      "entity_key": "tnm:J-37433",
+      "start_date": "2006-12-05",
+      "end_date": "2007-06-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "埴輪 踊る人々",
+      "count": "2個",
+      "artist": "埼玉県江南町野原出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-21428・21429",
+      "catalog_id": "J-21428",
+      "entity_key": "tnm:J-21428",
+      "start_date": "2006-12-05",
+      "end_date": "2007-06-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "埴輪 踊る人々",
+      "count": "2個",
+      "artist": "埼玉県江南町野原出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-21428・21429",
+      "catalog_id": "J-21429",
+      "entity_key": "tnm:J-21429",
+      "start_date": "2006-12-05",
+      "end_date": "2007-06-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "秋草文壺",
+      "count": "1個",
+      "artist": "神奈川県川崎市幸区南加瀬出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "東京・慶応義塾蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・慶応義塾蔵:秋草文壺:神奈川県川崎市幸区南加瀬出土:0",
+      "entity_key_hash": "eb9315010cd4",
+      "start_date": "2006-12-05",
+      "end_date": "2007-06-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

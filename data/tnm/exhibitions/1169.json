@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1169",
+  "exhibition_id": 1169,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2005-06-21",
+  "default_end_date": "2005-07-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "雨宿り図屏風",
+      "count": "6曲1隻",
+      "artist": "英一蝶筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11719",
+      "catalog_id": "A-11719",
+      "entity_key": "tnm:A-11719",
+      "start_date": "2005-06-21",
+      "end_date": "2005-07-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "許由巣父・蝦蟇鉄拐図屏風",
+      "count": "6曲1双",
+      "artist": "中村芳中筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:許由巣父・蝦蟇鉄拐図屏風:中村芳中筆:0",
+      "entity_key_hash": "61e510df0cfa",
+      "start_date": "2005-06-21",
+      "end_date": "2005-07-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "南蛮人渡来図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:南蛮人渡来図屏風:筆者不詳:0",
+      "entity_key_hash": "f6d8d62f1b20",
+      "start_date": "2005-06-21",
+      "end_date": "2005-07-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}

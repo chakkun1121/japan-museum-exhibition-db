@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1539",
+  "exhibition_id": 1539,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2006-08-01",
+  "default_end_date": "2006-08-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "糞掃衣",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-33",
+      "catalog_id": "N-33",
+      "entity_key": "tnm:N-33",
+      "start_date": "2006-08-01",
+      "end_date": "2006-08-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "糞掃衣",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-34",
+      "catalog_id": "N-34",
+      "entity_key": "tnm:N-34",
+      "start_date": "2006-08-01",
+      "end_date": "2006-08-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

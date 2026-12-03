@@ -1,0 +1,93 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1400",
+  "exhibition_id": 1400,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2007-01-10",
+  "default_end_date": "2007-02-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "日天図（模本）",
+      "count": "1幅",
+      "artist": "阿部務模写 原本＝クムトラ石窟第19窟",
+      "era": "原本＝唐時代・600年頃",
+      "raw_note": null,
+      "holder": "A-8404-4 原本=ベルリン・インド美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8404-4 原本=ベルリン・インド美術館蔵:日天図(模本):阿部務模写 原本=クムトラ石窟第19窟:0",
+      "entity_key_hash": "f66283dbc628",
+      "start_date": "2007-01-10",
+      "end_date": "2007-02-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝クムトラ石窟第45窟",
+      "era": "原本＝唐時代・8世紀",
+      "raw_note": null,
+      "holder": "A-8391 原本=ベルリン・インド美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8391 原本=ベルリン・インド美術館蔵:飛天図(模本):長谷川路可模写 原本=クムトラ石窟第45窟:0",
+      "entity_key_hash": "d0283ef3f3d0",
+      "start_date": "2007-01-10",
+      "end_date": "2007-02-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": "A-8434 原本=ギメ国立東洋美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8434 原本=ギメ国立東洋美術館蔵:飛天図(模本):日下喜一郎模写 原本=敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "0c92fef09140",
+      "start_date": "2007-01-10",
+      "end_date": "2007-02-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本=敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": "A-8436-3 原本=ギメ国立東洋美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8436-3 原本=ギメ国立東洋美術館蔵:飛天図(模本):日下喜一郎模写 原本=敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "4db4cfb16efe",
+      "start_date": "2007-01-10",
+      "end_date": "2007-02-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": "A-8440 原本=ギメ国立東洋美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8440 原本=ギメ国立東洋美術館蔵:飛天図(模本):江村隆夫模写 原本=敦煌莫高窟蔵経洞:0",
+      "entity_key_hash": "130c7bb47993",
+      "start_date": "2007-01-10",
+      "end_date": "2007-02-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

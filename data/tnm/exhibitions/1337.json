@@ -1,0 +1,93 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1337",
+  "exhibition_id": 1337,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2006-06-20",
+  "default_end_date": "2006-07-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "如来坐像 (模本)",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝キジル第18窟・洗足窟",
+      "era": "原本＝唐時代・600～650年",
+      "raw_note": null,
+      "holder": "A-8455 原本=韓国・国立中央博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8455 原本=韓国・国立中央博物館蔵:如来坐像 (模本):江村隆夫模写 原本=キジル第18窟・洗足窟:0",
+      "entity_key_hash": "0989e70b60fc",
+      "start_date": "2006-06-20",
+      "end_date": "2006-07-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "裸体人物像 (模本)",
+      "count": "1巻",
+      "artist": "江村隆夫模写 原本＝キジル第18窟・洗足窟",
+      "era": "原品＝唐時代・600～650年",
+      "raw_note": null,
+      "holder": "A-8449 原本=韓国・国立中央博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8449 原本=韓国・国立中央博物館蔵:裸体人物像 (模本):江村隆夫模写 原本=キジル第18窟・洗足窟:0",
+      "entity_key_hash": "0c11630666a6",
+      "start_date": "2006-06-20",
+      "end_date": "2006-07-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "僧侶坐像 (模本)",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝キジル第18窟・洗足窟",
+      "era": "原本＝600～650年",
+      "raw_note": null,
+      "holder": "A-8449-2 原本=韓国・国立中央博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8449-2 原本=韓国・国立中央博物館蔵:僧侶坐像 (模本):江村隆夫模写 原本=キジル第18窟・洗足窟:0",
+      "entity_key_hash": "50578cfaab49",
+      "start_date": "2006-06-20",
+      "end_date": "2006-07-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蛇を打つ人物像 (模本)",
+      "count": "1幅",
+      "artist": "阿部務模写 原本＝キジル第18窟・洗足窟",
+      "era": "原本＝600～650年",
+      "raw_note": null,
+      "holder": "A-8448 原本=韓国・国立中央博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8448 原本=韓国・国立中央博物館蔵:蛇を打つ人物像 (模本):阿部務模写 原本=キジル第18窟・洗足窟:0",
+      "entity_key_hash": "2c8536cd56e3",
+      "start_date": "2006-06-20",
+      "end_date": "2006-07-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "水中人物図 (模本)",
+      "count": "1幅",
+      "artist": "小堀明模写 原本＝キジル第212窟・航海者窟",
+      "era": "原本＝500年頃",
+      "raw_note": null,
+      "holder": "A-8409 原本=韓国・国立中央博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8409 原本=韓国・国立中央博物館蔵:水中人物図 (模本):小堀明模写 原本=キジル第212窟・航海者窟:0",
+      "entity_key_hash": "faa2c39efc76",
+      "start_date": "2006-06-20",
+      "end_date": "2006-07-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

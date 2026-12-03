@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1360",
+  "exhibition_id": 1360,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-09-20",
+  "default_end_date": "2006-10-29",
+  "items": [
+    {
+      "designation": "none",
+      "title": "秋山遊猿図",
+      "count": "2幅",
+      "artist": "森狙仙筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11725",
+      "catalog_id": "A-11725",
+      "entity_key": "tnm:A-11725",
+      "start_date": "2006-09-20",
+      "end_date": "2006-10-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "網干図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1420",
+      "catalog_id": "A-1420",
+      "entity_key": "tnm:A-1420",
+      "start_date": "2006-09-20",
+      "end_date": "2006-10-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "秋草図屏風",
+      "count": "6曲1双",
+      "artist": "俵屋宗雪筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11190",
+      "catalog_id": "A-11190",
+      "entity_key": "tnm:A-11190",
+      "start_date": "2006-09-20",
+      "end_date": "2006-10-29",
+      "date_overridden_by_note": false
+    }
+  ]
+}

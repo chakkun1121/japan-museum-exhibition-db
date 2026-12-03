@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1024",
+  "exhibition_id": 1024,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 彫刻ギャラリー"
+  },
+  "default_start_date": "2003-04-01",
+  "default_end_date": "2004-04-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "日本の婦人像",
+      "count": "1個",
+      "artist": "ラグーサ作",
+      "era": "明治14年(1881)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1633",
+      "catalog_id": "C-1633",
+      "entity_key": "tnm:C-1633",
+      "start_date": "2003-04-01",
+      "end_date": "2004-04-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "エヴァ",
+      "count": "1躯",
+      "artist": "ロダン作",
+      "era": "19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1515",
+      "catalog_id": "C-1515",
+      "entity_key": "tnm:C-1515",
+      "start_date": "2003-04-01",
+      "end_date": "2004-04-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "北条虎吉像",
+      "count": "1個",
+      "artist": "荻原守衛作",
+      "era": "明治42年(1909)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1581",
+      "catalog_id": "C-1581",
+      "entity_key": "tnm:C-1581",
+      "start_date": "2003-04-01",
+      "end_date": "2004-04-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "戸張孤雁氏像",
+      "count": "1個",
+      "artist": "荻原守衛作",
+      "era": "明治42年(1909)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1599",
+      "catalog_id": "C-1599",
+      "entity_key": "tnm:C-1599",
+      "start_date": "2003-04-01",
+      "end_date": "2004-04-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "老人の首",
+      "count": "1個",
+      "artist": "高村光太郎",
+      "era": "大正12年(1923)",
+      "raw_note": null,
+      "holder": "江渡幹子氏寄贈",
+      "raw_catalog_id": "C-1621",
+      "catalog_id": "C-1621",
+      "entity_key": "tnm:C-1621",
+      "start_date": "2003-04-01",
+      "end_date": "2004-04-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

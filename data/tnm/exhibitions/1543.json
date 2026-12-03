@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1543",
+  "exhibition_id": 1543,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2006-09-26",
+  "default_end_date": "2006-10-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "絹傘",
+      "count": "1枚",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-31",
+      "catalog_id": "N-31",
+      "entity_key": "tnm:N-31",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "赤地葡萄唐草文綾幡足残欠",
+      "count": "1条",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-311",
+      "catalog_id": "N-311",
+      "entity_key": "tnm:N-311",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "濃緑地大双竜唐草四弁花円文綾幡足残欠",
+      "count": "1条",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-19",
+      "catalog_id": "N-319-19",
+      "entity_key": "tnm:N-319-19",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "織物天蓋残欠",
+      "count": "1括",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-26",
+      "catalog_id": "N-319-26",
+      "entity_key": "tnm:N-319-26",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "濃緑地大双竜唐草四弁花円文綾幡足残欠",
+      "count": "1条",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-28",
+      "catalog_id": "N-319-28",
+      "entity_key": "tnm:N-319-28",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "黄地纐纈平絹天蓋垂飾残欠",
+      "count": "2片",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-91",
+      "catalog_id": "N-319-91",
+      "entity_key": "tnm:N-319-91",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

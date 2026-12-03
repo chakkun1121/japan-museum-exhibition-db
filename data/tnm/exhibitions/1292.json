@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1292",
+  "exhibition_id": 1292,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2005-12-27",
+  "default_end_date": "2006-02-05",
+  "items": [
+    {
+      "designation": "none",
+      "title": "長春花鶉図",
+      "count": "1幅",
+      "artist": "景除周麟賛",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "源豊宗氏寄贈",
+      "raw_catalog_id": "A-12107",
+      "catalog_id": "A-12107",
+      "entity_key": "tnm:A-12107",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "寒山拾得図",
+      "count": "1幅",
+      "artist": "土岐洞文筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10383",
+      "catalog_id": "A-10383",
+      "entity_key": "tnm:A-10383",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・貞治2年(1363)",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2425",
+      "catalog_id": "B-2425",
+      "entity_key": "tnm:B-2425",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "五律四句",
+      "count": "1幅",
+      "artist": "没倫紹等筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:五律四句:没倫紹等筆:0",
+      "entity_key_hash": "44b3c81e8d02",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "楊月筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11968",
+      "catalog_id": "A-11968",
+      "entity_key": "tnm:A-11968",
+      "start_date": "2005-12-27",
+      "end_date": "2006-02-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

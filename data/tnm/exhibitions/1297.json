@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1297",
+  "exhibition_id": 1297,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-01-17",
+  "default_end_date": "2006-02-26",
+  "items": [
+    {
+      "designation": "none",
+      "title": "波涛図屏風",
+      "count": "2曲1双",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・天明8年(1788)",
+      "raw_note": null,
+      "holder": "京都・金剛寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・金剛寺蔵:波涛図屏風:円山応挙筆:0",
+      "entity_key_hash": "e9659384692f",
+      "start_date": "2006-01-17",
+      "end_date": "2006-02-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "富士山図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:富士山図屏風:筆者不詳:0",
+      "entity_key_hash": "100134767011",
+      "start_date": "2006-01-17",
+      "end_date": "2006-02-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭亭曲水図屏風",
+      "count": "6曲1双",
+      "artist": "与謝蕪村筆",
+      "era": "江戸時代・明和3年(1766)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1132",
+      "catalog_id": "A-1132",
+      "entity_key": "tnm:A-1132",
+      "start_date": "2006-01-17",
+      "end_date": "2006-02-26",
+      "date_overridden_by_note": false
+    }
+  ]
+}

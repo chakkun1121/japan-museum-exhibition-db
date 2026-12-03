@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1130",
+  "exhibition_id": 1130,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2006-04-25",
+  "default_end_date": "2006-06-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "墨蘭図",
+      "count": "1幅",
+      "artist": "玉えん梵芳筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:墨蘭図:玉えん梵芳筆:0",
+      "entity_key_hash": "47f47fe4333d",
+      "start_date": "2006-04-25",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "臨済図",
+      "count": "1幅",
+      "artist": "伝曽我蛇足筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "京都・養徳院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・養徳院蔵:臨済図:伝曽我蛇足筆:0",
+      "entity_key_hash": "66434668a9fa",
+      "start_date": "2006-04-25",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "南院国師忌拈香偈",
+      "count": "1幅",
+      "artist": "清拙正澄筆",
+      "era": "南北朝時代・延元2年(1337)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2747",
+      "catalog_id": "B-2747",
+      "entity_key": "tnm:B-2747",
+      "start_date": "2006-04-25",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "虎関師錬筆",
+      "era": "鎌倉時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2445",
+      "catalog_id": "B-2445",
+      "entity_key": "tnm:B-2445",
+      "start_date": "2006-04-25",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11099",
+      "catalog_id": "A-11099",
+      "entity_key": "tnm:A-11099",
+      "start_date": "2006-04-25",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

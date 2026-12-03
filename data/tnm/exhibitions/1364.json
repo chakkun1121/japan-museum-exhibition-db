@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1364",
+  "exhibition_id": 1364,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2006-03-21",
+  "default_end_date": "2006-04-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "祖師図(霊雲観桃)",
+      "count": "1幅",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": "旧大仙院方丈障壁画",
+      "holder": null,
+      "raw_catalog_id": "A-289-1",
+      "catalog_id": "A-289-1",
+      "entity_key": "tnm:A-289-1",
+      "start_date": "2006-03-21",
+      "end_date": "2006-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "祖師図(い山てき瓶)",
+      "count": "1幅",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": "旧大仙院方丈障壁画",
+      "holder": null,
+      "raw_catalog_id": "A-289-2",
+      "catalog_id": "A-289-2",
+      "entity_key": "tnm:A-289-2",
+      "start_date": "2006-03-21",
+      "end_date": "2006-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白楽天図",
+      "count": "1幅",
+      "artist": "弘安7年(1284)無学祖元賛",
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:白楽天図:弘安7年(1284)無学祖元賛:0",
+      "entity_key_hash": "1860e3f367fb",
+      "start_date": "2006-03-21",
+      "end_date": "2006-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3213",
+      "catalog_id": "B-3213",
+      "entity_key": "tnm:B-3213",
+      "start_date": "2006-03-21",
+      "end_date": "2006-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "「秀峰」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-209",
+      "catalog_id": "A-209",
+      "entity_key": "tnm:A-209",
+      "start_date": "2006-03-21",
+      "end_date": "2006-04-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

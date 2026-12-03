@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1273",
+  "exhibition_id": 1273,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2005-09-13",
+  "default_end_date": "2005-10-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "浅間山図屏風",
+      "count": "6曲1隻",
+      "artist": "亜欧堂田善筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-79",
+      "catalog_id": "A-79",
+      "entity_key": "tnm:A-79",
+      "start_date": "2005-09-13",
+      "end_date": "2005-10-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "耕織図屏風",
+      "count": "6曲1双",
+      "artist": "久隅守景筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11152",
+      "catalog_id": "A-11152",
+      "entity_key": "tnm:A-11152",
+      "start_date": "2005-09-13",
+      "end_date": "2005-10-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "粟穂鶉図屏風",
+      "count": "8曲1双",
+      "artist": "土佐光起筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:粟穂鶉図屏風:土佐光起筆:0",
+      "entity_key_hash": "dbd121f92484",
+      "start_date": "2005-09-13",
+      "end_date": "2005-10-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1296",
+  "exhibition_id": 1296,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2005-12-06",
+  "default_end_date": "2006-01-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "関屋図屏風",
+      "count": "6曲1隻",
+      "artist": "伝俵屋宗達筆・烏丸光広賛",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12190",
+      "catalog_id": "A-12190",
+      "entity_key": "tnm:A-12190",
+      "start_date": "2005-12-06",
+      "end_date": "2006-01-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "七賢九老図屏風",
+      "count": "6曲1双",
+      "artist": "狩野尚信筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10410",
+      "catalog_id": "A-10410",
+      "entity_key": "tnm:A-10410",
+      "start_date": "2005-12-06",
+      "end_date": "2006-01-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "洛中洛外図屏風(舟木本)",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11168",
+      "catalog_id": "A-11168",
+      "entity_key": "tnm:A-11168",
+      "start_date": "2005-12-06",
+      "end_date": "2006-01-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

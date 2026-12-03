@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1358",
+  "exhibition_id": 1358,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-07-04",
+  "default_end_date": "2006-08-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "孔雀立葵図屏風",
+      "count": "2曲1双",
+      "artist": "尾形光琳筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:孔雀立葵図屏風:尾形光琳筆:0",
+      "entity_key_hash": "1a0d129934a1",
+      "start_date": "2006-07-04",
+      "end_date": "2006-08-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "三井寺旧日光院客殿障屏画 帰去来放白はっかん図",
+      "count": "4幅",
+      "artist": "筆者不詳",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": "東京・財団法人 アルカンシェール美術財団蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・財団法人 アルカンシェール美術財団蔵:三井寺旧日光院客殿障屏画 帰去来放白はっかん図:筆者不詳:0",
+      "entity_key_hash": "105a658ce0df",
+      "start_date": "2006-07-04",
+      "end_date": "2006-08-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭亭曲水図屏風",
+      "count": "6曲1双",
+      "artist": "松村景文筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11975",
+      "catalog_id": "A-11975",
+      "entity_key": "tnm:A-11975",
+      "start_date": "2006-07-04",
+      "end_date": "2006-08-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

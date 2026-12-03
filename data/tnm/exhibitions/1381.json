@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1381",
+  "exhibition_id": 1381,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 20室"
+  },
+  "default_start_date": "2006-04-04",
+  "default_end_date": "2006-06-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "老人の首",
+      "count": "1個",
+      "artist": "高村光太郎作",
+      "era": "大正12年(1923)",
+      "raw_note": null,
+      "holder": "江渡幹子氏寄贈",
+      "raw_catalog_id": "C-1621",
+      "catalog_id": "C-1621",
+      "entity_key": "tnm:C-1621",
+      "start_date": "2006-04-04",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図大花瓶",
+      "count": "1口",
+      "artist": "鈴木長吉作",
+      "era": "大正元年(1912)",
+      "raw_note": null,
+      "holder": "鈴木長吉氏寄贈",
+      "raw_catalog_id": "E-13106",
+      "catalog_id": "E-13106",
+      "entity_key": "tnm:E-13106",
+      "start_date": "2006-04-04",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白磁鳳凰置物",
+      "count": "1点",
+      "artist": "沼田一雅作",
+      "era": "大正10年(1921)",
+      "raw_note": null,
+      "holder": "沼田一雅氏寄贈",
+      "raw_catalog_id": "G-5001",
+      "catalog_id": "G-5001",
+      "entity_key": "tnm:G-5001",
+      "start_date": "2006-04-04",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

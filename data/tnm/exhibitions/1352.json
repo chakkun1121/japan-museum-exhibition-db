@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1352",
+  "exhibition_id": 1352,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-04-11",
+  "default_end_date": "2006-05-21",
+  "items": [
+    {
+      "designation": "none",
+      "title": "風神雷神図屏風",
+      "count": "2曲1双",
+      "artist": "尾形光琳筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11189",
+      "catalog_id": "A-11189",
+      "entity_key": "tnm:A-11189",
+      "start_date": "2006-04-11",
+      "end_date": "2006-05-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "帝鑑図屏風",
+      "count": "6曲1双",
+      "artist": "狩野山楽筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:帝鑑図屏風:狩野山楽筆:0",
+      "entity_key_hash": "996f60fdf463",
+      "start_date": "2006-04-11",
+      "end_date": "2006-05-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "桜山吹図屏風",
+      "count": "6曲1双",
+      "artist": "伝俵屋宗達筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": "田沢房太郎氏寄贈",
+      "raw_catalog_id": "A-301",
+      "catalog_id": "A-301",
+      "entity_key": "tnm:A-301",
+      "start_date": "2006-04-11",
+      "end_date": "2006-05-21",
+      "date_overridden_by_note": false
+    }
+  ]
+}

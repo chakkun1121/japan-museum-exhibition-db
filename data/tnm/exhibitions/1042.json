@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1042",
+  "exhibition_id": 1042,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第3室"
+  },
+  "default_start_date": "2004-03-16",
+  "default_end_date": "2004-10-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "仏教の三尊像",
+      "count": "1具",
+      "artist": "カンボジア・アンコ－ル 材質＝砂岩",
+      "era": "アンコ－ル時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-380",
+      "catalog_id": "TC-380",
+      "entity_key": "tnm:TC-380",
+      "start_date": "2004-03-16",
+      "end_date": "2004-10-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "ガネーシャ坐像",
+      "count": "1躯",
+      "artist": "カンボジア・ブッダのテラス北側 材質＝砂岩",
+      "era": "アンコ－ル時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-403",
+      "catalog_id": "TC-403",
+      "entity_key": "tnm:TC-403",
+      "start_date": "2004-03-16",
+      "end_date": "2004-10-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "人物浮彫断片",
+      "count": "1個",
+      "artist": "バイヨン 材質＝砂岩",
+      "era": "アンコ－ル時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-405",
+      "catalog_id": "TC-405",
+      "entity_key": "tnm:TC-405",
+      "start_date": "2004-03-16",
+      "end_date": "2004-10-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音菩薩立像",
+      "count": "1躯",
+      "artist": "インドネシア 材質＝青銅",
+      "era": "中部ジャワ時代・8～9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-762",
+      "catalog_id": "TC-762",
+      "entity_key": "tnm:TC-762",
+      "start_date": "2004-03-16",
+      "end_date": "2004-10-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

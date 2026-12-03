@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1099",
+  "exhibition_id": 1099,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2004-10-13",
+  "default_end_date": "2004-11-21",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1隻",
+      "artist": "海北友松筆",
+      "era": "安土桃山時代・慶長7年(1602～03)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1068",
+      "catalog_id": "A-1068",
+      "entity_key": "tnm:A-1068",
+      "start_date": "2004-10-13",
+      "end_date": "2004-11-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "秋草図屏風",
+      "count": "6曲1双",
+      "artist": "俵屋宗雪筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11190",
+      "catalog_id": "A-11190",
+      "entity_key": "tnm:A-11190",
+      "start_date": "2004-10-13",
+      "end_date": "2004-11-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "歌舞伎図屏風",
+      "count": "6曲1双",
+      "artist": "菱川師宣筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11084",
+      "catalog_id": "A-11084",
+      "entity_key": "tnm:A-11084",
+      "start_date": "2004-10-13",
+      "end_date": "2004-11-21",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1295",
+  "exhibition_id": 1295,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2005-10-25",
+  "default_end_date": "2005-12-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1隻",
+      "artist": "岡本秋暉筆",
+      "era": "江戸時代・嘉永7年(1854)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-991",
+      "catalog_id": "A-991",
+      "entity_key": "tnm:A-991",
+      "start_date": "2005-10-25",
+      "end_date": "2005-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瀟湘八景図屏風",
+      "count": "6曲1双",
+      "artist": "長谷川等伯筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12096",
+      "catalog_id": "A-12096",
+      "entity_key": "tnm:A-12096",
+      "start_date": "2005-10-25",
+      "end_date": "2005-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "黄石公張良・虎渓三笑図屏風",
+      "count": "6曲1双",
+      "artist": "狩野山楽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1160",
+      "catalog_id": "A-1160",
+      "entity_key": "tnm:A-1160",
+      "start_date": "2005-10-25",
+      "end_date": "2005-12-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

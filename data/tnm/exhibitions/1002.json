@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1002",
+  "exhibition_id": 1002,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2004-04-13",
+  "default_end_date": "2004-05-30",
+  "items": [
+    {
+      "designation": "none",
+      "title": "仏説法部部分",
+      "count": "1面",
+      "artist": "ベゼクリク石窟",
+      "era": "高昌ウイグル期・10～11世紀",
+      "raw_note": "大谷探検隊将来品",
+      "holder": null,
+      "raw_catalog_id": "TC-466",
+      "catalog_id": "TC-466",
+      "entity_key": "tnm:TC-466",
+      "start_date": "2004-04-13",
+      "end_date": "2004-05-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "漢字銘文断簡",
+      "count": "1面",
+      "artist": "クムトラ石窟",
+      "era": "高昌ウイグル期・10～11世紀",
+      "raw_note": "大谷探検隊将来品",
+      "holder": null,
+      "raw_catalog_id": "TC-477",
+      "catalog_id": "TC-477",
+      "entity_key": "tnm:TC-477",
+      "start_date": "2004-04-13",
+      "end_date": "2004-05-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝クムトラ石窟第45窟",
+      "era": "原品=8世紀",
+      "raw_note": null,
+      "holder": "現品=インド美術館蔵",
+      "raw_catalog_id": "A-8391-16",
+      "catalog_id": "A-8391-16",
+      "entity_key": "tnm:A-8391-16",
+      "start_date": "2004-04-13",
+      "end_date": "2004-05-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "持盤菩薩立像図",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝ベゼクリク石窟第4窟",
+      "era": "原品=高昌ウイグル期・10～11世紀",
+      "raw_note": null,
+      "holder": "現品=国立中央博物館蔵",
+      "raw_catalog_id": "A-8457",
+      "catalog_id": "A-8457",
+      "entity_key": "tnm:A-8457",
+      "start_date": "2004-04-13",
+      "end_date": "2004-05-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "菩薩立像幡",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原品=唐時代・9世紀",
+      "raw_note": null,
+      "holder": "現品=大英博物館蔵",
+      "raw_catalog_id": "A-8391-12",
+      "catalog_id": "A-8391-12",
+      "entity_key": "tnm:A-8391-12",
+      "start_date": "2004-04-13",
+      "end_date": "2004-05-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

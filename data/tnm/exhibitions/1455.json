@@ -1,0 +1,45 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1455",
+  "exhibition_id": 1455,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 17室"
+  },
+  "default_start_date": "2007-01-02",
+  "default_end_date": "2007-04-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "重要雑録",
+      "count": "1冊",
+      "artist": "東京帝室博物館",
+      "era": "明治26年（1893）",
+      "raw_note": "2007/2/27頁替",
+      "holder": "館資679",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:館資679:重要雑録:東京帝室博物館:0",
+      "entity_key_hash": "9cca9f36df68",
+      "start_date": "2007-01-02",
+      "end_date": "2007-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "重要雑録",
+      "count": "1冊",
+      "artist": "東京帝室博物館",
+      "era": "明治16年（1883）",
+      "raw_note": "修理前、2007/2/27頁替",
+      "holder": "館資672",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:館資672:重要雑録:東京帝室博物館:0",
+      "entity_key_hash": "a12daa1eda74",
+      "start_date": "2007-01-02",
+      "end_date": "2007-04-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

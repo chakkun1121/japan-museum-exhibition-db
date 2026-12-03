@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1125",
+  "exhibition_id": 1125,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2005-03-23",
+  "default_end_date": "2005-04-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "四季山水図(春)",
+      "count": "1幅",
+      "artist": "雪舟等楊筆",
+      "era": "室町時代・15世紀",
+      "raw_note": "4幅のうち",
+      "holder": null,
+      "raw_catalog_id": "A-10933-1",
+      "catalog_id": "A-10933-1",
+      "entity_key": "tnm:A-10933-1",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "南院国師忌拈香偈",
+      "count": "1幅",
+      "artist": "清拙正澄筆",
+      "era": "南北朝時代・延元2年(1337)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2747",
+      "catalog_id": "B-2747",
+      "entity_key": "tnm:B-2747",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭蕙同芳図",
+      "count": "1幅",
+      "artist": "玉えん梵芳筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11877",
+      "catalog_id": "A-11877",
+      "entity_key": "tnm:A-11877",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音讃",
+      "count": "1幅",
+      "artist": "愚極礼才筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2393",
+      "catalog_id": "B-2393",
+      "entity_key": "tnm:B-2393",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鷹山水図屏風",
+      "count": "6曲1双",
+      "artist": "雪村周継筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10572",
+      "catalog_id": "A-10572",
+      "entity_key": "tnm:A-10572",
+      "start_date": "2005-03-23",
+      "end_date": "2005-04-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

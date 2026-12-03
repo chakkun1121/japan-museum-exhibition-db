@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1171",
+  "exhibition_id": 1171,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2005-08-02",
+  "default_end_date": "2005-09-11",
+  "items": [
+    {
+      "designation": "none",
+      "title": "納涼図屏風",
+      "count": "2曲1隻",
+      "artist": "久隅守景筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11878",
+      "catalog_id": "A-11878",
+      "entity_key": "tnm:A-11878",
+      "start_date": "2005-08-02",
+      "end_date": "2005-09-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "芭蕉松図屏風",
+      "count": "6曲1双",
+      "artist": "木下逸雲筆",
+      "era": "江戸時代・慶応2年(1866)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1379",
+      "catalog_id": "A-1379",
+      "entity_key": "tnm:A-1379",
+      "start_date": "2005-08-02",
+      "end_date": "2005-09-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "孔雀図屏風",
+      "count": "6曲2双のうち",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:孔雀図屏風:円山応挙筆:0",
+      "entity_key_hash": "faeb44aa8db3",
+      "start_date": "2005-08-02",
+      "end_date": "2005-09-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

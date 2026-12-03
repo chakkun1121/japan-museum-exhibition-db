@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1339",
+  "exhibition_id": 1339,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第1室"
+  },
+  "default_start_date": "2008-09-23",
+  "default_end_date": "2009-03-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "灌頂幡",
+      "count": "1具",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-58",
+      "catalog_id": "N-58",
+      "entity_key": "tnm:N-58",
+      "start_date": "2008-09-23",
+      "end_date": "2009-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "金銅小幡",
+      "count": "2流",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-60",
+      "catalog_id": "N-60",
+      "entity_key": "tnm:N-60",
+      "start_date": "2008-09-23",
+      "end_date": "2009-03-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "灌頂幡（模造）",
+      "count": "1具",
+      "artist": null,
+      "era": "平成11年(1999)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-321",
+      "catalog_id": "N-321",
+      "entity_key": "tnm:N-321",
+      "start_date": "2008-09-23",
+      "end_date": "2009-03-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

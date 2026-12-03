@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1376",
+  "exhibition_id": 1376,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2007-01-30",
+  "default_end_date": "2007-03-11",
+  "items": [
+    {
+      "designation": "none",
+      "title": "虎に波図屏風",
+      "count": "2曲1双",
+      "artist": "岸駒筆",
+      "era": "江戸時代・文政6年(1823)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-134",
+      "catalog_id": "A-134",
+      "entity_key": "tnm:A-134",
+      "start_date": "2007-01-30",
+      "end_date": "2007-03-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "梅図襖",
+      "count": "4面",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・天明4年(1784)",
+      "raw_note": "応挙館襖絵",
+      "holder": null,
+      "raw_catalog_id": "A-12123",
+      "catalog_id": "A-12123",
+      "entity_key": "tnm:A-12123",
+      "start_date": "2007-01-30",
+      "end_date": "2007-03-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "海北友松筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11188",
+      "catalog_id": "A-11188",
+      "entity_key": "tnm:A-11188",
+      "start_date": "2007-01-30",
+      "end_date": "2007-03-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1357",
+  "exhibition_id": 1357,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2006-05-23",
+  "default_end_date": "2006-07-02",
+  "items": [
+    {
+      "designation": "none",
+      "title": "槙図屏風",
+      "count": "2曲1隻",
+      "artist": "尾形光琳筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10144",
+      "catalog_id": "A-10144",
+      "entity_key": "tnm:A-10144",
+      "start_date": "2006-05-23",
+      "end_date": "2006-07-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "雲谷等顔筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12189",
+      "catalog_id": "A-12189",
+      "entity_key": "tnm:A-12189",
+      "start_date": "2006-05-23",
+      "end_date": "2006-07-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "世界及日本地図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山時代・16～17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:世界及日本地図屏風:筆者不詳:0",
+      "entity_key_hash": "66e4dd9dcedd",
+      "start_date": "2006-05-23",
+      "end_date": "2006-07-02",
+      "date_overridden_by_note": false
+    }
+  ]
+}

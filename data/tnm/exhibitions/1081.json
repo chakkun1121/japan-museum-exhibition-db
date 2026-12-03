@@ -1,0 +1,61 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1081",
+  "exhibition_id": 1081,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2005-02-15",
+  "default_end_date": "2005-03-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "源平合戦図屏風",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:源平合戦図屏風:筆者不詳:0",
+      "entity_key_hash": "e033669e0632",
+      "start_date": "2005-02-15",
+      "end_date": "2005-03-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "久隅守景筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:山水図屏風:久隅守景筆:0",
+      "entity_key_hash": "2b3558b362f6",
+      "start_date": "2005-02-15",
+      "end_date": "2005-03-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "呂尚及商山四皓図屏風",
+      "count": "6曲1双",
+      "artist": "狩野山楽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・妙心寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・妙心寺蔵:呂尚及商山四皓図屏風:狩野山楽筆:0",
+      "entity_key_hash": "90284999e01a",
+      "start_date": "2005-02-15",
+      "end_date": "2005-03-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

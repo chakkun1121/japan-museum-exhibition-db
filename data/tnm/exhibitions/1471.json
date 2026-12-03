@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1471",
+  "exhibition_id": 1471,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2005-02-01",
+  "default_end_date": "2005-02-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蜀江錦綾幡",
+      "count": "1流",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-26-1",
+      "catalog_id": "N-26-1",
+      "entity_key": "tnm:N-26-1",
+      "start_date": "2005-02-01",
+      "end_date": "2005-02-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "広東綾幡残欠",
+      "count": "1流",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-304-1",
+      "catalog_id": "N-304-1",
+      "entity_key": "tnm:N-304-1",
+      "start_date": "2005-02-01",
+      "end_date": "2005-02-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

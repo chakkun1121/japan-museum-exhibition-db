@@ -1,0 +1,91 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1053",
+  "exhibition_id": 1053,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2005-11-22",
+  "default_end_date": "2005-12-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "菩薩部分",
+      "count": "1面",
+      "artist": "キジル石窟",
+      "era": "唐時代・7世紀",
+      "raw_note": null,
+      "holder": "大谷探検隊将来品",
+      "raw_catalog_id": "TA-169",
+      "catalog_id": "TA-169",
+      "entity_key": "tnm:TA-169",
+      "start_date": "2005-11-22",
+      "end_date": "2005-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "壁画仏頭",
+      "count": "1面",
+      "artist": "キジル石窟",
+      "era": "唐時代・7世紀",
+      "raw_note": null,
+      "holder": "大谷探検隊将来品",
+      "raw_catalog_id": "TC-467",
+      "catalog_id": "TC-467",
+      "entity_key": "tnm:TC-467",
+      "start_date": "2005-11-22",
+      "end_date": "2005-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "スダーナ王子とキンナラ女本生図",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝キジル第199窟",
+      "era": "原本＝600年頃",
+      "raw_note": null,
+      "holder": "A-8441 原本=インド美術館",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8441 原本=インド美術館:スダーナ王子とキンナラ女本生図:江村隆夫模写 原本=キジル第199窟:0",
+      "entity_key_hash": "12893e24e326",
+      "start_date": "2005-11-22",
+      "end_date": "2005-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "阿闍世王沐浴図部分",
+      "count": "1幅",
+      "artist": "鷹巣熊太模写 原本＝キジル第244窟",
+      "era": "原本＝600～650年",
+      "raw_note": null,
+      "holder": "A-8405 原本=ベルリン民族学博物館旧蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8405 原本=ベルリン民族学博物館旧蔵:阿闍世王沐浴図部分:鷹巣熊太模写 原本=キジル第244窟:0",
+      "entity_key_hash": "88f036517dda",
+      "start_date": "2005-11-22",
+      "end_date": "2005-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "大迦葉像",
+      "count": "1幅",
+      "artist": "森田亀太郎模写 原本＝キジル第60窟",
+      "era": "原本＝7世紀",
+      "raw_note": null,
+      "holder": "A-8392 原本=インド美術館",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:A-8392 原本=インド美術館:大迦葉像:森田亀太郎模写 原本=キジル第60窟:0",
+      "entity_key_hash": "ca40bc10b815",
+      "start_date": "2005-11-22",
+      "end_date": "2005-12-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1095",
+  "exhibition_id": 1095,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2004-11-16",
+  "default_end_date": "2004-12-19",
+  "items": [
+    {
+      "designation": "none",
+      "title": "仏国国師(高峰顕日)像",
+      "count": "1幅",
+      "artist": "自賛",
+      "era": "鎌倉時代・14世紀",
+      "raw_note": null,
+      "holder": "栃木・雲巌寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:栃木・雲巌寺蔵:仏国国師(高峰顕日)像:自賛:0",
+      "entity_key_hash": "5c2c25df4930",
+      "start_date": "2004-11-16",
+      "end_date": "2004-12-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鶉図",
+      "count": "2幅",
+      "artist": "性暁筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-39",
+      "catalog_id": "A-39",
+      "entity_key": "tnm:A-39",
+      "start_date": "2004-11-16",
+      "end_date": "2004-12-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "上堂語(凩墨蹟)",
+      "count": "1幅",
+      "artist": "宗峰妙超筆",
+      "era": "鎌倉時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3265",
+      "catalog_id": "B-3265",
+      "entity_key": "tnm:B-3265",
+      "start_date": "2004-11-16",
+      "end_date": "2004-12-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "大燈国師上堂語",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "中島洋一氏寄贈",
+      "raw_catalog_id": "B-2548",
+      "catalog_id": "B-2548",
+      "entity_key": "tnm:B-2548",
+      "start_date": "2004-11-16",
+      "end_date": "2004-12-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水人物図",
+      "count": "3幅",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "京都・霊雲院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・霊雲院蔵:山水人物図:伝狩野元信筆:0",
+      "entity_key_hash": "c2f32d28e8a5",
+      "start_date": "2004-11-16",
+      "end_date": "2004-12-19",
+      "date_overridden_by_note": false
+    }
+  ]
+}
