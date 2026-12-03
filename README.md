@@ -1,0 +1,199 @@
+# museum-exhibition-db
+
+博物館の展示履歴を収集・構造化し、外部アプリケーションから **管理番号・名寄せキーで展示履歴を逆引きできる** 静的 JSON API として公開するデータ基盤です。
+現在は東京国立博物館（`tnm`）の展示履歴を対象としています。
+
+「紐解く絵巻物」などの Web サイトから、作品の機関管理番号を指定して展示履歴を取得する用途を想定しています。
+
+## 目次
+
+- [API](#api)
+  - [エンドポイント一覧](#エンドポイント一覧)
+  - [ID の決め方](#id-の決め方)
+  - [レスポンス形式](#レスポンス形式)
+  - [利用例](#利用例)
+- [dist/ の生成方法](#dist-の生成方法)
+- [データの更新タイミング](#データの更新タイミング)
+- [既知の制限](#既知の制限)
+
+## API
+
+### 前提
+
+- 配信は GitHub Pages による **静的 JSON** です。認証・クエリパラメータは不要です。
+- すべてのレスポンスは `application/json`（UTF-8）です。
+- ベース URL は `https://japan-museum-exhibition-db.chakkun1121.com` です。以下のパスはこの URL からの相対パスです。
+- ベース URL（ルート）にアクセスすると、GitHub リポジトリへ転送されます。
+- 該当する作品がない場合は `404 Not Found` になります。
+
+### エンドポイント一覧
+
+| エンドポイント | 用途 | 例 |
+| --- | --- | --- |
+| `GET /by_id/tnm/{normalized_catalog_id}.json` | 1巻（枝番）単位の展示履歴 | `/by_id/tnm/A-284.json` |
+| `GET /by_base_id/tnm/{base_catalog_id}.json` | 複数巻セット全体の展示履歴（全巻を集約） | `/by_base_id/tnm/A-12353.json` |
+| `GET /by_ext/{hash12}.json` | 管理番号のない作品（個人蔵・寺社蔵など）の展示履歴 | `/by_ext/0062358018ca.json` |
+| `GET /by_alias/{alias_group}.json` | 名寄せグループ単位の統合履歴 | 現在は未生成（後述） |
+
+- `by_id`：1 つの管理番号（巻）に対応します。`TJ-5957-40` のように巻の枝番が付いたものは、その巻だけの履歴になります。
+- `by_base_id`：枝番を除いた親番号で、セット全巻の展示履歴をまとめたものです。枝番のない単巻作品は `by_id` と同じ内容になります。
+- `by_ext`：管理番号がない作品の履歴です。ファイル名は後述の `hash12` で決まります。
+- `by_alias`：`mappings/aliases.json` で定義された複数のキーの履歴を統合したものです。この辞書は現在リポジトリに存在せず、`by_alias` は生成されていません。
+
+#### `by_ext` のファイル名（hash12）
+
+`entity_key` 文字列を UTF-8 で SHA-256 にかけ、先頭 12 桁の小文字 16 進数にしたものです。
+
+```python
+import hashlib
+
+entity_key = "ext:KU-a133:西洋婦人像:黒田清輝筆:0"
+hash12 = hashlib.sha256(entity_key.encode("utf-8")).hexdigest()[:12]
+print(hash12)  # 0062358018ca
+```
+
+`entity_key` の形式は `ext:{所蔵者名}:{作品名}:{作者名}:{巻番号}` です。
+所蔵者名が不明な場合は `所蔵者不明`、作者が不明な場合は `作者不詳`、単巻または巻が不明な場合は `0` が入ります。
+
+### ID の決め方
+
+API を呼び出す側は、次の手順で ID を組み立ててください。
+
+1. 管理番号の全角英数字・各種ハイフン（`－` `ー` `―` など）を半角の `-` に正規化します。
+2. 巻の枝番が付いている（例：`A-12353-2`）場合は、`by_id` で `A-12353-2` を引きます。
+   セット全体の履歴が欲しい場合は、枝番を除いた `A-12353` で `by_base_id` を引きます。
+3. 枝番のない管理番号（例：`A-284`）は、そのまま `by_id` と `by_base_id` の両方で引けます。
+4. 管理番号がない作品は、`entity_key` から `hash12` を求めて `by_ext` を引きます。
+
+> 注意：枝番の判定は「末尾が `-数字` かどうか」で行われます。`A-11871` のように枝番を持たない単巻の番号は、そのまま `by_id` のキーになります。
+
+### レスポンス形式
+
+#### 作品単位（`by_id` / `by_base_id` / `by_ext`）
+
+以下は `by_base_id/tnm/A-284.json` の例です。`by_id` は同じ構造で `base_catalog_id` を含みません。
+
+```json
+{
+  "lookup_key": "tnm:A-284",
+  "base_catalog_id": "A-284",
+  "alias_group": null,
+  "title": "阿弥陀三尊来迎図",
+  "holder": "八木信剛氏寄贈",
+  "updated_at": "2026-12-03T14:25:39+09:00",
+  "exhibitions": [
+    {
+      "venue": "東京国立博物館",
+      "gallery": "本館 3室",
+      "hall": "本館（日本ギャラリー）",
+      "exhibition_title": null,
+      "is_special": null,
+      "volume_or_part": null,
+      "start_date": "2026-02-17",
+      "end_date": "2026-04-05",
+      "scene_note": null,
+      "raw_note": null,
+      "source_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8033",
+      "entity_key": "tnm:A-284",
+      "volume_index": null
+    }
+  ]
+}
+```
+
+トップレベルのフィールド：
+
+| フィールド | 説明 |
+| --- | --- |
+| `lookup_key` | 逆引きに使ったキー。`by_id` / `by_base_id` は `tnm:{管理番号}`、`by_ext` は `ext:...` 形式の `entity_key`。 |
+| `base_catalog_id` | `by_base_id` のみ。枝番を除いた親番号。 |
+| `alias_group` | 名寄せグループ名。現在はすべて `null`。 |
+| `title` | 作品名。 |
+| `holder` | 所蔵者（寄贈者など）。 |
+| `updated_at` | このファイルを生成した日時（JST, ISO 8601）。 |
+| `exhibitions` | 展示履歴の配列。`start_date` の降順（新しいものが先頭）で並びます。 |
+
+`exhibitions` の各要素：
+
+| フィールド | 説明 |
+| --- | --- |
+| `venue` | 展示館名（例：`東京国立博物館`）。 |
+| `gallery` | 展示室（例：`本館 3室`）。 |
+| `hall` | 展示館内の大区分（例：`本館（日本ギャラリー）`）。 |
+| `start_date` / `end_date` | 展示期間（`YYYY-MM-DD`）。 |
+| `raw_note` | 展示ページの備考欄を無加工で保存したもの。ない場合は `null`。 |
+| `source_url` | 出典となる展示ページの URL。 |
+| `entity_key` | 作品の内部キー（`tnm:{管理番号}` または `ext:...`）。 |
+| `volume_index` | 巻の番号（`by_id` / `by_base_id` のみ。単巻・巻不明は `null`）。 |
+| `exhibition_title` | 展覧会名。**現在は未取得のため常に `null`**。 |
+| `is_special` | 特別展かどうか。**現在は未判定のため常に `null`**。 |
+| `volume_or_part` | 巻表記（上巻・中巻など）。**現在は未抽出のため常に `null`**。 |
+| `scene_note` | 「場面替え」などの注記。**現在は未抽出のため常に `null`**。 |
+
+`exhibitions` の重複排除は、`entity_key` + `venue` + `start_date` + `end_date` + `gallery` が同一のものを 1 件にまとめる方式です。
+
+#### 名寄せ（`by_alias`、生成された場合）
+
+```json
+{
+  "lookup_key": null,
+  "alias_group": "bandainagon_mohon_tnm",
+  "label": "伴大納言絵巻模本（東博蔵 A-11871）",
+  "keys": ["tnm:A-11871-1", "tnm:A-11871-2", "tnm:A-11871-3"],
+  "updated_at": "2026-12-03T14:25:39+09:00",
+  "exhibitions": [ "...（作品単位と同じ形式）..." ]
+}
+```
+
+### 利用例
+
+```bash
+BASE_URL="https://japan-museum-exhibition-db.chakkun1121.com"
+
+# 1巻の展示履歴
+curl -s "$BASE_URL/by_id/tnm/A-284.json"
+
+# セット全体（全巻）の展示履歴
+curl -s "$BASE_URL/by_base_id/tnm/A-12353.json"
+```
+
+```javascript
+const BASE_URL = "https://japan-museum-exhibition-db.chakkun1121.com";
+
+async function fetchExhibitions(normalizedCatalogId) {
+  const res = await fetch(`${BASE_URL}/by_id/tnm/${normalizedCatalogId}.json`);
+  if (res.status === 404) return null; // 展示履歴なし
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+```
+
+## dist/ の生成方法
+
+`dist/` は `data/tnm/exhibitions/*.json` から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
+`.gitignore` に含まれており、リポジトリにはコミットされません（GitHub Pages のデプロイ時にのみ生成・公開されます）。
+
+```bash
+python3 scripts/build_index.py
+```
+
+- 標準ライブラリのみで動作します（追加のインストールは不要です）。
+- 実行のたびに `dist/` を作り直します。
+- 生成結果の件数は標準エラー出力に表示されます。
+
+## データの更新タイミング
+
+- GitHub Actions（`.github/workflows/publish_pages.yml`）が **毎週水曜 12:00 JST**（`cron: "0 3 * * 3"`）に実行されます。手動実行（`workflow_dispatch`）も可能です。
+- 実行内容：展示情報の更新（`scripts/tnm/discover_weekly.py`）→ 差分があれば `data/` をコミット → `dist/` を再生成 → GitHub Pages にデプロイ。
+
+## 既知の制限
+
+- **対象機関：** 現在は東京国立博物館（`tnm`）のみです。`by_id` / `by_base_id` の `tnm` 以外の機関は存在しません。
+- **未実装フィールド：** `exhibition_title`、`is_special`、`volume_or_part`、`scene_note` は現在すべて `null` です。
+- **名寄せ未適用：** `alias_group` は常に `null` で、`by_alias` は生成されません（`mappings/aliases.json` が未作成）。
+- **備考欄の扱い：** `raw_note` は展示ページの備考欄をそのまま保存したものです。`build_index.py` は `raw_note` を解釈せず、各作品の `start_date` / `end_date` をそのまま使います。備考欄から個別会期を読み取る処理は、この API 側では行っていません。
+- **著作権：** 作品解説文・学芸員コメントなどの本文は収録していません。収録するのは管理番号・作品名・所蔵者・展示情報などの客観的な事実情報のみです。
+
+## ライセンス
+
+TODO：データのライセンス表記を追記してください（公開方針として CC0 を予定）。
