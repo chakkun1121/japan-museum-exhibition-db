@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "museum-exhibition-db/colbase_metadata.schema.json",
   "title": "ColBase 由来の事実情報（data/{institution}/colbase_metadata.json）",
-  "description": "AGENT.md 5.0。解説文（descriptions）・画像・音声は含めない。キーは entity_key。",
+  "description": "ColBase 詳細ページから取得した事実情報のみ。解説文・画像・音声は保存しない（AGENT.md 2.1）。キーは entity_key（`{機関コード}:{organization_item_key}`。機関管理番号がない作品のみ AGENT.md 4.2 の ext: 仮IDを使う）。colbase_url は {機関コード}・organization_item_key から組み立てられるため保存しない。",
   "type": "object",
   "required": [
     "fetched_at",
@@ -22,37 +22,13 @@
       "additionalProperties": {
         "type": "object",
         "required": [
-          "list_no",
-          "colbase_id",
-          "colbase_url",
           "organization_item_key",
-          "match_confidence",
           "facts"
         ],
         "additionalProperties": false,
         "properties": {
-          "list_no": {
-            "type": [
-              "integer",
-              "null"
-            ]
-          },
-          "colbase_id": {
-            "type": "integer"
-          },
-          "colbase_url": {
-            "type": "string",
-            "format": "uri"
-          },
           "organization_item_key": {
             "type": "string"
-          },
-          "match_confidence": {
-            "enum": [
-              "high",
-              "medium",
-              "low"
-            ]
           },
           "facts": {
             "type": "object",

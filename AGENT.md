@@ -119,11 +119,8 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 
 ### 5.0 外部DB（ColBase）由来のメタデータ（`data/{機関}/colbase_metadata.json`）
 
-* ColBase の詳細API（`collection_items/{organization_path_name}/{organization_item_key}`）から取得した事実情報のみを保存する。
-* `descriptions`（作品解説文）、画像・音声ファイル情報、`images_zip_url` などは**保存しない**（2.1 に準拠）。
-* キーは `entity_key`（5.1 の `items[].entity_key`）。ColBase の `organization_item_key` を機関管理番号として `tnm:` / `shozokan:` キーに使う。
-* 皇居三の丸尚蔵館の作品は ColBase の `organization_item_key`（`SZK002942` 等）を機関管理番号として使い、`shozokan:SZK002942` のキーとする。
-* 機関管理番号が見つからない作品に限り、仮ID（`ext:` 形式、4.2）を使う。
+* フィールド定義とキー形式は `schemas/colbase_metadata.schema.json` を正とする。本仕様書には重複して書かない。
+* 解説文・画像・音声などは保存しない（2.1 に準拠）。
 
 
 ### 5.1 `data/` 保存形式（`data/tnm/exhibitions/{id}.json`）
