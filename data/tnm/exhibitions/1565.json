@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1565",
+  "exhibition_id": 1565,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": null
+  },
+  "default_start_date": "2004-05-25",
+  "default_end_date": "2004-06-30",
+  "items": [
+    {
+      "designation": "none",
+      "title": "十六羅漢像(第十三尊者)",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11085-5",
+      "catalog_id": "A-11085-5",
+      "entity_key": "tnm:A-11085-5",
+      "start_date": "2004-05-25",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "十六羅漢像(第十四尊者)",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11085-6",
+      "catalog_id": "A-11085-6",
+      "entity_key": "tnm:A-11085-6",
+      "start_date": "2004-05-25",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

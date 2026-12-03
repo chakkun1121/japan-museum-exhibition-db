@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1676",
+  "exhibition_id": 1676,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第3室"
+  },
+  "default_start_date": "2004-11-09",
+  "default_end_date": "2005-02-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "怪獣蒟醤十二角形高杯",
+      "count": "1口",
+      "artist": "タイ 材質＝木製漆塗",
+      "era": "17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-404",
+      "catalog_id": "TH-404",
+      "entity_key": "tnm:TH-404",
+      "start_date": "2004-11-09",
+      "end_date": "2005-02-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鳥獣蒟醤十二角形鉢",
+      "count": "1口",
+      "artist": "タイ 材質＝木製漆塗",
+      "era": "17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-406",
+      "catalog_id": "TH-406",
+      "entity_key": "tnm:TH-406",
+      "start_date": "2004-11-09",
+      "end_date": "2005-02-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鳥獣蒟醤箱",
+      "count": "1合",
+      "artist": "タイ 材質＝木製漆塗",
+      "era": "17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-405",
+      "catalog_id": "TH-405",
+      "entity_key": "tnm:TH-405",
+      "start_date": "2004-11-09",
+      "end_date": "2005-02-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "水禽蒟醤箱",
+      "count": "1合",
+      "artist": "タイ 材質＝木製漆塗",
+      "era": "16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-403",
+      "catalog_id": "TH-403",
+      "entity_key": "tnm:TH-403",
+      "start_date": "2004-11-09",
+      "end_date": "2005-02-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "怪獣蒟醤小壺",
+      "count": "1口",
+      "artist": "タイ 材質＝木製漆塗",
+      "era": "17世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "TH-295",
+      "catalog_id": "TH-295",
+      "entity_key": "tnm:TH-295",
+      "start_date": "2004-11-09",
+      "end_date": "2005-02-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鳥獣蒟醤卓",
+      "count": "1基",
+      "artist": "タイ 材質＝木製漆塗",
+      "era": "16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-414",
+      "catalog_id": "TH-414",
+      "entity_key": "tnm:TH-414",
+      "start_date": "2004-11-09",
+      "end_date": "2005-02-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

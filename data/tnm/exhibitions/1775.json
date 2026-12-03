@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1775",
+  "exhibition_id": 1775,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2006-08-29",
+  "default_end_date": "2006-09-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "一遍上人伝絵巻 巻第七",
+      "count": "1巻",
+      "artist": "法眼円伊筆",
+      "era": "鎌倉時代・正安元年(1299)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10944",
+      "catalog_id": "A-10944",
+      "entity_key": "tnm:A-10944",
+      "start_date": "2006-08-29",
+      "end_date": "2006-09-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

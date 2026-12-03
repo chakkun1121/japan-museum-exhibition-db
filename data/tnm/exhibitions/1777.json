@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1777",
+  "exhibition_id": 1777,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2006-10-24",
+  "default_end_date": "2006-11-19",
+  "items": [
+    {
+      "designation": "none",
+      "title": "観楓図屏風",
+      "count": "6曲1双",
+      "artist": "狩野秀頼筆",
+      "era": "室町～安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10470",
+      "catalog_id": "A-10470",
+      "entity_key": "tnm:A-10470",
+      "start_date": "2006-10-24",
+      "end_date": "2006-11-19",
+      "date_overridden_by_note": false
+    }
+  ]
+}

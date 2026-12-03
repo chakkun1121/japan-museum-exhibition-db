@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1624",
+  "exhibition_id": 1624,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2003-11-18",
+  "default_end_date": "2004-02-08",
+  "items": [
+    {
+      "designation": "none",
+      "title": "朱漆十二角脚付膳",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-442",
+      "catalog_id": "TH-442",
+      "entity_key": "tnm:TH-442",
+      "start_date": "2003-11-18",
+      "end_date": "2004-02-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "朱漆十二角台付膳",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-441",
+      "catalog_id": "TH-441",
+      "entity_key": "tnm:TH-441",
+      "start_date": "2003-11-18",
+      "end_date": "2004-02-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "朱漆化粧箪笥",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-439",
+      "catalog_id": "TH-439",
+      "entity_key": "tnm:TH-439",
+      "start_date": "2003-11-18",
+      "end_date": "2004-02-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "朱漆書案",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-444",
+      "catalog_id": "TH-444",
+      "entity_key": "tnm:TH-444",
+      "start_date": "2003-11-18",
+      "end_date": "2004-02-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "書架",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-445",
+      "catalog_id": "TH-445",
+      "entity_key": "tnm:TH-445",
+      "start_date": "2003-11-18",
+      "end_date": "2004-02-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "朱漆箪笥",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-446",
+      "catalog_id": "TH-446",
+      "entity_key": "tnm:TH-446",
+      "start_date": "2003-11-18",
+      "end_date": "2004-02-08",
+      "date_overridden_by_note": false
+    }
+  ]
+}

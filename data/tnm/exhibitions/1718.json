@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1718",
+  "exhibition_id": 1718,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2007-02-27",
+  "default_end_date": "2007-03-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "風信帖",
+      "count": "1巻",
+      "artist": "空海筆",
+      "era": "平安時代・9世紀",
+      "raw_note": null,
+      "holder": "京都・教王護国寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・教王護国寺蔵:風信帖:空海筆:0",
+      "entity_key_hash": "bff2eeb41338",
+      "start_date": "2007-02-27",
+      "end_date": "2007-03-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

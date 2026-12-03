@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1727",
+  "exhibition_id": 1727,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2006-03-14",
+  "default_end_date": "2006-04-09",
+  "items": [
+    {
+      "designation": "none",
+      "title": "地獄草紙",
+      "count": "1巻",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10942",
+      "catalog_id": "A-10942",
+      "entity_key": "tnm:A-10942",
+      "start_date": "2006-03-14",
+      "end_date": "2006-04-09",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1679",
+  "exhibition_id": 1679,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2005-01-02",
+  "default_end_date": "2005-02-13",
+  "items": [
+    {
+      "designation": "none",
+      "title": "白氏詩巻",
+      "count": "1巻",
+      "artist": "藤原行成筆",
+      "era": "平安時代・寛仁2年(1018)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2533",
+      "catalog_id": "B-2533",
+      "entity_key": "tnm:B-2533",
+      "start_date": "2005-01-02",
+      "end_date": "2005-02-13",
+      "date_overridden_by_note": false
+    }
+  ]
+}

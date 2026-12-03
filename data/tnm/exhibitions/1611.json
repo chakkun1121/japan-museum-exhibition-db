@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1611",
+  "exhibition_id": 1611,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2006-05-09",
+  "default_end_date": "2006-06-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "雪景山水図",
+      "count": "1幅",
+      "artist": "梁楷筆",
+      "era": "南宋時代・13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-141",
+      "catalog_id": "TA-141",
+      "entity_key": "tnm:TA-141",
+      "start_date": "2006-05-09",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "出山釈迦図",
+      "count": "1幅",
+      "artist": "梁楷筆",
+      "era": "南宋時代・13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-617",
+      "catalog_id": "TA-617",
+      "entity_key": "tnm:TA-617",
+      "start_date": "2006-05-09",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "雪景山水図",
+      "count": "1幅",
+      "artist": "伝梁楷筆",
+      "era": "南宋時代・13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-642",
+      "catalog_id": "TA-642",
+      "entity_key": "tnm:TA-642",
+      "start_date": "2006-05-09",
+      "end_date": "2006-06-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

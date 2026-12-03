@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1551",
+  "exhibition_id": 1551,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第3室"
+  },
+  "default_start_date": "2004-03-16",
+  "default_end_date": "2004-08-08",
+  "items": [
+    {
+      "designation": "none",
+      "title": "ワヤン人形",
+      "count": "1組",
+      "artist": "インドネシア",
+      "era": "20世紀",
+      "raw_note": null,
+      "holder": "ダナルト氏寄贈",
+      "raw_catalog_id": "TK-3442",
+      "catalog_id": "TK-3442",
+      "entity_key": "tnm:TK-3442",
+      "start_date": "2004-03-16",
+      "end_date": "2004-08-08",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1587",
+  "exhibition_id": 1587,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2005-07-05",
+  "default_end_date": "2005-07-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "孔雀明王像",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11529",
+      "catalog_id": "A-11529",
+      "entity_key": "tnm:A-11529",
+      "start_date": "2005-07-05",
+      "end_date": "2005-07-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}

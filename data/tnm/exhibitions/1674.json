@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1674",
+  "exhibition_id": 1674,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2004-03-16",
+  "default_end_date": "2004-05-09",
+  "items": [
+    {
+      "designation": "none",
+      "title": "牡丹唐草螺鈿箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代・17～18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-298",
+      "catalog_id": "TH-298",
+      "entity_key": "tnm:TH-298",
+      "start_date": "2004-03-16",
+      "end_date": "2004-05-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "牡丹唐草螺鈿箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代・17世紀",
+      "raw_note": null,
+      "holder": "山本春子氏寄贈",
+      "raw_catalog_id": "TH-478",
+      "catalog_id": "TH-478",
+      "entity_key": "tnm:TH-478",
+      "start_date": "2004-03-16",
+      "end_date": "2004-05-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鳥獣彩画華角貼箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-283",
+      "catalog_id": "TH-283",
+      "entity_key": "tnm:TH-283",
+      "start_date": "2004-03-16",
+      "end_date": "2004-05-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "パンダジ",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19世紀",
+      "raw_note": null,
+      "holder": "花房義質氏寄贈",
+      "raw_catalog_id": "TH-191",
+      "catalog_id": "TH-191",
+      "entity_key": "tnm:TH-191",
+      "start_date": "2004-03-16",
+      "end_date": "2004-05-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "パンダジ",
+      "count": "1基",
+      "artist": null,
+      "era": "朝鮮時代・19～20世紀",
+      "raw_note": null,
+      "holder": "砂川金彌氏寄贈",
+      "raw_catalog_id": "TK-1793",
+      "catalog_id": "TK-1793",
+      "entity_key": "tnm:TK-1793",
+      "start_date": "2004-03-16",
+      "end_date": "2004-05-09",
+      "date_overridden_by_note": false
+    }
+  ]
+}

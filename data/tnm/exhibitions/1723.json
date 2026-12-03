@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1723",
+  "exhibition_id": 1723,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第5室"
+  },
+  "default_start_date": "2006-03-21",
+  "default_end_date": "2006-06-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "黄色ガラス瓶",
+      "count": "1口",
+      "artist": "「乾隆年製｣銘",
+      "era": "清時代・乾隆年間(1736～95年)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TG-2189",
+      "catalog_id": "TG-2189",
+      "entity_key": "tnm:TG-2189",
+      "start_date": "2006-03-21",
+      "end_date": "2006-06-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "青色ガラス木瓜形鉢",
+      "count": "1口",
+      "artist": null,
+      "era": "清時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TG-2191",
+      "catalog_id": "TG-2191",
+      "entity_key": "tnm:TG-2191",
+      "start_date": "2006-03-21",
+      "end_date": "2006-06-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

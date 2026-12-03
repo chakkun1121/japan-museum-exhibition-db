@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1728",
+  "exhibition_id": 1728,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2005-06-07",
+  "default_end_date": "2005-07-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水屏風",
+      "count": "6曲1隻",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "京都・神護寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・神護寺蔵:山水屏風:作者不詳:0",
+      "entity_key_hash": "0f592d28990f",
+      "start_date": "2005-06-07",
+      "end_date": "2005-07-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

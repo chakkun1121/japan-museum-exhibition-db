@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1594",
+  "exhibition_id": 1594,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": null
+  },
+  "default_start_date": "2003-12-09",
+  "default_end_date": "2004-01-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "法華経（久能寺経）",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": "19巻のうち",
+      "holder": "静岡・鉄舟寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・鉄舟寺蔵:法華経(久能寺経):作者不詳:0",
+      "entity_key_hash": "03395258da3a",
+      "start_date": "2003-12-09",
+      "end_date": "2004-01-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

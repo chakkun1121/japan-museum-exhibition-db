@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1678",
+  "exhibition_id": 1678,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2004-11-23",
+  "default_end_date": "2004-12-26",
+  "items": [
+    {
+      "designation": "none",
+      "title": "華厳宗祖師絵伝 元暁絵 巻上",
+      "count": "1巻",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": "3巻のうち",
+      "holder": "京都・高山寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・高山寺蔵:華厳宗祖師絵伝 元暁絵 巻上:作者不詳:0",
+      "entity_key_hash": "76b8e0a197bb",
+      "start_date": "2004-11-23",
+      "end_date": "2004-12-26",
+      "date_overridden_by_note": false
+    }
+  ]
+}

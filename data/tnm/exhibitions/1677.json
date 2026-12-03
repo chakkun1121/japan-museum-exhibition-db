@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1677",
+  "exhibition_id": 1677,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2004-10-13",
+  "default_end_date": "2004-11-21",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鳥獣人物戯画巻 甲巻",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": "4巻のうち",
+      "holder": "京都・高山寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・高山寺蔵:鳥獣人物戯画巻 甲巻:作者不詳:0",
+      "entity_key_hash": "dde6a1ed3e0b",
+      "start_date": "2004-10-13",
+      "end_date": "2004-11-21",
+      "date_overridden_by_note": false
+    }
+  ]
+}

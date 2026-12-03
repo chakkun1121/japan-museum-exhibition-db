@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1620",
+  "exhibition_id": 1620,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2005-11-22",
+  "default_end_date": "2005-12-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "元暦校本万葉集 巻第一、六、十二、十八",
+      "count": "4帖",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": "20帖のうち",
+      "holder": null,
+      "raw_catalog_id": "B-2530",
+      "catalog_id": "B-2530",
+      "entity_key": "tnm:B-2530",
+      "start_date": "2005-11-22",
+      "end_date": "2005-12-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

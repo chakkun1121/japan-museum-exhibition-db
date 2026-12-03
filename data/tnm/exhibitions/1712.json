@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1712",
+  "exhibition_id": 1712,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2007-01-30",
+  "default_end_date": "2007-02-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "円珍贈法印大和尚位並智証大師諡号勅書",
+      "count": "1巻",
+      "artist": "小野道風筆",
+      "era": "平安時代・延長5年(927)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2405",
+      "catalog_id": "B-2405",
+      "entity_key": "tnm:B-2405",
+      "start_date": "2007-01-30",
+      "end_date": "2007-02-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

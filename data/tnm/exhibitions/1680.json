@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1680",
+  "exhibition_id": 1680,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2005-02-15",
+  "default_end_date": "2005-03-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "伝藤原光能像",
+      "count": "1幅",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "京都・神護寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・神護寺蔵:伝藤原光能像:作者不詳:0",
+      "entity_key_hash": "b440ac5ce889",
+      "start_date": "2005-02-15",
+      "end_date": "2005-03-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1659",
+  "exhibition_id": 1659,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": null
+  },
+  "default_start_date": "2004-04-06",
+  "default_end_date": "2004-06-30",
+  "items": [
+    {
+      "designation": "none",
+      "title": "帝釈天立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": "東京・大田区蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大田区蔵:帝釈天立像:作者不詳:0",
+      "entity_key_hash": "b05b2efdcdb5",
+      "start_date": "2004-04-06",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "毘沙門天立像",
+      "count": "1躯",
+      "artist": "中川寺十輪院持仏堂伝来",
+      "era": "平安時代・応保2年(1162)",
+      "raw_note": null,
+      "holder": "川端家寄贈",
+      "raw_catalog_id": "C-1869",
+      "catalog_id": "C-1869",
+      "entity_key": "tnm:C-1869",
+      "start_date": "2004-04-06",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "十一面観音菩薩立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": "東京・大田区蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大田区蔵:十一面観音菩薩立像:作者不詳:0",
+      "entity_key_hash": "5784f0348330",
+      "start_date": "2004-04-06",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "不動明王立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "東京・大田区蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大田区蔵:不動明王立像:作者不詳:0",
+      "entity_key_hash": "88df1a49d8ba",
+      "start_date": "2004-04-06",
+      "end_date": "2004-06-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

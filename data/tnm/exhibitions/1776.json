@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1776",
+  "exhibition_id": 1776,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2006-09-26",
+  "default_end_date": "2006-10-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山越阿弥陀図",
+      "count": "1幅",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "京都・禅林寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・禅林寺蔵:山越阿弥陀図:作者不詳:0",
+      "entity_key_hash": "66c82440459b",
+      "start_date": "2006-09-26",
+      "end_date": "2006-10-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

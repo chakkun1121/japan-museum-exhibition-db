@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1754",
+  "exhibition_id": 1754,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2005-08-30",
+  "default_end_date": "2005-09-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "群書治要 巻第二十二",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2531",
+      "catalog_id": "B-2531",
+      "entity_key": "tnm:B-2531",
+      "start_date": "2005-08-30",
+      "end_date": "2005-09-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}
