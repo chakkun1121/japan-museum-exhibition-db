@@ -1,0 +1,225 @@
+# AGENT.md - 博物館展示履歴データベース（`museum-exhibition-db`）実装・運用仕様書
+
+本リポジトリは、博物館（まずは東京国立博物館から開始し、他館・特別展へ拡張）の展示履歴および展示予定を収集・構造化し、オープンデータとして公開するためのデータ基盤である。
+Webサイト「紐解く絵巻物」をはじめとする外部アプリケーションから、機関管理番号や名寄せキーを用いて高速に展示履歴を逆引きできるようにすることを目的とする。
+
+## 1. ディレクトリ構成
+
+本リポジトリは「追記型の生レコード保存（`data/{機関コード}/`）」と「自動生成される逆引き配信JSON（`dist/`）」を完全に分離する。
+
+```text
+museum-exhibition-db/
+├── AGENT.md                        # 本仕様書（エージェントへの実装・運用指示）
+├── README.md                       # データセット概要・CC0ライセンス表記
+├── data/                           # 【人間・スクレイパーが書き込み】機関ごとの展覧会・会期単位のJSON（Append-only）
+│   ├── tnm/
+│   │   ├── exhibitions/7000.json   # 東博 展示履歴（controller=item&id=7000 等）
+│   │   └── scan_status.json        # スキャン状況（git追跡対象外）
+│   └── shozokan/
+│       ├── exhibitions/grand-opening-2026.json  # 皇居三の丸尚蔵館 特別展（出品目録PDFから抽出）
+│       └── colbase_metadata.json   # ColBase由来の事実情報（entity_key をキー。作品解説文は含めない）
+├── mappings/
+│   └── aliases.json                # 【人間・AIが保守】名寄せ辞書（枝番統合・所有者変更の吸収）
+├── scripts/
+│   ├── tnm/                        # 東博展示リストのクローラー＆パーサー（scrape_tnm.py, tnm_core.py ほか）
+│   └── build_index.py              # data/ + aliases から dist/ を生成する集計スクリプト
+├── .github/workflows/
+│   └── publish_pages.yml           # 週1回のTNM更新（スクレイピング）＆Pages公開
+└── dist/                           # 【自動生成専用・手動編集禁止】CDN/Pages配信用JSON
+    ├── by_id/tnm/
+    │   └── A-11871-1.json          # 枝番統一後の1巻（1アイテム）単位の展示履歴
+    ├── by_base_id/tnm/
+    │   └── A-11871.json            # セット全体の全巻集約履歴
+    ├── by_ext/
+    │   └── {hash12}.json           # 管理番号なし（個人蔵・寺社蔵）作品の展示履歴
+    └── by_alias/
+        └── {alias_group}.json      # 名寄せグループ単位の統合展示履歴
+```
+
+## 2. コンプライアンス・権利クリーン性（厳守事項）
+
+本リポジトリの生成物を最終的に CC0 などのライセンスで安全に公開するため、以下のルールを**例外なく**遵守すること。
+
+1. **著作権が発生するテキストの除外:**
+HTML内の「作品解説文」「見どころ」「学芸員コメント」等は絶対に抽出・保存しないこと。抽出対象は客観的事実（管理番号、作品名、巻名、作者、時代、所蔵者、展示館、展示室、会期、出典URL、事務的な備考文字列 `raw_note`）のみとする。
+2. **元HTML・PDFのコミット禁止:**
+スクレイピングした生HTMLや特別展の出品目録PDFは、公開リポジトリに絶対にコミットしないこと（ローカル一時ディレクトリで処理し、`.gitignore` に含める）。
+3. **スクレイピングマナー:**
+* 対象サイトの `robots.txt` を確認・遵守する。
+* HTTPリクエスト間には必ず **3〜5秒以上のスリープ** を入れる。
+* 適切な `User-Agent` ヘッダを付与する。
+
+## 3. クローリング・取得制御仕様（`scripts/scrape_tnm.py`）
+
+東博の展示一覧ページは展覧会・会期ごとに一意の `id` パラメータ（例：`https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8445`）が発行される。毎回全ページを再取得せず、以下の差分取得ロジックを実装すること。
+
+1. **IDの発見:**
+東博の展示予定一覧（総合文化展トップ等）を取得し、リンク先URLから `controller=item&id=(\d+)` の `id` 一覧を抽出する。
+2. **取得対象のフィルタリング:**
+* **新規 `id`（`data/tnm/exhibitions/{id}.json` が未存在）:** 必ず取得・パースして新規保存する。
+* **会期終了済み（既存JSONの `default_end_date < 実行日`）:** 過去の展示内容が変わることはないため、**HTTPリクエスト自体をスキップ**する。
+* **会期前〜会期中（既存JSONの `default_end_date >= 実行日`）:** 展示替え直前に備考欄（「〇月〇日より場面替え」や展示変更）が追記されることがあるため、再取得して `{id}.json` を上書き更新する。
+
+
+3. **定期実行スケジュール（`.github/workflows/publish_pages.yml`）:**
+* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に定期実行する（`workflow_dispatch` による手動実行も有効化）。
+* 実行後、`build_index.py` を続けて実行し、差分がある場合のみ自動コミット＆プッシュする。
+
+## 4. データ正規化・パースルール
+
+### 4.1 機関管理番号（列品番号）の「枝番統一」ルール
+
+複数巻セットの表記揺れ（親番号のみ／枝番付き）を吸収するため、**複数巻作品はすべて「1巻＝1レコード（枝番付き）」に統一して展開**する。
+
+* まず、全角英数字・ハイフン（`－`, `ー`, `―` 等）を半角に正規化する。
+* **ケースA：すでに枝番がついている（例：`A-11871-2`）**
+* `base_catalog_id`: `"A-11871"`
+* `normalized_catalog_id`: `"A-11871-2"`
+* `volume_index`: `2`
+
+* **ケースB：親番号のみで、単一の巻が指定されている（例：`A-11871` ＋ 巻表記「巻中」や「下巻」）**
+* 巻表記（上中下、一二三、甲乙丙丁、1〜99）を1始まりの連番に変換（例：`巻上`→`1`、`巻中`→`2`、`巻下`→`3`）。
+* `normalized_catalog_id`: `"A-11871-2"`、`volume_index`: `2` とする。
+
+* **ケースC：親番号のみで、複数巻がまとめて展示されている（例：`A-11871` ＋ 「巻上・巻中」や「全3巻」）**
+* **指定された巻数分だけアイテムレコードを複製・展開**し、それぞれに連番の枝番（`A-11871-1`, `A-11871-2`...）と個別の `volume_or_part` を付与して出力する。
+
+* **ケースD：単巻作品（もともと1巻のみの作品）**
+* ColBaseのURL構造と一致させるため、枝番は付与せず親番号のまま（`normalized_catalog_id`: `"A-12345"`, `volume_index`: `null`）とする。
+
+* **ケースE：複数巻セットだが、巻番号が特定不能な場合**
+* 暫定で `-0`（`normalized_catalog_id`: `"A-11871-0"`, `volume_index`: `0`）を付与する。
+
+
+### 4.2 管理番号がない「個人蔵・寺社蔵」の擬似ID生成
+
+寄託品や寺社蔵など `catalog_id` が空欄（または「―」）の場合、決定論的な擬似キーを発行する。
+
+* **`entity_key` 形式:** `ext:{所蔵者名}:{正規化作品名}:{作者名}:{巻番号}`
+* 所蔵者名が不明な場合は `"所蔵者不明"`、作者名が不明な場合は `"作者不詳"`、単巻または巻不明の場合は `"0"` を入れる。
+* 複数巻が同時記載されている場合は、4.1と同様に巻数分レコードを展開する。
+
+
+* **配信ファイル名:** `entity_key` 文字列の SHA-256 ハッシュ先頭12桁（小文字16進数）を用い、`dist/by_ext/{hash12}.json` として出力する。
+
+### 4.3 備考欄（`raw_note`）と個別展示期間の上書き
+
+東博の展示一覧（例：`id=8430`）では、備考欄に作品ごとの個別会期が記載されることがあるため、以下の処理を必須とする。
+
+1. 備考欄のテキストは再パース検証用に、必ず無加工のまま `raw_note` に保存する。
+2. ページ全体の会期（`default_start_date` / `default_end_date`）を初期値としつつ、`raw_note` 内に `M月D日～M月D日`（または `M/D～M/D`）のパターンが含まれる場合は、その日付で `start_date` / `end_date` を上書きし、`date_overridden_by_note: true` にする。
+* 年の補完は `default_start_date` の年を基準とし、会期が年を跨ぐ場合（例：`default_start_date` が11〜12月で、備考の日付が1〜3月の場合）は翌年（`+1`）に補正する。
+
+
+3. 「場面替え」「巻替え」に関する記述がある場合は、その部分文字列を `scene_note` にも抽出する。
+
+---
+
+## 5. JSONスキーマ定義
+
+### 5.0 外部DB（ColBase）由来のメタデータ（`data/{機関}/colbase_metadata.json`）
+
+* ColBase の詳細API（`collection_items/{organization_path_name}/{organization_item_key}`）から取得した事実情報のみを保存する。
+* `descriptions`（作品解説文）、画像・音声ファイル情報、`images_zip_url` などは**保存しない**（2.1 に準拠）。
+* キーは `entity_key`（5.1 の `items[].entity_key`）。ColBase の `organization_item_key` を機関管理番号として `tnm:` / `shozokan:` キーに使う。
+* 皇居三の丸尚蔵館の作品は ColBase の `organization_item_key`（`SZK002942` 等）を機関管理番号として使い、`shozokan:SZK002942` のキーとする。
+* 機関管理番号が見つからない作品に限り、仮ID（`ext:` 形式、4.2）を使う。
+
+
+### 5.1 `data/` 保存形式（`data/tnm/exhibitions/{id}.json`）
+
+これはあくまでも例である。実際に展示されたものではないので気をつけること。
+
+```json
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tnm",
+  "venue": "東京国立博物館",
+  "exhibition_title": "総合文化展",
+  "is_special": false,
+  "default_start_date": "2026-12-01",
+  "default_end_date": "2027-01-24",
+  "source_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8430",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-03T13:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": "A-11871",
+      "base_catalog_id": "A-11871",
+      "normalized_catalog_id": "A-11871-1",
+      "volume_index": 1,
+      "entity_key": "tnm:A-11871-1",
+      "designation": null,
+      "title": "伴大納言絵巻模本",
+      "volume_or_part": "巻上",
+      "artist": "住吉廣行筆",
+      "era": "江戸時代・18〜19世紀",
+      "holder": "東京国立博物館",
+      "gallery": "本館 7室",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-25",
+      "date_overridden_by_note": true,
+      "scene_note": "会期中場面替えあり",
+      "raw_note": "12月1日～12月25日展示 会期中場面替えあり"
+    }
+  ]
+}
+
+```
+
+### 5.2 名寄せ辞書（`mappings/aliases.json`）
+
+過去に「個人蔵（IDなし）」で展示されていた作品が寄贈されて列品番号がついた場合や、同一伝本の表記揺れを統合するための手動保守辞書。
+
+```json
+{
+  "bandainagon_mohon_tnm": {
+    "label": "伴大納言絵巻模本（東博蔵 A-11871）",
+    "keys": [
+      "tnm:A-11871-1",
+      "tnm:A-11871-2",
+      "tnm:A-11871-3"
+    ]
+  }
+}
+
+```
+
+### 5.3 逆引き配信JSON（`dist/` 出力形式）
+
+`scripts/build_index.py` が `data/*/exhibitions/` 配下の全JSONと `mappings/aliases.json` を走査して自動生成する。
+
+* **重複排除（Deduplication）:** `entity_key + venue + start_date + end_date + gallery` が同一のレコードは1件にマージする。
+* **ソート順:** `exhibitions` 配列は `start_date` の降順（新しい展示が先頭）でソートする。
+* **出力先:**
+1. `dist/by_id/{institution_code}/{normalized_catalog_id}.json`（枝番・単巻ごとの履歴）
+2. `dist/by_base_id/{institution_code}/{base_catalog_id}.json`（`base_catalog_id` が存在する全レコードを集約したセット単位の履歴）
+3. `dist/by_ext/{sha256_prefix12}.json`（`ext:` で始まるIDなし作品の履歴）
+4. `dist/by_alias/{alias_group}.json`（`mappings/aliases.json` に定義された全キーの履歴を統合したもの）
+
+
+
+```json
+{
+  "lookup_key": "tnm:A-11871-1",
+  "alias_group": "bandainagon_mohon_tnm",
+  "title": "伴大納言絵巻模本",
+  "holder": "東京国立博物館",
+  "updated_at": "2026-12-03T13:05:00+09:00",
+  "exhibitions": [
+    {
+      "venue": "東京国立博物館",
+      "gallery": "本館 7室",
+      "exhibition_title": "総合文化展",
+      "is_special": false,
+      "volume_or_part": "巻上",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-25",
+      "scene_note": "会期中場面替えあり",
+      "raw_note": "12月1日～12月25日展示 会期中場面替えあり",
+      "source_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8430"
+    }
+  ]
+}
+
+```
