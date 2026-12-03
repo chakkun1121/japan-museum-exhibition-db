@@ -1,0 +1,4 @@
+dist/
+__pycache__/
+
+data/tnm/scan_status.json
