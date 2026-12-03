@@ -1,0 +1,68 @@
+name: Update data and publish dist to GitHub Pages
+
+# 毎週水曜 12:00 JST（03:00 UTC）と手動実行（workflow_dispatch）で動く。
+# 流れ: 展示を更新（discover_weekly.py）→ 差分があれば data/ をコミットして push
+#       → dist/ を作り直す（build_index.py）→ Pages に配信。
+# 事前に リポジトリ Settings > Pages > Build and deployment > Source を「GitHub Actions」にしておくこと。
+
+on:
+  schedule:
+    - cron: "0 3 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: write  # データ更新のコミット＆push に必要
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update exhibition data from tnm.jp
+        run: python3 scripts/tnm/discover_weekly.py
+
+      - name: Commit and push data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/tnm/exhibitions
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "Update TNM exhibition data (automated)
+
+          Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
+            git push origin HEAD:main
+          fi
+
+      - name: Build dist/ from data/tnm/exhibitions
+        run: python3 scripts/build_index.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
