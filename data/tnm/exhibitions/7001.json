@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7001",
+  "exhibition_id": 7001,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2023-01-02",
+  "default_end_date": "2023-02-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鍾馗図",
+      "count": "1幅",
+      "artist": "伝山田道安筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-891",
+      "catalog_id": "A-891",
+      "entity_key": "tnm:A-891",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鷹図",
+      "count": "1幅",
+      "artist": "土岐富景筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10379",
+      "catalog_id": "A-10379",
+      "entity_key": "tnm:A-10379",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "三大字「旧劫庵」",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・至徳3年(1386)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-1019",
+      "catalog_id": "B-1019",
+      "entity_key": "tnm:B-1019",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:法語:夢窓疎石筆:0",
+      "entity_key_hash": "c298ff76a782",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11099",
+      "catalog_id": "A-11099",
+      "entity_key": "tnm:A-11099",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

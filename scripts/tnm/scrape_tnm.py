@@ -29,7 +29,7 @@ from pathlib import Path
 
 BASE = "https://www.tnm.jp/modules/r_exhibition/index.php"
 USER_AGENT = "Mozilla/5.0 (compatible; tnm-exhibition-scraper/0.1)"
-REQUEST_INTERVAL_SEC = 4.0  # AGENT.md: リクエスト間は 3〜5 秒以上空ける
+REQUEST_INTERVAL_SEC = 3.0  # 最低3秒。実際にHTTPリクエストした時だけ待つ（スキップ時は待たない）
 
 _last_request = 0.0
 
@@ -389,6 +389,15 @@ def build_exhibition(item_id: int, page: str) -> dict:
 DEFAULT_STATUS = Path(__file__).resolve().parents[2] / "data" / "tnm" / "scan_status.json"
 
 
+def already_ended(json_path: Path) -> bool:
+    """既存JSONの default_end_date が過去なら True（再取得しない）。"""
+    if not json_path.exists():
+        return False
+    data = json.loads(json_path.read_text(encoding="utf-8"))
+    end = data.get("default_end_date")
+    return bool(end) and dt.date.fromisoformat(end) < dt.date.today()
+
+
 def load_status(path: Path) -> dict:
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
@@ -469,6 +478,9 @@ def main(argv: list[str]) -> int:
         ids = current_item_ids(fetch(hall_url(args.hall_id)))
         print(f"{len(ids)} exhibitions on hall {args.hall_id}", file=sys.stderr)
         for i in ids:
+            if already_ended(args.outdir / f"{i}.json"):
+                print(f"skip ended {i}", file=sys.stderr)  # 会期終了済みは再取得しない（AGENT.md 3章）
+                continue
             try:
                 write_json(scrape_item(i), args.outdir / f"{i}.json")
             except Exception as e:  # 1件の失敗で全体を止めない
