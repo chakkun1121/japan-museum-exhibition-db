@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8039",
+  "exhibition_id": 8039,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 便殿"
+  },
+  "default_start_date": "2025-04-08",
+  "default_end_date": "2026-04-05",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鳳輦",
+      "count": "1基",
+      "artist": "明治39年(1906)宮内省(式部職)より引継",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "H-4788",
+      "catalog_id": "H-4788",
+      "entity_key": "tnm:H-4788",
+      "start_date": "2025-04-08",
+      "end_date": "2026-04-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "腰輿",
+      "count": "1基",
+      "artist": "明治39年(1906)宮内省(式部職)より引継",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "H-4790",
+      "catalog_id": "H-4790",
+      "entity_key": "tnm:H-4790",
+      "start_date": "2025-04-08",
+      "end_date": "2026-04-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

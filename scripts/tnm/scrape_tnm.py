@@ -29,7 +29,7 @@ from pathlib import Path
 
 BASE = "https://www.tnm.jp/modules/r_exhibition/index.php"
 USER_AGENT = "Mozilla/5.0 (compatible; tnm-exhibition-scraper/0.1)"
-REQUEST_INTERVAL_SEC = 3.0  # AGENT.md: リクエスト間は 3〜5 秒以上空ける
+REQUEST_INTERVAL_SEC = 4.0  # AGENT.md: リクエスト間は 3〜5 秒以上空ける
 
 _last_request = 0.0
 
@@ -360,8 +360,17 @@ def parse_period_text(item_html: str) -> str:
     return _squash(re.sub(r"<[^>]+>", " ", m.group(1))) if m else ""
 
 
+def is_missing_page(page: str) -> bool:
+    """存在しない展示IDは HTTP 200 のエラーページ（タイトルに「作品リスト」が無い）で返る。"""
+    m = re.search(r"<title>(.*?)</title>", page, re.S)
+    return not (m and "作品リスト" in m.group(1))
+
+
 def scrape_item(item_id: int) -> dict:
-    page = fetch(item_url(item_id))
+    return build_exhibition(item_id, fetch(item_url(item_id)))
+
+
+def build_exhibition(item_id: int, page: str) -> dict:
     default_start, default_end = parse_default_period(parse_period_text(page))
     works = parse_items(page)
     for w in works:
@@ -375,6 +384,21 @@ def scrape_item(item_id: int) -> dict:
         "default_end_date": default_end.isoformat() if default_end else None,
         "items": works,
     }
+
+
+DEFAULT_STATUS = Path(__file__).resolve().parents[2] / "data" / "tnm" / "scan_status.json"
+
+
+def load_status(path: Path) -> dict:
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return {}
+
+
+def save_status(path: Path, status: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    ordered = {k: status[k] for k in sorted(status, key=int)}
+    path.write_text(json.dumps(ordered, indent=1) + "\n", encoding="utf-8")
 
 
 def write_json(data: dict, out: Path | None) -> None:
@@ -398,6 +422,13 @@ def main(argv: list[str]) -> int:
     s_item.add_argument("item_id", type=int)
     s_item.add_argument("--out", type=Path)
 
+    s_scan = sub.add_parser("scan", help="展示IDの範囲を総当たりし、存在するものを保存（再開可能）")
+    s_scan.add_argument("start", type=int)
+    s_scan.add_argument("end", type=int)
+    s_scan.add_argument("--outdir", type=Path, required=True)
+    s_scan.add_argument("--status", type=Path, default=DEFAULT_STATUS,
+                        help="確認済みIDの記録ファイル（found / missing / no_works）")
+
     s_all = sub.add_parser("hall-all", help="ホールの全展示を取得して保存")
     s_all.add_argument("hall_id", type=int)
     s_all.add_argument("--outdir", type=Path, required=True)
@@ -409,6 +440,31 @@ def main(argv: list[str]) -> int:
             print(i)
     elif args.cmd == "item":
         write_json(scrape_item(args.item_id), args.out)
+    elif args.cmd == "scan":
+        status = load_status(args.status)
+        counts = {"found": 0, "missing": 0, "no_works": 0, "skipped": 0}
+        for i in range(args.start, args.end + 1):
+            if str(i) in status:
+                counts["skipped"] += 1  # 確認済み（found / missing / no_works）
+                continue
+            try:
+                page = fetch(item_url(i))
+            except Exception as e:  # 失敗したIDは記録せず、次回再試行する
+                print(f"FAILED {i}: {e}", file=sys.stderr)
+                continue
+            if is_missing_page(page):
+                status[str(i)] = "missing"
+            else:
+                data = build_exhibition(i, page)
+                if data["items"]:
+                    write_json(data, args.outdir / f"{i}.json")
+                    status[str(i)] = "found"
+                else:
+                    status[str(i)] = "no_works"
+                    print(f"no works {i}", file=sys.stderr)
+            counts[status[str(i)]] += 1
+            save_status(args.status, status)
+        print(f"scan done: {counts}", file=sys.stderr)
     elif args.cmd == "hall-all":
         ids = current_item_ids(fetch(hall_url(args.hall_id)))
         print(f"{len(ids)} exhibitions on hall {args.hall_id}", file=sys.stderr)

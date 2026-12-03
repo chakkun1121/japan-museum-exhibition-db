@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8020",
+  "exhibition_id": 8020,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2025-04-15",
+  "default_end_date": "2025-05-11",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "古今和歌集（元永本） 上帖",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "三井高大氏寄贈",
+      "raw_catalog_id": "B-2814-1",
+      "catalog_id": "B-2814-1",
+      "entity_key": "tnm:B-2814-1",
+      "start_date": "2025-04-15",
+      "end_date": "2025-05-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

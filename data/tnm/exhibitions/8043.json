@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8043",
+  "exhibition_id": 8043,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2025-04-22",
+  "default_end_date": "2025-09-28",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "埴輪 盛装女子",
+      "count": "1個",
+      "artist": "群馬県伊勢崎市豊城町横塚出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-20915",
+      "catalog_id": "J-20915",
+      "entity_key": "tnm:J-20915",
+      "start_date": "2025-04-22",
+      "end_date": "2025-09-28",
+      "date_overridden_by_note": false
+    }
+  ]
+}
