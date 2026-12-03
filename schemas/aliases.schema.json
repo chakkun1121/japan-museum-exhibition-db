@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "museum-exhibition-db/aliases.schema.json",
+  "title": "名寄せ辞書（mappings/aliases.json）",
+  "description": "AGENT.md 5.2。キーは alias_group 名。",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "label",
+      "keys"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "label": {
+        "type": "string"
+      },
+      "keys": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      }
+    }
+  }
+}

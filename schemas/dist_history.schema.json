@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "museum-exhibition-db/dist_history.schema.json",
+  "title": "逆引き配信JSON（dist/by_id, by_base_id, by_ext, by_alias）",
+  "description": "AGENT.md 5.3。build_index.py が生成する。",
+  "type": "object",
+  "required": [
+    "lookup_key",
+    "title",
+    "holder",
+    "updated_at",
+    "exhibitions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "lookup_key": {
+      "type": "string"
+    },
+    "alias_group": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "holder": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "exhibitions": {
+      "type": "array",
+      "description": "start_date の降順",
+      "items": {
+        "type": "object",
+        "required": [
+          "venue",
+          "gallery",
+          "exhibition_title",
+          "is_special",
+          "volume_or_part",
+          "start_date",
+          "end_date",
+          "scene_note",
+          "raw_note",
+          "source_url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "venue": {
+            "type": "string"
+          },
+          "gallery": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "exhibition_title": {
+            "type": "string"
+          },
+          "is_special": {
+            "type": "boolean"
+          },
+          "volume_or_part": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "scene_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "raw_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    }
+  }
+}

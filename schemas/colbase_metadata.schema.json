@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "museum-exhibition-db/colbase_metadata.schema.json",
+  "title": "ColBase 由来の事実情報（data/{institution}/colbase_metadata.json）",
+  "description": "AGENT.md 5.0。解説文（descriptions）・画像・音声は含めない。キーは entity_key。",
+  "type": "object",
+  "required": [
+    "fetched_at",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "note": {
+      "type": "string"
+    },
+    "fetched_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "items": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "list_no",
+          "colbase_id",
+          "colbase_url",
+          "organization_item_key",
+          "match_confidence",
+          "facts"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "list_no": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "colbase_id": {
+            "type": "integer"
+          },
+          "colbase_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "organization_item_key": {
+            "type": "string"
+          },
+          "match_confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "facts": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "title": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "bunkazai": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "bunrui": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "insuu": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "sakusha": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "shozousha": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "jidai_seiki": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "hinshitu_keijo": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "houryo": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "seisakuchi": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "kizousha": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "shutudochi": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "meibun": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

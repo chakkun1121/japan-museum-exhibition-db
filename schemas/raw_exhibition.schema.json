@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "museum-exhibition-db/raw_exhibition.schema.json",
+  "title": "raw_records（data/{institution}/exhibitions/*.json）",
+  "description": "AGENT.md 5.1 に基づく展覧会・会期単位の生レコード。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "institution_code",
+    "venue",
+    "exhibition_title",
+    "is_special",
+    "default_start_date",
+    "default_end_date",
+    "source_url",
+    "archived_from_wayback",
+    "scraped_at",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "institution_code": {
+      "type": "string",
+      "pattern": "^[a-z]+$"
+    },
+    "venue": {
+      "type": "string"
+    },
+    "exhibition_title": {
+      "type": "string"
+    },
+    "is_special": {
+      "type": "boolean"
+    },
+    "default_start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "default_end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "archived_from_wayback": {
+      "type": "boolean"
+    },
+    "scraped_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "raw_catalog_id",
+          "base_catalog_id",
+          "normalized_catalog_id",
+          "volume_index",
+          "entity_key",
+          "designation",
+          "title",
+          "volume_or_part",
+          "artist",
+          "era",
+          "holder",
+          "gallery",
+          "start_date",
+          "end_date",
+          "date_overridden_by_note",
+          "scene_note",
+          "raw_note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "raw_catalog_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "base_catalog_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "normalized_catalog_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "枝番統一後の機関管理番号（4.1）"
+          },
+          "volume_index": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "description": "1始まり。0は巻不明（ケースE）。単巻はnull（ケースD）"
+          },
+          "entity_key": {
+            "type": "string",
+            "minLength": 1,
+            "description": "機関管理番号があれば `{institution}:{番号}`、なければ `ext:{所蔵者}:{作品名}:{作者}:{巻}`（4.2）。所蔵先は今後増えるため形式は制限しない"
+          },
+          "designation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "national-treasure",
+              "important-cultural-property",
+              "important-art-object",
+              "none",
+              null
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "volume_or_part": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "artist": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "era": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "holder": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "gallery": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "date_overridden_by_note": {
+            "type": "boolean"
+          },
+          "scene_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "raw_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
