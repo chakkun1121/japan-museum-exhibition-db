@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7145",
+  "exhibition_id": 7145,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2023-01-02",
+  "default_end_date": "2023-01-29",
+  "items": [
+    {
+      "designation": "none",
+      "title": "玄圃瑤華のうち紫陽花・冬葵",
+      "count": "1枚",
+      "artist": "伊藤若冲自画自刻",
+      "era": "江戸時代・明和5年(1768)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12445-6",
+      "catalog_id": "A-12445-6",
+      "entity_key": "tnm:A-12445-6",
+      "start_date": "2023-01-02",
+      "end_date": "2023-01-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "玄圃瑤華のうち石竹・梅花藻",
+      "count": "1枚",
+      "artist": "伊藤若冲自画自刻",
+      "era": "江戸時代・明和5年(1768)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12445-7",
+      "catalog_id": "A-12445-7",
+      "entity_key": "tnm:A-12445-7",
+      "start_date": "2023-01-02",
+      "end_date": "2023-01-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "玄圃瑤華のうち未草・鶏頭",
+      "count": "1枚",
+      "artist": "伊藤若冲自画自刻",
+      "era": "江戸時代・明和5年(1768)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12445-11",
+      "catalog_id": "A-12445-11",
+      "entity_key": "tnm:A-12445-11",
+      "start_date": "2023-01-02",
+      "end_date": "2023-01-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "玄圃瑤華のうち瓢箪・夾竹桃",
+      "count": "1枚",
+      "artist": "伊藤若冲自画自刻",
+      "era": "江戸時代・明和5年(1768)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12445-12",
+      "catalog_id": "A-12445-12",
+      "entity_key": "tnm:A-12445-12",
+      "start_date": "2023-01-02",
+      "end_date": "2023-01-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "玄圃瑤華のうち薊・粟",
+      "count": "1枚",
+      "artist": "伊藤若冲自画自刻",
+      "era": "江戸時代・明和5年(1768)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12445-16",
+      "catalog_id": "A-12445-16",
+      "entity_key": "tnm:A-12445-16",
+      "start_date": "2023-01-02",
+      "end_date": "2023-01-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "玄圃瑤華のうち蕪・鳳仙花",
+      "count": "1枚",
+      "artist": "伊藤若冲自画自刻",
+      "era": "江戸時代・明和5年(1768)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12445-19",
+      "catalog_id": "A-12445-19",
+      "entity_key": "tnm:A-12445-19",
+      "start_date": "2023-01-02",
+      "end_date": "2023-01-29",
+      "date_overridden_by_note": false
+    }
+  ]
+}

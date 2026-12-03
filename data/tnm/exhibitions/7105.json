@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7105",
+  "exhibition_id": 7105,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2023-03-14",
+  "default_end_date": "2023-09-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "瓦経",
+      "count": "1枚",
+      "artist": "福岡市西区 吉武飯盛山経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36662",
+      "catalog_id": "J-36662",
+      "entity_key": "tnm:J-36662",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瓦経",
+      "count": "1枚",
+      "artist": "兵庫県朝来市山東町 楽音寺経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36660",
+      "catalog_id": "J-36660",
+      "entity_key": "tnm:J-36660",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "滑石経",
+      "count": "1個",
+      "artist": "伝福岡県筑後市若菜 若菜八幡宮出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2168",
+      "catalog_id": "B-2168",
+      "entity_key": "tnm:B-2168",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "銅板経",
+      "count": "1枚",
+      "artist": "大分県豊後高田市 加礼川 長安寺出土",
+      "era": "平安時代・保延7年(1141)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-19821",
+      "catalog_id": "E-19821",
+      "entity_key": "tnm:E-19821",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7136",
+  "exhibition_id": 7136,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 14室"
+  },
+  "default_start_date": "2022-09-06",
+  "default_end_date": "2022-12-25",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "白瑠璃埦",
+      "count": "1個",
+      "artist": "ササン朝ペルシア 大阪府羽曳野市 伝安閑陵古墳出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": "～2022年10月10日",
+      "holder": "クラブ関西寄贈",
+      "raw_catalog_id": "J-36665",
+      "catalog_id": "J-36665",
+      "entity_key": "tnm:J-36665",
+      "start_date": "2022-09-06",
+      "end_date": "2022-10-10",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "吉野宮蒔絵書棚",
+      "count": "1基",
+      "artist": null,
+      "era": "江戸時代・18世紀",
+      "raw_note": "2022年10月12日～2022年11月13日",
+      "holder": null,
+      "raw_catalog_id": "H-4702",
+      "catalog_id": "H-4702",
+      "entity_key": "tnm:H-4702",
+      "start_date": "2022-10-12",
+      "end_date": "2022-11-13",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "青磁盤",
+      "count": "1枚",
+      "artist": "中国・汝窯 川端康成旧蔵",
+      "era": "北宋時代・11～12世紀",
+      "raw_note": "2022年11月15日～",
+      "holder": "香取國臣氏・芳子氏寄贈",
+      "raw_catalog_id": "TG-3051",
+      "catalog_id": "TG-3051",
+      "entity_key": "tnm:TG-3051",
+      "start_date": "2022-11-15",
+      "end_date": "2022-12-25",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "菩薩立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-20",
+      "catalog_id": "C-20",
+      "entity_key": "tnm:C-20",
+      "start_date": "2022-09-06",
+      "end_date": "2022-12-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

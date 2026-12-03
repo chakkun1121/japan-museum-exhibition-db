@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7120",
+  "exhibition_id": 7120,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2022-04-05",
+  "default_end_date": "2022-04-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "称讃浄土仏摂受経",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-10",
+      "catalog_id": "N-10",
+      "entity_key": "tnm:N-10",
+      "start_date": "2022-04-05",
+      "end_date": "2022-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仏名経 上巻",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・永治元年(1141）",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-14-1",
+      "catalog_id": "N-14-1",
+      "entity_key": "tnm:N-14-1",
+      "start_date": "2022-04-05",
+      "end_date": "2022-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "裳残欠",
+      "count": "1腰",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-324",
+      "catalog_id": "N-324",
+      "entity_key": "tnm:N-324",
+      "start_date": "2022-04-05",
+      "end_date": "2022-04-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "伎楽装束 裳（模造）",
+      "count": "1腰",
+      "artist": "株式会社染技連",
+      "era": "令和3年(2021)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:所蔵者不明:伎楽装束 裳(模造):株式会社染技連:0",
+      "entity_key_hash": "0740db63a5a8",
+      "start_date": "2022-04-05",
+      "end_date": "2022-04-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

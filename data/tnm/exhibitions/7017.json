@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7017",
+  "exhibition_id": 7017,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2022-06-14",
+  "default_end_date": "2022-12-11",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蕨手刀",
+      "count": "1本",
+      "artist": "北海道恵庭市 柏木東遺跡(茂漁第11号墳)出土",
+      "era": "擦文時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-34274",
+      "catalog_id": "J-34274",
+      "entity_key": "tnm:J-34274",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蕨手刀",
+      "count": "1本",
+      "artist": "徳島県吉野川市鴨島町敷地字西ノ宮出土",
+      "era": "古墳（飛鳥）～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-601",
+      "catalog_id": "J-601",
+      "entity_key": "tnm:J-601",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蕨手刀",
+      "count": "1本",
+      "artist": "長野県東御市祢津出土",
+      "era": "古墳（飛鳥）～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": "柳橋萬之助氏寄贈",
+      "raw_catalog_id": "J-602",
+      "catalog_id": "J-602",
+      "entity_key": "tnm:J-602",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蕨手刀",
+      "count": "1本",
+      "artist": "伝長野県小県郡長和町大門出土",
+      "era": "古墳（飛鳥）～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36977",
+      "catalog_id": "J-36977",
+      "entity_key": "tnm:J-36977",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "模造 蕨手刀",
+      "count": "1本",
+      "artist": "遠藤諄二 原品：出土地不詳",
+      "era": "昭和時代・20世紀、原品：古墳（飛鳥）～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-23213",
+      "catalog_id": "J-23213",
+      "entity_key": "tnm:J-23213",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

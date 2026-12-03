@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7059",
+  "exhibition_id": 7059,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2022-09-21",
+  "default_end_date": "2023-03-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "複弁蓮華文軒丸瓦",
+      "count": "1個",
+      "artist": "奈良県橿原市・明日香村 大官大寺出土",
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-35168",
+      "catalog_id": "J-35168",
+      "entity_key": "tnm:J-35168",
+      "start_date": "2022-09-21",
+      "end_date": "2023-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "均整唐草文軒平瓦",
+      "count": "1個",
+      "artist": "奈良県橿原市・明日香村 大官大寺出土",
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-35354",
+      "catalog_id": "J-35354",
+      "entity_key": "tnm:J-35354",
+      "start_date": "2022-09-21",
+      "end_date": "2023-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "複弁蓮華文軒丸瓦",
+      "count": "1個",
+      "artist": "奈良市 大安寺出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-35203",
+      "catalog_id": "J-35203",
+      "entity_key": "tnm:J-35203",
+      "start_date": "2022-09-21",
+      "end_date": "2023-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "均整唐草文軒平瓦",
+      "count": "1個",
+      "artist": "奈良市 大安寺出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-25359-187",
+      "catalog_id": "J-25359-187",
+      "entity_key": "tnm:J-25359-187",
+      "start_date": "2022-09-21",
+      "end_date": "2023-03-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "唐草文縁単弁蓮華文軒丸瓦",
+      "count": "1個",
+      "artist": "奈良市 大安寺出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-35279",
+      "catalog_id": "J-35279",
+      "entity_key": "tnm:J-35279",
+      "start_date": "2022-09-21",
+      "end_date": "2023-03-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

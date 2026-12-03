@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7073",
+  "exhibition_id": 7073,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2022-12-13",
+  "default_end_date": "2023-06-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "単鳳環頭柄頭",
+      "count": "1個",
+      "artist": "埼玉県皆野町 稲荷塚古墳出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-8035-1",
+      "catalog_id": "J-8035-1",
+      "entity_key": "tnm:J-8035-1",
+      "start_date": "2022-12-13",
+      "end_date": "2023-06-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "象嵌装板鐔付大刀",
+      "count": "1本",
+      "artist": "埼玉県皆野町 稲荷塚古墳出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-8035-2",
+      "catalog_id": "J-8035-2",
+      "entity_key": "tnm:J-8035-2",
+      "start_date": "2022-12-13",
+      "end_date": "2023-06-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鉄刀子",
+      "count": "1個",
+      "artist": "埼玉県皆野町 稲荷塚古墳出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-8036",
+      "catalog_id": "J-8036",
+      "entity_key": "tnm:J-8036",
+      "start_date": "2022-12-13",
+      "end_date": "2023-06-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7106",
+  "exhibition_id": 7106,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2023-03-14",
+  "default_end_date": "2023-09-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "多字一石経",
+      "count": "一括",
+      "artist": "兵庫県宍粟市山崎町 上ノ上経塚出土",
+      "era": "江戸時代・17～19世紀",
+      "raw_note": null,
+      "holder": "保井安治郎氏寄贈",
+      "raw_catalog_id": "B-2147",
+      "catalog_id": "B-2147",
+      "entity_key": "tnm:B-2147",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一石経",
+      "count": "一括",
+      "artist": "神奈川県秦野市 弘法山経塚出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "赤星直忠氏寄贈",
+      "raw_catalog_id": "B-2177",
+      "catalog_id": "B-2177",
+      "entity_key": "tnm:B-2177",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

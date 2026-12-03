@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7143",
+  "exhibition_id": 7143,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2022-10-25",
+  "default_end_date": "2022-11-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "市川鰕蔵の暫（碓井荒太郎貞光）",
+      "count": "1枚",
+      "artist": "歌川国政筆",
+      "era": "江戸時代・寛政8年(1796)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10569-844",
+      "catalog_id": "A-10569-844",
+      "entity_key": "tnm:A-10569-844",
+      "start_date": "2022-10-25",
+      "end_date": "2022-11-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

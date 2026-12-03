@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7021",
+  "exhibition_id": 7021,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2022-06-14",
+  "default_end_date": "2022-12-11",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "石人",
+      "count": "1個",
+      "artist": "福岡県八女市 岩戸山古墳出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-831",
+      "catalog_id": "J-831",
+      "entity_key": "tnm:J-831",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "銀象嵌銘大刀",
+      "count": "1本",
+      "artist": "熊本県和水町 江田船山古墳出土",
+      "era": "古墳時代・5～6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-573",
+      "catalog_id": "J-573",
+      "entity_key": "tnm:J-573",
+      "start_date": "2022-06-14",
+      "end_date": "2022-12-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

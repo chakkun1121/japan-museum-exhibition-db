@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7103",
+  "exhibition_id": 7103,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2023-03-14",
+  "default_end_date": "2023-09-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "方頭大刀",
+      "count": "1口",
+      "artist": "奈良県桜井市出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": "山本護已津氏・岡部義雄氏寄贈",
+      "raw_catalog_id": "J-8897",
+      "catalog_id": "J-8897",
+      "entity_key": "tnm:J-8897",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鉄板",
+      "count": "1枚",
+      "artist": "奈良県桜井市出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": "山本護已津氏・岡部義雄氏寄贈",
+      "raw_catalog_id": "J-8898",
+      "catalog_id": "J-8898",
+      "entity_key": "tnm:J-8898",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

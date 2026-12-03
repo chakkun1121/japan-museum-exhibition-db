@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7146",
+  "exhibition_id": 7146,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2023-01-31",
+  "default_end_date": "2023-02-26",
+  "items": [
+    {
+      "designation": "none",
+      "title": "江戸城本丸大奥御対面所障壁画下絵",
+      "count": "1巻",
+      "artist": "狩野〈晴川院〉養信筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": "(225巻のうち) 2023年1月31日～2023年2月26日",
+      "holder": null,
+      "raw_catalog_id": "P-2362-117",
+      "catalog_id": "P-2362-117",
+      "entity_key": "tnm:P-2362-117",
+      "start_date": "2023-01-31",
+      "end_date": "2023-02-26",
+      "date_overridden_by_note": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7138",
+  "exhibition_id": 7138,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2022-05-10",
+  "default_end_date": "2022-06-05",
+  "items": [
+    {
+      "designation": "none",
+      "title": "焔",
+      "count": "1幅",
+      "artist": "上村松園筆",
+      "era": "大正7年(1918)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11098",
+      "catalog_id": "A-11098",
+      "entity_key": "tnm:A-11098",
+      "start_date": "2022-05-10",
+      "end_date": "2022-06-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

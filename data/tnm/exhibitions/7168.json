@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7168",
+  "exhibition_id": 7168,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 便殿"
+  },
+  "default_start_date": "2023-04-01",
+  "default_end_date": "2024-03-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鳳輦",
+      "count": "1基",
+      "artist": "明治39年(1906)宮内省(式部職)より引継",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "H-4788",
+      "catalog_id": "H-4788",
+      "entity_key": "tnm:H-4788",
+      "start_date": "2023-04-01",
+      "end_date": "2024-03-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}

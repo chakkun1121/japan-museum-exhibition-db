@@ -1,0 +1,93 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7108",
+  "exhibition_id": 7108,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2023-03-14",
+  "default_end_date": "2023-09-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "色絵花卉文大皿片(伊万里・柿右衛門様式)",
+      "count": "1個",
+      "artist": "東京都文京区 東京大学構内出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・東京大学埋蔵文化財調査室蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・東京大学埋蔵文化財調査室蔵:色絵花卉文大皿片(伊万里・柿右衛門様式):東京都文京区 東京大学構内出土:0",
+      "entity_key_hash": "604b89de0677",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "色絵大皿片（伊万里・古九谷様式）",
+      "count": "1個",
+      "artist": "東京都文京区 東京大学構内出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・東京大学埋蔵文化財調査室蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・東京大学埋蔵文化財調査室蔵:色絵大皿片(伊万里・古九谷様式):東京都文京区 東京大学構内出土:0",
+      "entity_key_hash": "dc8d7184f26d",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白釉鉄絵人物草花文壺片",
+      "count": "7個",
+      "artist": "中国・磁州窯 東京都文京区 東京大学構内出土",
+      "era": "江戸時代・17～18世紀[元時代・14世紀]",
+      "raw_note": null,
+      "holder": "東京・東京大学埋蔵文化財調査室蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・東京大学埋蔵文化財調査室蔵:白釉鉄絵人物草花文壺片:中国・磁州窯 東京都文京区 東京大学構内出土:0",
+      "entity_key_hash": "8e088a37d30e",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "青磁獅子鈕香炉蓋片",
+      "count": "1個",
+      "artist": "中国・龍泉窯 東京都文京区 東京大学構内出土",
+      "era": "江戸時代・17～18世紀[明時代・15～16世紀]",
+      "raw_note": null,
+      "holder": "東京・東京大学埋蔵文化財調査室蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・東京大学埋蔵文化財調査室蔵:青磁獅子鈕香炉蓋片:中国・龍泉窯 東京都文京区 東京大学構内出土:0",
+      "entity_key_hash": "612587840a9d",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "デルフト陶器片",
+      "count": "4個",
+      "artist": "オランダ・デルフト窯 東京都文京区 東京大学構内出土",
+      "era": "江戸時代・17世紀[オランダ・17世紀]",
+      "raw_note": null,
+      "holder": "東京・東京大学埋蔵文化財調査室蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・東京大学埋蔵文化財調査室蔵:デルフト陶器片:オランダ・デルフト窯 東京都文京区 東京大学構内出土:0",
+      "entity_key_hash": "b25cce1cd14b",
+      "start_date": "2023-03-14",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

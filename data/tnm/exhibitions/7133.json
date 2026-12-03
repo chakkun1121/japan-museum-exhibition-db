@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7133",
+  "exhibition_id": 7133,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 企画展示室"
+  },
+  "default_start_date": "2022-09-27",
+  "default_end_date": "2022-11-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "博覧会図式",
+      "count": "1枚",
+      "artist": "宝来堂",
+      "era": "明治5年(1872)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "P-3971",
+      "catalog_id": "P-3971",
+      "entity_key": "tnm:P-3971",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "明治五年湯島聖堂博覧会広告",
+      "count": "1枚",
+      "artist": null,
+      "era": "明治5年(1872)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "P-3960-1",
+      "catalog_id": "P-3960-1",
+      "entity_key": "tnm:P-3960-1",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "明治五年湯島聖堂博覧会観覧券",
+      "count": "1枚",
+      "artist": null,
+      "era": "明治5年(1872)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "P-3960-2",
+      "catalog_id": "P-3960-2",
+      "entity_key": "tnm:P-3960-2",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7141",
+  "exhibition_id": 7141,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2022-08-30",
+  "default_end_date": "2022-09-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "呉春筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12371",
+      "catalog_id": "A-12371",
+      "entity_key": "tnm:A-12371",
+      "start_date": "2022-08-30",
+      "end_date": "2022-09-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}
