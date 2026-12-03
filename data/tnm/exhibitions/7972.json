@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7972",
+  "exhibition_id": 7972,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2025-04-08",
+  "default_end_date": "2025-05-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝周文筆、竺雲等連賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-37",
+      "catalog_id": "A-37",
+      "entity_key": "tnm:A-37",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝周文筆、希世霊彦賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:山水図:伝周文筆、希世霊彦賛:0",
+      "entity_key_hash": "e2595747d1cd",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音賛",
+      "count": "1幅",
+      "artist": "愚極礼才筆",
+      "era": "室町時代・永享5年(1433)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2393",
+      "catalog_id": "B-2393",
+      "entity_key": "tnm:B-2393",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "愚極礼才筆",
+      "era": "室町時代・応永33年(1426)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-47",
+      "catalog_id": "B-47",
+      "entity_key": "tnm:B-47",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11099",
+      "catalog_id": "A-11099",
+      "entity_key": "tnm:A-11099",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

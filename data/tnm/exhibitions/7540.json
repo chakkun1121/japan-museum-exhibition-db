@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7540",
+  "exhibition_id": 7540,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2024-07-09",
+  "default_end_date": "2024-09-29",
+  "items": [
+    {
+      "designation": "none",
+      "title": "錦 紅地山茶花唐草文様",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "元～明時代・13～14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-512",
+      "catalog_id": "TI-512",
+      "entity_key": "tnm:TI-512",
+      "start_date": "2024-07-09",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "紫地鳳凰文様銀襴 興福寺金襴",
+      "count": "1枚",
+      "artist": "中国 前田家伝来",
+      "era": "元時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-190-1",
+      "catalog_id": "TI-190-1",
+      "entity_key": "tnm:TI-190-1",
+      "start_date": "2024-07-09",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白地霊芝文様金襴 大燈金襴",
+      "count": "1枚",
+      "artist": "中国 前田家伝来",
+      "era": "明時代・14～15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-190-25",
+      "catalog_id": "TI-190-25",
+      "entity_key": "tnm:TI-190-25",
+      "start_date": "2024-07-09",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "淡紅地大牡丹唐草文様金紗",
+      "count": "1枚",
+      "artist": "中国 前田家伝来",
+      "era": "明時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-453-15",
+      "catalog_id": "TI-453-15",
+      "entity_key": "tnm:TI-453-15",
+      "start_date": "2024-07-09",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "卍繋地花唐草文様経浮紋織",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "明時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-345",
+      "catalog_id": "TI-345",
+      "entity_key": "tnm:TI-345",
+      "start_date": "2024-07-09",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    }
+  ]
+}

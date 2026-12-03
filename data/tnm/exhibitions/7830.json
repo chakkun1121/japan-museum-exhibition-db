@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7830",
+  "exhibition_id": 7830,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2024-09-18",
+  "default_end_date": "2025-03-09",
+  "items": [
+    {
+      "designation": "none",
+      "title": "梵字「ア」及び「東大寺大仏殿」銘軒丸瓦",
+      "count": "1個",
+      "artist": "奈良市 東大寺出土",
+      "era": "鎌倉時代・12～13世紀",
+      "raw_note": null,
+      "holder": "野村卯右衛門氏寄贈",
+      "raw_catalog_id": "J-24046",
+      "catalog_id": "J-24046",
+      "entity_key": "tnm:J-24046",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "梵字「ア」及び「東大寺大仏殿」銘軒丸瓦",
+      "count": "1個",
+      "artist": "奈良市 東大寺出土",
+      "era": "江戸時代・17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-23922-4",
+      "catalog_id": "J-23922-4",
+      "entity_key": "tnm:J-23922-4",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "「南大門」銘軒平瓦",
+      "count": "1個",
+      "artist": "奈良市 東大寺南大門所用",
+      "era": "江戸時代・17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-23922-5",
+      "catalog_id": "J-23922-5",
+      "entity_key": "tnm:J-23922-5",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "丸瓦",
+      "count": "1個",
+      "artist": "奈良市 正倉院所用",
+      "era": "江戸時代・天保年間(1830～1844)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-24210-3",
+      "catalog_id": "J-24210-3",
+      "entity_key": "tnm:J-24210-3",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "「東大寺正倉院」銘軒平瓦",
+      "count": "1個",
+      "artist": "奈良市 正倉院所用",
+      "era": "江戸時代・天保年間(1830～1844)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-24210-2",
+      "catalog_id": "J-24210-2",
+      "entity_key": "tnm:J-24210-2",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    }
+  ]
+}

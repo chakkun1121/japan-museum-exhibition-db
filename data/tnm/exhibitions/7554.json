@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7554",
+  "exhibition_id": 7554,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2025-01-15",
+  "default_end_date": "2025-02-16",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "和歌体十種",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3231",
+      "catalog_id": "B-3231",
+      "entity_key": "tnm:B-3231",
+      "start_date": "2025-01-15",
+      "end_date": "2025-02-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "和歌体十種断簡",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3232",
+      "catalog_id": "B-3232",
+      "entity_key": "tnm:B-3232",
+      "start_date": "2025-01-15",
+      "end_date": "2025-02-16",
+      "date_overridden_by_note": false
+    }
+  ]
+}

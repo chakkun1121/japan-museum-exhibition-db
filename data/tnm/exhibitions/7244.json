@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7244",
+  "exhibition_id": 7244,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2023-04-11",
+  "default_end_date": "2023-05-28",
+  "items": [
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "2曲1双",
+      "artist": "海北友雪筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10059",
+      "catalog_id": "A-10059",
+      "entity_key": "tnm:A-10059",
+      "start_date": "2023-04-11",
+      "end_date": "2023-05-28",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "佚山黙隠筆",
+      "era": "江戸時代・宝暦14年(1764)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-880",
+      "catalog_id": "A-880",
+      "entity_key": "tnm:A-880",
+      "start_date": "2023-04-11",
+      "end_date": "2023-05-28",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鹿図屏風",
+      "count": "6曲1双",
+      "artist": "柴田義董筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10406",
+      "catalog_id": "A-10406",
+      "entity_key": "tnm:A-10406",
+      "start_date": "2023-04-11",
+      "end_date": "2023-05-28",
+      "date_overridden_by_note": false
+    }
+  ]
+}

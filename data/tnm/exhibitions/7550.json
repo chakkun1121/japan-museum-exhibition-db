@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7550",
+  "exhibition_id": 7550,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2024-09-10",
+  "default_end_date": "2024-10-14",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "檜図屏風",
+      "count": "4曲1双",
+      "artist": "狩野永徳筆",
+      "era": "安土桃山時代・天正18年(1590)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1069",
+      "catalog_id": "A-1069",
+      "entity_key": "tnm:A-1069",
+      "start_date": "2024-09-10",
+      "end_date": "2024-10-14",
+      "date_overridden_by_note": false
+    }
+  ]
+}

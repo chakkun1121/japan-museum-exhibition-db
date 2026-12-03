@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7756",
+  "exhibition_id": 7756,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2024-10-22",
+  "default_end_date": "2024-11-17",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "聖徳太子絵伝",
+      "count": "4面",
+      "artist": "上野法橋・但馬房筆",
+      "era": "鎌倉時代・嘉元3年(1305)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-2",
+      "catalog_id": "N-2",
+      "entity_key": "tnm:N-2",
+      "start_date": "2024-10-22",
+      "end_date": "2024-11-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "旧仏画写経貼交屏風のうち写経屏風",
+      "count": "6曲1隻",
+      "artist": null,
+      "era": "平安～江戸時代・12～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-3-3",
+      "catalog_id": "N-3-3",
+      "entity_key": "tnm:N-3-3",
+      "start_date": "2024-10-22",
+      "end_date": "2024-11-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古歌 後桜町天皇筆",
+      "count": "1幅",
+      "artist": "後桜町天皇筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-16",
+      "catalog_id": "N-16",
+      "entity_key": "tnm:N-16",
+      "start_date": "2024-10-22",
+      "end_date": "2024-11-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "糞掃衣",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-33",
+      "catalog_id": "N-33",
+      "entity_key": "tnm:N-33",
+      "start_date": "2024-10-22",
+      "end_date": "2024-11-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "糞掃衣",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-34",
+      "catalog_id": "N-34",
+      "entity_key": "tnm:N-34",
+      "start_date": "2024-10-22",
+      "end_date": "2024-11-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7974",
+  "exhibition_id": 7974,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2025-07-08",
+  "default_end_date": "2025-08-17",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "岸一雄氏寄贈",
+      "raw_catalog_id": "A-12366",
+      "catalog_id": "A-12366",
+      "entity_key": "tnm:A-12366",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-903",
+      "catalog_id": "A-903",
+      "entity_key": "tnm:A-903",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "満庵宗祐宛書状",
+      "count": "1幅",
+      "artist": "宗峰妙超筆",
+      "era": "鎌倉～南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:満庵宗祐宛書状:宗峰妙超筆:0",
+      "entity_key_hash": "7145061f4109",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "謝秉払清璘蔵主宛上堂語",
+      "count": "1幅",
+      "artist": "勝剛長柔筆",
+      "era": "室町時代・宝徳2年(1450)",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:謝秉払清璘蔵主宛上堂語:勝剛長柔筆:0",
+      "entity_key_hash": "a047a884e365",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "囲碁観瀑図屏風",
+      "count": "6曲1双",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "増岡ツマ氏寄贈",
+      "raw_catalog_id": "A-11689",
+      "catalog_id": "A-11689",
+      "entity_key": "tnm:A-11689",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

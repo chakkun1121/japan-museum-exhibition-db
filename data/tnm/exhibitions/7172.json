@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7172",
+  "exhibition_id": 7172,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2023-07-04",
+  "default_end_date": "2023-07-30",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "法華経巻第六（色紙）",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "和歌山・金剛峯寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:和歌山・金剛峯寺蔵:法華経巻第六(色紙):作者不詳:0",
+      "entity_key_hash": "b0ca9ce37400",
+      "start_date": "2023-07-04",
+      "end_date": "2023-07-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7705",
+  "exhibition_id": 7705,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-05-21",
+  "default_end_date": "2024-06-30",
+  "items": [
+    {
+      "designation": "none",
+      "title": "竹林七賢図襖",
+      "count": "4面",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "植松嘉代子氏寄贈",
+      "raw_catalog_id": "A-11850",
+      "catalog_id": "A-11850",
+      "entity_key": "tnm:A-11850",
+      "start_date": "2024-05-21",
+      "end_date": "2024-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "彭城百川筆",
+      "era": "江戸時代・延享4年(1747)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11142",
+      "catalog_id": "A-11142",
+      "entity_key": "tnm:A-11142",
+      "start_date": "2024-05-21",
+      "end_date": "2024-06-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山野行楽図屏風",
+      "count": "6曲1双",
+      "artist": "与謝蕪村筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11114",
+      "catalog_id": "A-11114",
+      "entity_key": "tnm:A-11114",
+      "start_date": "2024-05-21",
+      "end_date": "2024-06-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

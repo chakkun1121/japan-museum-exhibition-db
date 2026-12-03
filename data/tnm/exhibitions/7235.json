@@ -1,0 +1,75 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7235",
+  "exhibition_id": 7235,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2023-08-08",
+  "default_end_date": "2023-09-18",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "厩図屏風",
+      "count": "6曲1双",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10139",
+      "catalog_id": "A-10139",
+      "entity_key": "tnm:A-10139",
+      "start_date": "2023-08-08",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "手鑑かりがね帖",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安～鎌倉時代・11～13世紀",
+      "raw_note": null,
+      "holder": "文化庁蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:文化庁蔵:手鑑かりがね帖:作者不詳:0",
+      "entity_key_hash": "4ccc3a76bac3",
+      "start_date": "2023-08-08",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "瑞花双鳳八稜鏡",
+      "count": "1面",
+      "artist": null,
+      "era": "平安時代・11～12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-19934",
+      "catalog_id": "E-19934",
+      "entity_key": "tnm:E-19934",
+      "start_date": "2023-08-08",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瑞花双鳳八稜鏡",
+      "count": "1面",
+      "artist": null,
+      "era": "平安時代・11～12世紀",
+      "raw_note": null,
+      "holder": "静岡・伊豆山神社蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・伊豆山神社蔵:瑞花双鳳八稜鏡:作者不詳:0",
+      "entity_key_hash": "27305c1a92bd",
+      "start_date": "2023-08-08",
+      "end_date": "2023-09-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

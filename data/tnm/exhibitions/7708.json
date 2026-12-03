@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7708",
+  "exhibition_id": 7708,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-10-01",
+  "default_end_date": "2024-11-10",
+  "items": [
+    {
+      "designation": "none",
+      "title": "女房三十六歌仙図屏風",
+      "count": "6曲1隻",
+      "artist": "画：土佐光起筆、書：寄合書き",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:女房三十六歌仙図屏風:画:土佐光起筆、書:寄合書き:0",
+      "entity_key_hash": "528aaade97a8",
+      "start_date": "2024-10-01",
+      "end_date": "2024-11-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（明石・蓬生）",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11153",
+      "catalog_id": "A-11153",
+      "entity_key": "tnm:A-11153",
+      "start_date": "2024-10-01",
+      "end_date": "2024-11-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "石黒重之氏寄贈",
+      "raw_catalog_id": "A-12405",
+      "catalog_id": "A-12405",
+      "entity_key": "tnm:A-12405",
+      "start_date": "2024-10-01",
+      "end_date": "2024-11-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

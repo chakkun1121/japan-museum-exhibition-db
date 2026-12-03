@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7842",
+  "exhibition_id": 7842,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2025-03-11",
+  "default_end_date": "2025-09-07",
+  "items": [
+    {
+      "designation": "none",
+      "title": "小判金",
+      "count": "30枚",
+      "artist": "東京都中央区銀座6丁目出土",
+      "era": "江戸時代・17～18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37082",
+      "catalog_id": "J-37082",
+      "entity_key": "tnm:J-37082",
+      "start_date": "2025-03-11",
+      "end_date": "2025-09-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一分金",
+      "count": "15枚",
+      "artist": "東京都中央区銀座6丁目出土",
+      "era": "安土桃山～江戸時代・16～18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37083",
+      "catalog_id": "J-37083",
+      "entity_key": "tnm:J-37083",
+      "start_date": "2025-03-11",
+      "end_date": "2025-09-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7552",
+  "exhibition_id": 7552,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2024-11-19",
+  "default_end_date": "2024-12-22",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "元暦校本万葉集 巻一（古河本）",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2530-7",
+      "catalog_id": "B-2530-7",
+      "entity_key": "tnm:B-2530-7",
+      "start_date": "2024-11-19",
+      "end_date": "2024-12-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "元暦校本万葉集 巻十（古河本）",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2530-13",
+      "catalog_id": "B-2530-13",
+      "entity_key": "tnm:B-2530-13",
+      "start_date": "2024-11-19",
+      "end_date": "2024-12-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "元暦校本万葉集 巻十九（高松宮本）",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2530-6",
+      "catalog_id": "B-2530-6",
+      "entity_key": "tnm:B-2530-6",
+      "start_date": "2024-11-19",
+      "end_date": "2024-12-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

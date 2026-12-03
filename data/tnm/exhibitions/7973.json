@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7973",
+  "exhibition_id": 7973,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2025-05-27",
+  "default_end_date": "2025-07-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "釈迦・鶺鴒・五位鷺図",
+      "count": "3幅",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-170",
+      "catalog_id": "A-170",
+      "entity_key": "tnm:A-170",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "杜甫詩",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "鎌倉時代・文保2年(1318)",
+      "raw_note": null,
+      "holder": "個人寄贈",
+      "raw_catalog_id": "B-3474",
+      "catalog_id": "B-3474",
+      "entity_key": "tnm:B-3474",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "輔禅子宛偈頌",
+      "count": "1幅",
+      "artist": "愚中周及筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:輔禅子宛偈頌:愚中周及筆:0",
+      "entity_key_hash": "60d10b6c0af1",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "文殊花鳥図",
+      "count": "3幅",
+      "artist": "等禅筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1393",
+      "catalog_id": "A-1393",
+      "entity_key": "tnm:A-1393",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "張果老・鉄拐・呂洞賓図",
+      "count": "3幅",
+      "artist": "啓孫筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:張果老・鉄拐・呂洞賓図:啓孫筆:0",
+      "entity_key_hash": "26e37029380e",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

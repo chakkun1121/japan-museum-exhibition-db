@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7170",
+  "exhibition_id": 7170,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2023-05-09",
+  "default_end_date": "2023-06-04",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "渓陰小築図",
+      "count": "1幅",
+      "artist": "太白真玄序・大岳周崇ら六僧賛",
+      "era": "室町時代・応永20年（1413）",
+      "raw_note": null,
+      "holder": "京都・金地院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・金地院蔵:渓陰小築図:太白真玄序・大岳周崇ら六僧賛:0",
+      "entity_key_hash": "44bd9f802550",
+      "start_date": "2023-05-09",
+      "end_date": "2023-06-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

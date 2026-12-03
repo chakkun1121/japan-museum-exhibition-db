@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7709",
+  "exhibition_id": 7709,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-11-12",
+  "default_end_date": "2024-12-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "池田宿図屏風",
+      "count": "6曲1隻",
+      "artist": "渡辺始興筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "山下新太郎氏寄贈",
+      "raw_catalog_id": "A-10490",
+      "catalog_id": "A-10490",
+      "entity_key": "tnm:A-10490",
+      "start_date": "2024-11-12",
+      "end_date": "2024-12-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "洛中洛外図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:洛中洛外図屏風:筆者不詳:0",
+      "entity_key_hash": "b19ec20f43d1",
+      "start_date": "2024-11-12",
+      "end_date": "2024-12-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "十二ヶ月風俗図屏風",
+      "count": "6曲1双",
+      "artist": "田中訥言筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:十二ヶ月風俗図屏風:田中訥言筆:0",
+      "entity_key_hash": "d0a3bcd028ed",
+      "start_date": "2024-11-12",
+      "end_date": "2024-12-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

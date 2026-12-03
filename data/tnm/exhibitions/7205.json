@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7205",
+  "exhibition_id": 7205,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 9室"
+  },
+  "default_start_date": "2023-09-26",
+  "default_end_date": "2023-12-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蘭亭曲水宴堆朱長方形箱",
+      "count": "1合",
+      "artist": "中国",
+      "era": "明時代・15～16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-462",
+      "catalog_id": "TH-462",
+      "entity_key": "tnm:TH-462",
+      "start_date": "2023-09-26",
+      "end_date": "2023-12-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "楼閣人物螺鈿食籠",
+      "count": "1合",
+      "artist": "中国",
+      "era": "明時代・15～16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-412",
+      "catalog_id": "TH-412",
+      "entity_key": "tnm:TH-412",
+      "start_date": "2023-09-26",
+      "end_date": "2023-12-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "楼閣人物螺鈿座屏",
+      "count": "1基",
+      "artist": "中国",
+      "era": "明時代・15～16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-465",
+      "catalog_id": "TH-465",
+      "entity_key": "tnm:TH-465",
+      "start_date": "2023-09-26",
+      "end_date": "2023-12-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "楼閣人物螺鈿厨子",
+      "count": "1基",
+      "artist": "中国",
+      "era": "明時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-407",
+      "catalog_id": "TH-407",
+      "entity_key": "tnm:TH-407",
+      "start_date": "2023-09-26",
+      "end_date": "2023-12-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

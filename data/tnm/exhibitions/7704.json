@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7704",
+  "exhibition_id": 7704,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-04-09",
+  "default_end_date": "2024-05-19",
+  "items": [
+    {
+      "designation": "none",
+      "title": "故事人物図屏風",
+      "count": "6曲1隻",
+      "artist": "伝岩佐又兵衛筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:故事人物図屏風:伝岩佐又兵衛筆:0",
+      "entity_key_hash": "8d993b53a286",
+      "start_date": "2024-04-09",
+      "end_date": "2024-05-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蝦蟇鉄拐図屏風",
+      "count": "6曲1双",
+      "artist": "曽我蕭白筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1295",
+      "catalog_id": "A-1295",
+      "entity_key": "tnm:A-1295",
+      "start_date": "2024-04-09",
+      "end_date": "2024-05-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "群仙図屏風",
+      "count": "6曲1双",
+      "artist": "横山華山筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12308",
+      "catalog_id": "A-12308",
+      "entity_key": "tnm:A-12308",
+      "start_date": "2024-04-09",
+      "end_date": "2024-05-19",
+      "date_overridden_by_note": false
+    }
+  ]
+}

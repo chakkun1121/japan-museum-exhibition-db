@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7248",
+  "exhibition_id": 7248,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-02-20",
+  "default_end_date": "2024-04-07",
+  "items": [
+    {
+      "designation": "none",
+      "title": "草花図屏風",
+      "count": "6曲1隻",
+      "artist": "喜多川相説筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "「博物館でお花見を」",
+      "holder": null,
+      "raw_catalog_id": "A-1122-1",
+      "catalog_id": "A-1122-1",
+      "entity_key": "tnm:A-1122-1",
+      "start_date": "2024-02-20",
+      "end_date": "2024-04-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "歌舞伎遊楽図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": "「博物館でお花見を」",
+      "holder": "文化庁蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:文化庁蔵:歌舞伎遊楽図屏風:筆者不詳:0",
+      "entity_key_hash": "591c9a564b3c",
+      "start_date": "2024-02-20",
+      "end_date": "2024-04-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "犬追物図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": "「博物館でお花見を」",
+      "holder": null,
+      "raw_catalog_id": "A-1391",
+      "catalog_id": "A-1391",
+      "entity_key": "tnm:A-1391",
+      "start_date": "2024-02-20",
+      "end_date": "2024-04-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

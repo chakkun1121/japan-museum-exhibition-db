@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7601",
+  "exhibition_id": 7601,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2024-07-02",
+  "default_end_date": "2024-08-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10138",
+      "catalog_id": "A-10138",
+      "entity_key": "tnm:A-10138",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "岳翁蔵丘筆、天隠龍沢賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10573",
+      "catalog_id": "A-10573",
+      "entity_key": "tnm:A-10573",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "謝秉払清璘蔵主宛上堂語",
+      "count": "1幅",
+      "artist": "勝剛長柔筆",
+      "era": "室町時代・宝徳2年(1450)",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:謝秉払清璘蔵主宛上堂語:勝剛長柔筆:0",
+      "entity_key_hash": "a047a884e365",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "天隠龍沢筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2978",
+      "catalog_id": "B-2978",
+      "entity_key": "tnm:B-2978",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝雪舟等楊筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "松平直亮氏寄贈",
+      "raw_catalog_id": "A-10051",
+      "catalog_id": "A-10051",
+      "entity_key": "tnm:A-10051",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

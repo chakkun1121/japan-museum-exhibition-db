@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7861",
+  "exhibition_id": 7861,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2025-01-02",
+  "default_end_date": "2025-07-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "方格規矩四神鏡",
+      "count": "1面",
+      "artist": "出土地不詳",
+      "era": "後漢時代・1世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-39504",
+      "catalog_id": "J-39504",
+      "entity_key": "tnm:J-39504",
+      "start_date": "2025-01-02",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "方格規矩獣文鏡",
+      "count": "1面",
+      "artist": "奈良県河合町 佐味田宝塚古墳出土",
+      "era": "古墳時代・4～5世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-177",
+      "catalog_id": "J-177",
+      "entity_key": "tnm:J-177",
+      "start_date": "2025-01-02",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "方格規矩獣文鏡",
+      "count": "1面",
+      "artist": "岡山県備前市 鶴山丸山古墳出土",
+      "era": "古墳時代・4～5世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-33963",
+      "catalog_id": "J-33963",
+      "entity_key": "tnm:J-33963",
+      "start_date": "2025-01-02",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "方格規矩鏡",
+      "count": "1面",
+      "artist": "岡山県備前市 鶴山丸山古墳出土",
+      "era": "古墳時代・4～5世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-33962",
+      "catalog_id": "J-33962",
+      "entity_key": "tnm:J-33962",
+      "start_date": "2025-01-02",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "方格規矩鏡",
+      "count": "1面",
+      "artist": "京都府八幡市 西車塚古墳出土",
+      "era": "古墳時代・4～5世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-13172",
+      "catalog_id": "J-13172",
+      "entity_key": "tnm:J-13172",
+      "start_date": "2025-01-02",
+      "end_date": "2025-07-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

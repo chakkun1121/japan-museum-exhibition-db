@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7289",
+  "exhibition_id": 7289,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2024-02-06",
+  "default_end_date": "2024-04-14",
+  "items": [
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "1帖",
+      "artist": "中国、インドなど",
+      "era": "15～18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:古裂帖:中国、インドなど:0",
+      "entity_key_hash": "8468211e379f",
+      "start_date": "2024-02-06",
+      "end_date": "2024-04-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "1帖",
+      "artist": "中国、日本など",
+      "era": "17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-484",
+      "catalog_id": "TI-484",
+      "entity_key": "tnm:TI-484",
+      "start_date": "2024-02-06",
+      "end_date": "2024-04-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "1帖",
+      "artist": "中国、インドなど",
+      "era": "17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-485-1",
+      "catalog_id": "TI-485-1",
+      "entity_key": "tnm:TI-485-1",
+      "start_date": "2024-02-06",
+      "end_date": "2024-04-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "1帖",
+      "artist": "中国、日本、ヨーロッパなど",
+      "era": "17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-485-2",
+      "catalog_id": "TI-485-2",
+      "entity_key": "tnm:TI-485-2",
+      "start_date": "2024-02-06",
+      "end_date": "2024-04-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "1帖",
+      "artist": "中国、日本、ヨーロッパなど",
+      "era": "16～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-491",
+      "catalog_id": "TI-491",
+      "entity_key": "tnm:TI-491",
+      "start_date": "2024-02-06",
+      "end_date": "2024-04-14",
+      "date_overridden_by_note": false
+    }
+  ]
+}

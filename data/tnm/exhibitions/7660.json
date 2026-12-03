@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7660",
+  "exhibition_id": 7660,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 13室"
+  },
+  "default_start_date": "2024-07-02",
+  "default_end_date": "2024-09-29",
+  "items": [
+    {
+      "designation": "none",
+      "title": "精霊の仮面",
+      "count": "4面",
+      "artist": "メラネシア、ニューギニア島北東部",
+      "era": "20世紀初頭",
+      "raw_note": null,
+      "holder": "藤川政次郎氏寄贈",
+      "raw_catalog_id": "TK-2807",
+      "catalog_id": "TK-2807",
+      "entity_key": "tnm:TK-2807",
+      "start_date": "2024-07-02",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "男性像（クラプ）",
+      "count": "1体",
+      "artist": "メラネシア、ニューアイルランド島",
+      "era": "19世紀後半",
+      "raw_note": null,
+      "holder": "吉島辰寧氏寄贈",
+      "raw_catalog_id": "TK-2011",
+      "catalog_id": "TK-2011",
+      "entity_key": "tnm:TK-2011",
+      "start_date": "2024-07-02",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "女性像（クラプ）",
+      "count": "1体",
+      "artist": "メラネシア、ニューアイルランド島",
+      "era": "19世紀後半",
+      "raw_note": null,
+      "holder": "吉島辰寧氏寄贈",
+      "raw_catalog_id": "TK-2193",
+      "catalog_id": "TK-2193",
+      "entity_key": "tnm:TK-2193",
+      "start_date": "2024-07-02",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仮面",
+      "count": "1面",
+      "artist": "メラネシア、ビスマルク諸島",
+      "era": "19世紀後半～20世紀初頭",
+      "raw_note": null,
+      "holder": "徳川頼貞氏寄贈",
+      "raw_catalog_id": "TK-3269",
+      "catalog_id": "TK-3269",
+      "entity_key": "tnm:TK-3269",
+      "start_date": "2024-07-02",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仮面",
+      "count": "1面",
+      "artist": "メラネシア、ニューブリテン島",
+      "era": "19世紀後半",
+      "raw_note": null,
+      "holder": "森又七郎氏寄贈",
+      "raw_catalog_id": "TK-2343",
+      "catalog_id": "TK-2343",
+      "entity_key": "tnm:TK-2343",
+      "start_date": "2024-07-02",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "ワニ像",
+      "count": "1体",
+      "artist": "メラネシア、ニューギニア島北東部",
+      "era": "19世紀後半～20世紀初頭",
+      "raw_note": null,
+      "holder": "藤川政次郎氏寄贈",
+      "raw_catalog_id": "TK-2804",
+      "catalog_id": "TK-2804",
+      "entity_key": "tnm:TK-2804",
+      "start_date": "2024-07-02",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    }
+  ]
+}

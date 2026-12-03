@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7827",
+  "exhibition_id": 7827,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2024-09-18",
+  "default_end_date": "2025-03-09",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "光背",
+      "count": "1個",
+      "artist": "三重県伊勢市浦口町旦過 小町塚経塚出土",
+      "era": "平安時代・承安4年(1174)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36772",
+      "catalog_id": "J-36772",
+      "entity_key": "tnm:J-36772",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "光背",
+      "count": "1個",
+      "artist": "三重県伊勢市浦口町旦過 小町塚経塚出土",
+      "era": "平安時代・承安4年(1174)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36773",
+      "catalog_id": "J-36773",
+      "entity_key": "tnm:J-36773",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "台座",
+      "count": "1個",
+      "artist": "三重県伊勢市浦口町旦過 小町塚経塚出土",
+      "era": "平安時代・承安4年(1174)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36774",
+      "catalog_id": "J-36774",
+      "entity_key": "tnm:J-36774",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "蓮台",
+      "count": "1個",
+      "artist": "三重県伊勢市浦口町旦過 小町塚経塚出土",
+      "era": "平安時代・承安4年(1174)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36775",
+      "catalog_id": "J-36775",
+      "entity_key": "tnm:J-36775",
+      "start_date": "2024-09-18",
+      "end_date": "2025-03-09",
+      "date_overridden_by_note": false
+    }
+  ]
+}

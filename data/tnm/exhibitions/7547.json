@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7547",
+  "exhibition_id": 7547,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2024-06-11",
+  "default_end_date": "2024-07-07",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "善無畏像",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": "兵庫・一乗寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:兵庫・一乗寺蔵:善無畏像:作者不詳:0",
+      "entity_key_hash": "d9eff53f38cc",
+      "start_date": "2024-06-11",
+      "end_date": "2024-07-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

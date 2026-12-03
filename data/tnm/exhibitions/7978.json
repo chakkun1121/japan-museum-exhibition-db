@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7978",
+  "exhibition_id": 7978,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2026-01-01",
+  "default_end_date": "2026-02-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "花鳥図",
+      "count": "1幅",
+      "artist": "如寄筆、了庵桂悟賛",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10146",
+      "catalog_id": "A-10146",
+      "entity_key": "tnm:A-10146",
+      "start_date": "2026-01-01",
+      "end_date": "2026-02-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図",
+      "count": "2幅",
+      "artist": "石樵昌安筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10159",
+      "catalog_id": "A-10159",
+      "entity_key": "tnm:A-10159",
+      "start_date": "2026-01-01",
+      "end_date": "2026-02-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2485",
+      "catalog_id": "B-2485",
+      "entity_key": "tnm:B-2485",
+      "start_date": "2026-01-01",
+      "end_date": "2026-02-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "賈島詩",
+      "count": "1幅",
+      "artist": "鉄舟徳済筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2493",
+      "catalog_id": "B-2493",
+      "entity_key": "tnm:B-2493",
+      "start_date": "2026-01-01",
+      "end_date": "2026-02-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "「輞隠」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12095",
+      "catalog_id": "A-12095",
+      "entity_key": "tnm:A-12095",
+      "start_date": "2026-01-01",
+      "end_date": "2026-02-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

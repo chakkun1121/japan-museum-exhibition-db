@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7176",
+  "exhibition_id": 7176,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2023-11-07",
+  "default_end_date": "2023-12-03",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "十六羅漢像（第六尊者）",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10946-6",
+      "catalog_id": "A-10946-6",
+      "entity_key": "tnm:A-10946-6",
+      "start_date": "2023-11-07",
+      "end_date": "2023-12-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

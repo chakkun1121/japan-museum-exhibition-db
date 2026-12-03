@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7245",
+  "exhibition_id": 7245,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2023-05-30",
+  "default_end_date": "2023-07-17",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "4曲1隻",
+      "artist": "十時梅厓筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1211",
+      "catalog_id": "A-1211",
+      "entity_key": "tnm:A-1211",
+      "start_date": "2023-05-30",
+      "end_date": "2023-07-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "林逋帰亭図屏風",
+      "count": "6曲1双",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "藤森まつ子氏寄贈",
+      "raw_catalog_id": "A-12438",
+      "catalog_id": "A-12438",
+      "entity_key": "tnm:A-12438",
+      "start_date": "2023-05-30",
+      "end_date": "2023-07-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "浦上春琴筆",
+      "era": "江戸時代・文政6年(1823)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11723",
+      "catalog_id": "A-11723",
+      "entity_key": "tnm:A-11723",
+      "start_date": "2023-05-30",
+      "end_date": "2023-07-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7174",
+  "exhibition_id": 7174,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2023-08-29",
+  "default_end_date": "2023-10-01",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "法華経 譬喩品（久能寺経）",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "静岡・鉄舟禅寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・鉄舟禅寺蔵:法華経 譬喩品(久能寺経):作者不詳:0",
+      "entity_key_hash": "f9b35ef25052",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-01",
+      "date_overridden_by_note": false
+    }
+  ]
+}

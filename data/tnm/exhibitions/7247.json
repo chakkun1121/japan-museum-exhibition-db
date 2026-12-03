@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7247",
+  "exhibition_id": 7247,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-01-02",
+  "default_end_date": "2024-02-18",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "鶏図屏風",
+      "count": "6曲1隻",
+      "artist": "曽我直庵筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": "和歌山・宝亀院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:和歌山・宝亀院蔵:鶏図屏風:曽我直庵筆:0",
+      "entity_key_hash": "2414806320c3",
+      "start_date": "2024-01-02",
+      "end_date": "2024-02-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "松梅群鶏図屏風",
+      "count": "6曲1双",
+      "artist": "伊藤若冲筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12320",
+      "catalog_id": "A-12320",
+      "entity_key": "tnm:A-12320",
+      "start_date": "2024-01-02",
+      "end_date": "2024-02-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "岡本秋暉筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1247",
+      "catalog_id": "A-1247",
+      "entity_key": "tnm:A-1247",
+      "start_date": "2024-01-02",
+      "end_date": "2024-02-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

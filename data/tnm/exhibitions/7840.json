@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7840",
+  "exhibition_id": 7840,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2025-03-11",
+  "default_end_date": "2025-09-07",
+  "items": [
+    {
+      "designation": "none",
+      "title": "経石",
+      "count": "8個",
+      "artist": "神奈川県鎌倉市山ノ内 建長寺経塚出土",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "赤星直忠氏寄贈",
+      "raw_catalog_id": "B-2179",
+      "catalog_id": "B-2179",
+      "entity_key": "tnm:B-2179",
+      "start_date": "2025-03-11",
+      "end_date": "2025-09-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "経石",
+      "count": "6個",
+      "artist": "群馬県藤岡市上落合 宗永寺境内出土",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "矢島恭介氏寄贈",
+      "raw_catalog_id": "B-2180",
+      "catalog_id": "B-2180",
+      "entity_key": "tnm:B-2180",
+      "start_date": "2025-03-11",
+      "end_date": "2025-09-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "経石",
+      "count": "10個",
+      "artist": "栃木県宇都宮市大谷出土",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "荻原廣吉氏寄贈",
+      "raw_catalog_id": "B-2097",
+      "catalog_id": "B-2097",
+      "entity_key": "tnm:B-2097",
+      "start_date": "2025-03-11",
+      "end_date": "2025-09-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

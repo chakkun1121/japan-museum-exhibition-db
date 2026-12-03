@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7454",
+  "exhibition_id": 7454,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2023-09-20",
+  "default_end_date": "2024-03-10",
+  "items": [
+    {
+      "designation": "none",
+      "title": "瑞花双鳳八花鏡",
+      "count": "1面",
+      "artist": "千葉県成田市西大須賀字谷津 谷津経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "浅野辰之助・櫻井佐氏寄贈",
+      "raw_catalog_id": "E-15522",
+      "catalog_id": "E-15522",
+      "entity_key": "tnm:E-15522",
+      "start_date": "2023-09-20",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "桜花双鳥鏡",
+      "count": "1面",
+      "artist": "岐阜県瑞浪市土岐町 桜堂経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "宮地三次氏寄贈",
+      "raw_catalog_id": "E-14748",
+      "catalog_id": "E-14748",
+      "entity_key": "tnm:E-14748",
+      "start_date": "2023-09-20",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "秋草蝶鳥鏡",
+      "count": "1面",
+      "artist": "和歌山県田辺市上秋津 高尾山経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-15329",
+      "catalog_id": "E-15329",
+      "entity_key": "tnm:E-15329",
+      "start_date": "2023-09-20",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "萩双鳥鏡",
+      "count": "1面",
+      "artist": "山形県東根市 大森山経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-14482",
+      "catalog_id": "E-14482",
+      "entity_key": "tnm:E-14482",
+      "start_date": "2023-09-20",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "菊花双鳥鏡",
+      "count": "1面",
+      "artist": "京都市左京区花脊別所町 花背別所経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "藤井定次郎氏他7名寄贈",
+      "raw_catalog_id": "E-15156",
+      "catalog_id": "E-15156",
+      "entity_key": "tnm:E-15156",
+      "start_date": "2023-09-20",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "兎水鳥鏡",
+      "count": "1面",
+      "artist": "岐阜県瑞浪市土岐町 桜堂経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "柳孝氏寄贈",
+      "raw_catalog_id": "E-20191",
+      "catalog_id": "E-20191",
+      "entity_key": "tnm:E-20191",
+      "start_date": "2023-09-20",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7179",
+  "exhibition_id": 7179,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2024-02-14",
+  "default_end_date": "2024-03-10",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "金光明最勝王経金字宝塔曼荼羅 第一幀",
+      "count": "1幀",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "岩手・大長壽院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:岩手・大長壽院蔵:金光明最勝王経金字宝塔曼荼羅 第一幀:作者不詳:0",
+      "entity_key_hash": "97c6d814b2eb",
+      "start_date": "2024-02-14",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "金光明最勝王経金字宝塔曼荼羅 第四幀",
+      "count": "1幀",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "岩手・大長壽院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:岩手・大長壽院蔵:金光明最勝王経金字宝塔曼荼羅 第四幀:作者不詳:0",
+      "entity_key_hash": "e6ed10bad347",
+      "start_date": "2024-02-14",
+      "end_date": "2024-03-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

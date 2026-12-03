@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7246",
+  "exhibition_id": 7246,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2023-07-19",
+  "default_end_date": "2023-09-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "長恨歌図屏風",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12355",
+      "catalog_id": "A-12355",
+      "entity_key": "tnm:A-12355",
+      "start_date": "2023-07-19",
+      "end_date": "2023-09-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "文王呂尚・商山四皓図屏風",
+      "count": "6曲1双",
+      "artist": "狩野山楽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・妙心寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・妙心寺蔵:文王呂尚・商山四皓図屏風:狩野山楽筆:0",
+      "entity_key_hash": "f459d28b7854",
+      "start_date": "2023-07-19",
+      "end_date": "2023-09-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "士農工商図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:士農工商図屏風:狩野探幽筆:0",
+      "entity_key_hash": "8062b6f9d36e",
+      "start_date": "2023-07-19",
+      "end_date": "2023-09-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

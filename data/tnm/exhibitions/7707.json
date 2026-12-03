@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7707",
+  "exhibition_id": 7707,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-08-20",
+  "default_end_date": "2024-09-29",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "浅間山図屏風",
+      "count": "6曲1隻",
+      "artist": "亜欧堂田善筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-79",
+      "catalog_id": "A-79",
+      "entity_key": "tnm:A-79",
+      "start_date": "2024-08-20",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "南蛮人渡来図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:南蛮人渡来図屏風:筆者不詳:0",
+      "entity_key_hash": "f6d8d62f1b20",
+      "start_date": "2024-08-20",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "世界及日本地図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:世界及日本地図屏風:筆者不詳:0",
+      "entity_key_hash": "66e4dd9dcedd",
+      "start_date": "2024-08-20",
+      "end_date": "2024-09-29",
+      "date_overridden_by_note": false
+    }
+  ]
+}

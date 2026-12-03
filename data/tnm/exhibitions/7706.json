@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7706",
+  "exhibition_id": 7706,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2024-07-02",
+  "default_end_date": "2024-08-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "2曲1隻",
+      "artist": "狩野山楽筆",
+      "era": "安土桃山～江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1384-1",
+      "catalog_id": "A-1384-1",
+      "entity_key": "tnm:A-1384-1",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "2曲1隻",
+      "artist": "狩野山楽筆",
+      "era": "安土桃山～江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1384-2",
+      "catalog_id": "A-1384-2",
+      "entity_key": "tnm:A-1384-2",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "狩野興以筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:山水図屏風:狩野興以筆:0",
+      "entity_key_hash": "382843d0bf7d",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "西脇健治氏寄贈",
+      "raw_catalog_id": "A-11198",
+      "catalog_id": "A-11198",
+      "entity_key": "tnm:A-11198",
+      "start_date": "2024-07-02",
+      "end_date": "2024-08-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}
