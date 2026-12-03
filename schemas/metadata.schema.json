@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "museum-exhibition-db/metadata.schema.json",
+  "title": "機関ごとの事実情報（data/{institution}/metadata.json）",
+  "description": "ColBase 詳細・機関公式サイトの詳細表から取得した事実情報のみ。解説文・画像・音声は保存しない（AGENT.md 2.1）。キーは entity_key（`{機関コード}:{organization_item_key}`。機関管理番号がない作品のみ AGENT.md 4.2 の ext: 仮IDを使う）。ColBase の colbase_url は {機関コード}・organization_item_key から組み立てられるため保存しない。sources は出典（colbase / official_site）。sources を省略した item は colbase のみ。",
+  "type": "object",
+  "required": [
+    "fetched_at",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "note": {
+      "type": "string"
+    },
+    "fetched_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ColBase 由来データの取得日時"
+    },
+    "official_site_fetched_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "機関公式サイト由来データの取得日時（ある場合のみ）"
+    },
+    "items": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "organization_item_key",
+          "facts"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "organization_item_key": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "colbase",
+                "official_site"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "official_source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "facts": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "title": { "type": [ "string", "null" ] },
+              "bunkazai": { "type": [ "string", "null" ] },
+              "bunrui": { "type": [ "string", "null" ] },
+              "insuu": { "type": [ "string", "null" ] },
+              "sakusha": { "type": [ "string", "null" ] },
+              "shozousha": { "type": [ "string", "null" ] },
+              "jidai_seiki": { "type": [ "string", "null" ] },
+              "hinshitu_keijo": { "type": [ "string", "null" ] },
+              "houryo": { "type": [ "string", "null" ] },
+              "seisakuchi": { "type": [ "string", "null" ] },
+              "kizousha": { "type": [ "string", "null" ] },
+              "shutudochi": { "type": [ "string", "null" ] },
+              "meibun": { "type": [ "string", "null" ] },
+              "jidai": { "type": [ "string", "null" ], "description": "時代・年代（公式サイト）" },
+              "seiki": { "type": [ "string", "null" ], "description": "世紀（公式サイト）" },
+              "furigana": { "type": [ "string", "null" ] },
+              "fuzokuhin": { "type": [ "string", "null" ], "description": "付属品等（公式サイト）" },
+              "kanren_chi": { "type": [ "string", "null" ], "description": "関連地（公式サイト）" },
+              "denrai": { "type": [ "string", "null" ], "description": "伝来等（公式サイト）" },
+              "bikou": { "type": [ "string", "null" ], "description": "備考（公式サイト）" },
+              "saishu_koushin": { "type": [ "string", "null" ], "description": "最終更新日（公式サイト）" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

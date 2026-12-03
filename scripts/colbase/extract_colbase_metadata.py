@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""ColBase 全作品一覧（TSV）から機関ごとの colbase_metadata.json を生成する。
+"""ColBase 全作品一覧（TSV）から機関ごとの metadata.json を生成する。
 
 AGENT.md 5.0 に準拠し、客観的事実のみを保存する。
 - 作品解説文・画像・音声などの著作権が発生しうる情報は TSV に含まれていても出力しない。
-- 出力先: {outdir}/{機関コード}/colbase_metadata.json（既定 outdir = data）
+- 出力先: {outdir}/{機関コード}/metadata.json（既定 outdir = data）
+- 既存の metadata.json に公式サイト由来（sources に official_site）の項目がある機関は上書きせずスキップする（統合済みデータを消さないため）。
 - キーは entity_key（`{機関コード}:{organization_item_key}`）。
   organization_item_key は ColBase の詳細URL末尾（URLデコード済み）で、機関管理番号と一致する。
 
@@ -142,7 +143,10 @@ def build(tsv: Path, outdir: Path, only: set[str] | None, skip: set[str]) -> dic
             "fetched_at": fetched_at,
             "items": dict(sorted(items.items())),
         }
-        out = target / "colbase_metadata.json"
+        out = target / "metadata.json"
+        if out.exists() and "official_site" in out.read_text(encoding="utf-8"):
+            print(f"skip {inst}: {out} contains official_site data (merge manually)")
+            continue
         with out.open("w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
             f.write("\n")

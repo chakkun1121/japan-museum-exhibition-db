@@ -17,7 +17,7 @@ museum-exhibition-db/
 │   │   └── scan_status.json        # スキャン状況（git追跡対象外）
 │   └── shozokan/
 │       ├── exhibitions/grand-opening-2026.json  # 皇居三の丸尚蔵館 特別展（出品目録PDFから抽出）
-│       └── colbase_metadata.json   # ColBase由来の事実情報（entity_key をキー。作品解説文は含めない）
+│       └── metadata.json           # ColBase・公式サイト由来の事実情報（entity_key をキー。作品解説文は含めない）
 ├── mappings/
 │   └── aliases.json                # 【人間・AIが保守】名寄せ辞書（枝番統合・所有者変更の吸収）
 ├── scripts/
@@ -117,9 +117,9 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 
 ## 5. JSONスキーマ定義
 
-### 5.0 外部DB（ColBase）由来のメタデータ（`data/{機関}/colbase_metadata.json`）
+### 5.0 外部DB・公式サイト由来のメタデータ（`data/{機関}/metadata.json`）
 
-* フィールド定義とキー形式は `schemas/colbase_metadata.schema.json` を正とする。本仕様書には重複して書かない。
+* フィールド定義とキー形式は `schemas/metadata.schema.json` を正とする（各 item の `sources` で出典を区別する）。本仕様書には重複して書かない。
 * 解説文・画像・音声などは保存しない（2.1 に準拠）。
 
 

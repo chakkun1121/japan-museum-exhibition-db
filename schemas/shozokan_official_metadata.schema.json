@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "museum-exhibition-db/shozokan_official_metadata.schema.json",
+  "title": "皇居三の丸尚蔵館 公式収蔵品サイト由来の事実情報（data/shozokan/official_site_metadata.json）",
+  "description": "collection.shozokan.nich.go.jp の作品詳細表のみ。作品解説文・画像は保存しない（AGENT.md 2.1）。キーは entity_key（shozokan:{管理番号}）。",
+  "type": "object",
+  "required": ["fetched_at", "count", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "note": { "type": "string" },
+    "fetched_at": { "type": "string", "format": "date-time" },
+    "count": { "type": "integer", "minimum": 0 },
+    "items": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["site_id", "organization_item_key", "source_url", "facts"],
+        "additionalProperties": false,
+        "properties": {
+          "site_id": { "type": "string" },
+          "organization_item_key": { "type": "string", "pattern": "^SZK[0-9]+$" },
+          "source_url": { "type": "string", "format": "uri" },
+          "facts": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "title": { "type": ["string", "null"] },
+              "furigana": { "type": ["string", "null"] },
+              "sakusha": { "type": ["string", "null"] },
+              "jidai": { "type": ["string", "null"] },
+              "seiki": { "type": ["string", "null"] },
+              "insuu": { "type": ["string", "null"] },
+              "houryo": { "type": ["string", "null"] },
+              "hinshitu_keijo": { "type": ["string", "null"] },
+              "meibun": { "type": ["string", "null"] },
+              "fuzokuhin": { "type": ["string", "null"] },
+              "seisakuchi": { "type": ["string", "null"] },
+              "shutudochi": { "type": ["string", "null"] },
+              "kanren_chi": { "type": ["string", "null"] },
+              "denrai": { "type": ["string", "null"] },
+              "bunrui": { "type": ["string", "null"] },
+              "bunkazai": { "type": ["string", "null"] },
+              "bikou": { "type": ["string", "null"] },
+              "saishu_koushin": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
