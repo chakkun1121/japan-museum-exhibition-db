@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tnm",
+  "venue": "東京国立博物館",
+  "free_page_id": 1997,
+  "exhibition_title": "ユネスコ無形文化遺産　特別展「体感！ 日本の伝統芸能―歌舞伎・文楽・能楽・雅楽・組踊の世界―」",
+  "is_special": true,
+  "default_start_date": "2020-03-10",
+  "default_end_date": "2020-05-24",
+  "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1997",
+  "list_source_url": null,
+  "list_status": "not_found",
+  "status": "cancelled",
+  "status_note": "公式ページに「中止」と明記（【中止のお知らせ】）。開幕日は当初3月10日、その後の臨時休館延長等を経て開幕を断念し中止とされた。ページに作品リスト（出品目録）のリンクはなく、出品作品は記録していない。",
+  "scraped_at": "2026-12-04T09:21:33+09:00",
+  "items": []
+}

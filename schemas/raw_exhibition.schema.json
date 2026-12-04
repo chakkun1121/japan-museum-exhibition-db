@@ -13,7 +13,6 @@
     "default_start_date",
     "default_end_date",
     "source_url",
-    "archived_from_wayback",
     "scraped_at",
     "items"
   ],
@@ -34,6 +33,14 @@
     },
     "is_special": {
       "type": "boolean"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "held",
+        "cancelled"
+      ],
+      "description": "開催状況。省略時は開催。cancelled は中止で、dist/ の展示履歴に含めない"
     },
     "default_start_date": {
       "type": "string",
@@ -73,8 +80,6 @@
           "gallery",
           "start_date",
           "end_date",
-          "date_overridden_by_note",
-          "scene_note",
           "raw_note"
         ],
         "additionalProperties": false,

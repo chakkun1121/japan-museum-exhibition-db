@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""data/tnm/exhibitions/*.json（スクレイプ結果）から配信用の逆引きJSON（dist/）を生成する。
+"""data/tnm/exhibitions/ と data/tnm/special_exhibitions/ から配信用の逆引きJSON（dist/）を生成する。
 
 使い方:
   python3 scripts/build_index.py
 
 出力（AGENT.md 5.3 の形式）:
-  dist/by_id/tnm/{normalized_catalog_id}.json   1巻（枝番）単位の展示履歴
-  dist/by_base_id/tnm/{base_catalog_id}.json    セット全体の全巻集約履歴
+  dist/by_id/{機関コード}/{normalized_catalog_id}.json   1巻（枝番）単位の展示履歴
+  dist/by_base_id/{機関コード}/{base_catalog_id}.json    セット全体の全巻集約履歴
   dist/by_ext/{hash12}.json                     管理番号なし作品（ext:）の展示履歴
   dist/by_alias/{alias_group}.json              mappings/aliases.json による名寄せ統合履歴
 
@@ -28,6 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
+SPECIAL_DIR = ROOT / "data" / "tnm" / "special_exhibitions"
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
 
@@ -91,18 +92,51 @@ def load_exhibitions(input_dir: Path) -> list[dict]:
     return records
 
 
+def load_special_exhibitions(input_dir: Path) -> list[dict]:
+    """特別展（1展覧会=1ファイル）を読む。中止された展覧会は展示履歴に含めない。"""
+    records: list[dict] = []
+    for path in sorted(input_dir.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("status") == "cancelled":
+            continue
+        for item in data.get("items", []):
+            entity_key = item.get("entity_key")
+            if not entity_key:
+                continue
+            # 管理番号があるキーは `{機関コード}:{番号}`、ないものは `ext:...`
+            institution, _, catalog_id = entity_key.partition(":")
+            records.append({
+                "venue": data.get("venue"),
+                "exhibition_title": data.get("exhibition_title"),
+                "is_special": data.get("is_special"),
+                "volume_or_part": item.get("volume_or_part"),
+                "scene_note": item.get("scene_note"),
+                "source_url": data.get("source_url"),
+                "gallery": item.get("gallery"),
+                "hall": None,
+                "item": item,
+                "entity_key": entity_key,
+                "institution": None if institution == "ext" else institution,
+                "catalog_id": None if institution == "ext" else catalog_id,
+            })
+    return records
+
+
 def to_exhibition_entry(rec: dict) -> dict:
     item = rec["item"]
     return {
-        "venue": VENUE,
+        "venue": rec.get("venue") or VENUE,
         "gallery": rec["gallery"],
         "hall": rec["hall"],
-        "exhibition_title": None,  # スクレイプ対象外（展覧会名は未取得）
-        "is_special": None,        # 未判定
-        "volume_or_part": None,    # 巻表記の抽出は未実装
+        # 以下4項目と scene_note は特別展のみ値が入る（常設の展示一覧からは未抽出）
+        "exhibition_title": rec.get("exhibition_title"),
+        "is_special": rec.get("is_special"),
+        "volume_or_part": rec.get("volume_or_part"),
         "start_date": item.get("start_date"),
         "end_date": item.get("end_date"),
-        "scene_note": None,        # 未抽出
+        "scene_note": rec.get("scene_note"),
         "raw_note": item.get("raw_note"),
         "source_url": rec["source_url"],
         "entity_key": rec["entity_key"],
@@ -134,14 +168,14 @@ def main() -> int:
         return 1
 
     now = dt.datetime.now(JST).isoformat(timespec="seconds")
-    records = load_exhibitions(INPUT_DIR)
+    records = load_exhibitions(INPUT_DIR) + load_special_exhibitions(SPECIAL_DIR)
 
     # エントリ（展示履歴）を作り、キーごとに振り分ける
-    by_id: dict[str, list[dict]] = {}    # normalized_catalog_id -> entries
-    by_base: dict[str, list[dict]] = {}  # base_catalog_id -> entries
+    by_id: dict[tuple[str, str], list[dict]] = {}    # (機関, normalized_catalog_id) -> entries
+    by_base: dict[tuple[str, str], list[dict]] = {}  # (機関, base_catalog_id) -> entries
     by_ext: dict[str, list[dict]] = {}   # entity_key -> entries
     meta: dict[str, dict] = {}           # lookup_key -> title/holder
-    base_meta: dict[str, dict] = {}      # base_catalog_id -> 代表 title/holder（最初のレコード）
+    base_meta: dict[tuple[str, str], dict] = {}  # (機関, base_catalog_id) -> 代表 title/holder（最初のレコード）
     entry_by_key: dict[str, list[dict]] = {}  # entity_key -> entries（エイリアス用）
 
     for rec in records:
@@ -150,14 +184,15 @@ def main() -> int:
         entry_by_key.setdefault(entity_key, []).append(entry)
         cid = rec["catalog_id"]
         if cid:
+            inst = rec.get("institution") or INSTITUTION_CODE
             base, vol = split_catalog(cid)
-            by_id.setdefault(cid, []).append({**entry, "volume_index": vol})
-            by_base.setdefault(base, []).append({**entry, "volume_index": vol})
-            base_meta.setdefault(base, {
+            by_id.setdefault((inst, cid), []).append({**entry, "volume_index": vol})
+            by_base.setdefault((inst, base), []).append({**entry, "volume_index": vol})
+            base_meta.setdefault((inst, base), {
                 "title": rec["item"].get("title"),
                 "holder": rec["item"].get("holder"),
             })
-            meta.setdefault(f"tnm:{cid}", {
+            meta.setdefault(f"{inst}:{cid}", {
                 "title": rec["item"].get("title"),
                 "holder": rec["item"].get("holder"),
                 "artist": rec["item"].get("artist"),
@@ -176,11 +211,11 @@ def main() -> int:
 
     counts = {"by_id": 0, "by_base_id": 0, "by_ext": 0, "by_alias": 0}
 
-    for cid, entries in by_id.items():
+    for (inst, cid), entries in by_id.items():
         exhibitions = dedupe_and_sort(entries)
-        m = meta[f"tnm:{cid}"]
-        write(DIST / "by_id" / INSTITUTION_CODE / f"{cid}.json", {
-            "lookup_key": f"tnm:{cid}",
+        m = meta[f"{inst}:{cid}"]
+        write(DIST / "by_id" / inst / f"{cid}.json", {
+            "lookup_key": f"{inst}:{cid}",
             "alias_group": None,
             "title": m["title"],
             "holder": m["holder"],
@@ -189,11 +224,11 @@ def main() -> int:
         })
         counts["by_id"] += 1
 
-    for base, entries in by_base.items():
+    for (inst, base), entries in by_base.items():
         exhibitions = dedupe_and_sort(entries)
-        m = base_meta[base]
-        write(DIST / "by_base_id" / INSTITUTION_CODE / f"{base}.json", {
-            "lookup_key": f"tnm:{base}",
+        m = base_meta[(inst, base)]
+        write(DIST / "by_base_id" / inst / f"{base}.json", {
+            "lookup_key": f"{inst}:{base}",
             "base_catalog_id": base,
             "alias_group": None,
             "title": m["title"],

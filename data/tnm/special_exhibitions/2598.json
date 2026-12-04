@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tnm",
+  "venue": "東京国立博物館",
+  "free_page_id": 2598,
+  "exhibition_title": "「横尾忠則　寒山百得」展",
+  "is_special": true,
+  "default_start_date": "2023-09-12",
+  "default_end_date": "2023-12-03",
+  "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2598",
+  "list_source_url": null,
+  "list_status": "not_found",
+  "scraped_at": "2026-12-04T10:00:00+09:00",
+  "items": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tnm",
+  "venue": "東京国立博物館",
+  "free_page_id": 2537,
+  "exhibition_title": "日中国交正常化50周年記念 特別デジタル展「故宮の世界」",
+  "is_special": true,
+  "default_start_date": "2022-07-26",
+  "default_end_date": "2022-09-19",
+  "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2537",
+  "list_source_url": null,
+  "list_status": "partial",
+  "scraped_at": "2026-12-04T07:23:39+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "TH-35",
+      "normalized_catalog_id": "TH-35",
+      "volume_index": null,
+      "entity_key": "tnm:TH-35",
+      "designation": null,
+      "title": "童子存星方勝形合子",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "清時代・乾隆年間(1736～95)",
+      "holder": "東京国立博物館",
+      "gallery": null,
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-19",
+      "raw_note": "作品展示欄に掲載（ページ表記: 東京国立博物館蔵）。列品番号はページに記載なし。ColBase照合（題名・時代・銘文「大清乾隆年製／萬代勝盒」一致、候補は一件のみ）によりtnm:TH-35を設定"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "TG-2298",
+      "normalized_catalog_id": "TG-2298",
+      "volume_index": null,
+      "entity_key": "tnm:TG-2298",
+      "designation": null,
+      "title": "粉彩透彫唐草文双耳瓶",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "清時代・乾隆年間(1736～95)",
+      "holder": "東京国立博物館",
+      "gallery": null,
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-19",
+      "raw_note": "作品展示欄に掲載（ページ表記: 東京国立博物館蔵）。列品番号はページに記載なし。ColBase照合（題名・時代・銘「大清乾隆年製」・景徳鎮窯一致、候補は一件のみ）によりtnm:TG-2298を設定"
+    }
+  ]
+}

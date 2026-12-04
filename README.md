@@ -1,7 +1,7 @@
 # museum-exhibition-db
 
 博物館の展示履歴を収集・構造化し、外部アプリケーションから **管理番号・名寄せキーで展示履歴を逆引きできる** 静的 JSON API として公開するデータ基盤です。
-現在は東京国立博物館（`tnm`）の展示履歴を対象としています。
+現在は東京国立博物館（`tnm`）の展示（常設の展示一覧と特別展）を対象としています。
 
 「紐解く絵巻物」などの Web サイトから、作品の機関管理番号を指定して展示履歴を取得する用途を想定しています。
 
@@ -30,11 +30,12 @@
 
 | エンドポイント | 用途 | 例 |
 | --- | --- | --- |
-| `GET /by_id/tnm/{normalized_catalog_id}.json` | 1巻（枝番）単位の展示履歴 | `/by_id/tnm/A-284.json` |
-| `GET /by_base_id/tnm/{base_catalog_id}.json` | 複数巻セット全体の展示履歴（全巻を集約） | `/by_base_id/tnm/A-12353.json` |
+| `GET /by_id/{機関コード}/{normalized_catalog_id}.json` | 1巻（枝番）単位の展示履歴 | `/by_id/tnm/A-284.json` |
+| `GET /by_base_id/{機関コード}/{base_catalog_id}.json` | 複数巻セット全体の展示履歴（全巻を集約） | `/by_base_id/tnm/A-12353.json` |
 | `GET /by_ext/{hash12}.json` | 管理番号のない作品（個人蔵・寺社蔵など）の展示履歴 | `/by_ext/0062358018ca.json` |
 | `GET /by_alias/{alias_group}.json` | 名寄せグループ単位の統合履歴 | 現在は未生成（後述） |
 
+- 機関コードは作品の所蔵館です：`tnm`（東博）、`kyohaku`（京博）、`narahaku`（奈良博）、`kyuhaku`（九博）、`shozokan`（皇居三の丸尚蔵館）。`tnm` 以外は、東博の特別展に出品された作品です。
 - `by_id`：1 つの管理番号（巻）に対応します。`TJ-5957-40` のように巻の枝番が付いたものは、その巻だけの履歴になります。
 - `by_base_id`：枝番を除いた親番号で、セット全巻の展示履歴をまとめたものです。枝番のない単巻作品は `by_id` と同じ内容になります。
 - `by_ext`：管理番号がない作品の履歴です。ファイル名は後述の `hash12` で決まります。
@@ -105,7 +106,7 @@ API を呼び出す側は、次の手順で ID を組み立ててください。
 
 | フィールド | 説明 |
 | --- | --- |
-| `lookup_key` | 逆引きに使ったキー。`by_id` / `by_base_id` は `tnm:{管理番号}`、`by_ext` は `ext:...` 形式の `entity_key`。 |
+| `lookup_key` | 逆引きに使ったキー。`by_id` / `by_base_id` は `{機関コード}:{管理番号}`、`by_ext` は `ext:...` 形式の `entity_key`。 |
 | `base_catalog_id` | `by_base_id` のみ。枝番を除いた親番号。 |
 | `alias_group` | 名寄せグループ名。現在はすべて `null`。 |
 | `title` | 作品名。 |
@@ -123,12 +124,12 @@ API を呼び出す側は、次の手順で ID を組み立ててください。
 | `start_date` / `end_date` | 展示期間（`YYYY-MM-DD`）。 |
 | `raw_note` | 展示ページの備考欄を無加工で保存したもの。ない場合は `null`。 |
 | `source_url` | 出典となる展示ページの URL。 |
-| `entity_key` | 作品の内部キー（`tnm:{管理番号}` または `ext:...`）。 |
+| `entity_key` | 作品の内部キー（`{機関コード}:{管理番号}` または `ext:...`）。 |
 | `volume_index` | 巻の番号（`by_id` / `by_base_id` のみ。単巻・巻不明は `null`）。 |
-| `exhibition_title` | 展覧会名。**現在は未取得のため常に `null`**。 |
-| `is_special` | 特別展かどうか。**現在は未判定のため常に `null`**。 |
-| `volume_or_part` | 巻表記（上巻・中巻など）。**現在は未抽出のため常に `null`**。 |
-| `scene_note` | 「場面替え」などの注記。**現在は未抽出のため常に `null`**。 |
+| `exhibition_title` | 展覧会名。特別展のみ。常設の展示一覧由来は `null`。 |
+| `is_special` | 特別展は `true`。常設の展示一覧由来は未判定のため `null`。 |
+| `volume_or_part` | 巻表記（上巻・中巻など）。特別展のみ。ない場合は `null`。 |
+| `scene_note` | 「場面替え」などの注記。特別展のみ。ない場合は `null`。 |
 
 `exhibitions` の重複排除は、`entity_key` + `venue` + `start_date` + `end_date` + `gallery` が同一のものを 1 件にまとめる方式です。
 
@@ -170,7 +171,7 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 ## dist/ の生成方法
 
-`dist/` は `data/tnm/exhibitions/*.json` から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
+`dist/` は `data/tnm/exhibitions/*.json` と `data/tnm/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
 `.gitignore` に含まれており、リポジトリにはコミットされません（GitHub Pages のデプロイ時にのみ生成・公開されます）。
 
 ```bash
@@ -188,8 +189,8 @@ python3 scripts/build_index.py
 
 ## 既知の制限
 
-- **対象機関：** 現在は東京国立博物館（`tnm`）のみです。`by_id` / `by_base_id` の `tnm` 以外の機関は存在しません。
-- **未実装フィールド：** `exhibition_title`、`is_special`、`volume_or_part`、`scene_note` は現在すべて `null` です。
+- **対象：** 展示会場は現在、東京国立博物館のみです。特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。
+- **未実装フィールド：** 常設の展示一覧由来の履歴では `exhibition_title`、`is_special`、`volume_or_part`、`scene_note` が `null` です。
 - **名寄せ未適用：** `alias_group` は常に `null` で、`by_alias` は生成されません（`mappings/aliases.json` が未作成）。
 - **備考欄の扱い：** `raw_note` は展示ページの備考欄をそのまま保存したものです。`build_index.py` は `raw_note` を解釈せず、各作品の `start_date` / `end_date` をそのまま使います。備考欄から個別会期を読み取る処理は、この API 側では行っていません。
 - **著作権：** 作品解説文・学芸員コメントなどの本文は収録していません。収録するのは管理番号・作品名・所蔵者・展示情報などの客観的な事実情報のみです。

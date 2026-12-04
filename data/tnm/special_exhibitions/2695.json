@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tnm",
+  "venue": "東京国立博物館",
+  "free_page_id": 2695,
+  "exhibition_title": "イマーシブシアター　新ジャポニズム　～縄文から浮世絵 そしてアニメへ～",
+  "is_special": true,
+  "default_start_date": "2025-03-25",
+  "default_end_date": "2025-08-03",
+  "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2695",
+  "list_source_url": null,
+  "list_status": "not_found",
+  "scraped_at": "2026-12-04T06:40:31+09:00",
+  "items": []
+}
