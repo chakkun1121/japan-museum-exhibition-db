@@ -17,7 +17,7 @@ from pathlib import Path
 
 BASE = "https://www.tnm.jp/modules/r_exhibition/index.php"
 USER_AGENT = "Mozilla/5.0 (compatible; tnm-exhibition-scraper/0.1)"
-REQUEST_INTERVAL_SEC = 3.0  # 最低3秒。実際にHTTPリクエストした時だけ待つ（スキップ時は待たない）
+REQUEST_INTERVAL_SEC = 5.0  # AGENT.md 2章の3〜5秒の上限。実際にHTTPリクエストした時だけ待つ（スキップ時は待たない）
 
 _last_request = 0.0
 
