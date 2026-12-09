@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8452",
+  "exhibition_id": 8452,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 13室"
+  },
+  "default_start_date": "2026-12-08",
+  "default_end_date": "2027-01-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "富嶽図",
+      "count": "1幅",
+      "artist": "賢江祥啓筆、子純得么賛",
+      "era": "室町時代・延徳2年(1490)",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10140",
+      "catalog_id": "A-10140",
+      "entity_key": "tnm:A-10140",
+      "start_date": "2026-12-08",
+      "end_date": "2027-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "茄子図",
+      "count": "1幅",
+      "artist": "狩野秀頼筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12388",
+      "catalog_id": "A-12388",
+      "entity_key": "tnm:A-12388",
+      "start_date": "2026-12-08",
+      "end_date": "2027-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・応仁元年(1467)",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-3213",
+      "catalog_id": "B-3213",
+      "entity_key": "tnm:B-3213",
+      "start_date": "2026-12-08",
+      "end_date": "2027-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "杜甫騎驢図賛",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2900",
+      "catalog_id": "B-2900",
+      "entity_key": "tnm:B-2900",
+      "start_date": "2026-12-08",
+      "end_date": "2027-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "鷹山水図屏風",
+      "count": "6曲1双",
+      "artist": "雪村周継筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10572",
+      "catalog_id": "A-10572",
+      "entity_key": "tnm:A-10572",
+      "start_date": "2026-12-08",
+      "end_date": "2027-01-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}
