@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""data/tnm/exhibitions/ と data/tnm/special_exhibitions/ から配信用の逆引きJSON（dist/）を生成する。
+"""data/tnm/exhibitions/・data/tnm/special_exhibitions/・data/narahaku/exhibitions/ から
+配信用の逆引きJSON（dist/）を生成する。
 
 使い方:
   python3 scripts/build_index.py
@@ -29,6 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
 SPECIAL_DIR = ROOT / "data" / "tnm" / "special_exhibitions"
+# AGENT.md 5.1 の標準形式（1展覧会・会期=1ファイル）で保存している他館のディレクトリ
+STANDARD_DIRS = [
+    ROOT / "data" / "narahaku" / "exhibitions",  # 奈良博 特別展・名品展
+]
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
 
@@ -92,8 +97,12 @@ def load_exhibitions(input_dir: Path) -> list[dict]:
     return records
 
 
-def load_special_exhibitions(input_dir: Path) -> list[dict]:
-    """特別展（1展覧会=1ファイル）を読む。中止された展覧会は展示履歴に含めない。"""
+def load_special_exhibitions(input_dir: Path, use_item_ids: bool = False) -> list[dict]:
+    """標準形式（1展覧会・会期=1ファイル、東博特別展・他館）を読む。中止された展覧会は展示履歴に含めない。
+
+    use_item_ids: 記録側の base_catalog_id / volume_index を使う（奈良博の ColBase 番号 645-0 は
+    単巻なので volume=None にしたい）。東博特別展は記録側の値に揺れがあるため従来どおり番号から分割する。
+    """
     records: list[dict] = []
     for path in sorted(input_dir.glob("*.json")):
         if path.name == "index.json":
@@ -120,6 +129,8 @@ def load_special_exhibitions(input_dir: Path) -> list[dict]:
                 "entity_key": entity_key,
                 "institution": None if institution == "ext" else institution,
                 "catalog_id": None if institution == "ext" else catalog_id,
+                "base_catalog_id": item.get("base_catalog_id") if use_item_ids else None,
+                "volume_index": item.get("volume_index"),
             })
     return records
 
@@ -169,6 +180,9 @@ def main() -> int:
 
     now = dt.datetime.now(JST).isoformat(timespec="seconds")
     records = load_exhibitions(INPUT_DIR) + load_special_exhibitions(SPECIAL_DIR)
+    for d in STANDARD_DIRS:
+        if d.is_dir():
+            records += load_special_exhibitions(d, use_item_ids=True)
 
     # エントリ（展示履歴）を作り、キーごとに振り分ける
     by_id: dict[tuple[str, str], list[dict]] = {}    # (機関, normalized_catalog_id) -> entries
@@ -186,6 +200,8 @@ def main() -> int:
         if cid:
             inst = rec.get("institution") or INSTITUTION_CODE
             base, vol = split_catalog(cid)
+            if rec.get("base_catalog_id"):
+                base, vol = rec["base_catalog_id"], rec.get("volume_index")
             by_id.setdefault((inst, cid), []).append({**entry, "volume_index": vol})
             by_base.setdefault((inst, base), []).append({**entry, "volume_index": vol})
             base_meta.setdefault((inst, base), {
