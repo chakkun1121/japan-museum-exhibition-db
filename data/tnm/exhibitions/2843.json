@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2843",
+  "exhibition_id": 2843,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 彫刻ギャラリー"
+  },
+  "default_start_date": "2011-04-05",
+  "default_end_date": "2012-04-01",
+  "items": [
+    {
+      "designation": "none",
+      "title": "戸張孤雁氏像",
+      "count": "1個",
+      "artist": "荻原守衛作",
+      "era": "明治42年(1909)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1599",
+      "catalog_id": "C-1599",
+      "entity_key": "tnm:C-1599",
+      "start_date": "2011-04-05",
+      "end_date": "2012-04-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "エヴァ",
+      "count": "1躯",
+      "artist": "ロダン作",
+      "era": "19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1515",
+      "catalog_id": "C-1515",
+      "entity_key": "tnm:C-1515",
+      "start_date": "2011-04-05",
+      "end_date": "2012-04-01",
+      "date_overridden_by_note": false
+    }
+  ]
+}

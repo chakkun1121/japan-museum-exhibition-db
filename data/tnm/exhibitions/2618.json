@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2618",
+  "exhibition_id": 2618,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2011-02-22",
+  "default_end_date": "2011-03-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "繍仏裂",
+      "count": "1枚",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-32-5",
+      "catalog_id": "N-32-5",
+      "entity_key": "tnm:N-32-5",
+      "start_date": "2011-02-22",
+      "end_date": "2011-03-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "繍仏裂",
+      "count": "1枚",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-32-6",
+      "catalog_id": "N-32-6",
+      "entity_key": "tnm:N-32-6",
+      "start_date": "2011-02-22",
+      "end_date": "2011-03-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "赤地山菱文錦裂",
+      "count": "1枚",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-46-3",
+      "catalog_id": "N-46-3",
+      "entity_key": "tnm:N-46-3",
+      "start_date": "2011-02-22",
+      "end_date": "2011-03-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "淡緑地輪繋文錦裂",
+      "count": "一括(1面）",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-313",
+      "catalog_id": "N-313",
+      "entity_key": "tnm:N-313",
+      "start_date": "2011-02-22",
+      "end_date": "2011-03-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "緋氈",
+      "count": "1枚",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-54-5",
+      "catalog_id": "N-54-5",
+      "entity_key": "tnm:N-54-5",
+      "start_date": "2011-02-22",
+      "end_date": "2011-03-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2107",
+  "exhibition_id": 2107,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2011-01-25",
+  "default_end_date": "2011-03-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "紅白梅図屏風",
+      "count": "2曲1隻",
+      "artist": "抱玉筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "長谷川巳之吉氏寄贈",
+      "raw_catalog_id": "A-11181",
+      "catalog_id": "A-11181",
+      "entity_key": "tnm:A-11181",
+      "start_date": "2011-01-25",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭亭曲水図屏風",
+      "count": "6曲1双",
+      "artist": "松村景文筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11975",
+      "catalog_id": "A-11975",
+      "entity_key": "tnm:A-11975",
+      "start_date": "2011-01-25",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭亭曲水図屏風",
+      "count": "6曲1双",
+      "artist": "与謝蕪村筆",
+      "era": "江戸時代・明和3年(1766)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1132",
+      "catalog_id": "A-1132",
+      "entity_key": "tnm:A-1132",
+      "start_date": "2011-01-25",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2543",
+  "exhibition_id": 2543,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 18室"
+  },
+  "default_start_date": "2010-02-23",
+  "default_end_date": "2010-04-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "森の仙人",
+      "count": "1躯",
+      "artist": "平櫛田中作",
+      "era": "大正6年(1917)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1506",
+      "catalog_id": "C-1506",
+      "entity_key": "tnm:C-1506",
+      "start_date": "2010-02-23",
+      "end_date": "2010-04-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "野猪",
+      "count": "1躯",
+      "artist": "石川光明作",
+      "era": "大正元年(1912)頃",
+      "raw_note": null,
+      "holder": "石川光明氏寄贈",
+      "raw_catalog_id": "C-440",
+      "catalog_id": "C-440",
+      "entity_key": "tnm:C-440",
+      "start_date": "2010-02-23",
+      "end_date": "2010-04-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "日本の婦人像",
+      "count": "1個",
+      "artist": "ヴィンチェンツォ・ラグーザ作",
+      "era": "明治14年(1881)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1633",
+      "catalog_id": "C-1633",
+      "entity_key": "tnm:C-1633",
+      "start_date": "2010-02-23",
+      "end_date": "2010-04-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

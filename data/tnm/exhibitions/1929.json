@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1929",
+  "exhibition_id": 1929,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2008-08-05",
+  "default_end_date": "2008-09-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "持花女子半身像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝トゥルファン",
+      "era": "原本＝高昌ウイグル期時代・11-12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-5",
+      "catalog_id": "A-8391-5",
+      "entity_key": "tnm:A-8391-5",
+      "start_date": "2008-08-05",
+      "end_date": "2008-09-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "供養者立像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝トゥルファン",
+      "era": "高昌ウイグル期時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-13",
+      "catalog_id": "A-8391-13",
+      "entity_key": "tnm:A-8391-13",
+      "start_date": "2008-08-05",
+      "end_date": "2008-09-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "被帽地蔵菩薩坐像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝北宋時代、10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-14",
+      "catalog_id": "A-8391-14",
+      "entity_key": "tnm:A-8391-14",
+      "start_date": "2008-08-05",
+      "end_date": "2008-09-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "普賢菩薩立像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝五代時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-17",
+      "catalog_id": "A-8391-17",
+      "entity_key": "tnm:A-8391-17",
+      "start_date": "2008-08-05",
+      "end_date": "2008-09-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

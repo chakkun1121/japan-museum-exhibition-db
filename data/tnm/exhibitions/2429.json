@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2429",
+  "exhibition_id": 2429,
+  "location": {
+    "hall": "表慶館",
+    "hall_id": 8,
+    "room": null
+  },
+  "default_start_date": "2009-08-04",
+  "default_end_date": "2010-01-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "ナーガ上の仏坐像",
+      "count": "1躯",
+      "artist": "カンボジア、アンコール・トム東南部のテラスNo.61",
+      "era": "アンコール時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-378",
+      "catalog_id": "TC-378",
+      "entity_key": "tnm:TC-378",
+      "start_date": "2009-08-04",
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "女神立像",
+      "count": "1躯",
+      "artist": "カンボジア、ダムデック、ベン・ヴィアン",
+      "era": "アンコール時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-384",
+      "catalog_id": "TC-384",
+      "entity_key": "tnm:TC-384",
+      "start_date": "2009-08-04",
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "ガネーシャ坐像",
+      "count": "1躯",
+      "artist": "カンボジア、ブッダのテラス北側",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-403",
+      "catalog_id": "TC-403",
+      "entity_key": "tnm:TC-403",
+      "start_date": "2009-08-04",
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "聖者立像",
+      "count": "1躯",
+      "artist": "タイ",
+      "era": "ロッブリー時代・11～12世紀",
+      "raw_note": null,
+      "holder": "山本達郎氏寄贈",
+      "raw_catalog_id": "TC-792",
+      "catalog_id": "TC-792",
+      "entity_key": "tnm:TC-792",
+      "start_date": "2009-08-04",
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "獅子上半身像",
+      "count": "1個",
+      "artist": "ベトナム",
+      "era": "チャンパ時代・10世紀",
+      "raw_note": null,
+      "holder": "山本達郎氏寄贈",
+      "raw_catalog_id": "TC-799",
+      "catalog_id": "TC-799",
+      "entity_key": "tnm:TC-799",
+      "start_date": "2009-08-04",
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}

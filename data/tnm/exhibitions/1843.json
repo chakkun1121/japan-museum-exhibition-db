@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1843",
+  "exhibition_id": 1843,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2008-03-18",
+  "default_end_date": "2008-04-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "扇面散屏風",
+      "count": "2曲1隻",
+      "artist": "酒井鴬浦筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1052",
+      "catalog_id": "A-1052",
+      "entity_key": "tnm:A-1052",
+      "start_date": "2008-03-18",
+      "end_date": "2008-04-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "女房三十六歌仙図屏風",
+      "count": "6曲1双",
+      "artist": "土佐光起筆・（書）寄合書き",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:女房三十六歌仙図屏風:土佐光起筆・(書)寄合書き:0",
+      "entity_key_hash": "d1aaeb3285ab",
+      "start_date": "2008-03-18",
+      "end_date": "2008-04-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "呂尚及商山四皓図屏風",
+      "count": "6曲1双",
+      "artist": "狩野山楽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・妙心寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・妙心寺蔵:呂尚及商山四皓図屏風:狩野山楽筆:0",
+      "entity_key_hash": "90284999e01a",
+      "start_date": "2008-03-18",
+      "end_date": "2008-04-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

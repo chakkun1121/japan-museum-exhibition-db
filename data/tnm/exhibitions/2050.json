@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2050",
+  "exhibition_id": 2050,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2008-10-07",
+  "default_end_date": "2008-11-16",
+  "items": [
+    {
+      "designation": "none",
+      "title": "朝顔狗子図杉戸",
+      "count": "2面",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・天明4年(1784)",
+      "raw_note": "応挙館障壁画",
+      "holder": null,
+      "raw_catalog_id": "A-12124",
+      "catalog_id": "A-12124",
+      "entity_key": "tnm:A-12124",
+      "start_date": "2008-10-07",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "芦雁図襖",
+      "count": "10面",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・天明4年(1784)",
+      "raw_note": "応挙館障壁画",
+      "holder": null,
+      "raw_catalog_id": "A-12123",
+      "catalog_id": "A-12123",
+      "entity_key": "tnm:A-12123",
+      "start_date": "2008-10-07",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    }
+  ]
+}

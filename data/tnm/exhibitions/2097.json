@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2097",
+  "exhibition_id": 2097,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2008-12-23",
+  "default_end_date": "2009-01-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鍾馗図",
+      "count": "1幅",
+      "artist": "山田道安筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-891",
+      "catalog_id": "A-891",
+      "entity_key": "tnm:A-891",
+      "start_date": "2008-12-23",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "楼閣山水図",
+      "count": "1幅",
+      "artist": "伝秋月等観筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:楼閣山水図:伝秋月等観筆:0",
+      "entity_key_hash": "a8ef994a29a3",
+      "start_date": "2008-12-23",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "虎林字号",
+      "count": "1幅",
+      "artist": "徹翁義亨筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3067",
+      "catalog_id": "B-3067",
+      "entity_key": "tnm:B-3067",
+      "start_date": "2008-12-23",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "商山四皓竹林七賢図屏風",
+      "count": "6曲1双",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-998",
+      "catalog_id": "A-998",
+      "entity_key": "tnm:A-998",
+      "start_date": "2008-12-23",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・貞治2年(1363)",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2425",
+      "catalog_id": "B-2425",
+      "entity_key": "tnm:B-2425",
+      "start_date": "2008-12-23",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2613",
+  "exhibition_id": 2613,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2010-12-21",
+  "default_end_date": "2011-01-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蜀江錦綾幡",
+      "count": "1流",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-26-1",
+      "catalog_id": "N-26-1",
+      "entity_key": "tnm:N-26-1",
+      "start_date": "2010-12-21",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蜀江錦綾幡（模造）",
+      "count": "1流",
+      "artist": null,
+      "era": "現代・平成11年(1999)",
+      "raw_note": null,
+      "holder": "龍村美術織物株式会社寄贈",
+      "raw_catalog_id": "N-320",
+      "catalog_id": "N-320",
+      "entity_key": "tnm:N-320",
+      "start_date": "2010-12-21",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "広東綾幡残欠",
+      "count": "1流",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-304-1",
+      "catalog_id": "N-304-1",
+      "entity_key": "tnm:N-304-1",
+      "start_date": "2010-12-21",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "平絹幡残欠",
+      "count": "1流",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-308",
+      "catalog_id": "N-308",
+      "entity_key": "tnm:N-308",
+      "start_date": "2010-12-21",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2163",
+  "exhibition_id": 2163,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2008-12-16",
+  "default_end_date": "2009-01-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "採薪図",
+      "count": "1幅",
+      "artist": "鄭ぜん筆",
+      "era": "朝鮮時代・18世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TA-389",
+      "catalog_id": "TA-389",
+      "entity_key": "tnm:TA-389",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "雨中楼閣図",
+      "count": "1幅",
+      "artist": "趙重黙筆",
+      "era": "朝鮮時代・19世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TA-417",
+      "catalog_id": "TA-417",
+      "entity_key": "tnm:TA-417",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "李漢喆筆",
+      "era": "朝鮮時代・19世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TA-414",
+      "catalog_id": "TA-414",
+      "entity_key": "tnm:TA-414",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "楷書五言古詩軸",
+      "count": "1幅",
+      "artist": "金正喜筆",
+      "era": "朝鮮時代・19世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TB-1491",
+      "catalog_id": "TB-1491",
+      "entity_key": "tnm:TB-1491",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

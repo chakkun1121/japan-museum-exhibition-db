@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2414",
+  "exhibition_id": 2414,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2009-12-08",
+  "default_end_date": "2010-01-17",
+  "items": [
+    {
+      "designation": "none",
+      "title": "平絹襷継分幡",
+      "count": "1流",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-3",
+      "catalog_id": "N-319-3",
+      "entity_key": "tnm:N-319-3",
+      "start_date": "2009-12-08",
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "綾襷継分袷幡残欠",
+      "count": "1流",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-22",
+      "catalog_id": "N-319-22",
+      "entity_key": "tnm:N-319-22",
+      "start_date": "2009-12-08",
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "平絹襷継分袷幡残欠",
+      "count": "1流",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-23",
+      "catalog_id": "N-319-23",
+      "entity_key": "tnm:N-319-23",
+      "start_date": "2009-12-08",
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "錦斜継分袷幡残欠",
+      "count": "1流",
+      "artist": null,
+      "era": "奈良時代・天平勝宝9年(757)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-2",
+      "catalog_id": "N-319-2",
+      "entity_key": "tnm:N-319-2",
+      "start_date": "2009-12-08",
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "羅花形縫綴幡",
+      "count": "1流",
+      "artist": null,
+      "era": "奈良時代・天平勝宝9年(757)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-319-4",
+      "catalog_id": "N-319-4",
+      "entity_key": "tnm:N-319-4",
+      "start_date": "2009-12-08",
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

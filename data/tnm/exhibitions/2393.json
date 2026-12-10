@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2393",
+  "exhibition_id": 2393,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2009-07-28",
+  "default_end_date": "2009-09-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "一行書",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "山本富子・山本賢二氏寄贈",
+      "raw_catalog_id": "B-3073",
+      "catalog_id": "B-3073",
+      "entity_key": "tnm:B-3073",
+      "start_date": "2009-07-28",
+      "end_date": "2009-09-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "賈島詩",
+      "count": "1幅",
+      "artist": "鉄舟徳済筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2493",
+      "catalog_id": "B-2493",
+      "entity_key": "tnm:B-2493",
+      "start_date": "2009-07-28",
+      "end_date": "2009-09-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "竹斎読書図",
+      "count": "1幅",
+      "artist": "伝周文筆 文安4年(1447)竺雲等連序・江西龍派等五僧題詩",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1164",
+      "catalog_id": "A-1164",
+      "entity_key": "tnm:A-1164",
+      "start_date": "2009-07-28",
+      "end_date": "2009-09-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図",
+      "count": "1幅",
+      "artist": null,
+      "era": "室町時代・15～16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12364",
+      "catalog_id": "A-12364",
+      "entity_key": "tnm:A-12364",
+      "start_date": "2009-07-28",
+      "end_date": "2009-09-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "伝雪舟等楊筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12335",
+      "catalog_id": "A-12335",
+      "entity_key": "tnm:A-12335",
+      "start_date": "2009-07-28",
+      "end_date": "2009-09-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

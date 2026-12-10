@@ -1,0 +1,91 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2595",
+  "exhibition_id": 2595,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2010-12-14",
+  "default_end_date": "2011-01-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "松図屏風",
+      "count": "8曲1隻",
+      "artist": "対青軒印",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:松図屏風:対青軒印:0",
+      "entity_key_hash": "4b26aeff2c66",
+      "start_date": "2010-12-14",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（初音・若菜上）",
+      "count": "6曲1双",
+      "artist": "土佐光起筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-211",
+      "catalog_id": "A-211",
+      "entity_key": "tnm:A-211",
+      "start_date": "2010-12-14",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "富士山図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": "2010年12月14日（火）～2011年12月26日（月）",
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:富士山図屏風:筆者不詳:0",
+      "entity_key_hash": "100134767011",
+      "start_date": "2010-12-14",
+      "end_date": "2011-12-26",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "富士山図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": "2011年1月18日（火）～2011年1月23日（日）",
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:富士山図屏風:筆者不詳:0",
+      "entity_key_hash": "100134767011",
+      "start_date": "2010-12-14",
+      "end_date": "2011-01-23",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "檜図屏風",
+      "count": "8曲1隻",
+      "artist": "狩野永徳筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": "2011年1月2日（日）～2011年1月16日（日）",
+      "holder": null,
+      "raw_catalog_id": "A-1069",
+      "catalog_id": "A-1069",
+      "entity_key": "tnm:A-1069",
+      "start_date": "2010-12-14",
+      "end_date": "2011-01-16",
+      "date_overridden_by_note": true
+    }
+  ]
+}

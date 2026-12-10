@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2282",
+  "exhibition_id": 2282,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2009-08-25",
+  "default_end_date": "2009-10-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蔦の細道図屏風",
+      "count": "6曲1隻",
+      "artist": "深江芦舟筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12097",
+      "catalog_id": "A-12097",
+      "entity_key": "tnm:A-12097",
+      "start_date": "2009-08-25",
+      "end_date": "2009-10-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "芦雁図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "山本達郎氏寄贈",
+      "raw_catalog_id": "A-12331",
+      "catalog_id": "A-12331",
+      "entity_key": "tnm:A-12331",
+      "start_date": "2009-08-25",
+      "end_date": "2009-10-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "粟穂鶉図屏風",
+      "count": "8曲1双",
+      "artist": "土佐光起筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:粟穂鶉図屏風:土佐光起筆:0",
+      "entity_key_hash": "dbd121f92484",
+      "start_date": "2009-08-25",
+      "end_date": "2009-10-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

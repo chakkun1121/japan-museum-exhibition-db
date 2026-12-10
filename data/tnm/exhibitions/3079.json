@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3079",
+  "exhibition_id": 3079,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 14室"
+  },
+  "default_start_date": "2011-10-04",
+  "default_end_date": "2011-12-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "肥前窯址出土陶片",
+      "count": "一括",
+      "artist": "肥前窯",
+      "era": "安土桃山～江戸時代・16～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "G-4861",
+      "catalog_id": "G-4861",
+      "entity_key": "tnm:G-4861",
+      "start_date": "2011-10-04",
+      "end_date": "2011-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "御室窯址出土陶片",
+      "count": "一括",
+      "artist": "御室窯 京都府京都市右京区御室竪町出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": "一括のうち",
+      "holder": null,
+      "raw_catalog_id": "G-4867",
+      "catalog_id": "G-4867",
+      "entity_key": "tnm:G-4867",
+      "start_date": "2011-10-04",
+      "end_date": "2011-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "越州窯址出土陶片",
+      "count": "一括",
+      "artist": "越州窯 中国 浙江省慈渓市上林湖畔越州窯址出土",
+      "era": "唐～北宋時代・9～10世紀",
+      "raw_note": "一括のうち",
+      "holder": null,
+      "raw_catalog_id": "TG-2301",
+      "catalog_id": "TG-2301",
+      "entity_key": "tnm:TG-2301",
+      "start_date": "2011-10-04",
+      "end_date": "2011-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "南宋官窯址出土陶片",
+      "count": "一括",
+      "artist": "南宋官窯 中国 浙江省杭州市郊壇下官窯址出土",
+      "era": "南宋時代・12～13世紀",
+      "raw_note": "一括のうち",
+      "holder": null,
+      "raw_catalog_id": "TG-2294",
+      "catalog_id": "TG-2294",
+      "entity_key": "tnm:TG-2294",
+      "start_date": "2011-10-04",
+      "end_date": "2011-12-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

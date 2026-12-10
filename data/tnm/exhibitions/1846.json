@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1846",
+  "exhibition_id": 1846,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2009-07-14",
+  "default_end_date": "2009-08-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "延喜式 巻九",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2370-8",
+      "catalog_id": "B-2370-8",
+      "entity_key": "tnm:B-2370-8",
+      "start_date": "2009-07-14",
+      "end_date": "2009-08-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "上野国交替実録帳残巻（延喜式巻三十二紙背）",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2370-24",
+      "catalog_id": "B-2370-24",
+      "entity_key": "tnm:B-2370-24",
+      "start_date": "2009-07-14",
+      "end_date": "2009-08-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

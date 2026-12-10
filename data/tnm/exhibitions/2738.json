@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2738",
+  "exhibition_id": 2738,
+  "location": {
+    "hall": "表慶館",
+    "hall_id": 8,
+    "room": "表慶館 第8室"
+  },
+  "default_start_date": "2011-02-08",
+  "default_end_date": "2011-07-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "アスラ頭部",
+      "count": "1個",
+      "artist": "カンボジア、シエムリアップのチャウスレイヴィボル",
+      "era": "アンコール時代・11世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-386",
+      "catalog_id": "TC-386",
+      "entity_key": "tnm:TC-386",
+      "start_date": "2011-02-08",
+      "end_date": "2011-07-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "女神立像",
+      "count": "1躯",
+      "artist": "カンボジア、ダムデック、ベン・ヴィアン",
+      "era": "アンコール時代・10世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-384",
+      "catalog_id": "TC-384",
+      "entity_key": "tnm:TC-384",
+      "start_date": "2011-02-08",
+      "end_date": "2011-07-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "如来頭部",
+      "count": "1個",
+      "artist": "カンボジア、バイヨン",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-385",
+      "catalog_id": "TC-385",
+      "entity_key": "tnm:TC-385",
+      "start_date": "2011-02-08",
+      "end_date": "2011-07-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "ガネーシャ坐像",
+      "count": "1躯",
+      "artist": "カンボジア、ブッダのテラス北側",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": null,
+      "holder": "フランス極東学院交換品",
+      "raw_catalog_id": "TC-403",
+      "catalog_id": "TC-403",
+      "entity_key": "tnm:TC-403",
+      "start_date": "2011-02-08",
+      "end_date": "2011-07-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "獅子上半身像",
+      "count": "1個",
+      "artist": "ベトナム",
+      "era": "チャンパ時代・10世紀",
+      "raw_note": null,
+      "holder": "山本達郎氏寄贈",
+      "raw_catalog_id": "TC-799",
+      "catalog_id": "TC-799",
+      "entity_key": "tnm:TC-799",
+      "start_date": "2011-02-08",
+      "end_date": "2011-07-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}

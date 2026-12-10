@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2252",
+  "exhibition_id": 2252,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2009-06-02",
+  "default_end_date": "2009-07-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "雨宿り図屏風",
+      "count": "6曲1隻",
+      "artist": "英一蝶筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11719",
+      "catalog_id": "A-11719",
+      "entity_key": "tnm:A-11719",
+      "start_date": "2009-06-02",
+      "end_date": "2009-07-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "厳島遊楽図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12210",
+      "catalog_id": "A-12210",
+      "entity_key": "tnm:A-12210",
+      "start_date": "2009-06-02",
+      "end_date": "2009-07-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "歌舞伎図屏風",
+      "count": "6曲1双",
+      "artist": "菱川師宣筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11084",
+      "catalog_id": "A-11084",
+      "entity_key": "tnm:A-11084",
+      "start_date": "2009-06-02",
+      "end_date": "2009-07-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

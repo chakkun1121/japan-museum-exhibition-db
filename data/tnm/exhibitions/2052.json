@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2052",
+  "exhibition_id": 2052,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2008-12-16",
+  "default_end_date": "2009-01-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "2曲1双",
+      "artist": "海北友雪筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10059",
+      "catalog_id": "A-10059",
+      "entity_key": "tnm:A-10059",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（初音・若菜上）",
+      "count": "6曲1双",
+      "artist": "土佐光起筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-211",
+      "catalog_id": "A-211",
+      "entity_key": "tnm:A-211",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "松竹梅図屏風",
+      "count": "6曲1双",
+      "artist": "狩野常信筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:松竹梅図屏風:狩野常信筆:0",
+      "entity_key_hash": "f9c0699b20d6",
+      "start_date": "2008-12-16",
+      "end_date": "2009-01-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1811",
+  "exhibition_id": 1811,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2007-10-10",
+  "default_end_date": "2007-11-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "秋萩帖",
+      "count": "1巻",
+      "artist": "伝小野道風筆",
+      "era": "平安時代・11～12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2532",
+      "catalog_id": "B-2532",
+      "entity_key": "tnm:B-2532",
+      "start_date": "2007-10-10",
+      "end_date": "2007-11-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

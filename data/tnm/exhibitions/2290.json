@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2290",
+  "exhibition_id": 2290,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2009-05-12",
+  "default_end_date": "2009-06-07",
+  "items": [
+    {
+      "designation": "none",
+      "title": "如来坐像",
+      "count": "1面",
+      "artist": "中国・クムトラ石窟第45窟",
+      "era": "8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-616",
+      "catalog_id": "TA-616",
+      "entity_key": "tnm:TA-616",
+      "start_date": "2009-05-12",
+      "end_date": "2009-06-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蓮華手菩薩立像幡（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝中国・敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-11",
+      "catalog_id": "A-8391-11",
+      "entity_key": "tnm:A-8391-11",
+      "start_date": "2009-05-12",
+      "end_date": "2009-06-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝中国・敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8434-2",
+      "catalog_id": "A-8434-2",
+      "entity_key": "tnm:A-8434-2",
+      "start_date": "2009-05-12",
+      "end_date": "2009-06-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝中国・敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8436-3",
+      "catalog_id": "A-8436-3",
+      "entity_key": "tnm:A-8436-3",
+      "start_date": "2009-05-12",
+      "end_date": "2009-06-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝中国・敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8440",
+      "catalog_id": "A-8440",
+      "entity_key": "tnm:A-8440",
+      "start_date": "2009-05-12",
+      "end_date": "2009-06-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "水月観音像（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝中国・敦煌莫高窟蔵経洞",
+      "era": "原本＝五代時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-15",
+      "catalog_id": "A-8391-15",
+      "entity_key": "tnm:A-8391-15",
+      "start_date": "2009-05-12",
+      "end_date": "2009-06-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

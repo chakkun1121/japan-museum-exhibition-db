@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1930",
+  "exhibition_id": 1930,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2008-09-17",
+  "default_end_date": "2008-10-26",
+  "items": [
+    {
+      "designation": "none",
+      "title": "持幢菩薩立像",
+      "count": "1面",
+      "artist": "中国・ベゼクリク石窟",
+      "era": "高昌ウイグル期時代・10～11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-552",
+      "catalog_id": "TC-552",
+      "entity_key": "tnm:TC-552",
+      "start_date": "2008-09-17",
+      "end_date": "2008-10-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "菩薩立像幡（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写",
+      "era": "原本＝五代時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8402-2",
+      "catalog_id": "A-8402-2",
+      "entity_key": "tnm:A-8402-2",
+      "start_date": "2008-09-17",
+      "end_date": "2008-10-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "菩薩立像幡（模本）",
+      "count": "1幅",
+      "artist": "森田亀太郎模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8403-2",
+      "catalog_id": "A-8403-2",
+      "entity_key": "tnm:A-8403-2",
+      "start_date": "2008-09-17",
+      "end_date": "2008-10-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "熾盛光如来像（模本）",
+      "count": "1幅",
+      "artist": "鷹巣熊太模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐・乾寧4年（897）",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8405-2",
+      "catalog_id": "A-8405-2",
+      "entity_key": "tnm:A-8405-2",
+      "start_date": "2008-09-17",
+      "end_date": "2008-10-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蓮華手菩薩立像（模本）",
+      "count": "1幅",
+      "artist": "阿部隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝晩唐～五代時代・9～10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8406",
+      "catalog_id": "A-8406",
+      "entity_key": "tnm:A-8406",
+      "start_date": "2008-09-17",
+      "end_date": "2008-10-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "供養者立像図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝ベゼクリク石窟第6窟",
+      "era": "高昌ウイグル期時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8434-4",
+      "catalog_id": "A-8434-4",
+      "entity_key": "tnm:A-8434-4",
+      "start_date": "2008-09-17",
+      "end_date": "2008-10-26",
+      "date_overridden_by_note": false
+    }
+  ]
+}

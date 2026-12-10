@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2046",
+  "exhibition_id": 2046,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2008-04-22",
+  "default_end_date": "2008-06-01",
+  "items": [
+    {
+      "designation": "none",
+      "title": "池田宿図屏風",
+      "count": "6曲1隻",
+      "artist": "渡辺始興筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "山下新太郎氏寄贈",
+      "raw_catalog_id": "A-10490",
+      "catalog_id": "A-10490",
+      "entity_key": "tnm:A-10490",
+      "start_date": "2008-04-22",
+      "end_date": "2008-06-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1272",
+      "catalog_id": "A-1272",
+      "entity_key": "tnm:A-1272",
+      "start_date": "2008-04-22",
+      "end_date": "2008-06-01",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "海北友松筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11188",
+      "catalog_id": "A-11188",
+      "entity_key": "tnm:A-11188",
+      "start_date": "2008-04-22",
+      "end_date": "2008-06-01",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2101",
+  "exhibition_id": 2101,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2008-05-13",
+  "default_end_date": "2008-06-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "光背部分",
+      "count": "1面",
+      "artist": "中国・ダンダンウィリク",
+      "era": "唐時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TA-155",
+      "catalog_id": "TA-155",
+      "entity_key": "tnm:TA-155",
+      "start_date": "2008-05-13",
+      "end_date": "2008-06-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "釈迦涅槃図（模本）",
+      "count": "1幅",
+      "artist": "小堀明模写 原本＝クムトラ石窟第16窟",
+      "era": "原本＝600年頃",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8411",
+      "catalog_id": "A-8411",
+      "entity_key": "tnm:A-8411",
+      "start_date": "2008-05-13",
+      "end_date": "2008-06-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仏伝図幡（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8430-1",
+      "catalog_id": "A-8430-1",
+      "entity_key": "tnm:A-8430-1",
+      "start_date": "2008-05-13",
+      "end_date": "2008-06-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "仏伝図幡（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8430-2",
+      "catalog_id": "A-8430-2",
+      "entity_key": "tnm:A-8430-2",
+      "start_date": "2008-05-13",
+      "end_date": "2008-06-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音菩薩立像（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝9-10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8430-3",
+      "catalog_id": "A-8430-3",
+      "entity_key": "tnm:A-8430-3",
+      "start_date": "2008-05-13",
+      "end_date": "2008-06-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音菩薩立像（模本）",
+      "count": "1幅",
+      "artist": "江村隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝9-10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8432-1",
+      "catalog_id": "A-8432-1",
+      "entity_key": "tnm:A-8432-1",
+      "start_date": "2008-05-13",
+      "end_date": "2008-06-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

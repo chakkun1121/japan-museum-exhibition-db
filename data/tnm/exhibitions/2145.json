@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2145",
+  "exhibition_id": 2145,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2009-01-02",
+  "default_end_date": "2009-05-31",
+  "items": [
+    {
+      "designation": "none",
+      "title": "土偶",
+      "count": "1個",
+      "artist": "群馬県東吾妻町郷原出土",
+      "era": "縄文時代(後期)・前2000～前1000年",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:土偶:群馬県東吾妻町郷原出土:0",
+      "entity_key_hash": "977f8d6124c3",
+      "start_date": "2009-01-02",
+      "end_date": "2009-05-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅鐸",
+      "count": "1個",
+      "artist": "伝香川県出土",
+      "era": "弥生時代(中期)・前2～前1世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37433",
+      "catalog_id": "J-37433",
+      "entity_key": "tnm:J-37433",
+      "start_date": "2009-01-02",
+      "end_date": "2009-05-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "埴輪 踊る人々",
+      "count": "2個",
+      "artist": "埼玉県熊谷市野原出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-21428・21429",
+      "catalog_id": "J-21428",
+      "entity_key": "tnm:J-21428",
+      "start_date": "2009-01-02",
+      "end_date": "2009-05-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "埴輪 踊る人々",
+      "count": "2個",
+      "artist": "埼玉県熊谷市野原出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-21428・21429",
+      "catalog_id": "J-21429",
+      "entity_key": "tnm:J-21429",
+      "start_date": "2009-01-02",
+      "end_date": "2009-05-31",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "青磁蓮弁文鉢(龍泉窯)",
+      "count": "1個",
+      "artist": "神奈川県鎌倉市衣張山出土",
+      "era": "鎌倉～南北朝時代・14世紀(南宋～元時代・14世紀)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36933",
+      "catalog_id": "J-36933",
+      "entity_key": "tnm:J-36933",
+      "start_date": "2009-01-02",
+      "end_date": "2009-05-31",
+      "date_overridden_by_note": false
+    }
+  ]
+}

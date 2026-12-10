@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1874",
+  "exhibition_id": 1874,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2008-06-03",
+  "default_end_date": "2008-11-16",
+  "items": [
+    {
+      "designation": "none",
+      "title": "土偶",
+      "count": "1個",
+      "artist": "群馬県東吾妻町郷原出土",
+      "era": "縄文時代(後期)・前2000～前1000年",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:土偶:群馬県東吾妻町郷原出土:0",
+      "entity_key_hash": "977f8d6124c3",
+      "start_date": "2008-06-03",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅鐸",
+      "count": "1個",
+      "artist": "伝香川県出土",
+      "era": "弥生時代(中期)・前2～前1世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37433",
+      "catalog_id": "J-37433",
+      "entity_key": "tnm:J-37433",
+      "start_date": "2008-06-03",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "埴輪 短甲の武人",
+      "count": "1個",
+      "artist": "埼玉県熊谷市上中条出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37057",
+      "catalog_id": "J-37057",
+      "entity_key": "tnm:J-37057",
+      "start_date": "2008-06-03",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "金銅有蓋壺",
+      "count": "1個",
+      "artist": "奈良県葛城市加守出土",
+      "era": "奈良時代・8世紀",
+      "raw_note": "2008年6月3日（火）～2008年7月6日（日）",
+      "holder": null,
+      "raw_catalog_id": "J-36505",
+      "catalog_id": "J-36505",
+      "entity_key": "tnm:J-36505",
+      "start_date": "2008-06-03",
+      "end_date": "2008-07-06",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "秋草文壺",
+      "count": "1個",
+      "artist": "神奈川県川崎市幸区南加瀬出土",
+      "era": "平安時代・12世紀",
+      "raw_note": "2008年7月8日（火）～2008年11月16日（日）",
+      "holder": "東京・慶応義塾蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・慶応義塾蔵:秋草文壺:神奈川県川崎市幸区南加瀬出土:0",
+      "entity_key_hash": "eb9315010cd4",
+      "start_date": "2008-06-03",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": true
+    }
+  ]
+}

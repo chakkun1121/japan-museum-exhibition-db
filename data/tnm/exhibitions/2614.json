@@ -1,0 +1,61 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2614",
+  "exhibition_id": 2614,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 企画展示室"
+  },
+  "default_start_date": "2010-05-11",
+  "default_end_date": "2010-05-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "歌舞放下芸観覧図屏風",
+      "count": "6曲1隻",
+      "artist": null,
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "イギリス・アシュモリアン美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:イギリス・アシュモリアン美術館蔵:歌舞放下芸観覧図屏風:作者不詳:0",
+      "entity_key_hash": "ef88f0a46a68",
+      "start_date": "2010-05-11",
+      "end_date": "2010-05-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "和歌浦蒔絵将棋盤",
+      "count": "1面",
+      "artist": null,
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "ドイツ・ケルン東洋美術館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:ドイツ・ケルン東洋美術館蔵:和歌浦蒔絵将棋盤:作者不詳:0",
+      "entity_key_hash": "177c404996c4",
+      "start_date": "2010-05-11",
+      "end_date": "2010-05-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "近江八景蒔絵香棚",
+      "count": "1対",
+      "artist": null,
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "チェコ・市立ヴェルケ・メディジチ博物館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:チェコ・市立ヴェルケ・メディジチ博物館蔵:近江八景蒔絵香棚:作者不詳:0",
+      "entity_key_hash": "7afc4261e70a",
+      "start_date": "2010-05-11",
+      "end_date": "2010-05-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

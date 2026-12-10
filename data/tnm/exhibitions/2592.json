@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2592",
+  "exhibition_id": 2592,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2010-06-29",
+  "default_end_date": "2010-08-08",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1隻",
+      "artist": "海北友松筆",
+      "era": "安土桃山時代・慶長7年(1602)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1068",
+      "catalog_id": "A-1068",
+      "entity_key": "tnm:A-1068",
+      "start_date": "2010-06-29",
+      "end_date": "2010-08-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "狩野興以筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-754",
+      "catalog_id": "A-754",
+      "entity_key": "tnm:A-754",
+      "start_date": "2010-06-29",
+      "end_date": "2010-08-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "雲谷等顔筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12189",
+      "catalog_id": "A-12189",
+      "entity_key": "tnm:A-12189",
+      "start_date": "2010-06-29",
+      "end_date": "2010-08-08",
+      "date_overridden_by_note": false
+    }
+  ]
+}

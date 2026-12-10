@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2889",
+  "exhibition_id": 2889,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2011-07-12",
+  "default_end_date": "2011-08-21",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "宝簡集 巻第二",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安～南北朝時代・12～14世紀",
+      "raw_note": null,
+      "holder": "和歌山・金剛峯寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:和歌山・金剛峯寺蔵:宝簡集 巻第二:作者不詳:0",
+      "entity_key_hash": "b001b67ddd4c",
+      "start_date": "2011-07-12",
+      "end_date": "2011-08-21",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2442",
+  "exhibition_id": 2442,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2010-05-18",
+  "default_end_date": "2010-06-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "大原御幸図屏風",
+      "count": "6曲1隻",
+      "artist": "長谷川久蔵筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1273",
+      "catalog_id": "A-1273",
+      "entity_key": "tnm:A-1273",
+      "start_date": "2010-05-18",
+      "end_date": "2010-06-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1272",
+      "catalog_id": "A-1272",
+      "entity_key": "tnm:A-1272",
+      "start_date": "2010-05-18",
+      "end_date": "2010-06-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "海北友松筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11188",
+      "catalog_id": "A-11188",
+      "entity_key": "tnm:A-11188",
+      "start_date": "2010-05-18",
+      "end_date": "2010-06-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

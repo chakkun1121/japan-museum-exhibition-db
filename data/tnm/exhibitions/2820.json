@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2820",
+  "exhibition_id": 2820,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 19室"
+  },
+  "default_start_date": "2011-01-02",
+  "default_end_date": "2011-03-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "色鍋島技術記録",
+      "count": "一式",
+      "artist": "12代今泉今右衛門作",
+      "era": "昭和30年(1955)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "G-5813",
+      "catalog_id": "G-5813",
+      "entity_key": "tnm:G-5813",
+      "start_date": "2011-01-02",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "存星技術記録",
+      "count": "一式",
+      "artist": "香川宗石作",
+      "era": "昭和28年(1953)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "H-4547",
+      "catalog_id": "H-4547",
+      "entity_key": "tnm:H-4547",
+      "start_date": "2011-01-02",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "布目象嵌技術工程",
+      "count": "一式",
+      "artist": "鹿島一谷作",
+      "era": "昭和30年（1955）",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-20044",
+      "catalog_id": "E-20044",
+      "entity_key": "tnm:E-20044",
+      "start_date": "2011-01-02",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "刀剣柄巻技術資料",
+      "count": "一式",
+      "artist": "山口修吉（三世柄平）作",
+      "era": "昭和39年(1964)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "F-20180",
+      "catalog_id": "F-20180",
+      "entity_key": "tnm:F-20180",
+      "start_date": "2011-01-02",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "九谷焼技術記録",
+      "count": "一式",
+      "artist": "初代徳田八十吉作",
+      "era": "昭和28年(1953)頃",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "G-5812",
+      "catalog_id": "G-5812",
+      "entity_key": "tnm:G-5812",
+      "start_date": "2011-01-02",
+      "end_date": "2011-03-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

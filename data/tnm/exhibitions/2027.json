@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2027",
+  "exhibition_id": 2027,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第3室"
+  },
+  "default_start_date": "2008-05-08",
+  "default_end_date": "2008-11-16",
+  "items": [
+    {
+      "designation": "none",
+      "title": "女神立像",
+      "count": "1躯",
+      "artist": "カンボジア、ダムデック、ベン・ヴィアン",
+      "era": "アンコール時代・10世紀",
+      "raw_note": "フランス極東学院交換品",
+      "holder": null,
+      "raw_catalog_id": "TC-384",
+      "catalog_id": "TC-384",
+      "entity_key": "tnm:TC-384",
+      "start_date": "2008-05-08",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "ガネーシャ坐像",
+      "count": "1躯",
+      "artist": "カンボジア、ブッダのテラス北側",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": "フランス極東学院交換品",
+      "holder": null,
+      "raw_catalog_id": "TC-403",
+      "catalog_id": "TC-403",
+      "entity_key": "tnm:TC-403",
+      "start_date": "2008-05-08",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "人物浮彫断片",
+      "count": "1個",
+      "artist": "カンボジア、バイヨン",
+      "era": "アンコール時代・12～13世紀",
+      "raw_note": "フランス極東学院交換品",
+      "holder": null,
+      "raw_catalog_id": "TC-405",
+      "catalog_id": "TC-405",
+      "entity_key": "tnm:TC-405",
+      "start_date": "2008-05-08",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "如来立像",
+      "count": "1躯",
+      "artist": "スリランカ",
+      "era": "ポロンナルワ時代・12～14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-744",
+      "catalog_id": "TC-744",
+      "entity_key": "tnm:TC-744",
+      "start_date": "2008-05-08",
+      "end_date": "2008-11-16",
+      "date_overridden_by_note": false
+    }
+  ]
+}

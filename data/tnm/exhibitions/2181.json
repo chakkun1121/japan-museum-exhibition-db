@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2181",
+  "exhibition_id": 2181,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2009-02-03",
+  "default_end_date": "2009-03-01",
+  "items": [
+    {
+      "designation": "none",
+      "title": "法華経（久能寺経） 譬喩品第三・化城喩品第七",
+      "count": "2巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": "19巻のうち",
+      "holder": "静岡・鉄舟寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・鉄舟寺蔵:法華経(久能寺経) 譬喩品第三・化城喩品第七:作者不詳:0",
+      "entity_key_hash": "35099eb2328f",
+      "start_date": "2009-02-03",
+      "end_date": "2009-03-01",
+      "date_overridden_by_note": false
+    }
+  ]
+}

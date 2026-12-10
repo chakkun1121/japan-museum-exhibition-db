@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2051",
+  "exhibition_id": 2051,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2008-11-18",
+  "default_end_date": "2008-12-14",
+  "items": [
+    {
+      "designation": "none",
+      "title": "浅間山図屏風",
+      "count": "6曲1隻",
+      "artist": "亜欧堂田善筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-79",
+      "catalog_id": "A-79",
+      "entity_key": "tnm:A-79",
+      "start_date": "2008-11-18",
+      "end_date": "2008-12-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "狩野興以筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-754",
+      "catalog_id": "A-754",
+      "entity_key": "tnm:A-754",
+      "start_date": "2008-11-18",
+      "end_date": "2008-12-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "彭城百川筆",
+      "era": "江戸時代・延享4年(1747)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11142",
+      "catalog_id": "A-11142",
+      "entity_key": "tnm:A-11142",
+      "start_date": "2008-11-18",
+      "end_date": "2008-12-14",
+      "date_overridden_by_note": false
+    }
+  ]
+}

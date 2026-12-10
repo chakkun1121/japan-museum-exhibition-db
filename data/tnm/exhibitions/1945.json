@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1945",
+  "exhibition_id": 1945,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2008-02-26",
+  "default_end_date": "2008-05-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "菊花螺鈿経箱",
+      "count": "1合",
+      "artist": null,
+      "era": "高麗時代･13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-303",
+      "catalog_id": "TH-303",
+      "entity_key": "tnm:TH-303",
+      "start_date": "2008-02-26",
+      "end_date": "2008-05-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "牡丹唐草螺鈿長箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代･16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-2",
+      "catalog_id": "TH-2",
+      "entity_key": "tnm:TH-2",
+      "start_date": "2008-02-26",
+      "end_date": "2008-05-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "牡丹唐草螺鈿箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代･17世紀",
+      "raw_note": null,
+      "holder": "山本春子氏寄贈",
+      "raw_catalog_id": "TH-478",
+      "catalog_id": "TH-478",
+      "entity_key": "tnm:TH-478",
+      "start_date": "2008-02-26",
+      "end_date": "2008-05-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "牡丹唐草螺鈿箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代･17～18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TH-298",
+      "catalog_id": "TH-298",
+      "entity_key": "tnm:TH-298",
+      "start_date": "2008-02-26",
+      "end_date": "2008-05-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "葡萄螺鈿衣裳箱",
+      "count": "1合",
+      "artist": null,
+      "era": "朝鮮時代･17～18世紀",
+      "raw_note": null,
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TH-421",
+      "catalog_id": "TH-421",
+      "entity_key": "tnm:TH-421",
+      "start_date": "2008-02-26",
+      "end_date": "2008-05-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

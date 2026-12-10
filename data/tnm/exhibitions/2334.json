@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2334",
+  "exhibition_id": 2334,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 企画展示室"
+  },
+  "default_start_date": "2009-06-16",
+  "default_end_date": "2009-07-26",
+  "items": [
+    {
+      "designation": "none",
+      "title": "坤輿万国全図屏風",
+      "count": "1隻",
+      "artist": null,
+      "era": "江戸時代・18～19世紀",
+      "raw_note": null,
+      "holder": "万木良平氏寄贈",
+      "raw_catalog_id": "P-12656",
+      "catalog_id": "P-12656",
+      "entity_key": "tnm:P-12656",
+      "start_date": "2009-06-16",
+      "end_date": "2009-07-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "坤輿万国全図",
+      "count": "6鋪",
+      "artist": null,
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "竹村五百枝氏寄贈",
+      "raw_catalog_id": "P-822",
+      "catalog_id": "P-822",
+      "entity_key": "tnm:P-822",
+      "start_date": "2009-06-16",
+      "end_date": "2009-07-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "世界及日本地図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:世界及日本地図屏風:筆者不詳:0",
+      "entity_key_hash": "66e4dd9dcedd",
+      "start_date": "2009-06-16",
+      "end_date": "2009-07-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "日本図",
+      "count": "1鋪",
+      "artist": "石川流宣画",
+      "era": "江戸時代・正徳2年(1712)",
+      "raw_note": null,
+      "holder": "徳川宗敬氏寄贈",
+      "raw_catalog_id": "QB-10462",
+      "catalog_id": "QB-10462",
+      "entity_key": "tnm:QB-10462",
+      "start_date": "2009-06-16",
+      "end_date": "2009-07-26",
+      "date_overridden_by_note": false
+    }
+  ]
+}

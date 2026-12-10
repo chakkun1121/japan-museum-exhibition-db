@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3006",
+  "exhibition_id": 3006,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2012-02-07",
+  "default_end_date": "2012-03-18",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "延喜式 紙背文書",
+      "count": "4巻",
+      "artist": null,
+      "era": "平安時代・10～11世紀",
+      "raw_note": "28巻のうち",
+      "holder": null,
+      "raw_catalog_id": "B-2370-29",
+      "catalog_id": "B-2370-29",
+      "entity_key": "tnm:B-2370-29",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "浜松図屏風",
+      "count": "6曲1双",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11533",
+      "catalog_id": "A-11533",
+      "entity_key": "tnm:A-11533",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鴛鴦沈金手箱",
+      "count": "1合",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "H-443",
+      "catalog_id": "H-443",
+      "entity_key": "tnm:H-443",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

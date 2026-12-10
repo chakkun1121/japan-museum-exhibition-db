@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2665",
+  "exhibition_id": 2665,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2011-02-08",
+  "default_end_date": "2011-03-21",
+  "items": [
+    {
+      "designation": "none",
+      "title": "蜆子和尚図",
+      "count": "1幅",
+      "artist": "可翁仁賀筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10931",
+      "catalog_id": "A-10931",
+      "entity_key": "tnm:A-10931",
+      "start_date": "2011-02-08",
+      "end_date": "2011-03-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "山本義章氏寄贈",
+      "raw_catalog_id": "A-11159",
+      "catalog_id": "A-11159",
+      "entity_key": "tnm:A-11159",
+      "start_date": "2011-02-08",
+      "end_date": "2011-03-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音讃",
+      "count": "1幅",
+      "artist": "愚極礼才筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2393",
+      "catalog_id": "B-2393",
+      "entity_key": "tnm:B-2393",
+      "start_date": "2011-02-08",
+      "end_date": "2011-03-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "七言絶句",
+      "count": "1幅",
+      "artist": "策彦周良筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3208",
+      "catalog_id": "B-3208",
+      "entity_key": "tnm:B-3208",
+      "start_date": "2011-02-08",
+      "end_date": "2011-03-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "「秀峰」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-209",
+      "catalog_id": "A-209",
+      "entity_key": "tnm:A-209",
+      "start_date": "2011-02-08",
+      "end_date": "2011-03-21",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1933",
+  "exhibition_id": 1933,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2009-03-03",
+  "default_end_date": "2009-04-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "衆人奏楽図",
+      "count": "1面",
+      "artist": "中国・ベゼクリク石窟",
+      "era": "高昌ウイグル期時代・10～11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-554",
+      "catalog_id": "TC-554",
+      "entity_key": "tnm:TC-554",
+      "start_date": "2009-03-03",
+      "end_date": "2009-04-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "労度叉闘聖図（模本）",
+      "count": "1幅",
+      "artist": "阿部隆夫模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8432-2",
+      "catalog_id": "A-8432-2",
+      "entity_key": "tnm:A-8432-2",
+      "start_date": "2009-03-03",
+      "end_date": "2009-04-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "普賢菩薩騎象像図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝唐時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8434-3",
+      "catalog_id": "A-8434-3",
+      "entity_key": "tnm:A-8434-3",
+      "start_date": "2009-03-03",
+      "end_date": "2009-04-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "供養者像図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝五代時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8436-1",
+      "catalog_id": "A-8436-1",
+      "entity_key": "tnm:A-8436-1",
+      "start_date": "2009-03-03",
+      "end_date": "2009-04-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "虎を連れた行脚僧像図（模本）",
+      "count": "1幅",
+      "artist": "阿部務模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝北宋時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8453",
+      "catalog_id": "A-8453",
+      "entity_key": "tnm:A-8453",
+      "start_date": "2009-03-03",
+      "end_date": "2009-04-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音菩薩坐像図（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝敦煌莫高窟蔵経洞",
+      "era": "原本＝五代時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8533",
+      "catalog_id": "A-8533",
+      "entity_key": "tnm:A-8533",
+      "start_date": "2009-03-03",
+      "end_date": "2009-04-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

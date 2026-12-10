@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=2876",
+  "exhibition_id": 2876,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2011-04-19",
+  "default_end_date": "2011-05-29",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "車争図屏風",
+      "count": "4曲1隻",
+      "artist": "狩野山楽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10129",
+      "catalog_id": "A-10129",
+      "entity_key": "tnm:A-10129",
+      "start_date": "2011-04-19",
+      "end_date": "2011-05-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鷙鳥図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "野田東一氏寄贈",
+      "raw_catalog_id": "A-12193",
+      "catalog_id": "A-12193",
+      "entity_key": "tnm:A-12193",
+      "start_date": "2011-04-19",
+      "end_date": "2011-05-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（明石・蓬生）",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11153",
+      "catalog_id": "A-11153",
+      "entity_key": "tnm:A-11153",
+      "start_date": "2011-04-19",
+      "end_date": "2011-05-29",
+      "date_overridden_by_note": false
+    }
+  ]
+}

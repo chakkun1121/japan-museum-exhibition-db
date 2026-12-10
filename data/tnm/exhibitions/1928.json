@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1928",
+  "exhibition_id": 1928,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 第10室"
+  },
+  "default_start_date": "2008-06-17",
+  "default_end_date": "2008-08-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "壁画仏坐像",
+      "count": "1面",
+      "artist": "中国・クムトラ石窟",
+      "era": "唐時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TC-516",
+      "catalog_id": "TC-516",
+      "entity_key": "tnm:TC-516",
+      "start_date": "2008-06-17",
+      "end_date": "2008-08-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "飛天図（模本）",
+      "count": "1幅",
+      "artist": "長谷川路可模写 原本＝クムトラ石窟第45窟",
+      "era": "原本＝唐時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8391-16",
+      "catalog_id": "A-8391-16",
+      "entity_key": "tnm:A-8391-16",
+      "start_date": "2008-06-17",
+      "end_date": "2008-08-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "王者観舞女図（模本）",
+      "count": "1幅",
+      "artist": "森田亀太郎模写 原本＝キジル石窟第83窟",
+      "era": "原本＝唐時代・600～650年",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8414",
+      "catalog_id": "A-8414",
+      "entity_key": "tnm:A-8414",
+      "start_date": "2008-06-17",
+      "end_date": "2008-08-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "如来立像、兜跋毘沙門天立像、吉祥天、弁財天（模本）",
+      "count": "1幅",
+      "artist": "日下喜一郎模写 原本＝敦煌莫高窟",
+      "era": "原本＝五代～北宋時代・10世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-8436-2",
+      "catalog_id": "A-8436-2",
+      "entity_key": "tnm:A-8436-2",
+      "start_date": "2008-06-17",
+      "end_date": "2008-08-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

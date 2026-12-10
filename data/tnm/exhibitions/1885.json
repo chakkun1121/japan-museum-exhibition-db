@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=1885",
+  "exhibition_id": 1885,
+  "location": {
+    "hall": "表慶館",
+    "hall_id": 8,
+    "room": "表慶館 体験の間"
+  },
+  "default_start_date": "2007-10-02",
+  "default_end_date": "2008-06-01",
+  "items": [
+    {
+      "designation": "none",
+      "title": "魔鏡",
+      "count": "1面",
+      "artist": null,
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-20073",
+      "catalog_id": "E-20073",
+      "entity_key": "tnm:E-20073",
+      "start_date": "2007-10-02",
+      "end_date": "2008-06-01",
+      "date_overridden_by_note": false
+    }
+  ]
+}
