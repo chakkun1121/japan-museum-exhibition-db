@@ -31,6 +31,7 @@ import sys
 import tempfile
 import time
 import unicodedata
+import urllib.error
 import urllib.request
 from collections import Counter
 from pathlib import Path
@@ -42,9 +43,11 @@ METADATA_PATH = ROOT / "data" / "narahaku" / "metadata.json"
 
 SITE = "https://www.narahaku.go.jp"
 USUAL_INDEX = f"{SITE}/exhibition_cat/usual/"
-# 素の UA だと「推奨ブラウザ」案内ページが返るため、ブラウザ互換の UA に識別子を付ける。
-USER_AGENT = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-              "Chrome/130.0 Safari/537.36 museum-exhibition-db/0.1")
+# 奈良博は UA に Chrome/・Safari/・Firefox/ のどれも無いと 403（「推奨ブラウザ」案内ページ）を返す
+# （2026-12 に確認。ページ・PDF とも同じ判定）。Bot であることと連絡先を明記したうえで、
+# この判定を通すための "Chrome/" トークンだけを含める。
+USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
+              "+https://github.com/chakkun1121/japan-museum-exhibition-db) Chrome/130.0")
 REQUEST_INTERVAL_SEC = 5.0
 JST = dt.timezone(dt.timedelta(hours=9))
 
@@ -77,6 +80,10 @@ def fetch(url: str) -> bytes:
     try:
         with urllib.request.urlopen(req, timeout=60) as res:
             return res.read()
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            raise RuntimeError(f"403 で拒否されました（UA 判定か IP 制限の可能性）: {url}") from e
+        raise
     finally:
         _last_request = time.time()
 
