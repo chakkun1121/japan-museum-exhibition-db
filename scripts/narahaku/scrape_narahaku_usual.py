@@ -1,0 +1,466 @@
+"""奈良国立博物館 名品展（常設展）の展示品一覧PDFを取得し、data/narahaku/exhibitions/ に保存する。
+
+流れ:
+  1. 名品展一覧（/exhibition_cat/usual/）から各展覧会ページ（/exhibition/usual/{slug}/）を見つける。
+  2. 展覧会ページから「展示品一覧」PDFへのリンク・展示名・会期・会場を取る。
+  3. PDF を一時ディレクトリに落として `pdftotext -bbox`（poppler-utils）で単語と座標にし、列を読み分ける。
+  4. 館蔵品（所蔵者「当館」）は ColBase 由来の data/narahaku/metadata.json と
+     作品名・世紀・指定で照合し、一意に決まった時だけ narahaku:{ColBase番号} を付ける。
+     寄託品・個人蔵・照合できない館蔵品は ext: キー（AGENT.md 4.2）。
+
+差分取得（AGENT.md 3.2 相当）:
+  data/narahaku/usual_pdf_index.json に PDF URL → 出力ファイル・会期末 を記録する。
+  会期末が実行日より前の PDF はダウンロードしない。会期中・会期前のものは毎回取り直し、
+  内容（scraped_at 以外）が変わった時だけ上書きする。
+
+PDF・HTML はリポジトリに保存しない（AGENT.md 2.2）。解説文は取らない（AGENT.md 2.1）。
+
+使い方:
+  python3 scripts/narahaku/scrape_narahaku_usual.py [--today YYYY-MM-DD] [--force]
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html as htmllib
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import unicodedata
+import urllib.request
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT_DIR = ROOT / "data" / "narahaku" / "exhibitions"
+INDEX_PATH = ROOT / "data" / "narahaku" / "usual_pdf_index.json"
+METADATA_PATH = ROOT / "data" / "narahaku" / "metadata.json"
+
+SITE = "https://www.narahaku.go.jp"
+USUAL_INDEX = f"{SITE}/exhibition_cat/usual/"
+# 素の UA だと「推奨ブラウザ」案内ページが返るため、ブラウザ互換の UA に識別子を付ける。
+USER_AGENT = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/130.0 Safari/537.36 museum-exhibition-db/0.1")
+REQUEST_INTERVAL_SEC = 5.0
+JST = dt.timezone(dt.timedelta(hours=9))
+
+KANJI = {"〇": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+DESIG = {"国宝": "national-treasure", "重文": "important-cultural-property",
+         "重要文化財": "important-cultural-property"}
+DESIG_COLBASE = {"national-treasure": "国宝", "important-cultural-property": "重要文化財", "none": None}
+DEPTS = {"彫刻", "絵画", "書跡", "工芸", "考古", "歴史資料", "染織", "金工", "漆工", "陶磁"}
+PREFS = set("北海道 青森 岩手 宮城 秋田 山形 福島 茨城 栃木 群馬 埼玉 千葉 東京 神奈川 新潟 富山 石川 福井 "
+            "山梨 長野 岐阜 静岡 愛知 三重 滋賀 京都 大阪 兵庫 奈良 和歌山 鳥取 島根 岡山 広島 山口 徳島 "
+            "香川 愛媛 高知 福岡 佐賀 長崎 熊本 大分 宮崎 鹿児島 沖縄".split())
+NUM = r"[0-9一二三四五六七八九十百]+"
+COUNT_RE = re.compile(rf"^(?:{NUM}\S{{1,2}}(?:のうち{NUM}\S{{1,2}})?|一括|一式|一具|一組|{NUM}件)$")
+ERA_HINT = re.compile(r"時代|世紀|現代|紀元|\([0-9〇一二三四五六七八九]{3,4}\)")
+WEEKDAYS = "月火水木金土日"
+
+_last_request = 0.0
+
+
+# ---------------------------------------------------------------------------
+# 取得
+# ---------------------------------------------------------------------------
+
+def fetch(url: str) -> bytes:
+    global _last_request
+    wait = REQUEST_INTERVAL_SEC - (time.time() - _last_request)
+    if wait > 0:
+        time.sleep(wait)
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as res:
+            return res.read()
+    finally:
+        _last_request = time.time()
+
+
+def fetch_text(url: str) -> str:
+    body = fetch(url).decode("utf-8", errors="replace")
+    if "推奨ブラウザ" in body and "exhibition" not in body:
+        raise RuntimeError(f"UA で弾かれました: {url}")
+    return body
+
+
+def nfkc(s: str | None) -> str:
+    return unicodedata.normalize("NFKC", s or "").strip()
+
+
+def html_to_lines(page: str) -> list[str]:
+    t = re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", "", page, flags=re.S)
+    t = re.sub(r"<[^>]+>", "\n", t)
+    return [nfkc(htmllib.unescape(line)) for line in t.split("\n") if line.strip()]
+
+
+# ---------------------------------------------------------------------------
+# 日付
+# ---------------------------------------------------------------------------
+
+DATE_RE = re.compile(
+    r"(?:(?:令和\s*(\d+|元)\s*年)\s*(?:\(\s*(\d{4})\s*\))?\s*年?|(\d{4})\s*年)?\s*"
+    r"(\d{1,2})\s*月\s*(\d{1,2})\s*日\s*(?:\(\s*([月火水木金土日])\S*?\s*\))?")
+RANGE_SEP = re.compile(r"^\s*[~〜～ー－-]\s*")
+
+
+def _year(m: re.Match) -> int | None:
+    if m.group(3):
+        return int(m.group(3))
+    if m.group(2):
+        return int(m.group(2))
+    if m.group(1):
+        return 2018 + (1 if m.group(1) == "元" else int(m.group(1)))
+    return None
+
+
+def find_ranges(text: str, default_year: int | None = None) -> list[dict]:
+    """文字列中の「日付～日付」を拾う。終わり側の年が無ければ開始年から補う（年跨ぎは +1）。
+
+    返り値: [{"start": date, "end": date|None, "weekday_ok": bool}]
+    """
+    text = nfkc(text)
+    dates = list(DATE_RE.finditer(text))
+    out = []
+    i = 0
+    while i < len(dates):
+        a = dates[i]
+        ya = _year(a) or default_year
+        if ya is None:
+            i += 1
+            continue
+        start = dt.date(ya, int(a.group(4)), int(a.group(5)))
+        if not RANGE_SEP.match(text[a.end():]):
+            i += 1
+            continue
+        end, ok = None, a.group(6) in (None, WEEKDAYS[start.weekday()])
+        between = text[a.end():dates[i + 1].start()] if i + 1 < len(dates) else None
+        if between is not None and RANGE_SEP.sub("", between).strip() == "":
+            b = dates[i + 1]
+            yb = _year(b) or ya
+            end = dt.date(yb, int(b.group(4)), int(b.group(5)))
+            if end < start:
+                end = dt.date(yb + 1, end.month, end.day)
+            ok = ok and b.group(6) in (None, WEEKDAYS[end.weekday()])
+            i += 1
+        out.append({"start": start, "end": end, "weekday_ok": ok})
+        i += 1
+    return out
+
+
+# ---------------------------------------------------------------------------
+# 展覧会ページ
+# ---------------------------------------------------------------------------
+
+def discover_pages(index_html: str) -> list[str]:
+    urls = []
+    for m in re.finditer(r'href="(https://www\.narahaku\.go\.jp/exhibition/usual/[^"/]+/)"', index_html):
+        if m.group(1) not in urls:
+            urls.append(m.group(1))
+    return urls
+
+
+def parse_page(url: str, page: str) -> dict:
+    m = re.search(r'<h1 class="exhibition-txt">(.*?)</h1>', page, flags=re.S)
+    title = nfkc(htmllib.unescape(re.sub(r"<[^>]+>", "", m.group(1)))) if m else None
+    if not title:
+        m = re.search(r"<title>([^<]*?)\s*-\s*奈良国立博物館", page)
+        title = nfkc(m.group(1)) if m else url
+    lines = html_to_lines(page)
+    venue = None
+    for i, line in enumerate(lines):
+        if re.sub(r"\s", "", line) == "会場" and i + 1 < len(lines):
+            venue = re.sub(r"^奈良国立博物館\s*", "", lines[i + 1]).strip() or None
+            if venue and not venue.startswith("-->"):
+                break
+            venue = None
+    ranges = []
+    for line in lines:
+        ranges += find_ranges(line)
+    pdfs = []
+    for m in re.finditer(r'<a [^>]*href="([^"]+\.pdf)"[^>]*>(.*?)</a>', page, flags=re.S):
+        href, label = m.group(1), nfkc(re.sub(r"<[^>]+>", "", m.group(2)))
+        if ("一覧" in label or "list" in href.lower()) and href not in pdfs:
+            pdfs.append(href)
+    return {"url": url, "slug": url.rstrip("/").rsplit("/", 1)[-1], "title": title,
+            "venue": venue, "ranges": ranges, "pdfs": pdfs}
+
+
+# ---------------------------------------------------------------------------
+# PDF
+# ---------------------------------------------------------------------------
+
+def pdf_rows(pdf_bytes: bytes) -> list[list[tuple[float, str]]]:
+    with tempfile.TemporaryDirectory() as d:
+        src, dst = Path(d) / "list.pdf", Path(d) / "list.html"
+        src.write_bytes(pdf_bytes)
+        subprocess.run(["pdftotext", "-bbox", str(src), str(dst)], check=True)
+        doc = dst.read_text(encoding="utf-8")
+    rows: list[list[tuple[float, str]]] = []
+    for pg in re.split(r"<page\b", doc)[1:]:
+        by_y: dict[int, list[tuple[float, str]]] = {}
+        for x, y, w in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)"[^>]*>(.*?)</word>', pg):
+            # 同じ行で y が 1px ほどずれることがあるので 3px 単位でまとめる
+            key = round(float(y) / 3)
+            by_y.setdefault(key, []).append((float(x), nfkc(htmllib.unescape(w))))
+        rows += [sorted(by_y[k]) for k in sorted(by_y)]
+    return rows
+
+
+def _mode(xs: list[float]) -> float | None:
+    if not xs:
+        return None
+    c = Counter(round(x / 4) for x in xs).most_common(1)[0][0]
+    return min(x for x in xs if round(x / 4) == c)
+
+
+def parse_pdf(rows: list[list[tuple[float, str]]], page: dict) -> dict:
+    """PDF の行を作品レコード候補にする。列は座標の最頻値から推定する。"""
+    era_x = _mode([x for r in rows for x, w in r if re.search(r"時代|世紀", w) and w != "時代"])
+    holder_x = _mode([r[-1][0] for r in rows if len(r) >= 4])
+    if era_x is None or holder_x is None:
+        raise ValueError("PDF の列を推定できませんでした")
+    venue_word = None
+    feature = None
+    period = None
+    out = []
+    default_year = page["ranges"][0]["start"].year if page["ranges"] else None
+    for r in rows:
+        text = " ".join(w for _, w in r)
+        rs = find_ranges(text, default_year)
+        if rs:
+            period = rs[0]
+            continue
+        if m := re.search(r"特集展示\s*「([^」]+)」", text):
+            feature = m.group(1)
+        if any(w.startswith("※") for _, w in r) or "会期" in text:
+            continue
+        left = [(x, w) for x, w in r if x < era_x - 3]
+        right = [(x, w) for x, w in r if x >= era_x - 3]
+        if not left and len(right) == 1 and right[0][1].endswith(("館", "階")):
+            venue_word = right[0][1]
+            continue
+        if not left or not right or any(w in ("作品名称", "所蔵者") for _, w in r):
+            continue
+        if not any(ERA_HINT.search(w) for _, w in right):
+            continue
+        desig = "none"
+        if left and left[0][1] in DESIG:
+            desig = DESIG[left.pop(0)[1]]
+        dept = left.pop(0)[1] if left and left[0][1] in DEPTS else None
+        count = left.pop()[1] if len(left) >= 2 and COUNT_RE.match(left[-1][1]) else None
+        if not left:
+            continue
+        holder_tokens = [(x, w) for x, w in right if x >= holder_x - 3]
+        pref_tokens = [(x, w) for x, w in right if x < holder_x - 3 and w in PREFS and x > era_x + 100]
+        era_tokens = [w for x, w in right if x < holder_x - 3 and (x, w) not in pref_tokens]
+        out.append({
+            "title_x": left[0][0], "title_tokens": [w for _, w in left], "desig": desig, "dept": dept,
+            "count": count, "era": " ".join(era_tokens) or None,
+            "pref": pref_tokens[0][1] if pref_tokens else None,
+            "holder": " ".join(w for _, w in holder_tokens) or None,
+            "period": period, "feature": feature,
+        })
+    return {"rows": out, "venue_word": venue_word, "feature": feature}
+
+
+# ---------------------------------------------------------------------------
+# ColBase 照合
+# ---------------------------------------------------------------------------
+
+def kanji_num(s: str) -> int:
+    if s.isdigit():
+        return int(s)
+    if "百" in s:
+        a, _, b = s.partition("百")
+        return (KANJI[a] if a else 1) * 100 + (kanji_num(b) if b else 0)
+    if "十" in s:
+        a, _, b = s.partition("十")
+        return (KANJI[a] if a else 1) * 10 + (KANJI[b] if b else 0)
+    return int("".join(str(KANJI[c]) for c in s))
+
+
+def era_century(era: str | None) -> str | None:
+    """era から ColBase の jidai_seiki 形式（NFKC 後の '9世紀' / '13~14世紀'）を作る。"""
+    era = nfkc(era)
+    k = "〇一二三四五六七八九十0-9"
+    m = re.search(rf"([{k}]+)(?:~([{k}]+))?世紀", era)
+    if m:
+        a = kanji_num(m.group(1))
+        return f"{a}~{kanji_num(m.group(2))}世紀" if m.group(2) else f"{a}世紀"
+    m = re.search(r"\(([〇一二三四五六七八九0-9]{3,4})\)", era)  # 和暦（西暦）
+    if m:
+        y = int("".join(str(KANJI.get(c, c)) for c in m.group(1)))
+        return f"{(y - 1) // 100 + 1}世紀"
+    return None
+
+
+class ColBase:
+    def __init__(self, path: Path):
+        items = json.loads(path.read_text(encoding="utf-8"))["items"]
+        self.items = [(k, v["facts"]) for k, v in items.items()
+                      if v["facts"].get("shozousha") == "奈良国立博物館"]
+
+    def resolve(self, title: str, era: str | None, designation: str) -> list[str]:
+        cen, want = era_century(era), DESIG_COLBASE[designation]
+        t = re.sub(r"\s+", "", nfkc(title))
+        cands = []
+        for key, f in self.items:
+            ct = re.sub(r"\s+", "", nfkc(f["title"]))
+            if not (ct == t or ct.startswith(t) or t.startswith(ct)):
+                continue
+            if cen and f.get("jidai_seiki") and nfkc(f["jidai_seiki"]) != cen:
+                continue
+            have = f.get("bunkazai") or None
+            if have == want:
+                cands.append((0, key))
+            elif have is None and want:  # 新指定品は ColBase に未反映のことがある
+                cands.append((1, key))
+        best = min((r for r, _ in cands), default=None)
+        return [k for r, k in cands if r == best]
+
+
+# ---------------------------------------------------------------------------
+# レコード化
+# ---------------------------------------------------------------------------
+
+def page_range_for(page: dict, start: dt.date) -> dict | None:
+    for r in page["ranges"]:
+        if r["start"] == start and r["end"]:
+            return r
+    return None
+
+
+def build_items(parsed: dict, page: dict, gallery: str | None, colbase: ColBase,
+                warnings: list[str]) -> list[dict]:
+    rows = parsed["rows"]
+    title_x0 = _mode([r["title_x"] for r in rows]) or 0
+    items, parent = [], None
+    for r in rows:
+        period = r["period"] or (page["ranges"][0] if page["ranges"] else None)
+        if not period:
+            warnings.append(f"会期不明のため除外: {' '.join(r['title_tokens'])}")
+            continue
+        if not period["weekday_ok"] or period["end"] is None:
+            fixed = page_range_for(page, period["start"])
+            if fixed:
+                if not period["weekday_ok"]:
+                    warnings.append(f"PDFの会期 {period['start']}～{period['end']} は曜日が合わないため"
+                                    f"展覧会ページの {fixed['start']}～{fixed['end']} を採用")
+                period = fixed
+        if period["end"] is None:
+            warnings.append(f"会期末不明のため除外: {' '.join(r['title_tokens'])}")
+            continue
+        tokens = list(r["title_tokens"])
+        artist = tokens.pop() if len(tokens) >= 2 and re.search(r"(作|筆)$", tokens[-1]) else None
+        title = " ".join(tokens)
+        desig = r["desig"]
+        if r["count"] is None and r["title_x"] <= title_x0 + 3:  # 一括指定の親行（子行が字下げで続く）
+            parent = (title, desig)
+            continue
+        if parent and r["title_x"] > title_x0 + 3:
+            title, desig = f"{parent[0]}のうち {title}", parent[1]
+        else:
+            parent = None
+        holder = r["holder"]
+        if holder == "当館":
+            holder = "奈良国立博物館"
+        elif holder and r["pref"]:
+            holder = f"{r['pref']}・{holder}"
+        rec = {
+            "raw_catalog_id": None, "base_catalog_id": None, "normalized_catalog_id": None,
+            "volume_index": None, "entity_key": "", "designation": desig, "title": title,
+            "volume_or_part": r["count"], "artist": artist, "era": r["era"], "holder": holder,
+            "gallery": gallery, "start_date": period["start"].isoformat(),
+            "end_date": period["end"].isoformat(), "raw_note": None,
+        }
+        cands = colbase.resolve(title, r["era"], desig) if holder == "奈良国立博物館" else []
+        if len(cands) == 1:
+            cid = cands[0].split(":", 1)[1]
+            base, _, vol = cid.partition("-")
+            rec.update(base_catalog_id=base, normalized_catalog_id=cid,
+                       volume_index=None if vol in ("", "0") else int(vol), entity_key=cands[0])
+        else:
+            rec["entity_key"] = f"ext:{holder or '所蔵者不明'}:{title}:{artist or '作者不詳'}:0"
+            if len(cands) > 1:
+                warnings.append(f"ColBase 候補が複数のため ext: のまま: {title} {r['era']} -> {cands}")
+        items.append(rec)
+    return items
+
+
+def choose_gallery(page: dict, venue_word: str | None) -> str | None:
+    pv = page["venue"]
+    if venue_word and (not pv or venue_word.startswith(pv)):
+        return venue_word
+    return pv or venue_word
+
+
+def write_if_changed(path: Path, doc: dict) -> bool:
+    if path.exists():
+        old = json.loads(path.read_text(encoding="utf-8"))
+        if {k: v for k, v in old.items() if k != "scraped_at"} == \
+                {k: v for k, v in doc.items() if k != "scraped_at"}:
+            return False
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return True
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--today", type=dt.date.fromisoformat, default=dt.datetime.now(JST).date())
+    ap.add_argument("--force", action="store_true", help="会期終了済みの PDF も取り直す")
+    args = ap.parse_args(argv)
+
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    index = json.loads(INDEX_PATH.read_text(encoding="utf-8")) if INDEX_PATH.exists() else {}
+    colbase = ColBase(METADATA_PATH)
+
+    pages = discover_pages(fetch_text(USUAL_INDEX))
+    print(f"名品展ページ: {len(pages)} 件")
+    for url in pages:
+        page = parse_page(url, fetch_text(url))
+        print(f"- {page['title']} ({page['slug']}): 一覧PDF {len(page['pdfs'])} 件")
+        for pdf_url in page["pdfs"]:
+            known = index.get(pdf_url)
+            if known and not args.force and known["end_date"] < args.today.isoformat() \
+                    and (OUT_DIR / known["file"]).exists():
+                print(f"  skip（会期終了）: {pdf_url}")
+                continue
+            warnings: list[str] = []
+            parsed = parse_pdf(pdf_rows(fetch(pdf_url)), page)
+            gallery = choose_gallery(page, parsed["venue_word"])
+            items = build_items(parsed, page, gallery, colbase, warnings)
+            for w in dict.fromkeys(warnings):
+                print(f"  warn: {w}")
+            if not items:
+                print(f"  展示品を読めませんでした: {pdf_url}")
+                continue
+            start = min(i["start_date"] for i in items)
+            end = max(i["end_date"] for i in items)
+            title = f"名品展 {page['title']}"
+            if parsed["feature"]:
+                title += f"（特集展示「{parsed['feature']}」）"
+            fname = f"usual_{start.replace('-', '')}_{page['slug']}.json"
+            doc = {
+                "schema_version": "1.0.0", "institution_code": "narahaku", "venue": "奈良国立博物館",
+                "exhibition_title": title, "is_special": False,
+                "default_start_date": start, "default_end_date": end, "source_url": page["url"],
+                "scraped_at": dt.datetime.now(JST).replace(microsecond=0).isoformat(),
+                "items": items,
+            }
+            changed = write_if_changed(OUT_DIR / fname, doc)
+            n_id = sum(1 for i in items if not i["entity_key"].startswith("ext:"))
+            print(f"  {'更新' if changed else '変更なし'}: {fname}（{start}～{end}、{len(items)} 件、"
+                  f"ColBase番号 {n_id} 件）")
+            index[pdf_url] = {"file": fname, "end_date": end}
+    INDEX_PATH.write_text(json.dumps(dict(sorted(index.items())), ensure_ascii=False, indent=2) + "\n",
+                          encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

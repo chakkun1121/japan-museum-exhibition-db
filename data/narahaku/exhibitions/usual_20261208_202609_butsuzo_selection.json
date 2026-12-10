@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "institution_code": "narahaku",
   "venue": "奈良国立博物館",
-  "exhibition_title": "名品展 ナラハク仏像セレクション－受け継ぎ、未来へ－",
+  "exhibition_title": "名品展 ナラハク仏像セレクション-受け継ぎ、未来へ-",
   "is_special": false,
   "default_start_date": "2026-12-08",
   "default_end_date": "2027-03-28",
   "source_url": "https://www.narahaku.go.jp/exhibition/usual/202609_butsuzo_selection/",
-  "scraped_at": "2026-12-10T17:11:18+09:00",
+  "scraped_at": "2026-12-10T17:17:43+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -21,7 +21,7 @@
       "artist": null,
       "era": "平安時代(9世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -38,7 +38,7 @@
       "artist": null,
       "era": "パキスタン クシャーン朝(2~4世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -55,7 +55,7 @@
       "artist": null,
       "era": "パキスタン クシャーン朝(2~3世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -72,7 +72,7 @@
       "artist": null,
       "era": "中央アジア(7世紀)",
       "holder": "三重・寂照寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -89,7 +89,7 @@
       "artist": null,
       "era": "中国 五胡十六国(4~5世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -106,7 +106,7 @@
       "artist": null,
       "era": "朝鮮半島 統一新羅(8世紀)",
       "holder": "奈良・光明寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -123,7 +123,7 @@
       "artist": null,
       "era": "飛鳥時代(7世紀)",
       "holder": "愛知・正眼寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -140,7 +140,7 @@
       "artist": null,
       "era": "飛鳥時代(7世紀)",
       "holder": "奈良・法起寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -157,7 +157,7 @@
       "artist": null,
       "era": "奈良時代(8世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -174,7 +174,7 @@
       "artist": null,
       "era": "奈良時代(8世紀)",
       "holder": "奈良・西大寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -191,7 +191,7 @@
       "artist": null,
       "era": "飛鳥時代(7世紀)",
       "holder": "奈良・法隆寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -208,7 +208,7 @@
       "artist": null,
       "era": "奈良時代 和銅4年(711)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -225,7 +225,7 @@
       "artist": null,
       "era": "奈良時代(8世紀)",
       "holder": "奈良・薬師寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -242,7 +242,7 @@
       "artist": "春日人万呂作",
       "era": "奈良時代(8世紀)",
       "holder": "奈良・東大寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -259,7 +259,7 @@
       "artist": null,
       "era": "奈良~平安時代(8~9世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -276,7 +276,7 @@
       "artist": null,
       "era": "平安時代(10~11世紀)",
       "holder": "奈良・元興寺町共和会",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -293,7 +293,7 @@
       "artist": null,
       "era": "平安時代(12世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -310,7 +310,7 @@
       "artist": null,
       "era": "平安時代(12世紀)",
       "holder": "滋賀・園城寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -327,7 +327,7 @@
       "artist": null,
       "era": "中国 唐(8世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -344,7 +344,7 @@
       "artist": "快成作",
       "era": "鎌倉時代 建長8年(1256)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -361,7 +361,7 @@
       "artist": null,
       "era": "平安時代(12世紀)",
       "holder": "個人",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -378,7 +378,7 @@
       "artist": null,
       "era": "鎌倉時代(13世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -395,7 +395,7 @@
       "artist": null,
       "era": "鎌倉時代(13世紀)",
       "holder": "京都・峰定寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -412,7 +412,7 @@
       "artist": null,
       "era": "鎌倉時代(13世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -429,7 +429,7 @@
       "artist": null,
       "era": "平安時代(12世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -446,7 +446,7 @@
       "artist": null,
       "era": "平安時代(10世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -463,7 +463,7 @@
       "artist": null,
       "era": "平安時代(12世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -480,7 +480,7 @@
       "artist": null,
       "era": "鎌倉時代(13世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -497,7 +497,7 @@
       "artist": null,
       "era": "鎌倉時代(13~14世紀)",
       "holder": "奈良国立博物館",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -514,7 +514,7 @@
       "artist": null,
       "era": "現代",
       "holder": "公益財団法人美術院",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
@@ -531,7 +531,7 @@
       "artist": null,
       "era": "飛鳥時代(7世紀)",
       "holder": "奈良・新薬師寺",
-      "gallery": "青銅器館2階",
+      "gallery": "青銅器館 2階",
       "start_date": "2026-12-08",
       "end_date": "2027-03-28",
       "raw_note": null
