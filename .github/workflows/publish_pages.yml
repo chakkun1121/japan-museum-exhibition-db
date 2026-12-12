@@ -12,6 +12,7 @@ on:
       - Update TNM exhibition data
       - Update Narahaku exhibition data
       - Update Kyuhaku exhibition data
+      - Update Kyohaku exhibition data
     types: [completed]
   workflow_dispatch:
 

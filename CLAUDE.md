@@ -24,7 +24,7 @@ museum-exhibition-db/
 │   ├── tnm/                        # 東博展示リストのクローラー＆パーサー（scrape_tnm.py, tnm_core.py ほか）
 │   └── build_index.py              # data/ + aliases から dist/ を生成する集計スクリプト
 ├── .github/workflows/
-│   ├── update_{tnm,narahaku,kyuhaku}.yml  # 週1回の館ごとのデータ更新
+│   ├── update_{tnm,narahaku,kyuhaku,kyohaku}.yml  # 週1回の館ごとのデータ更新
 │   ├── check_special.yml           # 未収録の特別展を issue にする
 │   └── publish_pages.yml           # dist/ の生成＆Pages公開
 └── dist/                           # 【自動生成専用・手動編集禁止】CDN/Pages配信用JSON

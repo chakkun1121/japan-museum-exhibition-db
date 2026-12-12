@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kyohaku",
+  "venue": "京都国立博物館",
+  "exhibition_title": "名品ギャラリー「禅寺の障壁画 ―大徳寺大仙院と相阿弥」",
+  "is_special": false,
+  "default_start_date": "2027-02-23",
+  "default_end_date": "2027-03-22",
+  "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/",
+  "scraped_at": "2026-12-12T21:00:51+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:京都・大仙院:瀟湘八景図:相阿弥筆:0",
+      "designation": "important-cultural-property",
+      "title": "瀟湘八景図",
+      "volume_or_part": "16幅",
+      "artist": "相阿弥筆",
+      "era": null,
+      "holder": "京都・大仙院",
+      "gallery": "2F-3展示室",
+      "start_date": "2027-02-23",
+      "end_date": "2027-03-22",
+      "raw_note": null
+    }
+  ]
+}

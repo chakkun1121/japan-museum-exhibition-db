@@ -191,7 +191,7 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 ### 出典
 
-国宝の情報は、「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）を加工して作成しています（[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由）。この部分の利用には出典の表記が必要で、CC0 の対象ではありません。
+国宝の情報は、「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）を加工して作成しています（[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由）。取り込んでいるのは名称・員数・所有者などの事実だけで、解説文や画像は含みません。[文部科学省ウェブサイト利用規約](https://www.mext.go.jp/b_menu/1351168.htm)は、数値データや簡単な表は著作権の対象ではないとしています。出典の表記は残します。
 
 ## dist/ の生成方法
 
@@ -215,6 +215,7 @@ GitHub Actions を役割ごとに分けています（いずれも手動実行�
 | `update_tnm.yml` | 水曜 12:00 | 東博の展示一覧を取得して `data/` をコミット |
 | `update_narahaku.yml` | 水曜 12:20 | 奈良博 名品展の展示品一覧を取得 |
 | `update_kyuhaku.yml` | 水曜 12:40 | 九博 文化交流展示の展示作品一覧を取得 |
+| `update_kyohaku.yml` | 水曜 12:50 | 京博 名品ギャラリーの展示作品一覧を取得 |
 | `check_special.yml` | 水曜 13:00 | 未収録の特別展を GitHub issue（`missing-exhibition`）にする |
 | `publish_pages.yml` | 上の更新の完了後と `main` への push 時 | `dist/` を再生成して GitHub Pages にデプロイ |
 
