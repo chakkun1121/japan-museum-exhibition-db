@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""data/tnm/exhibitions/・data/tnm/special_exhibitions/・data/narahaku/exhibitions/ から
+"""data/tnm/exhibitions/・data/tnm/special_exhibitions/・data/{narahaku,kyuhaku}/exhibitions/ から
 配信用の逆引きJSON（dist/）を生成する。
 
 使い方:
@@ -33,6 +33,7 @@ SPECIAL_DIR = ROOT / "data" / "tnm" / "special_exhibitions"
 # AGENT.md 5.1 の標準形式（1展覧会・会期=1ファイル）で保存している他館のディレクトリ
 STANDARD_DIRS = [
     ROOT / "data" / "narahaku" / "exhibitions",  # 奈良博 特別展・名品展
+    ROOT / "data" / "kyuhaku" / "exhibitions",   # 九博 文化交流展示
 ]
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
