@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/tnm/exhibitions data/narahaku/exhibitions data/narahaku/usual_pdf_index.json data/kyuhaku/exhibitions data/kyuhaku/gallery_cache.json
+          git add -A data
           if git diff --cached --quiet; then
             echo "no data changes"
           else
@@ -59,7 +59,7 @@ jobs:
             git push origin HEAD:main
           fi
 
-      - name: Build dist/ from data/tnm/exhibitions
+      - name: Build dist/ from data/
         run: python3 scripts/build_index.py
 
       - uses: actions/configure-pages@v5

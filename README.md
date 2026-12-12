@@ -176,7 +176,7 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 ## dist/ の生成方法
 
-`dist/` は `data/tnm/exhibitions/*.json` と `data/tnm/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く）、`data/{narahaku,kyuhaku,shozokan}/exhibitions/*.json` から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
+`dist/` は `data/*/exhibitions/*.json` と `data/*/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く。フォルダは自動で検出）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
 `.gitignore` に含まれており、リポジトリにはコミットされません（GitHub Pages のデプロイ時にのみ生成・公開されます）。
 
 ```bash
