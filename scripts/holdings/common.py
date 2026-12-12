@@ -76,7 +76,10 @@ def title_keys(title: str) -> list[str]:
         return _TITLE_SYNONYM.get(t, t)
     s = unicodedata.normalize("NFKC", title or "")
     full = core(re.sub(r"[〈〉()【】<>]", "", s))
-    short = core(re.sub(r"[〈(【<].*?[〉)】>]", "", s))
+    rest, n = s, 1
+    while n:  # 括弧は入れ子になる（〈／（法相宗秘事絵詞）〉）ので内側から除く
+        rest, n = re.subn(r"[〈(【<][^〈〉()【】<>]*[〉)】>]", "", rest)
+    short = core(rest)
     keys = [full] if full else []
     if short != full and len(short) >= 4:
         keys.append(short)
@@ -122,6 +125,7 @@ def volume_number(label: str | None, quantity: str | None = None) -> int | None:
 # 題名と所蔵者が同じでも別の作品（確認して足す）
 _NOT_SAME = {"ext:京都・仁和寺:孔雀明王像:源證筆:0",
              "ext:国(文化庁):和漢朗詠集(色紙):作者不詳:0",  # 指定は「雲紙」の別の本
+             "ext:京都・東寺:両界曼荼羅図:作者不詳:0",  # 東寺には複数あり、どれか分からない
              "ext:皇居三の丸尚蔵館:和漢朗詠集 巻上:尊朝法親王:0"}  # 同上（天正18年の写本）
 
 
@@ -143,11 +147,15 @@ class Matcher:
             return None
         holder, title, artist, vol = parts[1], ":".join(parts[2:-2]), parts[-2], parts[-1]
         # "#1" などは同名の別作品。自賛以外の「〜賛」は同じ画題の別の一幅。
-        if entity_key in _NOT_SAME or "#" in vol or (artist.endswith("賛") and artist != "自賛"):
+        if entity_key in _NOT_SAME or "#" in vol or (artist.endswith("賛") and artist != "自賛") or artist.endswith(("著", "模写")):
             return None
         title, label = split_volume(title, vol)
         h = holder_key(holder)
-        for t in title_keys(title):
+        keys = title_keys(title)
+        # （元禄本）（敷曼荼羅）などは別の本を指すので、括弧の中身を落とした比較はしない
+        if re.search(r"[（(〈【][^（）()〈〉【】]*(?:(?<!承久)本|模|模写|曼荼羅)[）)〉】]", title):
+            keys = keys[:1]
+        for t in keys:
             found = self.index.get((h, t), set())
             if len(found) == 1:
                 key = next(iter(found))

@@ -216,6 +216,7 @@ GitHub Actions を役割ごとに分けています（いずれも手動実行�
 | `update_narahaku.yml` | 水曜 12:20 | 奈良博 名品展の展示品一覧を取得 |
 | `update_kyuhaku.yml` | 水曜 12:40 | 九博 文化交流展示の展示作品一覧を取得 |
 | `update_kyohaku.yml` | 水曜 12:50 | 京博 名品ギャラリーの展示作品一覧を取得 |
+| `update_fujita.yml` | 水曜 13:10 | 藤田美術館の展示一覧を取得 |
 | `check_special.yml` | 水曜 13:00 | 未収録の特別展を GitHub issue（`missing-exhibition`）にする |
 | `publish_pages.yml` | 上の更新の完了後と `main` への push 時 | `dist/` を再生成して GitHub Pages にデプロイ |
 

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tokugawa",
+  "venue": "徳川美術館",
+  "exhibition_title": "特別公開「国宝 源氏物語絵巻 横笛・宿木（二）」",
+  "is_special": true,
+  "default_start_date": "2026-11-14",
+  "default_end_date": "2026-11-29",
+  "source_url": "https://www.tokugawa-art-museum.jp/exhibitions/genji2026/",
+  "scraped_at": "2026-12-13T01:15:18+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": 0,
+      "entity_key": "ext:徳川美術館:源氏物語絵巻:作者不詳:0",
+      "designation": "national-treasure",
+      "title": "源氏物語絵巻",
+      "volume_or_part": "横笛 絵",
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "徳川美術館",
+      "gallery": null,
+      "start_date": "2026-11-14",
+      "end_date": "2026-11-29",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null,
+      "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": 0,
+      "entity_key": "ext:徳川美術館:源氏物語絵巻:作者不詳:0",
+      "designation": "national-treasure",
+      "title": "源氏物語絵巻",
+      "volume_or_part": "宿木（二）絵",
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "徳川美術館",
+      "gallery": null,
+      "start_date": "2026-11-14",
+      "end_date": "2026-11-29",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null,
+      "list_number": null
+    }
+  ]
+}
