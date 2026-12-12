@@ -83,7 +83,7 @@ def load_colbase() -> dict[str, list[str]]:
     index: dict[str, list[str]] = {}
     for key, v in items.items():
         title = re.sub(r"\s", "", unicodedata.normalize("NFKC", v["facts"].get("title") or ""))
-        if v["facts"].get("shozousha") == VENUE:
+        if (v["facts"].get("shozousha") or "").startswith(VENUE):
             index.setdefault(title, []).append(key)
     return index
 

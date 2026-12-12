@@ -7,7 +7,7 @@
   "default_start_date": "2026-12-22",
   "default_end_date": "2027-02-07",
   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2026/12/",
-  "scraped_at": "2026-12-12T21:00:41+09:00",
+  "scraped_at": "2026-12-12T21:34:42+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -147,10 +147,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲569",
+      "normalized_catalog_id": "A甲569",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:九松図扇面:弘旿筆:0",
+      "entity_key": "kyohaku:A甲569",
       "designation": "none",
       "title": "九松図扇面",
       "volume_or_part": "1面",

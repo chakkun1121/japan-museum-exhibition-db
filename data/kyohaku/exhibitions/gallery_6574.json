@@ -7,7 +7,7 @@
   "default_start_date": "2027-01-26",
   "default_end_date": "2027-02-21",
   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/",
-  "scraped_at": "2026-12-12T21:00:46+09:00",
+  "scraped_at": "2026-12-12T21:34:48+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -96,10 +96,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲544",
+      "normalized_catalog_id": "A甲544",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:西湖図屏風:鴎斎筆:0",
+      "entity_key": "kyohaku:A甲544",
       "designation": "important-cultural-property",
       "title": "西湖図屏風",
       "volume_or_part": "6曲1双",

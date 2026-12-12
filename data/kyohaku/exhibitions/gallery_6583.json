@@ -7,7 +7,7 @@
   "default_start_date": "2026-12-22",
   "default_end_date": "2027-01-24",
   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2026/12/",
-  "scraped_at": "2026-12-12T21:00:41+09:00",
+  "scraped_at": "2026-12-12T21:34:42+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -113,10 +113,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "B甲548",
-      "normalized_catalog_id": "B甲548",
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
       "volume_index": null,
-      "entity_key": "kyohaku:B甲548",
+      "entity_key": "ext:京都国立博物館:古今和歌集巻第十二残巻（本阿弥切）:伝小野道風筆:0",
       "designation": "national-treasure",
       "title": "古今和歌集巻第十二残巻（本阿弥切）",
       "volume_or_part": "1巻",

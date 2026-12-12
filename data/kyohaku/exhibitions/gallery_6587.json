@@ -7,7 +7,7 @@
   "default_start_date": "2026-12-22",
   "default_end_date": "2027-02-07",
   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2026/12/",
-  "scraped_at": "2026-12-12T21:00:41+09:00",
+  "scraped_at": "2026-12-12T21:34:42+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -198,10 +198,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "E甲349",
+      "normalized_catalog_id": "E甲349",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:万代屋釜:奥平了保作:0",
+      "entity_key": "kyohaku:E甲349",
       "designation": "none",
       "title": "万代屋釜",
       "volume_or_part": "1口",
@@ -215,10 +215,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "E甲360",
+      "normalized_catalog_id": "E甲360",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:肩衝切合釜 附風炉:伝西村道爺作:0",
+      "entity_key": "kyohaku:E甲360",
       "designation": "none",
       "title": "肩衝切合釜 附風炉",
       "volume_or_part": "1口",
