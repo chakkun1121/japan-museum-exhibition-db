@@ -1,7 +1,7 @@
 # museum-exhibition-db
 
 博物館の展示履歴を収集・構造化し、外部アプリケーションから **管理番号・名寄せキーで展示履歴を逆引きできる** 静的 JSON API として公開するデータ基盤です。
-現在は東京国立博物館（`tnm`）の展示（常設の展示一覧と特別展）を対象としています。
+現在は東京国立博物館（常設の展示一覧と特別展）のほか、奈良国立博物館、九州国立博物館（文化交流展示）、皇居三の丸尚蔵館の一部の展示を対象としています。
 
 「紐解く絵巻物」などの Web サイトから、作品の機関管理番号を指定して展示履歴を取得する用途を想定しています。
 
@@ -176,7 +176,7 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 ## dist/ の生成方法
 
-`dist/` は `data/tnm/exhibitions/*.json` と `data/tnm/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
+`dist/` は `data/tnm/exhibitions/*.json` と `data/tnm/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く）、`data/{narahaku,kyuhaku,shozokan}/exhibitions/*.json` から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
 `.gitignore` に含まれており、リポジトリにはコミットされません（GitHub Pages のデプロイ時にのみ生成・公開されます）。
 
 ```bash
@@ -194,7 +194,7 @@ python3 scripts/build_index.py
 
 ## 既知の制限
 
-- **対象：** 展示会場は現在、東京国立博物館のみです。特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。
+- **対象：** 展示会場は東京国立博物館、奈良国立博物館、九州国立博物館、皇居三の丸尚蔵館です（三の丸尚蔵館はグランドオープン記念特別展のみ）。東京国立博物館の特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。
 - **未実装フィールド：** 常設の展示一覧由来の履歴では `exhibition_title`、`is_special`、`volume_or_part`、`scene_note` が `null` です。
 - **名寄せ未適用：** `alias_group` は常に `null` で、`by_alias` は生成されません（`mappings/aliases.json` が未作成）。
 - **備考欄の扱い：** `raw_note` は展示ページの備考欄をそのまま保存したものです。`build_index.py` は `raw_note` を解釈せず、各作品の `start_date` / `end_date` をそのまま使います。備考欄から個別会期を読み取る処理は、この API 側では行っていません。
