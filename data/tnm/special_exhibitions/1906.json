@@ -1325,10 +1325,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kesadasukimondoutakudensanukikokushutsudo",
+      "normalized_catalog_id": "kesadasukimondoutakudensanukikokushutsudo",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:袈裟襷文銅鐸:作者不詳:0",
+      "entity_key": "work:kesadasukimondoutakudensanukikokushutsudo",
       "designation": "none",
       "title": "袈裟襷文銅鐸",
       "volume_or_part": null,

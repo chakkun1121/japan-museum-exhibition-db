@@ -184,10 +184,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "bujunshibanzou",
+      "normalized_catalog_id": "bujunshibanzou",
       "volume_index": null,
-      "entity_key": "ext:京都・東福寺:無準師範像:自賛:0",
+      "entity_key": "work:bujunshibanzou",
       "designation": "national-treasure",
       "title": "無準師範像",
       "volume_or_part": null,

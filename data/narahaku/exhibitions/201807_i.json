@@ -215,10 +215,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "jouguushoutokuhououteisetsu",
+      "normalized_catalog_id": "jouguushoutokuhououteisetsu",
       "volume_index": null,
-      "entity_key": "ext:京都・知恩院:上宮聖徳法王帝説:作者不詳:0",
+      "entity_key": "work:jouguushoutokuhououteisetsu",
       "designation": "national-treasure",
       "title": "上宮聖徳法王帝説",
       "volume_or_part": "1巻",

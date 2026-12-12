@@ -174,6 +174,25 @@ async function fetchExhibitions(normalizedCatalogId) {
 }
 ```
 
+## 所蔵先データと ID
+
+[data/holdings/works.json](data/holdings/works.json) に、国宝（美術工芸品）968件と、まほろばコレクション（奈良女子大学）掲載の絵巻の所蔵先をまとめています。ここに載る作品は、展示履歴がまだなくても `by_id` で引けます（`exhibitions` が空）。
+
+| ID | 対象 |
+| --- | --- |
+| `{機関コード}:{管理番号}` | 国立文化財機構などの所蔵品で ColBase の番号が分かるもの |
+| `work:{名称の読みのローマ字}` | 管理番号のない原本。例 `/by_base_id/work/shigisanengi.json` |
+| `work:{ローマ字}_{指定番号}` | 読みが同じ別の作品がある場合 |
+| `ext:...` | それ以外（模本や、上の一覧にない作品） |
+
+巻が分かる場合は `-{巻番号}`、特定できない場合は `-0` が付きます。展示データの仮ID（`ext:`）は `python3 scripts/holdings/apply_ids.py` で置き換えます（週次の更新でも実行します）。一覧の作り直し方は [scripts/holdings/build_registry.py](scripts/holdings/build_registry.py) の冒頭を参照してください。
+
+読みのうち `kana_source` が `inferred` のものは、資料で確認していない推定です。
+
+### 出典
+
+国宝の情報は、「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）を加工して作成しています（[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由）。この部分の利用には出典の表記が必要で、CC0 の対象ではありません。
+
 ## dist/ の生成方法
 
 `dist/` は `data/*/exhibitions/*.json` と `data/*/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く。フォルダは自動で検出）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。

@@ -34,12 +34,14 @@
       "raw_note": "一部展示",
       "holder": "奈良・金峯神社",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良・金峯神社:金峯山経塚出土紺紙金字経:作者不詳:0",
-      "entity_key_hash": "7390664e08e4",
+      "catalog_id": "kinpusenkyouzukashutsudokonshikinjikyou_12063",
+      "entity_key": "work:kinpusenkyouzukashutsudokonshikinjikyou_12063",
       "start_date": "2024-04-23",
       "end_date": "2024-05-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "kinpusenkyouzukashutsudokonshikinjikyou_12063",
+      "normalized_catalog_id": "kinpusenkyouzukashutsudokonshikinjikyou_12063",
+      "volume_index": null
     },
     {
       "designation": "national-treasure",
@@ -50,12 +52,14 @@
       "raw_note": "一部展示",
       "holder": "奈良・金峯山寺",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良・金峯山寺:金峯山経塚出土紺紙金字経:作者不詳:0",
-      "entity_key_hash": "43000e8a5fff",
+      "catalog_id": "kinpusenkyouzukashutsudokonshikinjikyou_12020",
+      "entity_key": "work:kinpusenkyouzukashutsudokonshikinjikyou_12020",
       "start_date": "2024-04-23",
       "end_date": "2024-05-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "kinpusenkyouzukashutsudokonshikinjikyou_12020",
+      "normalized_catalog_id": "kinpusenkyouzukashutsudokonshikinjikyou_12020",
+      "volume_index": null
     },
     {
       "designation": "national-treasure",
@@ -242,12 +246,14 @@
       "raw_note": null,
       "holder": "奈良・法隆寺",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良・法隆寺:銅造観音菩薩立像:作者不詳:0",
-      "entity_key_hash": "6f343e2a1ea4",
+      "catalog_id": "douzoukannonbosatsuryuuzou_221",
+      "entity_key": "work:douzoukannonbosatsuryuuzou_221",
       "start_date": "2024-04-23",
       "end_date": "2024-05-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "douzoukannonbosatsuryuuzou_221",
+      "normalized_catalog_id": "douzoukannonbosatsuryuuzou_221",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

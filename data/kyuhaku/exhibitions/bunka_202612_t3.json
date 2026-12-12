@@ -1728,10 +1728,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "bonshou_431",
+      "normalized_catalog_id": "bonshou_431",
       "volume_index": null,
-      "entity_key": "ext:福岡・観世音寺:梵鐘:作者不詳:0",
+      "entity_key": "work:bonshou_431",
       "designation": "national-treasure",
       "title": "梵鐘",
       "volume_or_part": null,

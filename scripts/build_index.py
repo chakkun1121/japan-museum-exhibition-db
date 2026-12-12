@@ -31,6 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
+HOLDINGS = ROOT / "data" / "holdings" / "works.json"  # 所蔵先（scripts/holdings/）
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
 
@@ -81,7 +82,12 @@ def load_exhibitions(input_dir: Path) -> list[dict]:
             entity_key = item.get("entity_key")
             if not entity_key:
                 continue
+            # 管理番号のない原本は所蔵先データの ID（work:...）に置き換え済み
+            namespace = entity_key.partition(":")[0]
             records.append({
+                "institution": None if namespace == "ext" else namespace,
+                "base_catalog_id": item.get("base_catalog_id") if namespace == "work" else None,
+                "volume_index": item.get("volume_index"),
                 "source_url": data.get("source"),
                 "gallery": location.get("room"),
                 "hall": location.get("hall"),
@@ -138,7 +144,8 @@ def load_special_exhibitions(input_dir: Path, use_item_ids: bool = False) -> lis
                 "entity_key": entity_key,
                 "institution": None if institution == "ext" else institution,
                 "catalog_id": None if institution == "ext" else catalog_id,
-                "base_catalog_id": item.get("base_catalog_id") if use_item_ids else None,
+                "base_catalog_id": (item.get("base_catalog_id")
+                                    if use_item_ids or institution == "work" else None),
                 "volume_index": item.get("volume_index"),
             })
     return records
@@ -229,6 +236,20 @@ def main() -> int:
                 "holder": rec["item"].get("holder"),
                 "artist": rec["item"].get("artist"),
             })
+
+    # 所蔵先データの作品は、展示履歴がまだなくても引けるようにする
+    holdings = json.loads(HOLDINGS.read_text(encoding="utf-8"))["items"] if HOLDINGS.exists() else {}
+    for key, work in holdings.items():
+        inst, _, cid = key.partition(":")
+        info = {"title": work.get("title"), "holder": work.get("holder"), "artist": None}
+        if inst == "ext":
+            by_ext.setdefault(key, [])
+            meta.setdefault(key, info)
+        else:
+            by_id.setdefault((inst, cid), [])
+            by_base.setdefault((inst, cid), [])
+            for m in (meta.setdefault(key, info), base_meta.setdefault((inst, cid), info)):
+                m["holder"] = m["holder"] or info["holder"]  # 展示データに所蔵者がなければ補う
 
     # 出力先を作り直す（dist は生成物なので丸ごと置き換える）
     if DIST.exists():
