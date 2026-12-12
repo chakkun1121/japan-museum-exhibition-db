@@ -91,7 +91,7 @@ def list_narahaku() -> list[dict]:
     out = []
     for block in page.split('class="wp-block-columns exhibition-box"')[1:]:
         # 特集展示（thematic_exhibition）は名品展の一部なので対象外
-        if not re.search(r'class="label (?:special|feature)_exhibition"', block):
+        if not re.search(r'class="label (?:special|feature)(?:_exhibition)?"', block):
             continue
         title = re.search(r'class="exhibition-txt">(.*?)</p>', block, re.S)
         period = re.search(r'class="kaiki-txt">(.*?)</p>', block, re.S)
