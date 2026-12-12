@@ -24,7 +24,9 @@ museum-exhibition-db/
 │   ├── tnm/                        # 東博展示リストのクローラー＆パーサー（scrape_tnm.py, tnm_core.py ほか）
 │   └── build_index.py              # data/ + aliases から dist/ を生成する集計スクリプト
 ├── .github/workflows/
-│   └── publish_pages.yml           # 週1回のTNM更新（スクレイピング）＆Pages公開
+│   ├── update_{tnm,narahaku,kyuhaku}.yml  # 週1回の館ごとのデータ更新
+│   ├── check_special.yml           # 未収録の特別展を issue にする
+│   └── publish_pages.yml           # dist/ の生成＆Pages公開
 └── dist/                           # 【自動生成専用・手動編集禁止】CDN/Pages配信用JSON
     ├── by_id/tnm/
     │   └── A-11871-1.json          # 枝番統一後の1巻（1アイテム）単位の展示履歴
@@ -61,9 +63,9 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 * **会期前〜会期中（既存JSONの `default_end_date >= 実行日`）:** 展示替え直前に備考欄（「〇月〇日より場面替え」や展示変更）が追記されることがあるため、再取得して `{id}.json` を上書き更新する。
 
 
-3. **定期実行スケジュール（`.github/workflows/publish_pages.yml`）:**
-* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に定期実行する（`workflow_dispatch` による手動実行も有効化）。
-* 実行後、`build_index.py` を続けて実行し、差分がある場合のみ自動コミット＆プッシュする。
+3. **定期実行スケジュール（`.github/workflows/`）:**
+* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に定期実行する（`update_tnm.yml`。`workflow_dispatch` による手動実行も有効化）。ビルド時間の制限を避けるため、ワークフローは館・役割ごとに分ける。
+* 差分がある場合のみ自動コミット＆プッシュし、完了後に `publish_pages.yml` が `build_index.py` を実行して公開する。
 
 ## 4. データ正規化・パースルール
 
