@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "hounenshounineden",
+      "normalized_catalog_id": "hounenshounineden-42",
       "volume_index": 42,
-      "entity_key": "ext:京都・知恩院:法然上人絵伝:作者不詳:42",
+      "entity_key": "work:hounenshounineden-42",
       "designation": "national-treasure",
       "title": "法然上人絵伝",
       "volume_or_part": "巻第四十二",

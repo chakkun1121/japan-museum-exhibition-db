@@ -109,7 +109,7 @@
   "kyohaku:A甲229": {
    "title": "紙本著色餓鬼草紙",
    "kana": "がきぞうし",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "独立行政法人国立文化財機構",
    "storage": "京都国立博物館",
    "designation": "national-treasure",
@@ -614,7 +614,7 @@
   "tnm:A-10471": {
    "title": "紙本墨画松林図〈長谷川等伯筆／六曲屏風〉",
    "kana": "しょうりんず",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "独立行政法人国立文化財機構",
    "storage": "東京国立博物館",
    "designation": "national-treasure",
@@ -625,7 +625,7 @@
   "tnm:A-10476": {
    "title": "紙本著色餓鬼草紙〈／（絵十図）〉",
    "kana": "がきぞうし",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "独立行政法人国立文化財機構",
    "storage": "東京国立博物館",
    "designation": "national-treasure",
@@ -1705,7 +1705,7 @@
   "work:bandainagonekotoba": {
    "title": "紙本著色伴大納言絵詞",
    "kana": "ばんだいなごんえことば",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "公益財団法人出光美術館",
    "storage": "公益財団法人出光美術館",
    "designation": "national-treasure",
@@ -2043,7 +2043,7 @@
   "work:choujuujinbutsugiga": {
    "title": "紙本墨画鳥獣人物戯画",
    "kana": "ちょうじゅうじんぶつぎが",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "宗教法人高山寺",
    "designation": "national-treasure",
    "quantity": "4巻",
@@ -2972,7 +2972,7 @@
   "work:fuujinraijinzu": {
    "title": "紙本金地著色風神雷神図〈俵屋宗達筆／二曲屏風〉",
    "kana": "ふうじんらいじんず",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "建仁寺",
    "designation": "national-treasure",
    "quantity": "一双",
@@ -3069,7 +3069,7 @@
   "work:genjousanzoue": {
    "title": "紙本著色玄奘三蔵絵〈／（法相宗秘事絵詞）〉",
    "kana": "げんじょうさんぞうえ",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "公益財団法人藤田美術館",
    "storage": "公益財団法人藤田美術館",
    "designation": "national-treasure",
@@ -3705,7 +3705,7 @@
   "work:hounenshounineden": {
    "title": "紙本著色法然上人絵伝〈／詞伏見天皇外 七筆〉",
    "kana": "ほうねんしょうにんえでん",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "知恩院",
    "designation": "national-treasure",
    "quantity": "48巻",
@@ -4169,7 +4169,7 @@
   "work:kakitsubatazu": {
    "title": "紙本金地著色燕子花図〈尾形光琳筆／六曲屏風〉",
    "kana": "かきつばたず",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "公益財団法人根津美術館",
    "storage": "公益財団法人根津美術館",
    "designation": "national-treasure",
@@ -4623,7 +4623,7 @@
   "work:kegongojuugoshoemaki": {
    "title": "紙本著色華厳五十五所絵巻",
    "kana": "けごんごじゅうごしょえまき",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "東大寺",
    "designation": "national-treasure",
    "quantity": "1巻",
@@ -4643,7 +4643,7 @@
   "work:kegonshuusoshieden": {
    "title": "紙本著色華厳宗祖師絵伝〈／（華厳縁起）〉",
    "kana": "けごんしゅうそしえでん",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "宗教法人高山寺",
    "designation": "national-treasure",
    "quantity": "７巻",
@@ -4924,7 +4924,7 @@
   "work:kitanotenjinengi": {
    "title": "紙本著色北野天神縁起",
    "kana": "きたのてんじんえんぎ",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "北野天満宮",
    "designation": "national-treasure",
    "quantity": "8巻",
@@ -7454,7 +7454,7 @@
   "work:rakuchuurakugaizu": {
    "title": "紙本金地著色洛中洛外図〈狩野永徳筆／六曲屏風〉",
    "kana": "らくちゅうらくがいず",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "米沢市",
    "storage": "米沢市上杉博物館",
    "designation": "national-treasure",
@@ -7516,7 +7516,7 @@
   "work:rishukyou": {
    "title": "白描絵料紙理趣経",
    "kana": "りしゅきょう",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "財団法人五島美術館",
    "storage": "財団法人五島美術館",
    "designation": "national-treasure",
@@ -9300,7 +9300,7 @@
   "work:taimamandaraengi": {
    "title": "紙本著色当麻曼荼羅縁起",
    "kana": "たいままんだらえんぎ",
-   "kana_source": "inferred",
+   "kana_source": "source",
    "holder": "光明寺",
    "designation": "national-treasure",
    "quantity": "2巻",
@@ -10104,10 +10104,10 @@
    "designation_id": "201/00011037",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011037"
   },
-  "work:zuijinteikiemaki": {
+  "work:zuishinteikiemaki": {
    "title": "紙本淡彩随身庭騎絵巻",
-   "kana": "ずいじんていきえまき",
-   "kana_source": "inferred",
+   "kana": "ずいしんていきえまき",
+   "kana_source": "source",
    "holder": "公益財団法人大倉文化財団",
    "designation": "national-treasure",
    "quantity": "1巻",

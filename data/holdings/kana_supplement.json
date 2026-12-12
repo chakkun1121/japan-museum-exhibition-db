@@ -1,8 +1,8 @@
 {
  "60": {
   "kana": "けごんしゅうそしえでん",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/kegonsoshi.md"
  },
  "89": {
   "kana": "しゅうもしゅくあいれんず",
@@ -36,8 +36,8 @@
  },
  "144": {
   "kana": "けごんごじゅうごしょえまき",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/kegongozyuugosyo.md"
  },
  "160": {
   "kana": "でんたいしゃくてんまんだらず",
@@ -81,8 +81,8 @@
  },
  "154": {
   "kana": "げんじょうさんぞうえ",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/genjosanzo.md"
  },
  "24": {
   "kana": "せんめんほけきょうさっし",
@@ -106,8 +106,8 @@
  },
  "104": {
   "kana": "きたのてんじんえんぎ",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/kitanotenzinengi.md"
  },
  "106": {
   "kana": "りょうかいまんだらず",
@@ -116,8 +116,8 @@
  },
  "118": {
   "kana": "ほうねんしょうにんえでん",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/hounensyounineden.md"
  },
  "13": {
   "kana": "けいいんしょうちくず",
@@ -196,13 +196,13 @@
  },
  "48": {
   "kana": "ふうじんらいじんず",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%A5%9E%E9%9B%B7%E7%A5%9E%E5%9B%B3"
  },
  "51": {
   "kana": "ちょうじゅうじんぶつぎが",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/chojujinbutsugiga.md"
  },
  "58": {
   "kana": "えいんがきょう",
@@ -211,8 +211,8 @@
  },
  "84": {
   "kana": "がきぞうし",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/gakizoushi.md"
  },
  "93": {
   "kana": "こんこうみょうきょう",
@@ -266,8 +266,8 @@
  },
  "122": {
   "kana": "たいままんだらえんぎ",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/taimamandara.md"
  },
  "148": {
   "kana": "とううんしせつず",
@@ -306,8 +306,8 @@
  },
  "121": {
   "kana": "りしゅきょう",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%90%86%E8%B6%A3%E7%B5%8C"
  },
  "129": {
   "kana": "じごくぞうし",
@@ -336,8 +336,8 @@
  },
  "31": {
   "kana": "がきぞうし",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/gakizoushi.md"
  },
  "33": {
   "kana": "せっしょうず",
@@ -356,8 +356,8 @@
  },
  "5": {
   "kana": "ばんだいなごんえことば",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E4%BC%B4%E5%A4%A7%E7%B4%8D%E8%A8%80%E7%B5%B5%E8%A9%9E"
  },
  "54": {
   "kana": "ろくそきょうたんず",
@@ -366,8 +366,8 @@
  },
  "56": {
   "kana": "しょうりんず",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9E%97%E5%9B%B3%E5%B1%8F%E9%A2%A8"
  },
  "57": {
   "kana": "ろうかくさんすいず",
@@ -395,9 +395,9 @@
   "source": null
  },
  "74": {
-  "kana": "ずいじんていきえまき",
-  "confidence": "inferred",
-  "source": null
+  "kana": "ずいしんていきえまき",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/zuijinteiki.md"
  },
  "75": {
   "kana": "かかゆうらくず",
@@ -406,8 +406,8 @@
  },
  "8": {
   "kana": "かきつばたず",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%AD%90%E8%8A%B1%E5%9B%B3"
  },
  "87": {
   "kana": "ぜんきずだんかん",
@@ -431,8 +431,8 @@
  },
  "10332": {
   "kana": "らくちゅうらくがいず",
-  "confidence": "inferred",
-  "source": null
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%B4%9B%E4%B8%AD%E6%B4%9B%E5%A4%96%E5%9B%B3"
  },
  "874": {
   "kana": "こんこうみょうさいしょうおうきょうこんじほうとうまんだらず",
