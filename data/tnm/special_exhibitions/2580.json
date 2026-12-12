@@ -847,10 +847,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ichijirendaihokekyou_638",
+      "normalized_catalog_id": "ichijirendaihokekyou_638",
       "volume_index": null,
-      "entity_key": "ext:奈良・大和文華館:一字蓮台法華経:作者不詳:0",
+      "entity_key": "work:ichijirendaihokekyou_638",
       "designation": "national-treasure",
       "title": "一字蓮台法華経",
       "volume_or_part": null,

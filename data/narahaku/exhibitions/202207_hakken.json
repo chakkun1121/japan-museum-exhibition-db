@@ -368,10 +368,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "fudoumyououzou_103",
+      "normalized_catalog_id": "fudoumyououzou_103",
       "volume_index": null,
-      "entity_key": "ext:滋賀・園城寺:不動明王像:作者不詳:0",
+      "entity_key": "work:fudoumyououzou_103",
       "designation": "important-cultural-property",
       "title": "不動明王像",
       "volume_or_part": "1軀",

@@ -88,10 +88,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kachoumakiekyousoku",
+      "normalized_catalog_id": "kachoumakiekyousoku",
       "volume_index": null,
-      "entity_key": "ext:藤田美術館:花蝶蒔絵挾軾:作者不詳:0",
+      "entity_key": "work:kachoumakiekyousoku",
       "designation": "national-treasure",
       "title": "花蝶蒔絵挾軾",
       "volume_or_part": null,

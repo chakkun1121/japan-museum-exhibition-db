@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "saimonshingetsuzu",
+      "normalized_catalog_id": "saimonshingetsuzu",
       "volume_index": null,
-      "entity_key": "ext:藤田美術館:柴門新月図:作者不詳:0",
+      "entity_key": "work:saimonshingetsuzu",
       "designation": "national-treasure",
       "title": "柴門新月図",
       "volume_or_part": null,
@@ -107,10 +107,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "murasakishikibunikkiekotoba_138",
+      "normalized_catalog_id": "murasakishikibunikkiekotoba_138",
       "volume_index": null,
-      "entity_key": "ext:藤田美術館:紫式部日記絵詞:作者不詳:0",
+      "entity_key": "work:murasakishikibunikkiekotoba_138",
       "designation": "national-treasure",
       "title": "紫式部日記絵詞",
       "volume_or_part": null,

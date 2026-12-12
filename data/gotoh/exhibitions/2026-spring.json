@@ -1265,10 +1265,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "genjimonogatariemaki_37",
+      "normalized_catalog_id": "genjimonogatariemaki_37",
       "volume_index": null,
-      "entity_key": "ext:五島美術館:源氏物語絵巻:作者不詳:0",
+      "entity_key": "work:genjimonogatariemaki_37",
       "designation": "national-treasure",
       "title": "源氏物語絵巻",
       "volume_or_part": "鈴虫一・鈴虫二・夕霧・御法",

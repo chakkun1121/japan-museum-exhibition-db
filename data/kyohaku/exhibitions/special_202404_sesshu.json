@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A-1398",
+      "normalized_catalog_id": "A-1398",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:秋冬山水図:雪舟筆:0",
+      "entity_key": "tnm:A-1398",
       "designation": "national-treasure",
       "title": "秋冬山水図",
       "volume_or_part": "2幅対",

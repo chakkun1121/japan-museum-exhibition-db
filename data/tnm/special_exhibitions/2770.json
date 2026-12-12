@@ -320,10 +320,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "sansuizu_59",
+      "normalized_catalog_id": "sansuizu_59",
       "volume_index": null,
-      "entity_key": "ext:京都・高桐院:山水図:李唐筆:0",
+      "entity_key": "work:sansuizu_59",
       "designation": "national-treasure",
       "title": "山水図",
       "volume_or_part": null,

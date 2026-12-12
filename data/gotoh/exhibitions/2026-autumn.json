@@ -1132,10 +1132,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "murasakishikibunikkiekotoba_132",
+      "normalized_catalog_id": "murasakishikibunikkiekotoba_132",
       "volume_index": null,
-      "entity_key": "ext:五島美術館:紫式部日記絵巻:作者不詳:0",
+      "entity_key": "work:murasakishikibunikkiekotoba_132",
       "designation": "national-treasure",
       "title": "紫式部日記絵巻",
       "volume_or_part": "五島本第一・二・三段",

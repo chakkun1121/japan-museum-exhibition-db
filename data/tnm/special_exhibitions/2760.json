@@ -950,10 +950,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "sennyuujikanenso",
+      "normalized_catalog_id": "sennyuujikanenso",
       "volume_index": null,
-      "entity_key": "ext:泉涌寺:泉涌寺勧縁疏:俊芿筆:0",
+      "entity_key": "work:sennyuujikanenso",
       "designation": "national-treasure",
       "title": "泉涌寺勧縁疏",
       "volume_or_part": null,

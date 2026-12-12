@@ -125,10 +125,10 @@
     },
     {
       "raw_catalog_id": "00173",
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "konponhyakuichikonma",
+      "normalized_catalog_id": "konponhyakuichikonma",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:根本百一羯磨 巻第六:作者不詳:0",
+      "entity_key": "work:konponhyakuichikonma",
       "designation": "national-treasure",
       "title": "根本百一羯磨 巻第六",
       "volume_or_part": "1巻",

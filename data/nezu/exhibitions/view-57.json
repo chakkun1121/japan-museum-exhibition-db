@@ -334,10 +334,10 @@
     },
     {
       "raw_catalog_id": "00284",
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "muryougikyou_651",
+      "normalized_catalog_id": "muryougikyou_651",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:無量義経:作者不詳:0",
+      "entity_key": "work:muryougikyou_651",
       "designation": "national-treasure",
       "title": "無量義経",
       "volume_or_part": "1巻",

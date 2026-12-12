@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": "10394",
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "uzurazu",
+      "normalized_catalog_id": "uzurazu",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:鶉図:伝 李安忠筆:0",
+      "entity_key": "work:uzurazu",
       "designation": "national-treasure",
       "title": "鶉図",
       "volume_or_part": "1幅",
@@ -106,10 +106,10 @@
     },
     {
       "raw_catalog_id": "10390",
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "gyosonsekishouzu",
+      "normalized_catalog_id": "gyosonsekishouzu",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:漁村夕照図:牧谿筆:0",
+      "entity_key": "work:gyosonsekishouzu",
       "designation": "national-treasure",
       "title": "漁村夕照図",
       "volume_or_part": "1幅",

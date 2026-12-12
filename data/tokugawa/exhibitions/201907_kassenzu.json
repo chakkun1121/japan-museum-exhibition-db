@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A-9976",
+      "normalized_catalog_id": "A-9976",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:平治物語絵巻:作者不詳:0",
+      "entity_key": "tnm:A-9976",
       "designation": "national-treasure",
       "title": "平治物語絵巻",
       "volume_or_part": "六波羅行幸巻",
@@ -751,10 +751,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "tachi_439",
+      "normalized_catalog_id": "tachi_439",
       "volume_index": null,
-      "entity_key": "ext:徳川美術館:太刀 銘 正恒:作者不詳:0",
+      "entity_key": "work:tachi_439",
       "designation": "national-treasure",
       "title": "太刀 銘 正恒",
       "volume_or_part": null,

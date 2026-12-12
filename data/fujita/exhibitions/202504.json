@@ -259,10 +259,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ryoubudaikyoukantokuzu",
+      "normalized_catalog_id": "ryoubudaikyoukantokuzu",
       "volume_index": null,
-      "entity_key": "ext:藤田美術館:両部大経感得図（龍猛）:藤原宗弘:0",
+      "entity_key": "work:ryoubudaikyoukantokuzu",
       "designation": "national-treasure",
       "title": "両部大経感得図（龍猛）",
       "volume_or_part": null,

@@ -107,10 +107,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "youhentenmokuchawan_423",
+      "normalized_catalog_id": "youhentenmokuchawan_423",
       "volume_index": null,
-      "entity_key": "ext:藤田美術館:曜変天目茶碗:作者不詳:0",
+      "entity_key": "work:youhentenmokuchawan_423",
       "designation": "national-treasure",
       "title": "曜変天目茶碗",
       "volume_or_part": null,

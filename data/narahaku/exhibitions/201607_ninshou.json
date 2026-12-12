@@ -1166,10 +1166,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "tetsuhoutou_430",
+      "normalized_catalog_id": "tetsuhoutou_430",
       "volume_index": null,
-      "entity_key": "ext:奈良・西大寺:鉄宝塔:作者不詳:0",
+      "entity_key": "work:tetsuhoutou_430",
       "designation": "national-treasure",
       "title": "鉄宝塔",
       "volume_or_part": "1基",

@@ -269,10 +269,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "649-0",
+      "normalized_catalog_id": "649-0",
       "volume_index": null,
-      "entity_key": "ext:奈良国立博物館:金剛般若経開題残巻:空海筆:0",
+      "entity_key": "narahaku:649-0",
       "designation": "national-treasure",
       "title": "金剛般若経開題残巻",
       "volume_or_part": null,

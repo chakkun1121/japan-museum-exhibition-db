@@ -164,10 +164,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "genjousanzoue",
+      "normalized_catalog_id": "genjousanzoue-3",
       "volume_index": 3,
-      "entity_key": "ext:藤田美術館:玄奘三蔵絵:高階隆兼:3",
+      "entity_key": "work:genjousanzoue-3",
       "designation": "national-treasure",
       "title": "玄奘三蔵絵",
       "volume_or_part": "第三巻第三段",

@@ -183,10 +183,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "shinsouhishou",
+      "normalized_catalog_id": "shinsouhishou",
       "volume_index": null,
-      "entity_key": "ext:藤田美術館:深窓秘抄:作者不詳:0",
+      "entity_key": "work:shinsouhishou",
       "designation": "national-treasure",
       "title": "深窓秘抄",
       "volume_or_part": null,

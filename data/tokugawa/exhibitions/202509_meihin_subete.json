@@ -3091,10 +3091,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "genjimonogatariemaki_35",
+      "normalized_catalog_id": "genjimonogatariemaki_35",
       "volume_index": null,
-      "entity_key": "ext:徳川美術館:源氏物語絵詞:詞書 伝冷泉為相筆:0",
+      "entity_key": "work:genjimonogatariemaki_35",
       "designation": "important-cultural-property",
       "title": "源氏物語絵詞",
       "volume_or_part": null,

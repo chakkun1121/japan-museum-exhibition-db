@@ -1230,10 +1230,10 @@
       "start_date": "2026-05-12",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "nyuudouudaijinshuu",
+      "normalized_catalog_id": "nyuudouudaijinshuu",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:入道右大臣集:藤原定家補写:0",
+      "entity_key": "work:nyuudouudaijinshuu",
       "raw_note": "⑤～⑧"
     },
     {

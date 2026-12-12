@@ -491,10 +491,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "tachi_293",
+      "normalized_catalog_id": "tachi_293",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:太刀 銘 豊後国行平作:豊後行平:0",
+      "entity_key": "work:tachi_293",
       "designation": "national-treasure",
       "title": "太刀 銘 豊後国行平作",
       "volume_or_part": null,

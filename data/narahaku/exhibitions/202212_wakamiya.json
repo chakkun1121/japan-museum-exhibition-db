@@ -724,10 +724,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kinjiradenkenukigatatachi",
+      "normalized_catalog_id": "kinjiradenkenukigatatachi",
       "volume_index": null,
-      "entity_key": "ext:奈良・春日大社:金地螺鈿毛抜形太刀:作者不詳:0",
+      "entity_key": "work:kinjiradenkenukigatatachi",
       "designation": "national-treasure",
       "title": "金地螺鈿毛抜形太刀",
       "volume_or_part": "1口",

@@ -125,10 +125,10 @@
     },
     {
       "raw_catalog_id": "10301",
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kakitsubatazu",
+      "normalized_catalog_id": "kakitsubatazu",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:燕子花図屏風:尾形光琳筆:0",
+      "entity_key": "work:kakitsubatazu",
       "designation": "national-treasure",
       "title": "燕子花図屏風",
       "volume_or_part": "6曲1双",

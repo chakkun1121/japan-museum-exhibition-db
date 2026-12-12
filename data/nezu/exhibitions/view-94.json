@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": "10394",
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "uzurazu",
+      "normalized_catalog_id": "uzurazu",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:鶉図:李安忠［伝］:0",
+      "entity_key": "work:uzurazu",
       "designation": "national-treasure",
       "title": "鶉図",
       "volume_or_part": "1幅",
