@@ -1,0 +1,49 @@
+name: Update Kyuhaku exhibition data
+
+# 毎週水曜 12:40 JST: 九博の文化交流展示の展示作品一覧を更新する。
+on:
+  schedule:
+    - cron: "40 3 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: write  # データ更新のコミット＆push に必要
+
+concurrency:
+  group: update_kyuhaku
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install poppler-utils (pdftotext)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Update Kyuhaku 文化交流展示 lists
+        run: python3 scripts/kyuhaku/scrape_kyuhaku_bunka.py
+
+
+      - name: Commit and push data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/kyuhaku
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "Update Kyuhaku exhibition data (automated)
+
+          Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
+            git pull --rebase origin main  # 他館の更新と重なった場合に備える
+            git push origin HEAD:main
+          fi

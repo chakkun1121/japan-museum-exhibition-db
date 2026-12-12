@@ -1,0 +1,37 @@
+name: Check missing special exhibitions
+
+# 毎週水曜 13:00 JST: 各館の一覧にある特別展のうち、data/ に無い会期を GitHub issue にする。
+on:
+  schedule:
+    - cron: "0 4 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check_special
+  cancel-in-progress: false
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false  # 1館の失敗で他館を止めない
+      max-parallel: 1   # ラベル作成などの競合を避ける
+      matrix:
+        museum: [tnm, narahaku, kyohaku, kyuhaku, shozokan]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check ${{ matrix.museum }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/special/check_missing.py --museum ${{ matrix.museum }} --issues

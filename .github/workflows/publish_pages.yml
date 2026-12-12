@@ -1,17 +1,22 @@
-name: Update data and publish dist to GitHub Pages
+name: Publish dist to GitHub Pages
 
-# 毎週水曜 12:00 JST（03:00 UTC）と手動実行（workflow_dispatch）で動く。
-# 流れ: 展示を更新（tnm: discover_weekly.py / 奈良博名品展: scrape_narahaku_usual.py / 九博: scrape_kyuhaku_bunka.py）→ 差分があれば data/ をコミットして push
-#       → dist/ を作り直す（build_index.py）→ Pages に配信。
+# data/ から dist/ を作り直して Pages に配信する。データの取得は update_*.yml が行う。
 # 事前に リポジトリ Settings > Pages > Build and deployment > Source を「GitHub Actions」にしておくこと。
-
+# workflow_run を使うのは、Actions（GITHUB_TOKEN）からの push では push トリガーが動かないため。
 on:
-  schedule:
-    - cron: "0 3 * * 3"
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/build_index.py", "mappings/**"]
+  workflow_run:
+    workflows:
+      - Update TNM exhibition data
+      - Update Narahaku exhibition data
+      - Update Kyuhaku exhibition data
+    types: [completed]
   workflow_dispatch:
 
 permissions:
-  contents: write  # データ更新のコミット＆push に必要
+  contents: read
   pages: write
   id-token: write
 
@@ -30,34 +35,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Update exhibition data from tnm.jp
-        run: python3 scripts/tnm/discover_weekly.py
-
-      - name: Install poppler-utils (pdftotext)
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils
-
-      - name: Update Narahaku permanent exhibition (名品展) lists
-        continue-on-error: true  # 奈良博側の失敗で東博の更新・公開を止めない
-        run: python3 scripts/narahaku/scrape_narahaku_usual.py
-
-      - name: Update Kyuhaku 文化交流展示 lists
-        continue-on-error: true  # 九博側の失敗で他館の更新・公開を止めない
-        run: python3 scripts/kyuhaku/scrape_kyuhaku_bunka.py
-
-      - name: Commit and push data changes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data
-          if git diff --cached --quiet; then
-            echo "no data changes"
-          else
-            git commit -m "Update TNM / Narahaku / Kyuhaku exhibition data (automated)
-
-          Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
-            git push origin HEAD:main
-          fi
 
       - name: Build dist/ from data/
         run: python3 scripts/build_index.py
