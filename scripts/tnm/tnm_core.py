@@ -72,23 +72,113 @@ def normalize_text(s: str) -> str:
     return s
 
 
-def normalize_catalog(token: str) -> str:
-    """管理番号内のダッシュ類を '-' に統一し、空白を除く。"""
-    t = unicodedata.normalize("NFKC", token).replace(" ", "")
-    for d in _DASHES:
-        if d != "ー":
-            t = t.replace(d, "-")
-    return t
-
-
-# 末尾にある管理番号（例: A-12318, K-25667-1, F-220-1-1）
-_CATALOG_TAIL = re.compile(r"([A-Z]{1,3}-\d+(?:-\d+)*)\s*$")
-
-
-# 「ー」（長音）は語中で使われるので、番号の区切りとしては「－―‐−–」のみ許す
-_MULTI_TAIL = re.compile(
-    r"([A-Z]{1,3})[-－‐−–‒―]((?:\d+)(?:[-－‐−–‒―]\d+)*)((?:\s*[・･、,]\s*\d+(?:[-－‐−–‒―]\d+)*)*)\s*$"
+# 「所蔵者・寄贈者・列品番号」セルは、番号の前後に寄贈者名や注記が混じり、番号側も
+# 範囲（~）や並記（・ , /）を含むため、セル全体から「番号の式」を探して展開する。
+# 漢字の接頭辞は列品番号ではない東博の台帳番号（写真・図書・館史資料など）。
+_KANJI_PREFIX = r"館史資料|館資|館史|古写真|美写|漢籍|図書帝和|図書|Q-和"
+_PREFIX = rf"(?:(?<![A-Za-z])(?:[A-Z]{{1,3}}|ku)-?(?=\d|[a-e]\d|特\d)|(?:{_KANJI_PREFIX})-?(?=\d|H\d))"
+_SEG = r"(?:\d+[a-z]?|[A-Za-z]\d+|特\d+|X(?![A-Za-z])|付属)"
+_NUM = rf"{_SEG}(?:-{_SEG})*"
+_EXPR = re.compile(
+    rf"{_PREFIX}{_NUM}"
+    rf"(?:\s*[~〜～・･、,/]\s*(?:{_PREFIX}|-?(?=\d)){_NUM})*"
+    r"(?:\s*[~〜～・･、,](?!\s*[他ぁ-ん附付]))?"
 )
+_PREFIX_SPLIT = re.compile(rf"^({_PREFIX})(.*)$")
+# 番号の直後に付く「ほか」などの語（番号側に含め、所蔵者には残さない）
+_QUALIFIER = re.compile(r"^(?:[\s・,、-]*(?:他|ほか|のうち|の内|附属品|付属品|法|\?))+")
+MAX_RANGE = 1000  # これより長い範囲は誤記とみなし、両端だけを採る
+
+
+def _prepare(cell: str) -> str:
+    """番号を探す前の表記ゆれの吸収。"""
+    t = unicodedata.normalize("NFKC", _squash(cell))
+    for d in _DASHES:
+        t = t.replace(d, "-")
+    t = re.sub(r"(?<=[A-Z])ー(?=\d)", "-", t)  # TGー2970（長音は番号の区切りのときだけ）
+    t = re.sub(r"\b([A-Z])-\1-(?=\d)", r"\1-", t)  # J-J-12838
+    # 「N-106-附属」「N-32付属3」「N-46-2付」「J-21473-附2」→ {番号}-付属[-n]
+    t = re.sub(r"(?<=\d)-?(?:付属品|附属品|付属|附属|付|附)-?(\d*)",
+               lambda m: "-付属" + (f"-{m.group(1)}" if m.group(1) else ""), t)
+    t = re.sub(r"(美写\d+)/(\d)(?!\d)", r"\1-\2", t)  # 美写1772/1 は枝番
+    # 「A-10569 A-5048・5049」は A-10569-5048・5049 の誤記
+    return re.sub(r"\bA-10569 A-(?=\d)", "A-10569-", t)
+
+
+def _resolve_part(segs: list[str], prefixed: bool, prev: list[str], first: list[str]) -> list[str]:
+    """並記・範囲の2番目以降（例: 「・314」「,691-5」「~1832」）を完全な番号にする。"""
+    if prefixed:
+        return segs
+    relative = segs[0] == ""  # 「・-103」のような先頭ハイフン
+    segs = [x for x in segs if x]
+    main, last = prev[0], prev[-1]
+    n, k = len(prev), len(segs)
+    if k > 1:
+        if not relative and len(segs[0]) >= len(main):
+            return segs
+        if k == 2 and segs[1] in (last, first[-1]):  # 「-234-102」のように起点を繰り返す表記
+            return prev[:-1] + segs[:1]
+        return prev[:max(1, n - k)] + segs
+    part = segs[0]
+    letter = re.match(r"[a-z]", last)
+    if letter and part.isdigit():  # KU-a053~55
+        return prev[:-1] + [letter.group() + part.zfill(len(last) - 1)]
+    if not relative and n > 1 and part.isdigit() and len(main) >= 3 and len(part) >= len(main) and len(part) > len(last):
+        return [part]  # 「TJ-625-37・4717」の 4717 は別の番号
+    # 下の桁だけの省略（I-19859・60 → 19860、E-5933~36 → 5936）
+    if part.isdigit() and last.isdigit() and len(last) - len(part) >= 2:
+        full = last[:-len(part)] + part
+        if int(full) > int(last):
+            return prev[:-1] + [full]
+        if n == 1:  # 昇順にならなければ枝番（P-1090,40,41 → P-1090-40・41）
+            return prev + [part]
+    return prev[:-1] + [part]
+
+
+def _expand_range(a: list[str], b: list[str]) -> list[list[str]]:
+    """a~b を1番号ずつにする。末尾だけが違う昇順の範囲以外は両端のみ。"""
+    ma, mb = (re.fullmatch(r"([a-z]?)(\d+)", x[-1]) for x in (a, b))
+    if a[:-1] == b[:-1] and ma and mb and ma.group(1) == mb.group(1):
+        lo, hi = int(ma.group(2)), int(mb.group(2))
+        if lo <= hi < lo + MAX_RANGE:
+            width = len(ma.group(2)) if ma.group(1) else 0
+            return [a[:-1] + [ma.group(1) + str(i).zfill(width)] for i in range(lo, hi + 1)]
+    return [a, b]
+
+
+def _join_id(prefix: str, segs: list[str]) -> str:
+    prefix = prefix.rstrip("-")
+    if prefix.lower() == "ku":  # ku-a2 → KU-a002（ColBase の表記）
+        segs = [re.sub(r"^([a-e])(\d+)$", lambda m: m.group(1) + m.group(2).zfill(3), x) for x in segs]
+        return "KU-" + "-".join(segs)
+    if re.fullmatch(r"[A-Z]{1,3}", prefix):
+        if segs[0].isdigit():
+            segs = [str(int(segs[0])), *segs[1:]]  # TJ-0625 → TJ-625
+        return f"{prefix}-" + "-".join(segs)
+    return prefix + "-".join(segs)  # 漢字の台帳番号（古写真1000、図書000-267）
+
+
+def expand_catalog(expr: str) -> list[str]:
+    """番号の式を、1番号ずつの管理番号にする（AGENT.md 4.1「1巻=1レコード」）。"""
+    tokens = re.split(r"\s*([~〜～・･、,/])\s*", expr)
+    ids: list[str] = []
+    prefix, prev, first = "", [], []
+    for i in range(0, len(tokens), 2):
+        token = tokens[i].strip()
+        if not token:
+            continue
+        m = _PREFIX_SPLIT.match(token)
+        if m:
+            prefix, token = m.group(1), m.group(2)
+        segs = _resolve_part(token.split("-"), bool(m), prev, first) if prev else token.split("-")
+        first = first or segs
+        if i and tokens[i - 1] in "~〜～":
+            for x in _expand_range(prev, segs)[1:]:
+                ids.append(_join_id(prefix, x))
+        else:
+            ids.append(_join_id(prefix, segs))
+        prev = segs
+    return list(dict.fromkeys(ids))
 
 
 def split_owner_catalog(cell: str) -> tuple[str | None, str | None, list[str]]:
@@ -96,26 +186,29 @@ def split_owner_catalog(cell: str) -> tuple[str | None, str | None, list[str]]:
 
     例: 「ウィーン万国博覧会事務局引継 K-25667-1」
       -> holder="ウィーン万国博覧会事務局引継", raw="K-25667-1", ids=["K-25667-1"]
-    複数番号（例: 「F-17313･17314」）は1番号ずつに分解する（接頭辞は共通とみなす）。
-    番号が無い場合（個人蔵など）は ids が空リスト。
+    範囲（A-10569-1830~1832）や並記（F-17313･17314）は1番号ずつに展開する。
+    番号の後ろの注記（原本=…、原品=…）は holder に含める。
+    番号が無い場合（個人蔵など）は ids が空リストで、holder はセルの文字列そのまま。
     """
     text = _squash(cell)
     if not text:
         return None, None, []
-    # 全角英数字だけ半角にする（長音「ー」は変換しない）
-    nfkc = unicodedata.normalize("NFKC", text)
-    m = _MULTI_TAIL.search(nfkc)
+    t = _prepare(text)
+    m = _EXPR.search(t)
     if not m:
-        return _squash(nfkc), None, []
-    prefix = m.group(1)
-    holder = _squash(nfkc[: m.start(1)]) or None
-    raw_token = normalize_catalog(nfkc[m.start(1):m.end()])
-    ids = [f"{prefix}-{normalize_catalog(m.group(2))}"]
-    for part in re.split(r"[・･、,]", m.group(3) or ""):
-        part = part.strip()
-        if part:
-            ids.append(f"{prefix}-{normalize_catalog(part)}")
-    return holder, raw_token, ids
+        return _squash(unicodedata.normalize("NFKC", text)), None, []
+    before, rest = t[:m.start()], t[m.end():]
+    q = _QUALIFIER.match(rest)
+    qualifier = q.group() if q else ""
+    rest = rest[len(qualifier):]
+    # 番号直後の括弧: 旧番号（F-2 や 052-4-1）は捨て、人名や原品の注記は holder に残す
+    paren = re.match(r"\s*\(([^()]*)\)", rest)
+    if paren:
+        inner = paren.group(1)
+        rest = ("" if re.fullmatch(r"[A-Za-z0-9・\-]+", inner) else inner + " ") + rest[paren.end():]
+    raw = (m.group() + qualifier).strip()
+    holder = _squash(f"{before} {rest}").replace(" 、", "、").strip(" 、,・:[]") or None
+    return holder, raw, expand_catalog(m.group().strip())
 
 
 def ext_entity_key(holder: str | None, title: str | None, artist: str | None) -> str:

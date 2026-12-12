@@ -1189,10 +1189,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "TB-1203",
+      "normalized_catalog_id": "TB-1203",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:王勃集巻第二十九・第三十:作者不詳:0",
+      "entity_key": "tnm:TB-1203",
       "designation": "national-treasure",
       "title": "王勃集巻第二十九・第三十",
       "volume_or_part": null,

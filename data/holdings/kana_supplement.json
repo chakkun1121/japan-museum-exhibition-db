@@ -1,0 +1,442 @@
+{
+ "60": {
+  "kana": "けごんしゅうそしえでん",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/kegonsoshi.md"
+ },
+ "89": {
+  "kana": "しゅうもしゅくあいれんず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "109": {
+  "kana": "へいけのうきょう",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%AE%B6%E7%B4%8D%E7%B5%8C"
+ },
+ "53": {
+  "kana": "さんすいじんぶつず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "83": {
+  "kana": "こかわでらえんぎ",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B2%89%E6%B2%B3%E5%AF%BA%E7%B8%81%E8%B5%B7%E7%B5%B5%E5%B7%BB"
+ },
+ "107": {
+  "kana": "ふうぞくず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "128": {
+  "kana": "じごくぞうし",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E8%8D%89%E7%B4%99"
+ },
+ "144": {
+  "kana": "けごんごじゅうごしょえまき",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/kegongozyuugosyo.md"
+ },
+ "160": {
+  "kana": "でんたいしゃくてんまんだらず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "161": {
+  "kana": "へきじゃえ",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E8%BE%9F%E9%82%AA%E7%B5%B5"
+ },
+ "178": {
+  "kana": "そうぎょうはちまんしんじんぐうこうごうなかつひめのみことざぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "25": {
+  "kana": "きっしょうてんぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "26": {
+  "kana": "しぎさんえんぎ",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E8%B2%B4%E5%B1%B1%E7%B8%81%E8%B5%B7"
+ },
+ "4231": {
+  "kana": "きしもんじゅぼさつおよびきょうじぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "63": {
+  "kana": "ねざめものがたりえまき",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E5%AF%9D%E8%A6%9A%E7%89%A9%E8%AA%9E%E7%B5%B5%E5%B7%BB"
+ },
+ "138": {
+  "kana": "むらさきしきぶにっきえことば",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E5%BC%8F%E9%83%A8%E6%97%A5%E8%A8%98%E7%B5%B5%E5%B7%BB"
+ },
+ "154": {
+  "kana": "げんじょうさんぞうえ",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/genjosanzo.md"
+ },
+ "24": {
+  "kana": "せんめんほけきょうさっし",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%89%87%E9%9D%A2%E6%B3%95%E8%8F%AF%E7%B5%8C%E5%86%8A%E5%AD%90"
+ },
+ "64": {
+  "kana": "さいもんしんげつず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "79": {
+  "kana": "ごとばてんのうぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "10382": {
+  "kana": "まつにそうかず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "104": {
+  "kana": "きたのてんじんえんぎ",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/kitanotenzinengi.md"
+ },
+ "106": {
+  "kana": "りょうかいまんだらず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "118": {
+  "kana": "ほうねんしょうにんえでん",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/hounensyounineden.md"
+ },
+ "13": {
+  "kana": "けいいんしょうちくず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "135": {
+  "kana": "しんらんしょうにんぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "141": {
+  "kana": "ほうじょうしょうへきが",
+  "confidence": "inferred",
+  "source": null
+ },
+ "146": {
+  "kana": "れんちすいきんず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "155": {
+  "kana": "ほうおうどうちゅうどうへきひが",
+  "confidence": "inferred",
+  "source": null
+ },
+ "19": {
+  "kana": "ひょうねんず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%93%A2%E9%AE%8E%E5%9B%B3"
+ },
+ "22": {
+  "kana": "えいんがきょう",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B5%B5%E5%9B%A0%E6%9E%9C%E7%B5%8C"
+ },
+ "2458": {
+  "kana": "やしょくろうだいず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "34": {
+  "kana": "あまのはしだてず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "3507": {
+  "kana": "ごちにょらいざぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "38": {
+  "kana": "やまいのそうし",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%97%85%E8%8D%89%E7%B4%99"
+ },
+ "44": {
+  "kana": "まつにそうかず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "45": {
+  "kana": "おうふうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "46": {
+  "kana": "まつにうめず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "47": {
+  "kana": "まつにとろろあおいおよびきくず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "48": {
+  "kana": "ふうじんらいじんず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%A5%9E%E9%9B%B7%E7%A5%9E%E5%9B%B3"
+ },
+ "51": {
+  "kana": "ちょうじゅうじんぶつぎが",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/chojujinbutsugiga.md"
+ },
+ "58": {
+  "kana": "えいんがきょう",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B5%B5%E5%9B%A0%E6%9E%9C%E7%B5%8C"
+ },
+ "84": {
+  "kana": "がきぞうし",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/gakizoushi.md"
+ },
+ "93": {
+  "kana": "こんこうみょうきょう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "96": {
+  "kana": "はなぞのてんのうぞう",
+  "confidence": "inferred",
+  "source": null
+ },
+ "117": {
+  "kana": "ふうぞくず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "76": {
+  "kana": "ごぶしんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "77": {
+  "kana": "ごぶしんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "35": {
+  "kana": "げんじものがたりえまき",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E%E7%B5%B5%E5%B7%BB"
+ },
+ "134": {
+  "kana": "こうはくばいず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B4%85%E7%99%BD%E6%A2%85%E5%9B%B3"
+ },
+ "10297": {
+  "kana": "かんざんず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "00011000": {
+  "kana": "じゅうぎず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BE%BF%E5%8D%81%E5%AE%9C"
+ },
+ "115": {
+  "kana": "じゅうべんず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BE%BF%E5%8D%81%E5%AE%9C"
+ },
+ "122": {
+  "kana": "たいままんだらえんぎ",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/taimamandara.md"
+ },
+ "148": {
+  "kana": "とううんしせつず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%9B%B2%E7%AF%A9%E9%9B%AA%E5%9B%B3"
+ },
+ "100": {
+  "kana": "ぜんきずだんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "101": {
+  "kana": "ぎょそんせきしょうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "102": {
+  "kana": "えんじばんしょうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "111": {
+  "kana": "ちくさいどくしょず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "112": {
+  "kana": "へいじものがたりえことば",
+  "confidence": "inferred",
+  "source": null
+ },
+ "113": {
+  "kana": "えいんがきょう",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B5%B5%E5%9B%A0%E6%9E%9C%E7%B5%8C"
+ },
+ "121": {
+  "kana": "りしゅきょう",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%90%86%E8%B6%A3%E7%B5%8C"
+ },
+ "129": {
+  "kana": "じごくぞうし",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E8%8D%89%E7%B4%99"
+ },
+ "131": {
+  "kana": "ぜんきずだんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "132": {
+  "kana": "むらさきしきぶにっきえことば",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E5%BC%8F%E9%83%A8%E6%97%A5%E8%A8%98%E7%B5%B5%E5%B7%BB"
+ },
+ "140": {
+  "kana": "ひのきず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "30": {
+  "kana": "せんめんほけきょうさっし",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%89%87%E9%9D%A2%E6%B3%95%E8%8F%AF%E7%B5%8C%E5%86%8A%E5%AD%90"
+ },
+ "31": {
+  "kana": "がきぞうし",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/gakizoushi.md"
+ },
+ "33": {
+  "kana": "せっしょうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "37": {
+  "kana": "げんじものがたりえまき",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E%E7%B5%B5%E5%B7%BB"
+ },
+ "4920": {
+  "kana": "ぎがくめん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "5": {
+  "kana": "ばんだいなごんえことば",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E4%BC%B4%E5%A4%A7%E7%B4%8D%E8%A8%80%E7%B5%B5%E8%A9%9E"
+ },
+ "54": {
+  "kana": "ろくそきょうたんず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "56": {
+  "kana": "しょうりんず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9E%97%E5%9B%B3%E5%B1%8F%E9%A2%A8"
+ },
+ "57": {
+  "kana": "ろうかくさんすいず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "70": {
+  "kana": "のうりょうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "71": {
+  "kana": "しょうしょうがゆうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "72": {
+  "kana": "しゅうとうさんすいず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "73": {
+  "kana": "かんぷうず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "74": {
+  "kana": "ずいしんていきえまき",
+  "confidence": "source",
+  "source": "/home/ubuntu/emakimono/src/content/emakimono/zuijinteiki.md"
+ },
+ "75": {
+  "kana": "かかゆうらくず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "8": {
+  "kana": "かきつばたず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%AD%90%E8%8A%B1%E5%9B%B3"
+ },
+ "87": {
+  "kana": "ぜんきずだんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "9": {
+  "kana": "げんじものがたりせきやおよびみおつくしず",
+  "confidence": "inferred",
+  "source": null
+ },
+ "90": {
+  "kana": "ぜんきずだんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "91": {
+  "kana": "ぜんきずだんかん",
+  "confidence": "inferred",
+  "source": null
+ },
+ "10332": {
+  "kana": "らくちゅうらくがいず",
+  "confidence": "source",
+  "source": "https://ja.wikipedia.org/wiki/%E6%B4%9B%E4%B8%AD%E6%B4%9B%E5%A4%96%E5%9B%B3"
+ },
+ "874": {
+  "kana": "こんこうみょうさいしょうおうきょうこんじほうとうまんだらず",
+  "confidence": "inferred",
+  "source": null
+ }
+}

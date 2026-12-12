@@ -725,10 +725,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "hokekyoujohon",
+      "normalized_catalog_id": "hokekyoujohon",
       "volume_index": null,
-      "entity_key": "ext:滋賀・宝厳寺:法華経序品〈竹生島経〉:作者不詳:0",
+      "entity_key": "work:hokekyoujohon",
       "designation": "national-treasure",
       "title": "法華経序品〈竹生島経〉",
       "volume_or_part": "1帖",

@@ -907,10 +907,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-05-17",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kengukyouzankan_738",
+      "normalized_catalog_id": "kengukyouzankan_738",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:賢愚経残巻（大聖武）:伝聖武天皇筆:0",
+      "entity_key": "work:kengukyouzankan_738",
       "raw_note": "①～⑤"
     },
     {
@@ -1128,10 +1128,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-05-17",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "juugobanutaawase",
+      "normalized_catalog_id": "juugobanutaawase",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:十五番歌合:藤原伊房筆:0",
+      "entity_key": "work:juugobanutaawase",
       "raw_note": "①～⑤"
     },
     {
@@ -1230,10 +1230,10 @@
       "start_date": "2026-05-12",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "nyuudouudaijinshuu",
+      "normalized_catalog_id": "nyuudouudaijinshuu",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:入道右大臣集:藤原定家補写:0",
+      "entity_key": "work:nyuudouudaijinshuu",
       "raw_note": "⑤～⑧"
     },
     {
@@ -1604,10 +1604,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "tachi_501",
+      "normalized_catalog_id": "tachi_501",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:太刀 銘 光世作（名物 大典太）:◉ 茶皺韋包糸巻太刀、三池光世:0",
+      "entity_key": "work:tachi_501",
       "raw_note": null
     },
     {
@@ -1689,10 +1689,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "katana_500",
+      "normalized_catalog_id": "katana_500",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:刀 無銘 正宗（名物 太郎作正宗）:作者不詳:0",
+      "entity_key": "work:katana_500",
       "raw_note": null
     },
     {
@@ -1706,10 +1706,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "katana_475",
+      "normalized_catalog_id": "katana_475",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:刀 無銘 義弘（名物 富田江）:江義弘:0",
+      "entity_key": "work:katana_475",
       "raw_note": null
     },
     {
@@ -3338,10 +3338,10 @@
       "start_date": "2026-05-12",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ninnajiomurogomotsujitsuroku",
+      "normalized_catalog_id": "ninnajiomurogomotsujitsuroku",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:仁和寺御室御物実録:作者不詳:0",
+      "entity_key": "work:ninnajiomurogomotsujitsuroku",
       "raw_note": "⑤～⑧"
     },
     {
@@ -3355,10 +3355,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "nihonshoki",
+      "normalized_catalog_id": "nihonshoki",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:日本書紀:作者不詳:0",
+      "entity_key": "work:nihonshoki",
       "raw_note": "★"
     },
     {
@@ -3389,10 +3389,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "hokuzanshou",
+      "normalized_catalog_id": "hokuzanshou",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:北山抄:作者不詳:0",
+      "entity_key": "work:hokuzanshou",
       "raw_note": "★"
     },
     {
@@ -3440,10 +3440,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ruijuukokushi",
+      "normalized_catalog_id": "ruijuukokushi",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:類聚国史:作者不詳:0",
+      "entity_key": "work:ruijuukokushi",
       "raw_note": "★"
     },
     {
@@ -3474,10 +3474,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "houshakukyouyouhon",
+      "normalized_catalog_id": "houshakukyouyouhon",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:宝積経要品:足利尊氏・直義・夢窓疎石合筆:0",
+      "entity_key": "work:houshakukyouyouhon",
       "raw_note": null
     },
     {
@@ -3491,10 +3491,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "sanchoushinkan",
+      "normalized_catalog_id": "sanchoushinkan",
       "volume_index": null,
-      "entity_key": "ext:東京・前田育徳会:三朝宸翰:伏見・花園・後醍醐天皇筆:0",
+      "entity_key": "work:sanchoushinkan",
       "raw_note": "★"
     },
     {
@@ -3508,10 +3508,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "toujihyakugoumonjo",
+      "normalized_catalog_id": "toujihyakugoumonjo",
       "volume_index": null,
-      "entity_key": "ext:京都府立京都学・歴彩館:東寺百合文書:⑴ 学衆方第一箱重書目録 （ム函）、祐清遺品注文 （ゆ函）、⑶ 後奈良天皇女房奉書 （ヤ函）、⑷ 織田信長禁制 （せ函）、⑸ 旧収納箱 ニ函 ヌ函:0",
+      "entity_key": "work:toujihyakugoumonjo",
       "raw_note": null
     },
     {

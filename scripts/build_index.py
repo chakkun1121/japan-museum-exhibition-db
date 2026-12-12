@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""data/tnm/exhibitions/・data/tnm/special_exhibitions/・data/{narahaku,kyuhaku}/exhibitions/ から
-配信用の逆引きJSON（dist/）を生成する。
+"""data/ 配下の展示データから配信用の逆引きJSON（dist/）を生成する。
+
+入力は data/*/exhibitions/ と data/*/special_exhibitions/ を自動で拾う（館を足しても登録は不要）。
+data/tnm/exhibitions/ だけは東博の展示一覧の旧形式として読む。
 
 使い方:
   python3 scripts/build_index.py
@@ -29,12 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
-SPECIAL_DIR = ROOT / "data" / "tnm" / "special_exhibitions"
-# AGENT.md 5.1 の標準形式（1展覧会・会期=1ファイル）で保存している他館のディレクトリ
-STANDARD_DIRS = [
-    ROOT / "data" / "narahaku" / "exhibitions",  # 奈良博 特別展・名品展
-    ROOT / "data" / "kyuhaku" / "exhibitions",   # 九博 文化交流展示
-]
+HOLDINGS = ROOT / "data" / "holdings" / "works.json"  # 所蔵先（scripts/holdings/）
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
 
@@ -85,7 +82,12 @@ def load_exhibitions(input_dir: Path) -> list[dict]:
             entity_key = item.get("entity_key")
             if not entity_key:
                 continue
+            # 管理番号のない原本は所蔵先データの ID（work:...）に置き換え済み
+            namespace = entity_key.partition(":")[0]
             records.append({
+                "institution": None if namespace == "ext" else namespace,
+                "base_catalog_id": item.get("base_catalog_id") if namespace == "work" else None,
+                "volume_index": item.get("volume_index"),
                 "source_url": data.get("source"),
                 "gallery": location.get("room"),
                 "hall": location.get("hall"),
@@ -96,6 +98,14 @@ def load_exhibitions(input_dir: Path) -> list[dict]:
                 "catalog_id": item.get("catalog_id"),
             })
     return records
+
+
+def standard_dirs() -> list[Path]:
+    """AGENT.md 5.1 の標準形式（1展覧会・会期=1ファイル）のディレクトリを data/ から探す。"""
+    found = [*ROOT.glob("data/*/exhibitions"), *ROOT.glob("data/*/special_exhibitions")]
+    # 同じ作品の代表 title/holder は最初のレコードから取るので、東博を先に読む
+    return sorted((d for d in found if d.is_dir() and d != INPUT_DIR),
+                  key=lambda d: (d.parent.name != INSTITUTION_CODE, d))
 
 
 def load_special_exhibitions(input_dir: Path, use_item_ids: bool = False) -> list[dict]:
@@ -111,7 +121,11 @@ def load_special_exhibitions(input_dir: Path, use_item_ids: bool = False) -> lis
         data = json.loads(path.read_text(encoding="utf-8"))
         if data.get("status") == "cancelled":
             continue
-        for item in data.get("items", []):
+        items = data.get("items", [])
+        if items and not any(item.get("entity_key") for item in items):
+            # 形式の違うファイルを黙って落とさない
+            raise ValueError(f"{path}: entity_key を持つ作品がありません（AGENT.md 5.1 の形式ではない）")
+        for item in items:
             entity_key = item.get("entity_key")
             if not entity_key:
                 continue
@@ -130,7 +144,8 @@ def load_special_exhibitions(input_dir: Path, use_item_ids: bool = False) -> lis
                 "entity_key": entity_key,
                 "institution": None if institution == "ext" else institution,
                 "catalog_id": None if institution == "ext" else catalog_id,
-                "base_catalog_id": item.get("base_catalog_id") if use_item_ids else None,
+                "base_catalog_id": (item.get("base_catalog_id")
+                                    if use_item_ids or institution == "work" else None),
                 "volume_index": item.get("volume_index"),
             })
     return records
@@ -180,10 +195,10 @@ def main() -> int:
         return 1
 
     now = dt.datetime.now(JST).isoformat(timespec="seconds")
-    records = load_exhibitions(INPUT_DIR) + load_special_exhibitions(SPECIAL_DIR)
-    for d in STANDARD_DIRS:
-        if d.is_dir():
-            records += load_special_exhibitions(d, use_item_ids=True)
+    records = load_exhibitions(INPUT_DIR)
+    for d in standard_dirs():
+        # 東博の特別展は記録側の巻番号に揺れがあるため、管理番号から分割する
+        records += load_special_exhibitions(d, use_item_ids=d.parent.name != INSTITUTION_CODE)
 
     # エントリ（展示履歴）を作り、キーごとに振り分ける
     by_id: dict[tuple[str, str], list[dict]] = {}    # (機関, normalized_catalog_id) -> entries
@@ -221,6 +236,20 @@ def main() -> int:
                 "holder": rec["item"].get("holder"),
                 "artist": rec["item"].get("artist"),
             })
+
+    # 所蔵先データの作品は、展示履歴がまだなくても引けるようにする
+    holdings = json.loads(HOLDINGS.read_text(encoding="utf-8"))["items"] if HOLDINGS.exists() else {}
+    for key, work in holdings.items():
+        inst, _, cid = key.partition(":")
+        info = {"title": work.get("title"), "holder": work.get("holder"), "artist": None}
+        if inst == "ext":
+            by_ext.setdefault(key, [])
+            meta.setdefault(key, info)
+        else:
+            by_id.setdefault((inst, cid), [])
+            by_base.setdefault((inst, cid), [])
+            for m in (meta.setdefault(key, info), base_meta.setdefault((inst, cid), info)):
+                m["holder"] = m["holder"] or info["holder"]  # 展示データに所蔵者がなければ補う
 
     # 出力先を作り直す（dist は生成物なので丸ごと置き換える）
     if DIST.exists():

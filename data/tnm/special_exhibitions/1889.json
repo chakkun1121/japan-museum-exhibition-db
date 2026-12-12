@@ -288,10 +288,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "fugenbosatsuzou",
+      "normalized_catalog_id": "fugenbosatsuzou",
       "volume_index": null,
-      "entity_key": "ext:鳥取・豊乗寺:普賢菩薩像:作者不詳:0",
+      "entity_key": "work:fugenbosatsuzou",
       "designation": "national-treasure",
       "title": "普賢菩薩像",
       "volume_or_part": null,

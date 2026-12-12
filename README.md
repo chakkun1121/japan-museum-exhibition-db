@@ -1,7 +1,7 @@
 # museum-exhibition-db
 
 博物館の展示履歴を収集・構造化し、外部アプリケーションから **管理番号・名寄せキーで展示履歴を逆引きできる** 静的 JSON API として公開するデータ基盤です。
-現在は東京国立博物館（`tnm`）の展示（常設の展示一覧と特別展）を対象としています。
+現在は東京国立博物館（常設の展示一覧と特別展）のほか、奈良国立博物館、九州国立博物館（文化交流展示）、皇居三の丸尚蔵館の一部の展示を対象としています。
 
 「紐解く絵巻物」などの Web サイトから、作品の機関管理番号を指定して展示履歴を取得する用途を想定しています。
 
@@ -174,9 +174,28 @@ async function fetchExhibitions(normalizedCatalogId) {
 }
 ```
 
+## 所蔵先データと ID
+
+[data/holdings/works.json](data/holdings/works.json) に、国宝（美術工芸品）968件と、まほろばコレクション（奈良女子大学）掲載の絵巻の所蔵先をまとめています。ここに載る作品は、展示履歴がまだなくても `by_id` で引けます（`exhibitions` が空）。
+
+| ID | 対象 |
+| --- | --- |
+| `{機関コード}:{管理番号}` | 国立文化財機構などの所蔵品で ColBase の番号が分かるもの |
+| `work:{名称の読みのローマ字}` | 管理番号のない原本。例 `/by_base_id/work/shigisanengi.json` |
+| `work:{ローマ字}_{指定番号}` | 読みが同じ別の作品がある場合 |
+| `ext:...` | それ以外（模本や、上の一覧にない作品） |
+
+巻が分かる場合は `-{巻番号}`、特定できない場合は `-0` が付きます。展示データの仮ID（`ext:`）は `python3 scripts/holdings/apply_ids.py` で置き換えます（週次の更新でも実行します）。一覧の作り直し方は [scripts/holdings/build_registry.py](scripts/holdings/build_registry.py) の冒頭を参照してください。
+
+読みのうち `kana_source` が `inferred` のものは、資料で確認していない推定です。
+
+### 出典
+
+国宝の情報は、「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）を加工して作成しています（[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由）。取り込んでいるのは名称・員数・所有者などの事実だけで、解説文や画像は含みません。[文部科学省ウェブサイト利用規約](https://www.mext.go.jp/b_menu/1351168.htm)は、数値データや簡単な表は著作権の対象ではないとしています。出典の表記は残します。
+
 ## dist/ の生成方法
 
-`dist/` は `data/tnm/exhibitions/*.json` と `data/tnm/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
+`dist/` は `data/*/exhibitions/*.json` と `data/*/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く。フォルダは自動で検出）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
 `.gitignore` に含まれており、リポジトリにはコミットされません（GitHub Pages のデプロイ時にのみ生成・公開されます）。
 
 ```bash
@@ -189,12 +208,23 @@ python3 scripts/build_index.py
 
 ## データの更新タイミング
 
-- GitHub Actions（`.github/workflows/publish_pages.yml`）が **毎週水曜 12:00 JST**（`cron: "0 3 * * 3"`）に実行されます。手動実行（`workflow_dispatch`）も可能です。
-- 実行内容：展示情報の更新（`scripts/tnm/discover_weekly.py`）→ 差分があれば `data/` をコミット → `dist/` を再生成 → GitHub Pages にデプロイ。
+GitHub Actions を役割ごとに分けています（いずれも手動実行も可能です）。
+
+| ワークフロー | 実行（JST） | 内容 |
+| --- | --- | --- |
+| `update_tnm.yml` | 水曜 12:00 | 東博の展示一覧を取得して `data/` をコミット |
+| `update_narahaku.yml` | 水曜 12:20 | 奈良博 名品展の展示品一覧を取得 |
+| `update_kyuhaku.yml` | 水曜 12:40 | 九博 文化交流展示の展示作品一覧を取得 |
+| `update_kyohaku.yml` | 水曜 12:50 | 京博 名品ギャラリーの展示作品一覧を取得 |
+| `update_fujita.yml` | 水曜 13:10 | 藤田美術館の展示一覧を取得 |
+| `check_special.yml` | 水曜 13:00 | 未収録の特別展を GitHub issue（`missing-exhibition`）にする |
+| `publish_pages.yml` | 上の更新の完了後と `main` への push 時 | `dist/` を再生成して GitHub Pages にデプロイ |
+
+特別展の出品リストは自動では取得しません。`check_special.yml` は東博・奈良博・京博・九博・三の丸尚蔵館の一覧を調べ、会期（開始日・終了日）が一致するデータがないものを issue にします。データが追加されると issue は自動で閉じます。
 
 ## 既知の制限
 
-- **対象：** 展示会場は現在、東京国立博物館のみです。特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。
+- **対象：** 展示会場は東京国立博物館、奈良国立博物館、九州国立博物館、皇居三の丸尚蔵館です（三の丸尚蔵館はグランドオープン記念特別展のみ）。東京国立博物館の特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。
 - **未実装フィールド：** 常設の展示一覧由来の履歴では `exhibition_title`、`is_special`、`volume_or_part`、`scene_note` が `null` です。
 - **名寄せ未適用：** `alias_group` は常に `null` で、`by_alias` は生成されません（`mappings/aliases.json` が未作成）。
 - **備考欄の扱い：** `raw_note` は展示ページの備考欄をそのまま保存したものです。`build_index.py` は `raw_note` を解釈せず、各作品の `start_date` / `end_date` をそのまま使います。備考欄から個別会期を読み取る処理は、この API 側では行っていません。
