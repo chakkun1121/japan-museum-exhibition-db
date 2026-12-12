@@ -22,11 +22,11 @@
       "era": "中国・北宋時代 10 ～ 11世紀",
       "holder": "大阪市立美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -41,11 +41,11 @@
       "era": "中国・北宋時代 11世紀",
       "holder": "藤井斉成会有鄰館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -60,11 +60,11 @@
       "era": "原本 中国・五代 10世紀",
       "holder": "黒川古文化研究所",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -80,10 +80,10 @@
       "holder": "澄懐堂美術館",
       "gallery": "展示室1・2・5",
       "start_date": "2023-11-03",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": false,
+      "end_date": "2023-11-19",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -98,11 +98,11 @@
       "era": "中国・北宋～南宋時代 12世紀",
       "holder": "高桐院",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -136,11 +136,11 @@
       "era": "中国・北宋時代 宣和4年（1122）款",
       "holder": "大阪市立美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -156,10 +156,10 @@
       "holder": "東京国立博物館",
       "gallery": "展示室1・2・5",
       "start_date": "2023-11-03",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": false,
+      "end_date": "2023-11-26",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "～ 11/3 11/26"
+      "raw_note": "11/3～11/26"
     },
     {
       "raw_catalog_id": null,
@@ -250,11 +250,11 @@
       "era": "中国・五代 天成4年（929）",
       "holder": "白鶴美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -269,11 +269,11 @@
       "era": "中国・五代 10世紀",
       "holder": "白鶴美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -289,10 +289,10 @@
       "holder": "和泉市久保惣記念美術館",
       "gallery": "展示室1・2・5",
       "start_date": "2023-11-03",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": false,
+      "end_date": "2023-11-19",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -307,11 +307,11 @@
       "era": "中国・北宋時代 太平興国9年（984）",
       "holder": "清凉寺",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -326,11 +326,11 @@
       "era": "中国・北宋時代 10世紀",
       "holder": "清凉寺",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -345,11 +345,11 @@
       "era": "中国・北宋時代 11 ～ 12世紀",
       "holder": "清凉寺",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -402,11 +402,11 @@
       "era": "中国・北宋時代 治平元年（1064）",
       "holder": "京都国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -421,11 +421,11 @@
       "era": "中国・北宋時代 元祐5年（1090）",
       "holder": "京都国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -440,11 +440,11 @@
       "era": "中国・北宋時代 宣和6年（1124）",
       "holder": "東京国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -459,11 +459,11 @@
       "era": "中国・北宋時代 11世紀",
       "holder": "東京国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -478,11 +478,11 @@
       "era": "中国・北宋時代 元豊8年（1085）頃",
       "holder": "メトロポリタン美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -497,11 +497,11 @@
       "era": "中国・北宋時代 至和3年（1056）以前",
       "holder": "メトロポリタン美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -516,11 +516,11 @@
       "era": "中国・北宋時代 11世紀",
       "holder": "東京国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -573,11 +573,11 @@
       "era": "中国・北宋時代 皇祐5年（1053）",
       "holder": "台東区立書道博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -592,11 +592,11 @@
       "era": "中国・北宋時代 11世紀",
       "holder": "東京国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -611,11 +611,11 @@
       "era": "中国・北宋時代 11 ～ 12世紀",
       "holder": "東京国立博物館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -650,10 +650,10 @@
       "holder": "個人蔵",
       "gallery": "展示室1・2・5",
       "start_date": "2023-11-03",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": false,
+      "end_date": "2023-11-19",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -687,11 +687,11 @@
       "era": "日本・平安時代 11世紀",
       "holder": "五島美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -706,11 +706,11 @@
       "era": "日本・平安時代 11 ～ 12世紀",
       "holder": "五島美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
@@ -725,11 +725,11 @@
       "era": "日本・平安時代 11 ～ 12世紀",
       "holder": "根津美術館",
       "gallery": "展示室1・2・5",
-      "start_date": "2023-11-21",
+      "start_date": "2023-11-03",
       "end_date": "2023-12-03",
       "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "植村和堂氏寄贈 ○"
+      "raw_note": "植村和堂氏寄贈"
     },
     {
       "raw_catalog_id": null,
@@ -764,10 +764,10 @@
       "holder": "個人蔵",
       "gallery": "展示室1・2・5",
       "start_date": "2023-11-03",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": false,
+      "end_date": "2023-11-19",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "○"
+      "raw_note": null
     },
     {
       "raw_catalog_id": null,
