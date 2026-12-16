@@ -63,7 +63,7 @@ _MATERIAL = re.compile(
 _TITLE_SYNONYM = {"鳥獣戯画": "鳥獣人物戯画", "一遍聖絵": "一遍上人絵伝", "一遍聖": "一遍上人絵伝"}
 _HOLDER_SYNONYM = {"東寺": "教王護国寺", "徳川黎明会": "徳川美術館", "阪急文化財団": "逸翁美術館"}
 _VOL_WORDS = {"甲": 1, "乙": 2, "丙": 3, "丁": 4, "上": 1, "中": 2, "下": 3,
-              "飛倉": 1, "延喜加持": 2, "尼公": 3}
+              "飛倉": 1, "山崎長者": 1, "延喜加持": 2, "尼公": 3}
 
 
 def title_keys(title: str) -> list[str]:
@@ -96,7 +96,7 @@ def holder_key(holder: str) -> str:
 
 def split_volume(title: str, vol: str) -> tuple[str, str | None]:
     """題名末尾の巻表記を分離する。"""
-    m = re.search(r"[\s　]*(巻第?[0-9一二三四上中下甲乙丙丁]+|[甲乙丙丁上中下]巻|第[0-9一二三四]+巻)$", title)
+    m = re.search(r"[\s　]*(巻第?[0-9一二三四上中下甲乙丙丁]+|[甲乙丙丁上中下]巻|第[0-9一二三四]+巻|(?:飛倉|山崎長者|延喜加持|尼公)の?巻)$", title)
     if m:
         return title[:m.start()], m.group(1)
     return title, None if vol in ("", "0") else vol
@@ -107,7 +107,7 @@ def volume_number(label: str | None, quantity: str | None = None) -> int | None:
     if not label:
         return None
     s = unicodedata.normalize("NFKC", label)
-    s = re.sub(r"^(?:巻第?|第)|[巻帖]$", "", s)
+    s = re.sub(r"^(?:巻第?|第)|[巻帖]$", "", s).removesuffix("の")
     if s == "下" and unicodedata.normalize("NFKC", quantity or "") == "2巻":
         return 2
     m = re.fullmatch(r"([一二三四五六七八九]?)(十)?([一二三四五六七八九]?)", s)
