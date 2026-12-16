@@ -104,9 +104,9 @@ def main() -> int:
                      and m.get("holder") and m["holder"] in (x.get("holder") or "")), None)
         if same:
             items[same]["collection"] = v["collection"]
-        elif m.get("original") is True and m.get("kana"):
+        elif m.get("kana"):  # 模本・原本か不明のものも、所蔵先と読みから work: を付ける
             new.append((slug(m["kana"]), v))
-        else:  # 模本・原本か不明のものは仮ID（AGENT.md 4.2）
+        else:  # 読みが無いものだけ仮ID（AGENT.md 4.2）
             items[f"ext:{m.get('holder') or '所蔵者不明'}:{m['title']}:作者不詳:0"] = v
 
     count = collections.Counter(s for s, _ in new)

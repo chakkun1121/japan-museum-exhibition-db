@@ -1,89 +1,6 @@
 {
  "note": "国宝（美術工芸品）とまほろばコレクション掲載絵巻の所蔵先。事実情報のみ。国宝の出典：「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026-12-07 に利用）を加工して作成",
  "items": {
-  "ext:元興寺:元興寺極楽坊縁起絵巻:作者不詳:0": {
-   "title": "元興寺極楽坊縁起絵巻",
-   "kana": "がんごうじごくらくぼうえんぎえまき",
-   "kana_source": "inferred",
-   "holder": "元興寺",
-   "quantity": "2巻",
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y03/gokuraku/gokurakubou_A.html"
-  },
-  "ext:大智寺:橋柱寺縁起:作者不詳:0": {
-   "title": "橋柱寺縁起",
-   "kana": "きょうちゅうじえんぎ",
-   "kana_source": "inferred",
-   "holder": "大智寺",
-   "original": false,
-   "quantity": "3巻",
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y21/kyouchuji_engi/limes/kyouchuji_engi_1.html"
-  },
-  "ext:川崎大師:蟹満寺縁起絵巻:作者不詳:0": {
-   "title": "蟹満寺縁起絵巻",
-   "kana": "かにまんじえんぎえまき",
-   "kana_source": "inferred",
-   "holder": "川崎大師",
-   "original": false,
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y22/kanimanji_engi/limes/kanimanji_engi.html"
-  },
-  "ext:手向山八幡宮:転害会図会:作者不詳:0": {
-   "title": "転害会図会",
-   "kana": "てがいえずえ",
-   "kana_source": "inferred",
-   "holder": "手向山八幡宮",
-   "quantity": "3巻",
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y12/y12/lime/tengaiezue_1.html"
-  },
-  "ext:朝護孫子寺:信貴山縁起絵巻模本 住吉廣保筆（住吉模本）:作者不詳:0": {
-   "title": "信貴山縁起絵巻模本 住吉廣保筆（住吉模本）",
-   "kana": "しぎさんえんぎえまきもほん",
-   "kana_source": "inferred",
-   "holder": "朝護孫子寺",
-   "storage": "奈良国立博物館",
-   "original": false,
-   "quantity": "3巻",
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y38/shigisanengiemaki_sumiyoshimohon/limes/shigisanengiemaki_sumiyoshimohon1.html"
-  },
-  "ext:談山神社:多武峯縁起絵巻（写本）:作者不詳:0": {
-   "title": "多武峯縁起絵巻（写本）",
-   "kana": "とうのみねえんぎえまき",
-   "kana_source": "inferred",
-   "holder": "談山神社",
-   "original": false,
-   "quantity": "1巻",
-   "holder_confirmed": false,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/shahon/TounomineEngiEmaki.html"
-  },
-  "ext:金峯山寺:花供会式絵巻:作者不詳:0": {
-   "title": "花供会式絵巻",
-   "kana": "はなくえしきえまき",
-   "kana_source": "inferred",
-   "holder": "金峯山寺",
-   "quantity": "2巻",
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y19/hanakuesiki/limes/hanakuesiki_A.html"
-  },
-  "ext:青蓮寺:日張山縁起絵巻:作者不詳:0": {
-   "title": "日張山縁起絵巻",
-   "kana": "ひばりやまえんぎえまき",
-   "kana_source": "inferred",
-   "holder": "青蓮寺",
-   "holder_confirmed": true,
-   "collection": "まほろばコレクション",
-   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y26/hibariyama_engi/limes/hibariyama_engi.html"
-  },
   "kyohaku:A甲227": {
    "title": "絹本著色山水屏風〈／六曲屏風〉",
    "kana": "けんぽんちゃくしょくせんずいびょうぶ",
@@ -3023,6 +2940,16 @@
    "designation_id": "201/117",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/117"
   },
+  "work:gangoujigokurakubouengiemaki": {
+   "title": "元興寺極楽坊縁起絵巻",
+   "kana": "がんごうじごくらくぼうえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "元興寺",
+   "quantity": "2巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y03/gokuraku/gokurakubou_A.html"
+  },
   "work:genjimonogatariemaki_35": {
    "title": "紙本著色源氏物語絵巻（絵十五段、詞十六段）",
    "kana": "げんじものがたりえまき",
@@ -3403,6 +3330,16 @@
    "designation_id": "201/396",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/396"
   },
+  "work:hanakueshikiemaki": {
+   "title": "花供会式絵巻",
+   "kana": "はなくえしきえまき",
+   "kana_source": "inferred",
+   "holder": "金峯山寺",
+   "quantity": "2巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y19/hanakuesiki/limes/hanakuesiki_A.html"
+  },
   "work:hanazonotennouzou": {
    "title": "紙本著色花園天皇像〈豪信筆／〉",
    "kana": "はなぞのてんのうぞう",
@@ -3473,6 +3410,15 @@
    "quantity": "1口",
    "designation_id": "201/341",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/341"
+  },
+  "work:hibariyamaengiemaki": {
+   "title": "日張山縁起絵巻",
+   "kana": "ひばりやまえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "青蓮寺",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y26/hibariyama_engi/limes/hibariyama_engi.html"
   },
   "work:hifuryaku": {
    "title": "秘府略〈巻第八百六十八／〉",
@@ -4258,6 +4204,16 @@
    "quantity": "1巻",
    "designation_id": "201/744",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/744"
+  },
+  "work:kanimanjiengiemaki": {
+   "title": "蟹満寺縁起絵巻",
+   "kana": "かにまんじえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "川崎大師",
+   "original": false,
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y22/kanimanji_engi/limes/kanimanji_engi.html"
   },
   "work:kanjinhonzonshou": {
    "title": "観心本尊抄〈日蓮筆／〉",
@@ -5687,6 +5643,17 @@
    "quantity": "1幅",
    "designation_id": "201/81",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/81"
+  },
+  "work:kyouchuujiengi": {
+   "title": "橋柱寺縁起",
+   "kana": "きょうちゅうじえんぎ",
+   "kana_source": "inferred",
+   "holder": "大智寺",
+   "original": false,
+   "quantity": "3巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y21/kyouchuji_engi/limes/kyouchuji_engi_1.html"
   },
   "work:kyougyoushinshou": {
    "title": "教行信証〈親鸞筆／（坂東本）〉",
@@ -8085,6 +8052,18 @@
    "designation_id": "201/26",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/26"
   },
+  "work:shigisanengiemakimohon": {
+   "title": "信貴山縁起絵巻模本 住吉廣保筆（住吉模本）",
+   "kana": "しぎさんえんぎえまきもほん",
+   "kana_source": "inferred",
+   "holder": "朝護孫子寺",
+   "storage": "奈良国立博物館",
+   "original": false,
+   "quantity": "3巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y38/shigisanengiemaki_sumiyoshimohon/limes/shigisanengiemaki_sumiyoshimohon1.html"
+  },
   "work:shiki_647": {
    "title": "史記〈孝文本紀第十／〉",
    "kana": "しき",
@@ -9613,6 +9592,16 @@
    "designation_id": "201/445",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/445"
   },
+  "work:tegaiezue": {
+   "title": "転害会図会",
+   "kana": "てがいえずえ",
+   "kana_source": "inferred",
+   "holder": "手向山八幡宮",
+   "quantity": "3巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y12/y12/lime/tengaiezue_1.html"
+  },
   "work:tekagamikanbokujou": {
    "title": "手鑑「翰墨城」（三百十一葉）",
    "kana": "てかがみかんぼくじょう",
@@ -9768,6 +9757,17 @@
    "holder_confirmed": true,
    "collection": "まほろばコレクション",
    "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/tounomine/TounomineKenpon_A1.html"
+  },
+  "work:tounomineengiemaki_m": {
+   "title": "多武峯縁起絵巻（写本）",
+   "kana": "とうのみねえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "談山神社",
+   "original": false,
+   "quantity": "1巻",
+   "holder_confirmed": false,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/shahon/TounomineEngiEmaki.html"
   },
   "work:touougishisho": {
    "title": "搨王羲之書（孔侍中帖）",

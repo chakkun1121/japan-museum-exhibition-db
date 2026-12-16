@@ -963,10 +963,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "hibariyamaengiemaki",
+      "normalized_catalog_id": "hibariyamaengiemaki",
       "volume_index": null,
-      "entity_key": "ext:奈良・青蓮寺:日張山縁起:作者不詳:0",
+      "entity_key": "work:hibariyamaengiemaki",
       "designation": "none",
       "title": "日張山縁起",
       "volume_or_part": null,
