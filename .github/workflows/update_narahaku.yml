@@ -2,8 +2,7 @@ name: Update Narahaku exhibition data
 
 # 毎週水曜 12:20 JST: 奈良博の名品展の展示品一覧を更新する。
 on:
-  schedule:
-    - cron: "20 3 * * 3"
+  workflow_call:
   workflow_dispatch:
 
 permissions:

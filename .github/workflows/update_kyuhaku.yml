@@ -2,8 +2,7 @@ name: Update Kyuhaku exhibition data
 
 # 毎週水曜 12:40 JST: 九博の文化交流展示の展示作品一覧を更新する。
 on:
-  schedule:
-    - cron: "40 3 * * 3"
+  workflow_call:
   workflow_dispatch:
 
 permissions:

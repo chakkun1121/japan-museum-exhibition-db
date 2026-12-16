@@ -2,8 +2,7 @@ name: Update TNM exhibition data
 
 # 毎週水曜 12:00 JST（03:00 UTC）: 東博の展示一覧を更新する。
 on:
-  schedule:
-    - cron: "0 3 * * 3"
+  workflow_call:
   workflow_dispatch:
 
 permissions:

@@ -2,8 +2,7 @@ name: Update Kyohaku exhibition data
 
 # 毎週水曜 12:50 JST: 京博の名品ギャラリーの展示作品一覧を更新する。
 on:
-  schedule:
-    - cron: "50 3 * * 3"
+  workflow_call:
   workflow_dispatch:
 
 permissions:

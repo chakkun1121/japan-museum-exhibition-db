@@ -1,0 +1,38 @@
+name: Weekly update
+
+# 毎週水曜 12:00 JST（03:00 UTC）: 各館のデータ更新 → 特別展チェック → サイト公開 を順に実行する。
+# 個別の update_*.yml / check_special.yml / publish_pages.yml も workflow_dispatch で単独実行できる。
+on:
+  schedule:
+    - cron: "0 3 * * 3"
+  workflow_dispatch:
+
+# 呼び出し先が必要とする権限をここで与える（呼び出し先は呼び出し元を超える権限を持てない）。
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  tnm:
+    uses: ./.github/workflows/update_tnm.yml
+  narahaku:
+    uses: ./.github/workflows/update_narahaku.yml
+  kyohaku:
+    uses: ./.github/workflows/update_kyohaku.yml
+  kyuhaku:
+    uses: ./.github/workflows/update_kyuhaku.yml
+  fujita:
+    uses: ./.github/workflows/update_fujita.yml
+
+  # 1館が失敗しても残りは続ける（!cancelled()）。更新後のデータを見て未収録の特別展を判定する。
+  check_special:
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita]
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/check_special.yml
+
+  publish:
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita]
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/publish_pages.yml

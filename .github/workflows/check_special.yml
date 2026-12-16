@@ -2,8 +2,7 @@ name: Check missing special exhibitions
 
 # 毎週水曜 13:00 JST: 各館の一覧にある特別展のうち、data/ に無い会期を GitHub issue にする。
 on:
-  schedule:
-    - cron: "0 4 * * 3"
+  workflow_call:
   workflow_dispatch:
 
 permissions:

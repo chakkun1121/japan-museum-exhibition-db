@@ -2,8 +2,7 @@ name: Update Fujita exhibition data
 
 # 毎週水曜 13:10 JST: 藤田美術館の展示一覧を更新する。
 on:
-  schedule:
-    - cron: "10 4 * * 3"
+  workflow_call:
   workflow_dispatch:
 
 permissions:

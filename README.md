@@ -208,17 +208,18 @@ python3 scripts/build_index.py
 
 ## データの更新タイミング
 
-GitHub Actions を役割ごとに分けています（いずれも手動実行も可能です）。
+毎週水曜 12:00（JST）に `weekly.yml` が、各館の更新 → 特別展チェック → サイト公開の順に1回で実行します。各ワークフローは単独でも手動実行できます。
 
-| ワークフロー | 実行（JST） | 内容 |
-| --- | --- | --- |
-| `update_tnm.yml` | 水曜 12:00 | 東博の展示一覧を取得して `data/` をコミット |
-| `update_narahaku.yml` | 水曜 12:20 | 奈良博 名品展の展示品一覧を取得 |
-| `update_kyuhaku.yml` | 水曜 12:40 | 九博 文化交流展示の展示作品一覧を取得 |
-| `update_kyohaku.yml` | 水曜 12:50 | 京博 名品ギャラリーの展示作品一覧を取得 |
-| `update_fujita.yml` | 水曜 13:10 | 藤田美術館の展示一覧を取得 |
-| `check_special.yml` | 水曜 13:00 | 未収録の特別展を GitHub issue（`missing-exhibition`）にする |
-| `publish_pages.yml` | 上の更新の完了後と `main` への push 時 | `dist/` を再生成して GitHub Pages にデプロイ |
+| ワークフロー | 内容 |
+| --- | --- |
+| `weekly.yml` | 週次の親ワークフロー（水曜 12:00）。下の各ワークフローを呼び出す |
+| `update_tnm.yml` | 東博の展示一覧を取得して `data/` をコミット |
+| `update_narahaku.yml` | 奈良博 名品展の展示品一覧を取得 |
+| `update_kyuhaku.yml` | 九博 文化交流展示の展示作品一覧を取得 |
+| `update_kyohaku.yml` | 京博 名品ギャラリーの展示作品一覧を取得 |
+| `update_fujita.yml` | 藤田美術館の展示一覧を取得 |
+| `check_special.yml` | 未収録の特別展を GitHub issue（`missing-exhibition`）にする |
+| `publish_pages.yml` | `dist/` を再生成して GitHub Pages にデプロイ（`weekly.yml` の最後と `main` への `data/` push 時） |
 
 特別展の出品リストは自動では取得しません。`check_special.yml` は東博・奈良博・京博・九博・三の丸尚蔵館の一覧を調べ、会期（開始日・終了日）が一致するデータがないものを issue にします。データが追加されると issue は自動で閉じます。
 
