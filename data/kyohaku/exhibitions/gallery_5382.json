@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kyohaku",
+  "venue": "京都国立博物館",
+  "exhibition_title": "名品ギャラリー「弘法大師空海の絵伝　生誕1250年を記念して」",
+  "is_special": false,
+  "default_start_date": "2023-01-02",
+  "default_end_date": "2023-02-05",
+  "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2023/01/",
+  "scraped_at": "2026-12-17T18:59:50+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:京都・安楽寿院:高祖大師秘密縁起:往忠筆:0",
+      "designation": "none",
+      "title": "高祖大師秘密縁起",
+      "volume_or_part": "10巻のうち8巻",
+      "artist": "往忠筆",
+      "era": null,
+      "holder": "京都・安楽寿院",
+      "gallery": "2F-1展示室",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-05",
+      "raw_note": "十巻のうち"
+    }
+  ]
+}
