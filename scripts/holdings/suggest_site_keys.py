@@ -31,7 +31,8 @@ def frontmatter(path: Path) -> dict:
     text = path.read_text(encoding="utf-8")
     if not text.startswith("---"):
         return {}
-    head = text.split("---", 2)[1]
+    m = re.match(r"---\n(.*?)\n---\n", text, re.S)  # 行頭の --- だけを区切りにする（値の中の [1---] などに惑わされない）
+    head = m.group(1) if m else ""
     try:
         return yaml.safe_load(head) or {}
     except yaml.YAMLError as e:  # 壊れた md は警告して飛ばす（emakimono 側の修正が必要）
