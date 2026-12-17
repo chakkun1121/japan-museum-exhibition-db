@@ -29,28 +29,26 @@ import re
 import subprocess
 import sys
 import tempfile
-import time
 import unicodedata
-import urllib.error
-import urllib.request
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "scripts" / "holdings"))
+import common_http  # noqa: E402
+from common import volume_number  # noqa: E402
 OUT_DIR = ROOT / "data" / "narahaku" / "exhibitions"
 INDEX_PATH = ROOT / "data" / "narahaku" / "usual_pdf_index.json"
 METADATA_PATH = ROOT / "data" / "narahaku" / "metadata.json"
 
 SITE = "https://www.narahaku.go.jp"
 USUAL_INDEX = f"{SITE}/exhibition_cat/usual/"
-# 奈良博は UA に Chrome/・Safari/・Firefox/ のどれも無いと 403（「推奨ブラウザ」案内ページ）を返す
-# （2026-12 に確認。ページ・PDF とも同じ判定）。Bot であることと連絡先を明記したうえで、
-# この判定を通すための "Chrome/" トークンだけを含める。
-USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
-              "+https://github.com/chakkun1121/japan-museum-exhibition-db) Chrome/130.0")
-REQUEST_INTERVAL_SEC = 5.0
+# UA・Accept は scripts/common_http.py（通常の Chrome 相当）。奈良博は Bot 風の UA だと 403 になる。
 JST = dt.timezone(dt.timedelta(hours=9))
 
+SYMBOLS = "◉◎■□△▲◇◆●○"  # 指定の記号（凡例: ◉国宝 ◎重要文化財 ■都道府県 □府 △市町村）
+SYMBOL_DESIG = {"◉": "national-treasure", "◎": "important-cultural-property"}
 KANJI = {"〇": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
 DESIG = {"国宝": "national-treasure", "重文": "important-cultural-property",
          "重要文化財": "important-cultural-property"}
@@ -64,28 +62,16 @@ COUNT_RE = re.compile(rf"^(?:{NUM}\S{{1,2}}(?:のうち{NUM}\S{{1,2}})?|一括|�
 ERA_HINT = re.compile(r"時代|世紀|現代|紀元|\([0-9〇一二三四五六七八九]{3,4}\)")
 WEEKDAYS = "月火水木金土日"
 
-_last_request = 0.0
-
-
 # ---------------------------------------------------------------------------
 # 取得
 # ---------------------------------------------------------------------------
 
 def fetch(url: str) -> bytes:
-    global _last_request
-    wait = REQUEST_INTERVAL_SEC - (time.time() - _last_request)
-    if wait > 0:
-        time.sleep(wait)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as res:
-            return res.read()
-    except urllib.error.HTTPError as e:
-        if e.code == 403:
-            raise RuntimeError(f"403 で拒否されました（UA 判定か IP 制限の可能性）: {url}") from e
-        raise
-    finally:
-        _last_request = time.time()
+    res = common_http.get(url)
+    if res.status_code == 403:
+        raise RuntimeError(f"403 で拒否されました: {url}")
+    res.raise_for_status()
+    return res.content
 
 
 def fetch_text(url: str) -> str:
@@ -225,6 +211,16 @@ def _mode(xs: list[float]) -> float | None:
     return min(x for x in xs if round(x / 4) == c)
 
 
+NOTE_RE = re.compile(r"巻替え")
+VOL_TOKEN_RE = re.compile(r"[上中下]巻")  # 所蔵者欄の右側に入る上下巻の表記（巻が分かれる作品）
+
+
+def split_symbols(text: str) -> tuple[str, str]:
+    """先頭の指定記号（△□■◎◉…）を切り離す。"""
+    m = re.match(rf"^([{SYMBOLS}]+)\s*(.*)$", text)
+    return (m[1], m[2]) if m else ("", text)
+
+
 def parse_pdf(rows: list[list[tuple[float, str]]], page: dict) -> dict:
     """PDF の行を作品レコード候補にする。列は座標の最頻値から推定する。"""
     era_x = _mode([x for r in rows for x, w in r if re.search(r"時代|世紀", w) and w != "時代"])
@@ -236,6 +232,7 @@ def parse_pdf(rows: list[list[tuple[float, str]]], page: dict) -> dict:
     period = None
     out = []
     default_year = page["ranges"][0]["start"].year if page["ranges"] else None
+    heading = None  # 直前の作品行（「-1 …」のような子行の親の題名）
     for r in rows:
         text = " ".join(w for _, w in r)
         rs = find_ranges(text, default_year)
@@ -246,33 +243,89 @@ def parse_pdf(rows: list[list[tuple[float, str]]], page: dict) -> dict:
             feature = m.group(1)
         if any(w.startswith("※") for _, w in r) or "会期" in text:
             continue
-        left = [(x, w) for x, w in r if x < era_x - 3]
+        left = [(x, w) for x, w in r if x < era_x - 3 and w != "|"]
         right = [(x, w) for x, w in r if x >= era_x - 3]
         if not left and len(right) == 1 and right[0][1].endswith(("館", "階")):
             venue_word = right[0][1]
             continue
-        if not left or not right or any(w in ("作品名称", "所蔵者") for _, w in r):
+        if any(w in ("作品名称", "所蔵者", "№", "指定") for _, w in r):
+            continue
+        if left and not right:  # 親見出し（子行の題名の前置きに使う）
+            heading_tokens = [w for _, w in left if not re.fullmatch(r"\d{1,3}|[%s]+" % SYMBOLS, w)]
+            if heading_tokens and not re.fullmatch(r"-\d+", heading_tokens[0]):
+                heading = " ".join(heading_tokens)
+            continue
+        if not left or not right:
             continue
         if not any(ERA_HINT.search(w) for _, w in right):
             continue
+
+        # 左側: [目録番号] [指定記号・国宝重文] [部門] 題名… [員数] [品質・形状…]
+        no = None
+        if len(left) >= 2 and re.fullmatch(r"\d{1,3}", left[0][1]):
+            no = left.pop(0)[1]
+        marks = ""
+        while left and re.fullmatch(rf"[{SYMBOLS}]+", left[0][1]):
+            marks += left.pop(0)[1]
         desig = "none"
         if left and left[0][1] in DESIG:
             desig = DESIG[left.pop(0)[1]]
-        dept = left.pop(0)[1] if left and left[0][1] in DEPTS else None
-        count = left.pop()[1] if len(left) >= 2 and COUNT_RE.match(left[-1][1]) else None
+        if left and left[0][1] in DEPTS:
+            left.pop(0)
+        count = None
+        for i in range(1, len(left)):
+            if COUNT_RE.match(left[i][1]):
+                count = left[i][1]
+                left = left[:i]
+                break
+        is_sub = bool(left) and re.fullmatch(r"-\d+", left[0][1]) is not None
+        if is_sub and heading and len(left) >= 2:
+            # 子行（「-1 三彩垂木先瓦」）は直前の親題名の「のうち」として扱う
+            left = [(left[0][0], f"{heading}のうち {split_symbols(left[1][1])[1]}")] + left[2:]
+        elif not is_sub and left:
+            heading = " ".join(w for _, w in left if not re.fullmatch(rf"[{SYMBOLS}]+", w)) or heading
+        if left:
+            sym, first = split_symbols(left[0][1])
+            marks += sym
+            left[0] = (left[0][0], first)
+            left = [(x, w) for x, w in left if w]
         if not left:
             continue
-        holder_tokens = [(x, w) for x, w in right if x >= holder_x - 3]
-        pref_tokens = [(x, w) for x, w in right if x < holder_x - 3 and w in PREFS and x > era_x + 100]
-        era_tokens = [w for x, w in right if x < holder_x - 3 and (x, w) not in pref_tokens]
+
+        # 右側: 巻替え表記・上下巻は所蔵者欄から外す
+        vols: list[str] = []
+        notes: list[str] = []
+        kept = []
+        for x, w in right:
+            if NOTE_RE.search(w) or w in ("あり）", "あり)"):
+                notes.append("巻替えあり")
+            elif VOL_TOKEN_RE.fullmatch(w):
+                vols.append(w)
+            else:
+                kept.append((x, w))
+        notes = list(dict.fromkeys(notes))
+        right = kept
+        if not right:
+            continue
+
+        # 展示期間欄（「6面」「8/22」など）は所蔵者に入れない
+        right = [(x, w) for x, w in right if not COUNT_RE.match(w) and not re.fullmatch(r"[0-9/～〜~-]+", w)]
+        # 年代欄（時代・年号）と、所蔵者欄（都道府県＋所蔵者。都道府県が無い行もある）に分ける
+        body = [(x, w) for x, w in right if x >= era_x + 60]
+        pref_tokens = [(x, w) for x, w in body if w in PREFS and x < holder_x - 3]
+        holder_tokens = [(x, w) for x, w in body if (x, w) not in pref_tokens]
+        era_tokens = [w for x, w in right if x < era_x + 60]
         out.append({
-            "title_x": left[0][0], "title_tokens": [w for _, w in left], "desig": desig, "dept": dept,
+            "title_x": left[0][0], "title_tokens": [w for _, w in left], "desig": desig, "dept": None,
             "count": count, "era": " ".join(era_tokens) or None,
             "pref": pref_tokens[0][1] if pref_tokens else None,
             "holder": " ".join(w for _, w in holder_tokens) or None,
             "period": period, "feature": feature,
+            "no": no, "marks": marks, "vols": vols, "notes": notes,
         })
-    return {"rows": out, "venue_word": venue_word, "feature": feature}
+    # 展示期間が作品の列ごとに分かれる出品目録（「8/22」「～ 9/3」などの断片）は行単位では会期を決めきれない
+    fragments = sum(1 for r in rows for _, w in r if re.fullmatch(r"\d{1,2}/\d{1,2}", w))
+    return {"rows": out, "venue_word": venue_word, "feature": feature, "period_fragments": fragments}
 
 
 # ---------------------------------------------------------------------------
@@ -347,6 +400,9 @@ def build_items(parsed: dict, page: dict, gallery: str | None, colbase: ColBase,
     rows = parsed["rows"]
     title_x0 = _mode([r["title_x"] for r in rows]) or 0
     items, parent = [], None
+    if parsed.get("period_fragments"):
+        warnings.append("展示期間が列ごとに分かれている可能性があります（M/D の断片あり）。"
+                        "作品ごとの会期は手で確認してください")
     for r in rows:
         period = r["period"] or (page["ranges"][0] if page["ranges"] else None)
         if not period:
@@ -364,8 +420,15 @@ def build_items(parsed: dict, page: dict, gallery: str | None, colbase: ColBase,
             continue
         tokens = list(r["title_tokens"])
         artist = tokens.pop() if len(tokens) >= 2 and re.search(r"(作|筆)$", tokens[-1]) else None
+        if artist in ("筆", "作") and tokens:  # 「明誉古 筆」のように姓と「筆」が分かれた場合
+            artist = f"{tokens.pop()}{artist}"
         title = " ".join(tokens)
         desig = r["desig"]
+        if desig == "none":  # 文化財の指定記号（◉国宝 ◎重要文化財）
+            if "◉" in r["marks"]:
+                desig = SYMBOL_DESIG["◉"]
+            elif "◎" in r["marks"]:
+                desig = SYMBOL_DESIG["◎"]
         if r["count"] is None and r["title_x"] <= title_x0 + 3:  # 一括指定の親行（子行が字下げで続く）
             parent = (title, desig)
             continue
@@ -378,24 +441,36 @@ def build_items(parsed: dict, page: dict, gallery: str | None, colbase: ColBase,
             holder = "奈良国立博物館"
         elif holder and r["pref"]:
             holder = f"{r['pref']}・{holder}"
-        rec = {
-            "raw_catalog_id": None, "base_catalog_id": None, "normalized_catalog_id": None,
-            "volume_index": None, "entity_key": "", "designation": desig, "title": title,
-            "volume_or_part": r["count"], "artist": artist, "era": r["era"], "holder": holder,
-            "gallery": gallery, "start_date": period["start"].isoformat(),
-            "end_date": period["end"].isoformat(), "raw_note": None,
-        }
-        cands = colbase.resolve(title, r["era"], desig) if holder == "奈良国立博物館" else []
-        if len(cands) == 1:
-            cid = cands[0].split(":", 1)[1]
-            base, _, vol = cid.partition("-")
-            rec.update(base_catalog_id=base, normalized_catalog_id=cid,
-                       volume_index=None if vol in ("", "0") else int(vol), entity_key=cands[0])
-        else:
-            rec["entity_key"] = f"ext:{holder or '所蔵者不明'}:{title}:{artist or '作者不詳'}:0"
-            if len(cands) > 1:
-                warnings.append(f"ColBase 候補が複数のため ext: のまま: {title} {r['era']} -> {cands}")
-        items.append(rec)
+        raw_parts = []
+        if r["no"]:
+            raw_parts.append(f"目録No.{r['no']}")
+        if r["marks"]:
+            raw_parts.append(f"指定記号 {r['marks']}")
+        raw_parts += r["notes"]
+        raw_note = " ".join(raw_parts) or None
+        # 上下巻が1行に並ぶ作品は巻ごとにレコードを分ける（AGENT.md 4.1 ケースC）
+        for vol in (r["vols"] or [None]):
+            number = volume_number(vol, r["count"]) if vol else None
+            rec = {
+                "raw_catalog_id": None, "base_catalog_id": None, "normalized_catalog_id": None,
+                "volume_index": None, "entity_key": "", "designation": desig, "title": title,
+                "volume_or_part": vol or r["count"], "artist": artist, "era": r["era"], "holder": holder,
+                "gallery": gallery, "start_date": period["start"].isoformat(),
+                "end_date": period["end"].isoformat(), "raw_note": raw_note,
+            }
+            cands = colbase.resolve(title, r["era"], desig) if holder == "奈良国立博物館" else []
+            if len(cands) > 1 and number:
+                cands = [c for c in cands if c.endswith(f"-{number}")]
+            if len(cands) == 1:
+                cid = cands[0].split(":", 1)[1]
+                base, _, vol_no = cid.partition("-")
+                rec.update(base_catalog_id=base, normalized_catalog_id=cid,
+                           volume_index=None if vol_no in ("", "0") else int(vol_no), entity_key=cands[0])
+            else:
+                rec["entity_key"] = f"ext:{holder or '所蔵者不明'}:{title}:{artist or '作者不詳'}:{number or 0}"
+                if len(cands) > 1:
+                    warnings.append(f"ColBase 候補が複数のため ext: のまま: {title} {r['era']} -> {cands}")
+            items.append(rec)
     return items
 
 
@@ -420,9 +495,11 @@ def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--today", type=dt.date.fromisoformat, default=dt.datetime.now(JST).date())
     ap.add_argument("--force", action="store_true", help="会期終了済みの PDF も取り直す")
+    ap.add_argument("--dry-run", action="store_true", help="ファイルを書かず、結果だけ表示する")
     args = ap.parse_args(argv)
 
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    if not args.dry_run:
+        OUT_DIR.mkdir(parents=True, exist_ok=True)
     index = json.loads(INDEX_PATH.read_text(encoding="utf-8")) if INDEX_PATH.exists() else {}
     colbase = ColBase(METADATA_PATH)
 
@@ -459,13 +536,18 @@ def main(argv: list[str]) -> int:
                 "scraped_at": dt.datetime.now(JST).replace(microsecond=0).isoformat(),
                 "items": items,
             }
+            if args.dry_run:
+                n_id = sum(1 for i in items if not i["entity_key"].startswith("ext:"))
+                print(f"  [dry-run] {fname}（{start}～{end}、{len(items)} 件、ColBase番号 {n_id} 件）")
+                continue
             changed = write_if_changed(OUT_DIR / fname, doc)
             n_id = sum(1 for i in items if not i["entity_key"].startswith("ext:"))
             print(f"  {'更新' if changed else '変更なし'}: {fname}（{start}～{end}、{len(items)} 件、"
                   f"ColBase番号 {n_id} 件）")
             index[pdf_url] = {"file": fname, "end_date": end}
-    INDEX_PATH.write_text(json.dumps(dict(sorted(index.items())), ensure_ascii=False, indent=2) + "\n",
-                          encoding="utf-8")
+    if not args.dry_run:
+        INDEX_PATH.write_text(json.dumps(dict(sorted(index.items())), ensure_ascii=False, indent=2) + "\n",
+                              encoding="utf-8")
     return 0
 
 
