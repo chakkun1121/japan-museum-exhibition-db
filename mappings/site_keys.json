@@ -1,0 +1,15 @@
+{
+  "_note": "紐解く絵巻物（emakimono）が展示履歴を引くキー「{holderId}/{版の id}」と、work: の対応。管理番号のない原本が対象。dist/by_base_id/{holderId}/{版の id}.json に、対応する work: の履歴を複製して出力する。同じキーが別の作品に使われる場合（例: fujita-museum/fujita は玄奘三蔵絵と紫式部日記絵詞の両方）は、サイト側の版の id を変えてから足す。",
+  "shigisan/kokuho": "work:shigisanengi",
+  "shigisan/sumiyoshi": "work:shigisanengiemakimohon",
+  "idemitsu/kokuho": "work:bandainagonekotoba",
+  "itsukushima/kokuho": "work:heikenoukyou",
+  "kitanotenmangu/jokyu": "work:kitanotenjinengi",
+  "chionin/chionin": "work:hounenshounineden",
+  "shojokoji/seizyoukouzi": "work:ippenshounineden",
+  "kozanji/kozanji": "work:kegonshuusoshieden",
+  "komyoji/komyoji": "work:taimamandaraengi",
+  "yamato-bunkakan/yamato": "work:nezamemonogatariemaki",
+  "gotoh-museum/gotoh": "work:murasakishikibunikkiekotoba_132",
+  "shukokan/okura": "work:zuishinteikiemaki"
+}
