@@ -230,12 +230,14 @@
       "raw_note": "2005年12月23日（金）～2006年2月12日（日）",
       "holder": "京都・教王護国寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:京都・教王護国寺蔵:海賦蒔絵袈裟箱:作者不詳:0",
-      "entity_key_hash": "b633d3553ae6",
+      "catalog_id": "kaifumakiekesabako",
+      "entity_key": "work:kaifumakiekesabako",
       "start_date": "2005-12-23",
       "end_date": "2006-02-12",
-      "date_overridden_by_note": true
+      "date_overridden_by_note": true,
+      "base_catalog_id": "kaifumakiekesabako",
+      "normalized_catalog_id": "kaifumakiekesabako",
+      "volume_index": null
     },
     {
       "designation": "none",

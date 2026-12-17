@@ -265,12 +265,14 @@
       "raw_note": null,
       "holder": "静岡・鉄舟寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:静岡・鉄舟寺蔵:法華経(久能寺経):作者不詳:0",
-      "entity_key_hash": "03395258da3a",
+      "catalog_id": "hokekyou_662",
+      "entity_key": "work:hokekyou_662",
       "start_date": "2008-07-08",
       "end_date": "2008-08-17",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "hokekyou_662",
+      "normalized_catalog_id": "hokekyou_662",
+      "volume_index": null
     },
     {
       "designation": "none",

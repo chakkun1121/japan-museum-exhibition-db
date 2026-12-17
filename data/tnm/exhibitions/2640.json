@@ -34,12 +34,14 @@
       "raw_note": "4面のうち",
       "holder": "東京国立博物館蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:東京国立博物館蔵:絹本著色聖徳太子絵伝(法隆寺献納):上野法橋・但馬房筆:0",
-      "entity_key_hash": "6519a441f603",
+      "catalog_id": "N-1",
+      "entity_key": "tnm:N-1",
       "start_date": "2010-04-27",
       "end_date": "2010-05-09",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "N-1",
+      "normalized_catalog_id": "N-1",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",
@@ -578,12 +580,14 @@
       "raw_note": null,
       "holder": "千葉・伊能忠敬記念館蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:千葉・伊能忠敬記念館蔵:伊能忠敬関係資料:作者不詳:0",
-      "entity_key_hash": "510b08e0b830",
+      "catalog_id": "inoutadatakakankeishiryou",
+      "entity_key": "work:inoutadatakakankeishiryou",
       "start_date": "2010-04-27",
       "end_date": "2010-05-09",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "inoutadatakakankeishiryou",
+      "normalized_catalog_id": "inoutadatakakankeishiryou",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

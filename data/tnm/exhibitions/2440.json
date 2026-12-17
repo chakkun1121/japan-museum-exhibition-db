@@ -110,12 +110,14 @@
       "raw_note": "2009年10月14日（水）～2009年11月8日（日）",
       "holder": "山梨・久遠寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:山梨・久遠寺蔵:夏景山水図:伝胡直夫筆:0",
-      "entity_key_hash": "74f8836a056c",
+      "catalog_id": "kakeisansuizu",
+      "entity_key": "work:kakeisansuizu",
       "start_date": "2009-09-15",
       "end_date": "2009-11-08",
-      "date_overridden_by_note": true
+      "date_overridden_by_note": true,
+      "base_catalog_id": "kakeisansuizu",
+      "normalized_catalog_id": "kakeisansuizu",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

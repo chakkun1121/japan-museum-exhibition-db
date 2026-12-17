@@ -18,12 +18,14 @@
       "raw_note": null,
       "holder": "鳥取・豊乗寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:鳥取・豊乗寺蔵:普賢菩薩像:作者不詳:0",
-      "entity_key_hash": "ee023a831478",
+      "catalog_id": "fugenbosatsuzou",
+      "entity_key": "work:fugenbosatsuzou",
       "start_date": "2023-06-06",
       "end_date": "2023-07-02",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "fugenbosatsuzou",
+      "normalized_catalog_id": "fugenbosatsuzou",
+      "volume_index": null
     }
   ]
 }

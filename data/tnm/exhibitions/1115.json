@@ -328,12 +328,14 @@
       "raw_note": "19巻のうち",
       "holder": "静岡・鉄舟寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:静岡・鉄舟寺蔵:法華経(久能寺経):作者不詳:0",
-      "entity_key_hash": "03395258da3a",
+      "catalog_id": "hokekyou_662",
+      "entity_key": "work:hokekyou_662",
       "start_date": "2005-06-07",
       "end_date": "2005-07-18",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "hokekyou_662",
+      "normalized_catalog_id": "hokekyou_662",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -408,12 +410,14 @@
       "raw_note": "2005年6月7日（火）～2005年7月5日（火）",
       "holder": "奈良・長福寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良・長福寺蔵:金銅能作生塔:作者不詳:0",
-      "entity_key_hash": "5d42a6ab641d",
+      "catalog_id": "kondounousashoutou",
+      "entity_key": "work:kondounousashoutou",
       "start_date": "2005-06-07",
       "end_date": "2005-07-05",
-      "date_overridden_by_note": true
+      "date_overridden_by_note": true,
+      "base_catalog_id": "kondounousashoutou",
+      "normalized_catalog_id": "kondounousashoutou",
+      "volume_index": null
     },
     {
       "designation": "none",

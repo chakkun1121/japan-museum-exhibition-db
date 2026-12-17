@@ -194,12 +194,14 @@
       "raw_note": null,
       "holder": "奈良国立博物館蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良国立博物館蔵:越中国射水郡鳴戸村墾田図(麻布):作者不詳:0",
-      "entity_key_hash": "0923ca1d1bbd",
+      "catalog_id": "1420-0",
+      "entity_key": "narahaku:1420-0",
       "start_date": "2009-04-28",
       "end_date": "2009-05-10",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "1420-0",
+      "normalized_catalog_id": "1420-0",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

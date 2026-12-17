@@ -18,12 +18,14 @@
       "raw_note": null,
       "holder": "京都・神護寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:京都・神護寺蔵:伝藤原光能像:作者不詳:0",
-      "entity_key_hash": "b440ac5ce889",
+      "catalog_id": "denfujiwaramitsuyoshizou",
+      "entity_key": "work:denfujiwaramitsuyoshizou",
       "start_date": "2007-12-04",
       "end_date": "2007-12-27",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "denfujiwaramitsuyoshizou",
+      "normalized_catalog_id": "denfujiwaramitsuyoshizou",
+      "volume_index": null
     }
   ]
 }

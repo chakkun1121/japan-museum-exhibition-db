@@ -530,12 +530,14 @@
       "raw_note": "追加指定",
       "holder": "京都・平等院蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:京都・平等院蔵:木造雲中供養菩薩像(所在鳳凰堂):作者不詳:0",
-      "entity_key_hash": "1d7cf78106eb",
+      "catalog_id": "mokuzouunchuukuyoubosatsuzou",
+      "entity_key": "work:mokuzouunchuukuyoubosatsuzou",
       "start_date": "2008-04-22",
       "end_date": "2008-05-06",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "mokuzouunchuukuyoubosatsuzou",
+      "normalized_catalog_id": "mokuzouunchuukuyoubosatsuzou",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

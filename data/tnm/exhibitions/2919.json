@@ -364,12 +364,14 @@
       "raw_note": null,
       "holder": "滋賀・太平寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:滋賀・太平寺蔵:大般若経(和銅五年十一月十五日長屋王願経):作者不詳:0",
-      "entity_key_hash": "65da70e1dece",
+      "catalog_id": "daihannyakyou_758",
+      "entity_key": "work:daihannyakyou_758",
       "start_date": "2011-03-23",
       "end_date": "2011-05-08",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "daihannyakyou_758",
+      "normalized_catalog_id": "daihannyakyou_758",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

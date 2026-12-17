@@ -85,6 +85,44 @@
       "date_overridden_by_note": false,
       "scene_note": null,
       "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:MOA美術館:色絵藤花文茶壺:野々村仁清:0",
+      "designation": "national-treasure",
+      "title": "色絵藤花文茶壺",
+      "volume_or_part": null,
+      "artist": "野々村仁清",
+      "era": "江戸時代・17世紀",
+      "holder": "MOA美術館",
+      "gallery": null,
+      "start_date": "2026-01-30",
+      "end_date": "2026-03-18",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:MOA美術館:山水人物蒔絵手箱:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "山水人物蒔絵手箱",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉時代・14世紀",
+      "holder": "MOA美術館",
+      "gallery": null,
+      "start_date": "2026-01-30",
+      "end_date": "2026-03-18",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null
     }
   ]
 }

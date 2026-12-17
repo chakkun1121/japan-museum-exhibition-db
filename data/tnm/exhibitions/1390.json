@@ -33,12 +33,14 @@
       "raw_note": null,
       "holder": "奈良・西大寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良・西大寺蔵:十二天像(風天):作者不詳:0",
-      "entity_key_hash": "049e4f316322",
+      "catalog_id": "juunitenzou_66",
+      "entity_key": "work:juunitenzou_66",
       "start_date": "2006-12-19",
       "end_date": "2007-01-14",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "juunitenzou_66",
+      "normalized_catalog_id": "juunitenzou_66",
+      "volume_index": null
     },
     {
       "designation": "none",

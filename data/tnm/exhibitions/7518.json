@@ -18,12 +18,14 @@
       "raw_note": null,
       "holder": "奈良・長福寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "ext:奈良・長福寺蔵:金銅能作生塔:作者不詳:0",
-      "entity_key_hash": "5d42a6ab641d",
+      "catalog_id": "kondounousashoutou",
+      "entity_key": "work:kondounousashoutou",
       "start_date": "2024-01-16",
       "end_date": "2024-02-25",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "kondounousashoutou",
+      "normalized_catalog_id": "kondounousashoutou",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

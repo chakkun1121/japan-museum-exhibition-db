@@ -25,6 +25,40 @@
       "start_date": "2023-08-22",
       "end_date": "2023-09-18",
       "raw_note": "四巻のうち巻三"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:羅什三蔵絵伝:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "羅什三蔵絵伝",
+      "volume_or_part": "1巻",
+      "artist": null,
+      "era": null,
+      "holder": null,
+      "gallery": "2F-1展示室",
+      "start_date": "2023-08-22",
+      "end_date": "2023-09-18",
+      "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": 1,
+      "entity_key": "ext:京都・真正極楽寺:真如堂縁起 詞書：後柏原天皇宸翰:絵：掃部助久国筆:1",
+      "designation": "important-cultural-property",
+      "title": "真如堂縁起 詞書：後柏原天皇宸翰",
+      "volume_or_part": "巻上",
+      "artist": "絵：掃部助久国筆",
+      "era": null,
+      "holder": "京都・真正極楽寺",
+      "gallery": "2F-1展示室",
+      "start_date": "2023-08-22",
+      "end_date": "2023-09-18",
+      "raw_note": "三巻のうち巻上"
     }
   ]
 }
