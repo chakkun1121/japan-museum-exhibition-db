@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8215",
+  "exhibition_id": 8215,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2026-02-17",
+  "default_end_date": "2026-03-15",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "医心方 巻第一 治病大体部",
+      "count": "1巻",
+      "artist": "丹波康頼撰",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3178-1",
+      "catalog_id": "B-3178-1",
+      "entity_key": "tnm:B-3178-1",
+      "start_date": "2026-02-17",
+      "end_date": "2026-03-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

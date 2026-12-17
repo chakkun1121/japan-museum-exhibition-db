@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8450",
+  "exhibition_id": 8450,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 13室"
+  },
+  "default_start_date": "2026-09-01",
+  "default_end_date": "2026-10-18",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "岳翁蔵丘筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10136",
+      "catalog_id": "A-10136",
+      "entity_key": "tnm:A-10136",
+      "start_date": "2026-09-01",
+      "end_date": "2026-10-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "戯墨筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10145",
+      "catalog_id": "A-10145",
+      "entity_key": "tnm:A-10145",
+      "start_date": "2026-09-01",
+      "end_date": "2026-10-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "霊山道隠筆",
+      "era": "鎌倉時代・正中2年(1325)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2451",
+      "catalog_id": "B-2451",
+      "entity_key": "tnm:B-2451",
+      "start_date": "2026-09-01",
+      "end_date": "2026-10-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一行書「東閣涼如水」",
+      "count": "1幅",
+      "artist": "雪村友梅筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "小泉勇太郎氏寄贈",
+      "raw_catalog_id": "B-1235",
+      "catalog_id": "B-1235",
+      "entity_key": "tnm:B-1235",
+      "start_date": "2026-09-01",
+      "end_date": "2026-10-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "「秀峰」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-209",
+      "catalog_id": "A-209",
+      "entity_key": "tnm:A-209",
+      "start_date": "2026-09-01",
+      "end_date": "2026-10-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

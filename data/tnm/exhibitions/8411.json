@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8411",
+  "exhibition_id": 8411,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 12室"
+  },
+  "default_start_date": "2026-09-29",
+  "default_end_date": "2026-10-25",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "遺偈（棺割の墨跡）",
+      "count": "1幅",
+      "artist": "清拙正澄筆",
+      "era": "南北朝時代・暦応2年(1339)",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:遺偈(棺割の墨跡):清拙正澄筆:0",
+      "entity_key_hash": "87ff1c5ee457",
+      "start_date": "2026-09-29",
+      "end_date": "2026-10-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8516",
+  "exhibition_id": 8516,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2026-04-14",
+  "default_end_date": "2026-05-10",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "勝鬘経",
+      "count": "1巻",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-15",
+      "catalog_id": "N-15",
+      "entity_key": "tnm:N-15",
+      "start_date": "2026-04-14",
+      "end_date": "2026-05-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "法華経 巻第三",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良～平安時代・8～9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-12-3",
+      "catalog_id": "N-12-3",
+      "entity_key": "tnm:N-12-3",
+      "start_date": "2026-04-14",
+      "end_date": "2026-05-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "蜀江錦帯",
+      "count": "1条",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-47",
+      "catalog_id": "N-47",
+      "entity_key": "tnm:N-47",
+      "start_date": "2026-04-14",
+      "end_date": "2026-05-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "蜀江錦幡残欠",
+      "count": "1枚",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-56",
+      "catalog_id": "N-56",
+      "entity_key": "tnm:N-56",
+      "start_date": "2026-04-14",
+      "end_date": "2026-05-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蜀江錦幡残欠の旧裏打ち紙、付属文書",
+      "count": "一括",
+      "artist": null,
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-56-付属",
+      "catalog_id": "N-56-付属",
+      "entity_key": "tnm:N-56-付属",
+      "start_date": "2026-04-14",
+      "end_date": "2026-05-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "白氈",
+      "count": "1枚",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-54-1",
+      "catalog_id": "N-54-1",
+      "entity_key": "tnm:N-54-1",
+      "start_date": "2026-04-14",
+      "end_date": "2026-05-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

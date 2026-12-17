@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8441",
+  "exhibition_id": 8441,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 13室"
+  },
+  "default_start_date": "2026-04-08",
+  "default_end_date": "2026-05-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "百鬼夜行絵巻（模本）",
+      "count": "1巻",
+      "artist": "模者不詳",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-6913",
+      "catalog_id": "A-6913",
+      "entity_key": "tnm:A-6913",
+      "start_date": "2026-04-08",
+      "end_date": "2026-05-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "百鬼夜行絵巻（模本）",
+      "count": "1巻",
+      "artist": "模者不詳、原本：伝狩野探幽筆",
+      "era": "江戸時代・文化3年(1806)、原本：江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-3169",
+      "catalog_id": "A-3169",
+      "entity_key": "tnm:A-3169",
+      "start_date": "2026-04-08",
+      "end_date": "2026-05-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "百鬼夜行図巻（模本）",
+      "count": "1巻",
+      "artist": "狩野〈晴川院〉養信模",
+      "era": "江戸時代・文政12年(1829)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-6859",
+      "catalog_id": "A-6859",
+      "entity_key": "tnm:A-6859",
+      "start_date": "2026-04-08",
+      "end_date": "2026-05-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "百鬼夜行絵巻（模本）",
+      "count": "1巻",
+      "artist": "模者不詳",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "徳川宗敬氏寄贈",
+      "raw_catalog_id": "QB-10522",
+      "catalog_id": "QB-10522",
+      "entity_key": "tnm:QB-10522",
+      "start_date": "2026-04-08",
+      "end_date": "2026-05-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瑞花鴛鴦八稜鏡",
+      "count": "1面",
+      "artist": "岐阜市(旧鵜飼村)出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-17644",
+      "catalog_id": "E-17644",
+      "entity_key": "tnm:E-17644",
+      "start_date": "2026-04-08",
+      "end_date": "2026-05-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瑞花双鳳八稜鏡",
+      "count": "1面",
+      "artist": "奈良県磯城郡川西町下永出土",
+      "era": "平安時代・11～12世紀",
+      "raw_note": null,
+      "holder": "松本松蔵他5名寄贈",
+      "raw_catalog_id": "E-17951",
+      "catalog_id": "E-17951",
+      "entity_key": "tnm:E-17951",
+      "start_date": "2026-04-08",
+      "end_date": "2026-05-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

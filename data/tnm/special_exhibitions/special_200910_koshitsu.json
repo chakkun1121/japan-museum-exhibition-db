@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tnm",
+  "venue": "東京国立博物館",
+  "exhibition_title": "御即位20年記念 特別展「皇室の名宝―日本美の華」",
+  "is_special": true,
+  "default_start_date": "2009-10-06",
+  "default_end_date": "2009-11-29",
+  "source_url": "https://www.nact.jp/artcommons/user/detail/27162",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "moukoshuuraiekotoba",
+      "normalized_catalog_id": "moukoshuuraiekotoba-0",
+      "volume_index": 0,
+      "entity_key": "work:moukoshuuraiekotoba-0",
+      "designation": "national-treasure",
+      "title": "蒙古襲来絵詞",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉時代 13世紀",
+      "holder": "宮内庁三の丸尚蔵館",
+      "gallery": null,
+      "start_date": "2009-10-06",
+      "end_date": "2009-11-29",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "絵巻作品として出品（展覧会概要）。前後巻・展示期間は未確認"
+    }
+  ]
+}
