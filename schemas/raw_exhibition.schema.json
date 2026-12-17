@@ -184,6 +184,14 @@
               "string",
               "null"
             ]
+          },
+          "list_number": {
+            "type": [
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "目録番号（任意）。展示目録の並び番号などで、文字列または整数。tokugawa・seikado・eisei などが使う"
           }
         }
       }
