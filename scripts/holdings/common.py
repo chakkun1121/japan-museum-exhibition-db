@@ -65,6 +65,15 @@ _HOLDER_SYNONYM = {"東寺": "教王護国寺", "徳川黎明会": "徳川美術
 _VOL_WORDS = {"甲": 1, "乙": 2, "丙": 3, "丁": 4, "上": 1, "中": 2, "下": 3,
               "飛倉": 1, "山崎長者": 1, "延喜加持": 2, "尼公": 3}
 
+# 同じ作品（絵巻）の中の副題ごとの通し番号。{作品名: {副題: (開始の巻番号, 巻数)}}
+# 例: 華厳宗祖師絵伝は 義湘絵 巻1〜4、元暁絵 巻1〜3 を通し番号 1〜7 とする（works.json の 7巻）。
+_SERIES = {
+    "華厳宗祖師絵伝": {"義湘絵": (1, 4), "元暁絵": (5, 3)},
+}
+
+# 模本・写本。原本（元の作品）の ID には結び付けない。模本同士、写本同士だけ結び付ける。
+_COPY_RE = re.compile(r"模本|模写|写本|[（(〈【]模[）)〉】]|復元模写")
+
 
 def title_keys(title: str) -> list[str]:
     """比較用のキー。[括弧の記号だけ除いたもの, 括弧の中身も除いたもの(4文字以上)]"""
@@ -91,6 +100,7 @@ def holder_key(holder: str) -> str:
     h = h.split("・", 1)[1] if re.match(r"^[^・]{2,4}・", h) else h
     h = re.sub(r"\s|(?:公益|一般)?(?:財団|社団)法人|宗教法人|独立行政法人|国立大学法人|学校法人", "", h)
     h = re.sub(r"[(].*?[)]", "", h)
+    h = re.sub(r"(?<=[寺館院庫会])蔵$", "", h)  # 「高山寺蔵」「○○館蔵」は所蔵者そのもの
     return _HOLDER_SYNONYM.get(h, h)
 
 
@@ -140,6 +150,16 @@ class Matcher:
                     for t in title_keys(v["title"]):
                         self.index.setdefault((h, t), set()).add(key)
 
+    def _lookup(self, h: str, keys: list[str], copy: bool) -> str | None:
+        """所蔵者と題名が一意に一致する登録 ID。模本・写本は模本・写本どうしだけ一致させる。"""
+        for t in keys:
+            # 登録側は「〈自筆本…／写本…〉」のような併記の括弧の中を見ない（原本の作品名の本体で判定する）
+            found = {k for k in self.index.get((h, t), set())
+                     if bool(_COPY_RE.search(re.split(r"[〈（(【]", self.items[k]["title"], maxsplit=1)[0])) == copy}
+            if len(found) == 1:
+                return next(iter(found))
+        return None
+
     def resolve(self, entity_key: str) -> tuple[str, int | None] | None:
         """ext: キーに対応する登録IDと巻番号。一意に決まらなければ None。"""
         parts = entity_key.split(":")
@@ -149,18 +169,36 @@ class Matcher:
         # "#1" などは同名の別作品。自賛以外の「〜賛」は同じ画題の別の一幅。
         if entity_key in _NOT_SAME or "#" in vol or (artist.endswith("賛") and artist != "自賛") or artist.endswith(("著", "模写")):
             return None
+        copy = bool(_COPY_RE.search(title))
         title, label = split_volume(title, vol)
+        # 「法華経 巻第六(色紙)」のように巻が途中に残るものは、巻を落として全体の ID に結び付けない
+        if label is None and re.search(r"巻第?[0-9一二三四五六七八九十]+|[上中下]巻", title):
+            return None
         h = holder_key(holder)
+
+        # 通し番号を持つ作品（_SERIES）: 副題と巻の番号から -N を決める
+        for name, subs in _SERIES.items():
+            if not title.startswith(name):
+                continue
+            sub = unicodedata.normalize("NFKC", title[len(name):]).strip()
+            if not sub or sub not in subs:
+                return None  # 副題が無い「巻第二」などは義湘絵・元暁絵のどちらか分からない
+            start, count = subs[sub]
+            n = volume_number(label)
+            if not n or n > count:
+                return None
+            key = self._lookup(h, title_keys(name), copy)
+            return (key, start + n - 1) if key else None
+
         keys = title_keys(title)
-        # （元禄本）（敷曼荼羅）などは別の本を指すので、括弧の中身を落とした比較はしない
-        if re.search(r"[（(〈【][^（）()〈〉【】]*(?:(?<!承久)本|模|模写|曼荼羅)[）)〉】]", title):
+        # （元禄本）（敷曼荼羅）などは別の本を指すので、括弧の中身を落とした比較はしない。
+        # ただし「（自筆本）」は作品そのもの（写本とは別の本）なので、括弧を落とした比較をする。
+        if re.search(r"[（(〈【][^（）()〈〉【】]*(?:(?<!承久)(?<!自筆)本|模|模写|曼荼羅)[）)〉】]", title):
             keys = keys[:1]
-        for t in keys:
-            found = self.index.get((h, t), set())
-            if len(found) == 1:
-                key = next(iter(found))
-                return key, volume_number(label, self.items[key].get("quantity"))
-        return None
+        key = self._lookup(h, keys, copy)
+        if key is None:
+            return None
+        return key, volume_number(label, self.items[key].get("quantity"))
 
 
 def load_registry() -> dict[str, dict]:
