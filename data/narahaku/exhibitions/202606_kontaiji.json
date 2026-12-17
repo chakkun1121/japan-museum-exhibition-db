@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "narahaku",
+  "venue": "奈良国立博物館",
+  "exhibition_title": "修理完成記念 特別公開 京都・金胎寺 弥勒菩薩坐像",
+  "is_special": false,
+  "default_start_date": "2026-06-30",
+  "default_end_date": "2026-09-13",
+  "source_url": "https://www.narahaku.go.jp/exhibition/usual/202606_kontaiji/",
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:京都・金胎寺:弥勒菩薩坐像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "弥勒菩薩坐像",
+      "volume_or_part": "1軀",
+      "artist": null,
+      "era": "鎌倉時代(13世紀)",
+      "holder": "京都・金胎寺",
+      "gallery": "仏像館 第6室",
+      "start_date": "2026-06-30",
+      "end_date": "2026-09-13",
+      "raw_note": null
+    }
+  ]
+}

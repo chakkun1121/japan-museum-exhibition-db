@@ -856,8 +856,9 @@
       "holder": "奈良・朝護孫子寺",
       "gallery": null,
       "start_date": "2026-07-18",
-      "end_date": "2026-09-13",
-      "raw_note": null
+      "end_date": "2026-08-23",
+      "raw_note": "7/18〜8/23",
+      "date_overridden_by_note": true
     },
     {
       "raw_catalog_id": "narahaku:1495-0",
@@ -1320,20 +1321,20 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kegongojuugoshoemaki",
+      "normalized_catalog_id": "kegongojuugoshoemaki",
       "volume_index": null,
-      "entity_key": "ext:半期巻替:華厳五十五所絵巻:作者不詳:0",
+      "entity_key": "work:kegongojuugoshoemaki",
       "designation": "national-treasure",
       "title": "華厳五十五所絵巻",
       "volume_or_part": "1巻",
       "artist": null,
       "era": "平安時代(12世紀)",
-      "holder": "半期巻替",
+      "holder": "奈良・東大寺",
       "gallery": null,
       "start_date": "2026-07-18",
       "end_date": "2026-09-13",
-      "raw_note": null
+      "raw_note": "半期巻替"
     },
     {
       "raw_catalog_id": null,

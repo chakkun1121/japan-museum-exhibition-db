@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "narahaku",
+  "venue": "奈良国立博物館",
+  "exhibition_title": "御遠忌800年記念特別展 解脱上人貞慶―鎌倉仏教の本流―",
+  "is_special": true,
+  "default_start_date": "2012-04-07",
+  "default_end_date": "2012-05-27",
+  "source_url": "https://www.narahaku.go.jp/exhibition/special/201204_jokei/",
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "kaijusenjiengiemaki",
+      "normalized_catalog_id": "kaijusenjiengiemaki-1",
+      "volume_index": 1,
+      "entity_key": "work:kaijusenjiengiemaki-1",
+      "designation": "none",
+      "title": "海住山寺縁起",
+      "volume_or_part": "巻上",
+      "artist": null,
+      "era": "江戸時代 寛文4年(1664)",
+      "holder": "京都・海住山寺",
+      "gallery": null,
+      "start_date": "2012-04-07",
+      "end_date": "2012-05-06",
+      "raw_note": "出陳品リスト(5/7訂正版)のうち対象絵巻のみ収録"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "kaijusenjiengiemaki",
+      "normalized_catalog_id": "kaijusenjiengiemaki-2",
+      "volume_index": 2,
+      "entity_key": "work:kaijusenjiengiemaki-2",
+      "designation": "none",
+      "title": "海住山寺縁起",
+      "volume_or_part": "巻下",
+      "artist": null,
+      "era": "江戸時代 寛文4年(1664)",
+      "holder": "京都・海住山寺",
+      "gallery": null,
+      "start_date": "2012-05-08",
+      "end_date": "2012-05-27",
+      "raw_note": "出陳品リスト(5/7訂正版)のうち対象絵巻のみ収録"
+    }
+  ]
+}

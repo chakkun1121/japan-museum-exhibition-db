@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "narahaku",
+  "venue": "奈良国立博物館",
+  "exhibition_title": "修理完成記念 特別公開 奈良・法華寺十一面観音立像",
+  "is_special": false,
+  "default_start_date": "2025-09-30",
+  "default_end_date": "2025-12-21",
+  "source_url": "https://www.narahaku.go.jp/exhibition/usual/202509_hokkeji/",
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:奈良・法華寺:十一面観音立像:作者不詳:0",
+      "designation": null,
+      "title": "十一面観音立像",
+      "volume_or_part": "1軀",
+      "artist": null,
+      "era": null,
+      "holder": "奈良・法華寺",
+      "gallery": "仏像館 第7室",
+      "start_date": "2025-09-30",
+      "end_date": "2025-12-21",
+      "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:奈良・法華寺:十一面観音立像 像内納入品:作者不詳:0",
+      "designation": null,
+      "title": "十一面観音立像 像内納入品",
+      "volume_or_part": "一括",
+      "artist": null,
+      "era": "鎌倉時代(13〜14世紀)",
+      "holder": "奈良・法華寺",
+      "gallery": "仏像館 第3室",
+      "start_date": "2025-09-30",
+      "end_date": "2025-12-21",
+      "raw_note": null
+    }
+  ]
+}
