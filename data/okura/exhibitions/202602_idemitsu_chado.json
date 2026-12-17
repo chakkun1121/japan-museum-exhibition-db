@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "okura",
+  "venue": "大倉集古館",
+  "exhibition_title": "特別展 出光美術館所蔵 茶道具名品展",
+  "is_special": true,
+  "default_start_date": "2026-02-03",
+  "default_end_date": "2026-03-22",
+  "source_url": "https://www.shukokan.org/Portals/0/images/exhibition/history/2025/20260203idemitsu_list.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T11:18:45+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:出光美術館:蘭石図:玉畹梵芳:0",
+      "designation": "important-art-object",
+      "title": "蘭石図",
+      "volume_or_part": null,
+      "artist": "玉畹梵芳",
+      "era": "室町時代(15世紀)",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2026-02-03",
+      "end_date": "2026-02-23",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "前期／目録No.3"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:出光美術館:道号偈:一休宗純:0",
+      "designation": "important-art-object",
+      "title": "道号偈",
+      "volume_or_part": null,
+      "artist": "一休宗純",
+      "era": "中国・康正元年(1455)",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2026-02-03",
+      "end_date": "2026-02-23",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "前期／目録No.5"
+    }
+  ]
+}

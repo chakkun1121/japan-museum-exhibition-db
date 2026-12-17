@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "bunpaku",
+  "venue": "京都文化博物館",
+  "exhibition_title": "総合展示 古代学協会名品展",
+  "is_special": false,
+  "default_start_date": "2026-12-05",
+  "default_end_date": "2027-02-14",
+  "source_url": "https://www.bunpaku.or.jp/exhi_sogo_post/20261205-20270214-2/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T20:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:古代学協会:源氏物語〔青表紙本〕:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "源氏物語〔青表紙本〕",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "室町・15-16世紀",
+      "holder": "古代学協会",
+      "gallery": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-02-14",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品番号20。出品一覧に指定表記なし（展覧会ページに重要文化財と記載）。前期・後期とも出品"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:古代学協会:紫式部日記絵巻断簡（わたとのの）:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "紫式部日記絵巻断簡（わたとのの）",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "南北朝・14世紀",
+      "holder": "古代学協会",
+      "gallery": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-02-14",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品番号21。前後期で冊替"
+    }
+  ]
+}

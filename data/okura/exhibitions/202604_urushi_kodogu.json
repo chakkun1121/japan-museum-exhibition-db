@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "okura",
+  "venue": "大倉集古館",
+  "exhibition_title": "特別展 中国宋・元・明時代の漆器－和の漆器や香道具とともに",
+  "is_special": true,
+  "default_start_date": "2026-04-14",
+  "default_end_date": "2026-06-28",
+  "source_url": "https://www.shukokan.org/Portals/0/images/exhibition/history/2026/20260414lacquer_list.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T11:18:45+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "kokinwakashuujo",
+      "normalized_catalog_id": "kokinwakashuujo",
+      "volume_index": null,
+      "entity_key": "work:kokinwakashuujo",
+      "designation": "national-treasure",
+      "title": "古今和歌集序",
+      "volume_or_part": null,
+      "artist": "藤原定実",
+      "era": "平安時代・12世紀",
+      "holder": "大倉集古館",
+      "gallery": "1階",
+      "start_date": "2026-04-14",
+      "end_date": "2026-06-28",
+      "date_overridden_by_note": false,
+      "scene_note": "5/12, 6/2場面替有",
+      "raw_note": "5/12, 6/2場面替有／目録No.1-8"
+    }
+  ]
+}

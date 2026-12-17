@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "fukuda",
+  "venue": "福田美術館",
+  "exhibition_title": "若冲にトリハダ！ 野菜もウリ！",
+  "is_special": true,
+  "default_start_date": "2026-04-25",
+  "default_end_date": "2026-07-05",
+  "source_url": "https://fukuda-art-museum.jp/exhibition/202512264487",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T20:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:佐野市立吉澤記念美術館:菜蟲譜:伊藤若冲:0",
+      "designation": "important-cultural-property",
+      "title": "菜蟲譜",
+      "volume_or_part": "巻子装",
+      "artist": "伊藤若冲",
+      "era": "寛政3年（1791）以前",
+      "holder": "佐野市立吉澤記念美術館",
+      "gallery": null,
+      "start_date": "2026-04-25",
+      "end_date": "2026-05-08",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "出品番号43。展示日程 4/25-5/8（重要文化財 菜蟲譜の展示日程）"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:佐野市立吉澤記念美術館:菜蟲譜:伊藤若冲:0",
+      "designation": "important-cultural-property",
+      "title": "菜蟲譜",
+      "volume_or_part": "巻子装",
+      "artist": "伊藤若冲",
+      "era": "寛政3年（1791）以前",
+      "holder": "佐野市立吉澤記念美術館",
+      "gallery": null,
+      "start_date": "2026-06-20",
+      "end_date": "2026-07-05",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "出品番号43。展示日程 6/20-7/5"
+    }
+  ]
+}

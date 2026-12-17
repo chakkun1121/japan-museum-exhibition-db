@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "bunpaku",
+  "venue": "京都文化博物館",
+  "exhibition_title": "総合展示 大雅と京都の文人画",
+  "is_special": false,
+  "default_start_date": "2026-12-05",
+  "default_end_date": "2027-02-14",
+  "source_url": "https://www.bunpaku.or.jp/exhi_sogo_post/20261205-20270214/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T20:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:京都府（京都文化博物館管理）池大雅美術館コレクション:柳下童子図屏風:池大雅:0",
+      "designation": "important-cultural-property",
+      "title": "柳下童子図屏風",
+      "volume_or_part": "八曲一隻",
+      "artist": "池大雅",
+      "era": null,
+      "holder": "京都府（京都文化博物館管理）池大雅美術館コレクション",
+      "gallery": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-02-14",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品番号6。展示期間の記載なし"
+    }
+  ]
+}

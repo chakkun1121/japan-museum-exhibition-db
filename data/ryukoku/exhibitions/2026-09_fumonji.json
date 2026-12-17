@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ryukoku",
+  "venue": "龍谷ミュージアム",
+  "exhibition_title": "秋季企画展「みんなおいでん！東三河の普門寺さん」",
+  "is_special": true,
+  "default_start_date": "2026-09-19",
+  "default_end_date": "2026-11-23",
+  "source_url": "https://museum.ryukoku.ac.jp/exhibition/2026/fumonji/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T20:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:称名寺（神奈川県立金沢文庫管理）:忍空受釼阿状:作者不詳:0",
+      "designation": "national-treasure",
+      "title": "忍空受釼阿状",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉・嘉元2年（1304）",
+      "holder": "称名寺（神奈川県立金沢文庫管理）",
+      "gallery": null,
+      "start_date": "2026-09-19",
+      "end_date": "2026-11-23",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品番号21。前期・後期とも出品（前期9/19-10/18、後期10/20-11/23）"
+    }
+  ]
+}
