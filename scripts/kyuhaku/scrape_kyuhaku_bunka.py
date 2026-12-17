@@ -4,6 +4,8 @@
   https://collection.kyuhaku.jp/exhibition/            当月（例: 令和8年12月・1月に見られる作品）
   https://collection.kyuhaku.jp/exhibition/YYYYMM.html 前後の2か月分（ページ内の前後リンクをたどる）
   過去の月ページはサイトに残らないため、毎週「前・当・翌」の3ページを取って積み上げる。
+  公式ページが無い月は Wayback Machine の最後の保存（対象期間の末日の1か月後まで）を使い、
+  archived_from_wayback: true、source_url は元の公式 URL にする。
 
 一覧の各行: 展示品名称 / 指定 / 出土地・作者・制作地等 / 所蔵者 / 展示場所 / 展示期間（予定）
   - 九博の収蔵品には収蔵品ギャラリー（/gallery/{id}.html）へのリンクがある。そのページから
@@ -31,21 +33,20 @@ import html as htmllib
 import json
 import re
 import sys
-import time
 import unicodedata
 import urllib.error
-import urllib.request
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+import common_http  # noqa: E402
 OUT_DIR = ROOT / "data" / "kyuhaku" / "exhibitions"
 CACHE_PATH = ROOT / "data" / "kyuhaku" / "gallery_cache.json"
 METADATA_PATH = ROOT / "data" / "kyuhaku" / "metadata.json"
 
 BASE = "https://collection.kyuhaku.jp/exhibition/"
-USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
-              "+https://github.com/chakkun1121/japan-museum-exhibition-db) Chrome/130.0")
-REQUEST_INTERVAL_SEC = 5.0
+WAYBACK_CDX = "https://web.archive.org/cdx/search/cdx"
 JST = dt.timezone(dt.timedelta(hours=9))
 
 # schemas/raw_exhibition.schema.json の designation 列挙に合わせる。地方指定などは none にして raw_note に残す。
@@ -55,20 +56,44 @@ ARTIST_RE = re.compile(r"(筆|作|画|書|刻|造|製|模|写|著|撰|編|賛)$"
 
 UNKNOWN_START_NOTE = "開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
 
-_last_request = 0.0
+def fetch(url: str) -> str | None:
+    """本文を返す。404 は None（呼び出し側で判断）。403 などは例外（回避しない）。"""
+    res = common_http.get(url)
+    if res.status_code == 404:
+        return None
+    res.raise_for_status()
+    return res.text
 
 
-def fetch(url: str) -> str:
-    global _last_request
-    wait = REQUEST_INTERVAL_SEC - (time.time() - _last_request)
-    if wait > 0:
-        time.sleep(wait)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as res:
-            return res.read().decode("utf-8", errors="replace")
-    finally:
-        _last_request = time.time()
+def is_error_page(page: str) -> bool:
+    return "エラー" in (re.search(r"<h1>([^<]*)", page) or [None, ""])[1]
+
+
+def wayback_snapshot(url: str, win: tuple[dt.date, dt.date]) -> str | None:
+    """対象期間の末日（+1か月）までに保存された最新の 200 の Wayback スナップショットの URL。"""
+    until = win[1] + dt.timedelta(days=31)
+    q = (f"{WAYBACK_CDX}?url={urllib.parse.quote(url, safe='')}&output=json"
+         f"&filter=statuscode:200&to={until:%Y%m%d}235959&limit=-1")
+    res = common_http.get(q)
+    res.raise_for_status()
+    if not res.text.strip():
+        return None
+    rows = json.loads(res.text)
+    if len(rows) < 2:
+        return None
+    return f"https://web.archive.org/web/{rows[-1][1]}id_/{url}"
+
+
+def month_page(url: str, win: tuple[dt.date, dt.date]) -> tuple[str | None, bool]:
+    """公式ページ（無ければ Wayback）。返り値は (本文, Wayback から取ったか)。"""
+    page = fetch(url)
+    if page is not None and not is_error_page(page):
+        return page, False
+    snap = wayback_snapshot(url, win)
+    if snap is None:
+        return None, False
+    page = fetch(snap)
+    return (page, True) if page is not None and not is_error_page(page) else (None, False)
 
 
 def nfkc(s: str | None) -> str:
@@ -159,7 +184,7 @@ def parse_list(page: str) -> list[dict]:
         else:  # 寄贈者顕彰室（A室）／アジアの民族造形（B室）のような番号なし見出し
             name = re.sub(r"\s*([（(／/])\s*", r"\1", text_of(h3)).replace(" ）", "）")
         rows = []
-        for tr in re.findall(r"<tr><td.*?</tr>", body, flags=re.S):
+        for tr in re.findall(r"<tr>\s*<td.*?</tr>", body, flags=re.S):
             tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S)
             if len(tds) < 6:
                 continue
@@ -213,10 +238,14 @@ class Gallery:
                               and need_end not in c.get("checked_ends", []))
         if stale and self.enabled:
             try:
-                g = parse_gallery(fetch(f"https://collection.kyuhaku.jp/gallery/{gid}.html"))
-            except urllib.error.URLError as e:
+                page = fetch(f"https://collection.kyuhaku.jp/gallery/{gid}.html")
+            except (common_http.HTTPStatusError, urllib.error.URLError) as e:
                 print(f"  warn: 収蔵品ギャラリー {gid} の取得に失敗: {e}", file=sys.stderr)
                 return c
+            if page is None:
+                print(f"  warn: 収蔵品ギャラリー {gid} は無い（404）", file=sys.stderr)
+                return c
+            g = parse_gallery(page)
             self.fetched += 1
             periods = (c or {}).get("periods", [])
             if g["period"] and g["period"] not in periods:
@@ -334,6 +363,8 @@ def main(argv: list[str]) -> int:
     gallery = Gallery(CACHE_PATH, not args.no_gallery)
 
     top = fetch(BASE)
+    if top is None:
+        raise SystemExit("ERROR: 九博の展示ページ（当月）を取得できません")
     pages = {page_month(top, BASE): (BASE, top)}
     for ym in neighbor_links(top):
         if ym not in pages:
@@ -346,10 +377,14 @@ def main(argv: list[str]) -> int:
             if win[1] < args.today and any(OUT_DIR.glob(f"bunka_{ym}_t*.json")):
                 print(f"{ym}: 対象期間終了済みのため skip")
                 continue
-            page = page or fetch(url)
-            if "エラー" in (re.search(r"<h1>([^<]*)", page) or [None, ""])[1]:
-                print(f"{ym}: ページなし")
+            from_wb = False
+            if page is None:
+                page, from_wb = month_page(url, win)
+            if page is None:
+                print(f"{ym}: ページなし（公式・Wayback とも無し）")
                 continue
+            if from_wb:
+                print(f"{ym}: 公式ページが無いため Wayback Machine の保存を使用")
             themes = parse_list(page)
             print(f"{ym}: テーマ {len(themes)}、作品 {sum(len(t['rows']) for t in themes)} 件")
             starts = known_starts()
@@ -362,7 +397,8 @@ def main(argv: list[str]) -> int:
                     "schema_version": "1.0.0", "institution_code": "kyuhaku", "venue": "九州国立博物館",
                     "exhibition_title": f"文化交流展示 {label}", "is_special": False,
                     "default_start_date": win[0].isoformat(), "default_end_date": win[1].isoformat(),
-                    "source_url": url,
+                    "source_url": f"{BASE}{ym}.html",
+                    "archived_from_wayback": from_wb,
                     "scraped_at": dt.datetime.now(JST).replace(microsecond=0).isoformat(),
                     "items": items,
                 }
