@@ -35,7 +35,12 @@ USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
 REQUEST_INTERVAL_SEC = 5.0
 JST = dt.timezone(dt.timedelta(hours=9))
 VENUE = "京都国立博物館"
-DESIG = {"国宝": "national-treasure", "重文": "important-cultural-property"}
+DESIG = {
+    "国宝": "national-treasure",
+    "重文": "important-cultural-property",
+    "重美": "important-art-object",  # 月別ページの表記。特集展示（feature_*.json）と同じ分類
+    "重要美術品": "important-art-object",
+}
 
 
 def fetch(url: str) -> str | None:
@@ -121,6 +126,9 @@ def build_items(block: str, gallery: str | None, start: str, end: str, colbase: 
                 else:
                     rest.append(t)
             title = " ".join([title, *rest])
+            designation_label = (row.get("指定") or "").strip()
+            if designation_label and designation_label not in DESIG:
+                print(f"未知の指定表記: {designation_label}（{name}）", file=sys.stderr)
             holder = (row.get("所蔵") or "").split("\n")[0]
             holder = re.sub(r"[(（].*?寄贈[)）]", "", holder).strip() or None
             count = row.get("員数") or None
@@ -137,7 +145,7 @@ def build_items(block: str, gallery: str | None, start: str, end: str, colbase: 
                     "volume_index": number,
                     "entity_key": key + suffix if key else
                                   f"ext:{holder or '所蔵者不明'}:{title}:{artist or '作者不詳'}:{number or 0}",
-                    "designation": DESIG.get(row.get("指定", ""), "none"),
+                    "designation": DESIG.get(designation_label, "none"),
                     "title": title,
                     "volume_or_part": vol or count,
                     "artist": artist,
