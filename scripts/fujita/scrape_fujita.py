@@ -18,23 +18,20 @@ import html
 import json
 import re
 import sys
-import time
 import unicodedata
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts" / "holdings"))
+sys.path.insert(0, str(ROOT / "scripts"))
 from common import volume_number  # noqa: E402
+import common_http  # noqa: E402
 
 OUT_DIR = ROOT / "data" / "fujita" / "exhibitions"
 SITE = "https://fujita-museum.or.jp"
 PAGE_URL = f"{SITE}/exhibition/"
 API = f"{SITE}/wp-json/wp/v2"
 EXHIBITION_CATEGORY = 87
-USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
-              "+https://github.com/chakkun1121/japan-museum-exhibition-db)")
-REQUEST_INTERVAL_SEC = 5.0
 JST = dt.timezone(dt.timedelta(hours=9))
 VENUE = "藤田美術館"
 ANNOUNCED = "開催前に予告された展示作品"
@@ -53,10 +50,11 @@ _VOLUME = re.compile(r"(?:\s*(第[0-9一二三四五六七八九十]+巻(?:第[^
 
 
 def fetch(url: str) -> str:
-    time.sleep(REQUEST_INTERVAL_SEC)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=60) as res:
-        return res.read().decode("utf-8", errors="replace")
+    """UA・Accept はブラウザ相当、robots.txt 確認と5秒間隔は common_http が行う。
+    403 などは Forbidden / RuntimeError として止める（リトライや回避はしない）。"""
+    res = common_http.get(url, referer=SITE + "/")
+    res.raise_for_status()
+    return res.text
 
 
 def text(fragment: str) -> str:
