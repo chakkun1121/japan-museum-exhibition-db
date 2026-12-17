@@ -1,5 +1,5 @@
 {
-  "_note": "紐解く絵巻物（emakimono）が展示履歴を引くキー「{holderId}/{版の id}」と、work: の対応。管理番号のない原本が対象。dist/by_base_id/{holderId}/{版の id}.json に、対応する work: の履歴を複製して出力する。同じキーが別の作品に使われる場合（例: fujita-museum/fujita は玄奘三蔵絵と紫式部日記絵詞の両方）は、サイト側の版の id を変えてから足す。",
+  "_note": "紐解く絵巻物（emakimono）が展示履歴を引くキー「{所蔵先の id}/{id}」と work: の対応。管理番号のない原本（寺社・私立館など。個人蔵は対象外）が対象。{所蔵先の id}/{版の id} と {所蔵先の id}/{作品の id（サイトの絵巻 id）} のどちらでも引ける。dist/by_base_id/ に対応する work: の履歴を複製して出力する。同じキーが別の作品に使われる場合は、作品の id 側（例 fujita-museum/genjosanzo）を使う。",
   "shigisan/kokuho": "work:shigisanengi",
   "shigisan/sumiyoshi": "work:shigisanengiemakimohon",
   "idemitsu/kokuho": "work:bandainagonekotoba",
@@ -11,5 +11,18 @@
   "komyoji/komyoji": "work:taimamandaraengi",
   "yamato-bunkakan/yamato": "work:nezamemonogatariemaki",
   "gotoh-museum/gotoh": "work:murasakishikibunikkiekotoba_132",
-  "shukokan/okura": "work:zuishinteikiemaki"
+  "shukokan/okura": "work:zuishinteikiemaki",
+  "shigisan/shigisan": "work:shigisanengi",
+  "itsukushima/heike": "work:heikenoukyou",
+  "kitanotenmangu/kitanotenzinengi": "work:kitanotenjinengi",
+  "chionin/hounensyounineden": "work:hounenshounineden",
+  "shojokoji/ippenhizirie": "work:ippenshounineden",
+  "kozanji/kegonsoshi": "work:kegonshuusoshieden",
+  "komyoji/taimamandara": "work:taimamandaraengi",
+  "idemitsu/bandainagon": "work:bandainagonekotoba",
+  "fujita-museum/genjosanzo": "work:genjousanzoue",
+  "fujita-museum/murasakishikibunikki": "work:murasakishikibunikkiekotoba_138",
+  "gotoh-museum/murasakishikibunikki": "work:murasakishikibunikkiekotoba_132",
+  "yamato-bunkakan/nezamemonogatari": "work:nezamemonogatariemaki",
+  "shukokan/zuijinteiki": "work:zuishinteikiemaki"
 }
