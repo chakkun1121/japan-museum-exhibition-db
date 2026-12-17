@@ -18,21 +18,18 @@ import html
 import json
 import re
 import sys
-import time
 import unicodedata
 import urllib.error
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts" / "holdings"))
+sys.path.insert(0, str(ROOT / "scripts"))
 from common import volume_number  # noqa: E402
+import common_http  # noqa: E402
 
 OUT_DIR = ROOT / "data" / "kyohaku" / "exhibitions"
 BASE = "https://www.kyohaku.go.jp/jp/exhibitions/collection"
-USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
-              "+https://github.com/chakkun1121/japan-museum-exhibition-db)")
-REQUEST_INTERVAL_SEC = 5.0
 JST = dt.timezone(dt.timedelta(hours=9))
 VENUE = "京都国立博物館"
 DESIG = {
@@ -44,11 +41,8 @@ DESIG = {
 
 
 def fetch(url: str) -> str | None:
-    time.sleep(REQUEST_INTERVAL_SEC)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
-        with urllib.request.urlopen(req, timeout=60) as res:
-            return res.read().decode("utf-8", errors="replace")
+        return common_http.fetch_text(url)
     except urllib.error.HTTPError as e:
         if e.code == 404:  # まだ公開されていない月
             return None
