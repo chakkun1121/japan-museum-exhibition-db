@@ -19,7 +19,6 @@ import json
 import re
 import sys
 import unicodedata
-import urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -41,12 +40,11 @@ DESIG = {
 
 
 def fetch(url: str) -> str | None:
-    try:
-        return common_http.fetch_text(url)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:  # まだ公開されていない月
-            return None
-        raise
+    res = common_http.get(url)
+    if res.status_code == 404:  # まだ公開されていない月
+        return None
+    res.raise_for_status()
+    return res.text
 
 
 def clean(fragment: str) -> str:
