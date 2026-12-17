@@ -204,8 +204,8 @@ def main() -> int:
                 old = json.loads(path.read_text(encoding="utf-8"))
                 # 仮IDの置き換え（apply_ids.py）で変わる項目を除いて比較する
                 def facts(d):
-                    return [(i["title"], i["volume_or_part"], i["holder"], i["start_date"], i["end_date"])
-                            for i in d["items"]]
+                    return [(i["title"], i["volume_or_part"], i["holder"], i["start_date"], i["end_date"],
+                             i["designation"]) for i in d["items"]]
                 if facts(old) == facts(data):
                     continue
             path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
