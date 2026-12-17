@@ -1,7 +1,7 @@
 # museum-exhibition-db
 
 博物館の展示履歴を収集・構造化し、外部アプリケーションから **管理番号・名寄せキーで展示履歴を逆引きできる** 静的 JSON API として公開するデータ基盤です。
-現在は東京国立博物館（常設の展示一覧と特別展）のほか、奈良国立博物館、九州国立博物館（文化交流展示）、皇居三の丸尚蔵館の一部の展示を対象としています。
+現在は東京・京都・奈良・九州の国立博物館、皇居三の丸尚蔵館、根津美術館・藤田美術館・五島美術館・徳川美術館などの私立館を対象としています。収録している館と出典は[データの出典](#データの出典)にまとめています。
 
 「紐解く絵巻物」などの Web サイトから、作品の機関管理番号を指定して展示履歴を取得する用途を想定しています。
 
@@ -16,6 +16,7 @@
   - [ID の決め方](#id-の決め方)
   - [レスポンス形式](#レスポンス形式)
   - [利用例](#利用例)
+- [データの出典](#データの出典)
 - [dist/ の生成方法](#dist-の生成方法)
 - [データの更新タイミング](#データの更新タイミング)
 - [既知の制限](#既知の制限)
@@ -193,6 +194,51 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 国宝の情報は、「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）を加工して作成しています（[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由）。取り込んでいるのは名称・員数・所有者などの事実だけで、解説文や画像は含みません。[文部科学省ウェブサイト利用規約](https://www.mext.go.jp/b_menu/1351168.htm)は、数値データや簡単な表は著作権の対象ではないとしています。出典の表記は残します。
 
+## データの出典
+
+`data/` の各ファイルの `source_url` に、その展覧会の出典ページを記録しています。館ごとの取得元は次のとおりです。取り込むのは作品名・員数・所蔵者・会期などの事実情報だけで、作品解説文・画像は含みません。各サイトの利用条件は、取得元のサイトでご確認ください。
+
+### 展示履歴
+
+| 機関コード | 館 | 収録している展示 | 出典（取得元） | 備考 |
+| --- | --- | --- | --- | --- |
+| `tnm` | 東京国立博物館 | 総合文化展の展示一覧、特別展・特別企画の出品目録 | [tnm.jp](https://www.tnm.jp/)（展示一覧ページ、特別展の出品目録・作品リスト） | 週次で自動取得 |
+| `narahaku` | 奈良国立博物館 | 名品展、特別展・特別陳列 | [narahaku.go.jp](https://www.narahaku.go.jp/)（展覧会ページ、出品目録 PDF） | 名品展は週次で自動取得 |
+| `kyohaku` | 京都国立博物館 | 名品ギャラリー、特別展・特集展示 | [kyohaku.go.jp](https://www.kyohaku.go.jp/)（展覧会ページ、月別の展示作品一覧、出品目録 PDF） | 名品ギャラリーは週次で自動取得 |
+| `kyuhaku` | 九州国立博物館 | 文化交流展示、特別展 | [kyuhaku.jp](https://www.kyuhaku.jp/)、[collection.kyuhaku.jp](https://collection.kyuhaku.jp/)（収蔵品ギャラリー） | 文化交流展示の一部は [Wayback Machine](https://web.archive.org/) の保存ページから取得（`archived_from_wayback: true`）。週次で自動取得 |
+| `shozokan` | 皇居三の丸尚蔵館 | 展覧会（出品目録） | [shozokan.nich.go.jp](https://shozokan.nich.go.jp/)（出品目録 PDF、これまでの展覧会） | 展示替えごとの前期・中期・後期を区別 |
+| `nezu` | 根津美術館 | 展覧会 | [nezu-muse.or.jp](https://www.nezu-muse.or.jp/) | |
+| `fujita` | 藤田美術館 | 展覧会 | [fujita-museum.or.jp](https://fujita-museum.or.jp/)、旧サイトの Wayback 保存ページ | 週次で自動取得。過去分の多くは Wayback |
+| `gotoh` | 五島美術館 | 展覧会（源氏物語絵巻などの特別展示を含む） | [gotoh-museum.or.jp](https://www.gotoh-museum.or.jp/)（出品目録 PDF）、国立新美術館アートコモンズ | 2000〜2018年の一部は展覧会の概要のみから、作品を絞って収録 |
+| `tokugawa` | 徳川美術館 | 展覧会 | [tokugawa-art-museum.jp](https://www.tokugawa-art-museum.jp/)、国立新美術館アートコモンズ | |
+| `idemitsu` | 出光美術館 | 展覧会 | 国立新美術館アートコモンズ、Wayback 保存ページ | 2025年1月から休館中。伴大納言絵巻などの出品に絞った回がある |
+| `eisei` | 永青文庫 | 展覧会 | [eiseibunko.com](https://www.eiseibunko.com/) | |
+| `seikado` | 静嘉堂文庫美術館 | 展覧会 | [seikado.or.jp](https://www.seikado.or.jp/) | |
+| `yamato` | 大和文華館 | 展覧会 | [近鉄グループ（大和文華館のページ）](https://www.kintetsu-g-hd.co.jp/)、国立新美術館アートコモンズ | |
+| `okura` | 大倉集古館 | 展覧会 | [shukokan.org](https://www.shukokan.org/)（作品リスト PDF）、国立新美術館アートコモンズ | 2013年以前は概要のみから、作品を絞って収録 |
+| `moa` | MOA美術館 | 展覧会 | [moaart.or.jp](https://www.moaart.or.jp/) | 国宝・重要文化財の絵画・書跡などを収録 |
+| `senoku` | 泉屋博古館（京都・東京） | 展覧会 | [sen-oku.or.jp](https://sen-oku.or.jp/) | 国宝・重要文化財の絵画・書跡などを収録 |
+| `ryukoku` | 龍谷ミュージアム | 展覧会 | [museum.ryukoku.ac.jp](https://museum.ryukoku.ac.jp/) | 国宝・重要文化財の絵画・書跡などを収録 |
+| `bunpaku` | 京都文化博物館 | 特別展・総合展示 | [bunpaku.or.jp](https://www.bunpaku.or.jp/) | 国宝・重要文化財の絵画・書跡・古文書を収録 |
+| `fukuda` | 福田美術館 | 展覧会 | [fukuda-art-museum.jp](https://fukuda-art-museum.jp/) | 国宝・重要文化財の絵画・書跡などを収録 |
+| `fukuyama` | ふくやま美術館 | 展覧会 | [福山市のサイト](https://www.city.fukuyama.hiroshima.jp/) | 国宝・重要文化財の絵画・書跡などを収録 |
+| `ishikawa` | 石川県立美術館 | 展覧会 | [ishibi.pref.ishikawa.jp](https://www.ishibi.pref.ishikawa.jp/) | |
+| `geidai` | 東京藝術大学大学美術館 | 展覧会（巡回・共催展を含む） | [museum.geidai.ac.jp](https://museum.geidai.ac.jp/) | 国宝・重要文化財の絵画・書跡などを収録 |
+| `hokkaido` `izura` `yamanashi` `nagasaki` | 北海道立近代美術館、茨城県天心記念五浦美術館、山梨県立美術館、長崎県美術館 | 他館の所蔵品が巡回した展覧会 | 国立新美術館アートコモンズ、皇居三の丸尚蔵館の「これまでの展覧会」 | 該当する作品の出品に絞って収録 |
+
+過去分のうち、館のサイトに目録が残っていない展覧会は、[国立新美術館アートコモンズ](https://www.nact.jp/artcommons/)（展覧会情報）を出典にし、館の公式ページと一致した範囲で収録しています。出典の信頼度は展覧会ごとに異なります。
+
+### 作品の情報（所蔵先・メタデータ・ID）
+
+| データ | 出典 | 備考 |
+| --- | --- | --- |
+| 国宝の所蔵先（`data/holdings/works.json`） | 「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）。[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由 | 上の[所蔵先データと ID](#所蔵先データと-id)の「出典」を参照 |
+| まほろばコレクション掲載の絵巻（`data/holdings/mahoroba.json`） | [まほろばコレクション](https://www.nara-wu.ac.jp/aic/gdb/mahoroba/)（奈良女子大学が奈良国立博物館などと共同で公開） | 大学は公開元で、所蔵者ではありません。所蔵者は `holder` の寺社などです |
+| 国立文化財機構などの作品メタデータ（`data/*/metadata.json`） | [ColBase](https://colbase.nich.go.jp/) の全作品一覧（東博・京博・奈良博・九博・東文研・奈文研） | 作品解説文・画像・音声は除外 |
+| 皇居三の丸尚蔵館の作品メタデータ | ColBase と皇居三の丸尚蔵館の公式サイト | `sources` で出典を区別 |
+| 読み（`kana`）の補い | `data/holdings/kana_supplement.json`（資料で確認したもの）。`kana_source` が `inferred` のものは推定 | |
+| 紐解く絵巻物との対応（`mappings/site_keys.json`） | [紐解く絵巻物](https://emakimono.chakkun1121.com/)側のキーと `work:` ID の対応 | |
+
 ## dist/ の生成方法
 
 `dist/` は `data/*/exhibitions/*.json` と `data/*/special_exhibitions/*.json`（中止された展覧会と `index.json` を除く。フォルダは自動で検出）から `scripts/build_index.py` で生成する **自動生成物** です。手動で編集しないでください。
@@ -225,7 +271,7 @@ python3 scripts/build_index.py
 
 ## 既知の制限
 
-- **対象：** 展示会場は東京国立博物館、奈良国立博物館、九州国立博物館、皇居三の丸尚蔵館です（三の丸尚蔵館はグランドオープン記念特別展のみ）。東京国立博物館の特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。
+- **対象：** 展示会場は[データの出典](#データの出典)の表の館です。館ごとに収録している期間・展覧会の種類（常設・特別展）が違います。東京国立博物館の特別展は 2016-12 以降に会期が終わるものを対象とし、一部は出品リストが取得できていないか部分的です。国宝・重要文化財などの絵巻・絵画・書跡を中心に収録している館もあります（表の備考）。
 - **未実装フィールド：** 常設の展示一覧由来の履歴では `exhibition_title`、`is_special`、`volume_or_part`、`scene_note` が `null` です。
 - **名寄せ未適用：** `alias_group` は常に `null` で、`by_alias` は生成されません（`mappings/aliases.json` が未作成）。
 - **備考欄の扱い：** `raw_note` は展示ページの備考欄をそのまま保存したものです。`build_index.py` は `raw_note` を解釈せず、各作品の `start_date` / `end_date` をそのまま使います。備考欄から個別会期を読み取る処理は、この API 側では行っていません。
