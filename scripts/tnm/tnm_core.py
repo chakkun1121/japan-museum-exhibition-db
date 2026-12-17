@@ -9,30 +9,26 @@ import html
 import json
 import re
 import sys
-import time
 import unicodedata
-import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
-BASE = "https://www.tnm.jp/modules/r_exhibition/index.php"
-USER_AGENT = "Mozilla/5.0 (compatible; tnm-exhibition-scraper/0.1)"
-REQUEST_INTERVAL_SEC = 5.0  # AGENT.md 2章の3〜5秒の上限。実際にHTTPリクエストした時だけ待つ（スキップ時は待たない）
+# scripts/ 直下の共通ヘルパ（common_http）を import できるようにする
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import common_http  # noqa: E402
 
-_last_request = 0.0
+BASE = "https://www.tnm.jp/modules/r_exhibition/index.php"
+BASE_FREE_PAGE = "https://www.tnm.jp/modules/r_free_page/index.php"
 
 
 def fetch(url: str) -> str:
-    """URL を取得して文字列で返す。リクエスト間隔を空ける。"""
-    global _last_request
-    wait = REQUEST_INTERVAL_SEC - (time.time() - _last_request)
-    if wait > 0:
-        time.sleep(wait)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as res:
-        raw = res.read()
-    _last_request = time.time()
-    return raw.decode("utf-8", errors="replace")
+    """URL を取得して文字列で返す（robots.txt 確認・5秒間隔・Chrome 相当の UA は common_http が行う）。
+
+    403 などは例外（common_http.Forbidden / HTTPStatusError 相当）として呼び出し側に伝える。
+    """
+    res = common_http.get(url, referer=BASE)
+    res.raise_for_status()
+    return res.text
 
 
 def hall_url(hall_id: int) -> str:
@@ -238,6 +234,14 @@ def parse_default_period(info_text: str) -> tuple[dt.date | None, dt.date | None
     if len(found) >= 2:
         return found[0], found[1]
     if len(found) == 1:
+        # 「2026年10月20日（火）～12月6日（日）」のように終了日だけ年を省略する表記
+        m = re.search(r"～\s*(\d{1,2})月\s*(\d{1,2})日", info_text)
+        if m:
+            start = found[0]
+            end = dt.date(start.year, int(m.group(1)), int(m.group(2)))
+            if end < start:
+                end = end.replace(year=start.year + 1)
+            return start, end
         return found[0], found[0]
     return None, None
 
@@ -327,6 +331,8 @@ class _TableParser(HTMLParser):
             self._row = []
         elif tag in ("td", "th") and self._row is not None:
             self._cell = {"text": [], "is_header": tag == "th" or "title" in cls.split()}
+        elif tag == "br" and self._cell is not None:
+            self._cell["text"].append(" ")
 
     def handle_endtag(self, tag):
         if tag in ("td", "th") and self._cell is not None and self._row is not None:
@@ -376,6 +382,14 @@ def normalize_designation(raw: str | None) -> str:
 OWNER_HEADER = "所蔵者・寄贈者・列品番号"
 
 
+def _head_key(text: str) -> str:
+    """見出しの比較用。空白を除く（「所蔵者・寄贈者・ 列品番号」のような表記ゆれに備える）。"""
+    return re.sub(r"\s+", "", text)
+
+
+_HEADER_MAP = {_head_key(k): v for k, v in HEADER_KEYS.items()}
+
+
 def parse_items(item_html: str) -> list[dict]:
     """展示ページの作品テーブルを作品 dict のリストにする（会期の上書き前の状態）。"""
     parser = _TableParser()
@@ -387,19 +401,23 @@ def parse_items(item_html: str) -> list[dict]:
         header_cells = rows[0]
         if not all(c["is_header"] for c in header_cells):
             continue
-        headers = [c["text"] for c in header_cells]
+        headers = [_head_key(c["text"]) for c in header_cells]
+        if _head_key(OWNER_HEADER) not in headers and _head_key("名称") in headers:
+            print(f"warn: 所蔵者の列が見つかりません（見出し: {headers}）", file=sys.stderr)
         for row in rows[1:]:
             if len(row) != len(headers):
+                print(f"warn: 列数が見出しと合わない行を飛ばしました（{len(row)} != {len(headers)}）: "
+                      f"{row[1]['text'][:30] if len(row) > 1 else ''}", file=sys.stderr)
                 continue
             base: dict = {}
             holder, raw_cat, cat_ids = None, None, []
             for head, cell in zip(headers, row):
-                if head == OWNER_HEADER:
+                if head == _head_key(OWNER_HEADER):
                     holder, raw_cat, cat_ids = split_owner_catalog(cell["text"])
-                elif head == "指定":
+                elif head == _head_key("指定"):
                     base["designation"] = normalize_designation(cell["text"])
-                elif head in HEADER_KEYS:
-                    base[HEADER_KEYS[head]] = cell["text"] or None
+                elif head in _HEADER_MAP:
+                    base[_HEADER_MAP[head]] = cell["text"] or None
                 # 先頭列（おすすめ）と未知の列は出力しない
             if not any(base.values()) and not holder:
                 continue
