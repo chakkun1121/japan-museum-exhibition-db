@@ -1550,10 +1550,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kegonshuusoshieden",
+      "normalized_catalog_id": "kegonshuusoshieden-2",
       "volume_index": 2,
-      "entity_key": "ext:京都・高山寺:華厳宗祖師絵伝 義湘絵:作者不詳:2",
+      "entity_key": "work:kegonshuusoshieden-2",
       "designation": "national-treasure",
       "title": "華厳宗祖師絵伝 義湘絵",
       "volume_or_part": "巻第二",

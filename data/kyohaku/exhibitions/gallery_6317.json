@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kyohaku",
+  "venue": "京都国立博物館",
+  "exhibition_title": "名品ギャラリー「融通念仏縁起—念仏の功徳—」",
+  "is_special": false,
+  "default_start_date": "2026-01-27",
+  "default_end_date": "2026-02-23",
+  "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2026/01/",
+  "scraped_at": "2026-12-17T09:00:27+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:京都・禅林寺:融通念仏縁起:伝土佐光信筆:0",
+      "designation": "important-cultural-property",
+      "title": "融通念仏縁起",
+      "volume_or_part": "2巻",
+      "artist": "伝土佐光信筆",
+      "era": null,
+      "holder": "京都・禅林寺",
+      "gallery": "2F-1展示室",
+      "start_date": "2026-01-27",
+      "end_date": "2026-02-23",
+      "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:京都・禅林寺:融通念仏勧進帳:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "融通念仏勧進帳",
+      "volume_or_part": "1巻",
+      "artist": null,
+      "era": null,
+      "holder": "京都・禅林寺",
+      "gallery": "2F-1展示室",
+      "start_date": "2026-01-27",
+      "end_date": "2026-02-23",
+      "raw_note": null
+    }
+  ]
+}

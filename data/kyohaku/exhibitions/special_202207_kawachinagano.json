@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kanshinjiengishizaichou",
+      "normalized_catalog_id": "kanshinjiengishizaichou",
       "volume_index": null,
-      "entity_key": "ext:大阪・観心寺:観心寺勘録縁起資財帳:作者不詳:0",
+      "entity_key": "work:kanshinjiengishizaichou",
       "designation": "national-treasure",
       "title": "観心寺勘録縁起資財帳",
       "volume_or_part": "1巻",

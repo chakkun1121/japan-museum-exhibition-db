@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kyohaku",
+  "venue": "京都国立博物館",
+  "exhibition_title": "平成知新館オープン記念展 京へのいざない",
+  "is_special": true,
+  "default_start_date": "2014-09-13",
+  "default_end_date": "2014-11-16",
+  "source_url": "https://www.kyohaku.go.jp/old/jp/project/miyako.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "kokawaderaengi",
+      "normalized_catalog_id": "kokawaderaengi",
+      "volume_index": null,
+      "entity_key": "work:kokawaderaengi",
+      "designation": "national-treasure",
+      "title": "粉河寺縁起絵巻",
+      "volume_or_part": "1巻",
+      "artist": null,
+      "era": null,
+      "holder": "粉河寺",
+      "gallery": "1F-2 絵巻「宮廷貴族の信仰と美」",
+      "start_date": "2014-10-15",
+      "end_date": "2014-11-16",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "第2期（出品一覧PDF https://www.kyohaku.go.jp/old/jp/pdf/izanai_list.pdf。対象作品のみ収録）"
+    }
+  ]
+}
