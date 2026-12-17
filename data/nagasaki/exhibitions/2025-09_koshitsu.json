@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "nagasaki",
+  "venue": "長崎県美術館",
+  "exhibition_title": "皇室の名品と長崎―皇居三の丸尚蔵館収蔵品展",
+  "is_special": true,
+  "default_start_date": "2025-09-14",
+  "default_end_date": "2025-10-19",
+  "source_url": "https://shozokan.nich.go.jp/exhibitions/2025nagasaki",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "moukoshuuraiekotoba",
+      "normalized_catalog_id": "moukoshuuraiekotoba-1",
+      "volume_index": 1,
+      "entity_key": "work:moukoshuuraiekotoba-1",
+      "designation": "national-treasure",
+      "title": "蒙古襲来絵詞",
+      "volume_or_part": "前巻",
+      "artist": null,
+      "era": "鎌倉時代 13世紀",
+      "holder": "皇居三の丸尚蔵館",
+      "gallery": null,
+      "start_date": "2025-09-14",
+      "end_date": "2025-10-19",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "展示会場の後半に特別展示（前巻）。個別の展示期間は未確認"
+    }
+  ]
+}

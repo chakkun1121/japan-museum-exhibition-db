@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "geidai",
+  "venue": "東京藝術大学大学美術館",
+  "exhibition_title": "藝大式 美術の\"ミカタ\" ―この夏、藝大生になる―",
+  "is_special": true,
+  "default_start_date": "2026-07-24",
+  "default_end_date": "2026-09-23",
+  "source_url": "https://museum.geidai.ac.jp/exhibit/2026/07/mikata2026.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T15:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京藝術大学:収穫:浅井忠:0",
+      "designation": "important-cultural-property",
+      "title": "収穫",
+      "volume_or_part": null,
+      "artist": "浅井忠",
+      "era": "明治23年（1890）",
+      "holder": "東京藝術大学",
+      "gallery": null,
+      "start_date": "2026-07-24",
+      "end_date": "2026-09-23",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "通期（重要文化財指定作品のみ収録）"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京藝術大学:靴屋の親爺:原田直次郎:0",
+      "designation": "important-cultural-property",
+      "title": "靴屋の親爺",
+      "volume_or_part": null,
+      "artist": "原田直次郎",
+      "era": "明治19年（1886）",
+      "holder": "東京藝術大学",
+      "gallery": null,
+      "start_date": "2026-07-24",
+      "end_date": "2026-09-23",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "通期（重要文化財指定作品のみ収録）"
+    }
+  ]
+}

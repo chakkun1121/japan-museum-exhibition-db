@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tokugawa",
+  "venue": "徳川美術館",
+  "exhibition_title": "特別公開 国宝 源氏物語絵巻",
+  "is_special": true,
+  "default_start_date": "2022-11-19",
+  "default_end_date": "2022-11-27",
+  "source_url": "https://www.nact.jp/artcommons/user/detail/72231",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "genjimonogatariemaki_35",
+      "normalized_catalog_id": "genjimonogatariemaki_35",
+      "volume_index": null,
+      "entity_key": "work:genjimonogatariemaki_35",
+      "designation": "national-treasure",
+      "title": "源氏物語絵巻",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "徳川美術館",
+      "gallery": null,
+      "start_date": "2022-11-19",
+      "end_date": "2022-11-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "二場面を公開（英題 TWO Scenes）。場面名は未確認"
+    }
+  ]
+}

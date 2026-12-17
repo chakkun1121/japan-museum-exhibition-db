@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "geidai",
+  "venue": "東京藝術大学大学美術館",
+  "exhibition_title": "日本美術をひも解く―皇室、美の玉手箱",
+  "is_special": true,
+  "default_start_date": "2022-08-06",
+  "default_end_date": "2022-09-25",
+  "source_url": "https://shozokan.nich.go.jp/exhibitions/2022tamatebako",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "moukoshuuraiekotoba",
+      "normalized_catalog_id": "moukoshuuraiekotoba-0",
+      "volume_index": 0,
+      "entity_key": "work:moukoshuuraiekotoba-0",
+      "designation": "national-treasure",
+      "title": "蒙古襲来絵詞",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉時代 13世紀",
+      "holder": "宮内庁三の丸尚蔵館",
+      "gallery": null,
+      "start_date": "2022-08-06",
+      "end_date": "2022-09-25",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "主な出品作品に掲載。前期/後期の別・前後巻は未確認"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "geidai",
+  "venue": "東京藝術大学大学美術館",
+  "exhibition_title": "NHK日曜美術館50年展",
+  "is_special": true,
+  "default_start_date": "2026-03-28",
+  "default_end_date": "2026-06-21",
+  "source_url": "https://museum.geidai.ac.jp/exhibit/2026/03/nichibi.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T15:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:大阪・西福寺:蓮池図:伊藤若冲:0",
+      "designation": "important-cultural-property",
+      "title": "蓮池図",
+      "volume_or_part": null,
+      "artist": "伊藤若冲",
+      "era": "江戸時代・寛政元年（1789）",
+      "holder": "大阪・西福寺",
+      "gallery": null,
+      "start_date": "2026-05-12",
+      "end_date": "2026-06-21",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "後期展示"
+    }
+  ]
+}

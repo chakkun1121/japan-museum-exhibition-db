@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "gotoh",
+  "venue": "五島美術館",
+  "exhibition_title": "［館蔵］春の優品展―恋歌の筆のあと―",
+  "is_special": true,
+  "default_start_date": "2016-04-02",
+  "default_end_date": "2016-05-08",
+  "source_url": "https://www.nact.jp/artcommons/user/detail/49197",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "genjimonogatariemaki_37",
+      "normalized_catalog_id": "genjimonogatariemaki_37",
+      "volume_index": null,
+      "entity_key": "work:genjimonogatariemaki_37",
+      "designation": "national-treasure",
+      "title": "源氏物語絵巻",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "五島美術館",
+      "gallery": null,
+      "start_date": "2016-04-29",
+      "end_date": "2016-05-08",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "特別展示予定期間 2016-04-29～2016-05-08"
+    }
+  ]
+}

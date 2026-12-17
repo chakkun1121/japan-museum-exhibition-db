@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "idemitsu",
+  "venue": "出光美術館",
+  "exhibition_title": "開館50周年記念 美の祝典Ⅲ―江戸絵画の華やぎ",
+  "is_special": true,
+  "default_start_date": "2016-06-17",
+  "default_end_date": "2016-07-18",
+  "source_url": "https://www.nact.jp/artcommons/user/detail/48292",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "bandainagonekotoba",
+      "normalized_catalog_id": "bandainagonekotoba-3",
+      "volume_index": 3,
+      "entity_key": "work:bandainagonekotoba-3",
+      "designation": "national-treasure",
+      "title": "伴大納言絵巻",
+      "volume_or_part": "下巻",
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2016-06-17",
+      "end_date": "2016-07-18",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "特別展示（Ⅰ期に上巻、Ⅱ期に中巻、Ⅲ期に下巻）"
+    }
+  ]
+}

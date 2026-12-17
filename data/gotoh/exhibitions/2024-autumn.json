@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "gotoh",
+  "venue": "五島美術館",
+  "exhibition_title": "［館蔵］秋の優品展―一生に一度は観たい古写経―",
+  "is_special": true,
+  "default_start_date": "2024-09-03",
+  "default_end_date": "2024-10-14",
+  "source_url": "https://www.gotoh-museum.or.jp/wp-content/uploads/2024/09/2024_0903_mokuroku.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "murasakishikibunikkiekotoba_132",
+      "normalized_catalog_id": "murasakishikibunikkiekotoba_132",
+      "volume_index": null,
+      "entity_key": "work:murasakishikibunikkiekotoba_132",
+      "designation": "national-treasure",
+      "title": "紫式部日記絵巻",
+      "volume_or_part": "五島本第一・二・三段",
+      "artist": null,
+      "era": "鎌倉時代 13世紀",
+      "holder": "五島美術館",
+      "gallery": null,
+      "start_date": "2024-10-05",
+      "end_date": "2024-10-14",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "展示予定期間＝十月五日［土］―十月十四日［月・祝］"
+    }
+  ]
+}

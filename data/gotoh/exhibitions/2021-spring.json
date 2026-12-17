@@ -1034,6 +1034,25 @@
       "date_overridden_by_note": false,
       "scene_note": null,
       "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "genjimonogatariemaki_37",
+      "normalized_catalog_id": "genjimonogatariemaki_37",
+      "volume_index": null,
+      "entity_key": "work:genjimonogatariemaki_37",
+      "designation": "national-treasure",
+      "title": "源氏物語絵巻",
+      "volume_or_part": "鈴虫一・鈴虫二・夕霧・御法",
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "五島美術館",
+      "gallery": null,
+      "start_date": "2021-04-29",
+      "end_date": "2021-05-09",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "特別展示 2021年4月29日～5月9日（アートコモンズ掲載の展覧会情報による）"
     }
   ]
 }

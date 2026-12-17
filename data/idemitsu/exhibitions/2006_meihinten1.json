@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "idemitsu",
+  "venue": "出光美術館",
+  "exhibition_title": "開館40周年記念 出光美術館名品展I 受け継がれる伝統の美―絵巻・室町屏風と中国陶磁",
+  "is_special": true,
+  "default_start_date": "2006-04-29",
+  "default_end_date": "2006-06-18",
+  "source_url": "https://www.nact.jp/artcommons/user/detail/12576",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "bandainagonekotoba",
+      "normalized_catalog_id": "bandainagonekotoba-0",
+      "volume_index": 0,
+      "entity_key": "work:bandainagonekotoba-0",
+      "designation": "national-treasure",
+      "title": "伴大納言絵巻",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代 12世紀",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2006-04-29",
+      "end_date": "2006-06-18",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "巻不明。国宝「伴大納言絵巻」を展示（アートコモンズ掲載の展覧会概要による）"
+    }
+  ]
+}

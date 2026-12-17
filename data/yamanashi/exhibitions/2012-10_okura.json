@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "yamanashi",
+  "venue": "山梨県立美術館",
+  "exhibition_title": "大倉集古館名品展 豪快なる―大倉財閥の美術コレクション",
+  "is_special": true,
+  "default_start_date": "2012-10-13",
+  "default_end_date": "2012-11-25",
+  "source_url": "https://www.nact.jp/artcommons/user/detail/33680",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-17T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "zuishinteikiemaki",
+      "normalized_catalog_id": "zuishinteikiemaki",
+      "volume_index": null,
+      "entity_key": "work:zuishinteikiemaki",
+      "designation": "national-treasure",
+      "title": "随身庭騎絵巻",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉時代 13世紀",
+      "holder": "大倉集古館",
+      "gallery": null,
+      "start_date": "2012-10-13",
+      "end_date": "2012-11-25",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "前期10/13～11/4・後期11/6～11/25。随身庭騎絵巻がどちらの期かは未確認"
+    }
+  ]
+}
