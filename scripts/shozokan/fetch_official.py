@@ -20,7 +20,13 @@ import re
 import sys
 import time
 import http.cookiejar
+import urllib.error
 import urllib.request
+from pathlib import Path
+
+# scripts/ 直下の共通ヘルパ（robots.txt 確認・ブラウザ相当のヘッダ）
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import common_http  # noqa: E402
 
 BASE = "https://collection.shozokan.nich.go.jp/"
 # サイト側の「次へ」リンクと同じパラメータ順（view=list&page=N&limit=100）にする
@@ -28,7 +34,6 @@ LIST_QUERY = (
     "at=searchByTheme&id=1&hasImage=&photograph=include&sortBy=lastUpdated"
     "&sortType=desc&hasImage=true&view=list&page={page}&limit=100"
 )
-UA = "museum-exhibition-db-bot/1.0 (public-data, low-frequency)"
 MIN_INTERVAL = 4.5  # 秒。3〜5秒以上の要件を満たす
 LOCK_DIR = os.path.expanduser("~/.cache/museum-exhibition-db")
 LOCK_FILE = os.path.join(LOCK_DIR, "shozokan_throttle.lock")
@@ -57,10 +62,19 @@ _OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.co
 
 
 def fetch(url):
+    """robots.txt で禁止された URL は取らない。UA・Accept は通常の Chrome 相当（common_http）。
+    403 は止める（リトライや回避はしない）。Cookie は上の _OPENER が保持する。"""
+    if not common_http.allowed_by_robots(url):
+        raise RuntimeError(f"robots.txt で禁止されています: {url}")
     throttle()
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja"})
-    with _OPENER.open(req, timeout=30) as r:
-        return r.read().decode("utf-8")
+    req = urllib.request.Request(url, headers=dict(common_http.BROWSER_HEADERS))
+    try:
+        with _OPENER.open(req, timeout=30) as r:
+            return r.read().decode("utf-8")
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            raise RuntimeError(f"403 で拒否されました（停止）: {url}") from e
+        raise
 
 
 def clean(fragment):
