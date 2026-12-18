@@ -1,31 +1,88 @@
 #!/usr/bin/env python3
-"""展示データの仮ID（ext:）のうち、data/holdings/works.json の作品と一致するものを正式な ID に置き換える。
+"""展示データの仮ID・旧IDを正式な ID に置き換える。
+
+- ext: の仮ID: data/holdings/works.json の作品と一致するものを work: の ID に置き換える（Matcher）。
+- 派生物（模本・写本・復元模写・写し）の work: ID: data/holdings/derived_ids.json の対応表で
+  {所蔵者}:{キー} に置き換える。巻番号つきの旧ID（work:X-1）は volumes で、一括・巻不明の旧ID
+  （work:X / work:X-0）は unnumbered の全件に展開する（AGENT.md 4.1 のケースC）。
 
 使い方: python3 scripts/holdings/apply_ids.py [--dry-run]
-何度実行しても同じ結果になる。各スクレイパーの後に実行する。
+何度実行しても同じ結果になる（置き換え後のIDは対応表の旧IDに一致しないため再変換されない）。
+各スクレイパーの後に実行する。
 """
 
 from __future__ import annotations
 
+import copy
 import json
+import re
 import sys
 
 from common import ROOT, Matcher, load_registry
+
+DERIVED = ROOT / "data" / "holdings" / "derived_ids.json"
+
+
+def load_derived() -> dict[str, dict]:
+    if not DERIVED.exists():
+        return {}
+    return json.loads(DERIVED.read_text(encoding="utf-8"))["items"]
+
+
+def resolve_derived(entity_key: str, table: dict[str, dict]) -> list[str] | None:
+    """旧 work: ID を新 ID の一覧にする。対応表に無ければ None。"""
+    m = re.fullmatch(r"(work:.+?)(?:-(\d+))?", entity_key)
+    if not m:
+        return None
+    base, num = m.group(1), m.group(2)
+    spec = table.get(base)
+    if not spec:
+        return None
+    if num is not None and num in spec.get("volumes", {}):
+        return [spec["volumes"][num]]
+    if "unnumbered" in spec and (num is None or num == "0"):
+        return list(spec["unnumbered"])
+    if "id" in spec and num is None:
+        return [spec["id"]]
+    return None
+
+
+def retarget(item: dict, new_key: str) -> dict:
+    """新 ID の item を作る（一括展開のため複製もする）。巻番号は持たない（キーに巻を含む）。"""
+    out = copy.deepcopy(item)
+    base_id = new_key.partition(":")[2]
+    out["entity_key"] = new_key
+    out["base_catalog_id"] = base_id
+    out["normalized_catalog_id"] = base_id
+    out["volume_index"] = None
+    out.pop("entity_key_hash", None)
+    return out
 
 
 def main() -> int:
     dry = "--dry-run" in sys.argv
     matcher = Matcher(load_registry())
+    table = load_derived()
     files = items = 0
-    keys: set[str] = set()
+    keys: dict[str, list[str]] = {}
     for path in sorted(ROOT.glob("data/*/*exhibitions/*.json")):
         if path.name == "index.json":
             continue
         raw = path.read_text(encoding="utf-8")
         data = json.loads(raw)
         changed = False
+        new_items: list[dict] = []
         for item in data.get("items", []):
             old = item.get("entity_key") or ""
+            derived = resolve_derived(old, table)
+            if derived:
+                for new_key in derived:
+                    new_items.append(retarget(item, new_key))
+                keys.setdefault(old, derived)
+                items += 1
+                changed = True
+                continue
+            new_items.append(item)
             hit = matcher.resolve(old)
             if not hit:
                 continue
@@ -39,19 +96,20 @@ def main() -> int:
             if "catalog_id" in item:  # 東博の展示一覧の形式
                 item["catalog_id"] = base_id + suffix
             item.pop("entity_key_hash", None)
-            keys.add(old)
+            keys.setdefault(old, [item["entity_key"]])
             items += 1
             changed = True
         if changed:
             files += 1
             if not dry:
+                data["items"] = new_items
                 # 元のファイルの書き方（インデント・末尾改行）を保つ
                 indent = len(raw.split("\n", 2)[1]) - len(raw.split("\n", 2)[1].lstrip()) if "\n" in raw else None
                 text = json.dumps(data, ensure_ascii=False, indent=indent)
                 path.write_text(text + ("\n" if raw.endswith("\n") else ""), encoding="utf-8")
-    print(f"置き換え: {len(keys)} 種の仮ID、{items} レコード、{files} ファイル" + ("（dry-run）" if dry else ""))
+    print(f"置き換え: {len(keys)} 種のID、{items} レコード、{files} ファイル" + ("（dry-run）" if dry else ""))
     for k in sorted(keys):
-        print(f"  {k} -> {matcher.resolve(k)}")
+        print(f"  {k} -> {keys[k]}")
     return 0
 
 
