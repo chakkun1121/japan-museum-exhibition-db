@@ -195,6 +195,33 @@
           }
         }
       }
+    },
+    "free_page_id": {
+      "type": [
+        "integer",
+        "string",
+        "null"
+      ],
+      "description": "東博 特別展ページの free_page_id"
+    },
+    "list_source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "list_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "出品目録の取得状況"
+    },
+    "status_note": {
+      "type": [
+        "string",
+        "null"
+      ]
     }
   }
 }

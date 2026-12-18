@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tnm_legacy_exhibition.schema.json",
+  "title": "東博 展示一覧（旧形式: data/tnm/exhibitions/{id}.json）",
+  "description": "部屋ごとの展示一覧。raw_exhibition.schema.json とは別形式で、build_index.py が専用に読む。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "exhibition_id", "location", "default_start_date", "default_end_date", "items"],
+  "properties": {
+    "source": {"type": "string"},
+    "exhibition_id": {"type": "integer"},
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hall", "hall_id", "room"],
+      "properties": {
+        "hall": {"type": "string"},
+        "hall_id": {"type": "integer"},
+        "room": {"type": ["string", "null"]}
+      }
+    },
+    "default_start_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "default_end_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["designation", "title", "entity_key", "start_date", "end_date"],
+        "properties": {
+          "designation": {"enum": ["none", "important-cultural-property", "national-treasure", "important-art-object"]},
+          "title": {"type": "string"},
+          "count": {"type": ["string", "null"]},
+          "artist": {"type": ["string", "null"]},
+          "era": {"type": ["string", "null"]},
+          "raw_note": {"type": ["string", "null"]},
+          "holder": {"type": ["string", "null"]},
+          "raw_catalog_id": {"type": ["string", "null"]},
+          "catalog_id": {"type": ["string", "null"]},
+          "entity_key": {"type": "string"},
+          "entity_key_hash": {"type": "string"},
+          "base_catalog_id": {"type": "string"},
+          "normalized_catalog_id": {"type": "string"},
+          "volume_index": {"type": ["integer", "null"]},
+          "start_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "end_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "date_overridden_by_note": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}
