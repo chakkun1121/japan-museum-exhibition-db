@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
 HOLDINGS = ROOT / "data" / "holdings" / "works.json"  # 所蔵先（scripts/holdings/）
+DERIVED = ROOT / "data" / "holdings" / "derived_ids.json"  # 派生物の ID 対応表
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
 
@@ -239,7 +240,11 @@ def main() -> int:
 
     # 所蔵先データの作品は、展示履歴がまだなくても引けるようにする
     holdings = json.loads(HOLDINGS.read_text(encoding="utf-8"))["items"] if HOLDINGS.exists() else {}
+    # 派生物の旧 work: ID は derived_ids.json で新 ID に置き換えるので、旧 ID では一覧を作らない
+    retired = set(json.loads(DERIVED.read_text(encoding="utf-8"))["items"]) if DERIVED.exists() else set()
     for key, work in holdings.items():
+        if key in retired:
+            continue
         inst, _, cid = key.partition(":")
         info = {"title": work.get("title"), "holder": work.get("holder"), "artist": None}
         if inst == "ext":
@@ -319,6 +324,8 @@ def main() -> int:
 
     # ルートへのアクセスは GitHub リポジトリへ転送（dist/ は毎回作り直すので、ここで書き出す）
     (DIST / "index.html").write_text(REDIRECT_HTML.format(url=REPO_URL), encoding="utf-8")
+    # AI 向けの案内（static/llms.txt）をそのまま配る
+    shutil.copyfile(ROOT / "static" / "llms.txt", DIST / "llms.txt")
 
     print(f"built dist from {len(records)} works: {counts}", file=sys.stderr)
     return 0

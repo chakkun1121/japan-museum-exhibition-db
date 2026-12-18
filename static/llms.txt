@@ -1,0 +1,34 @@
+# japan-museum-exhibition-db
+
+> 日本の美術館・博物館の展示履歴（常設展・特別展）を、作品ごとに引ける静的 JSON API。国宝・重要文化財の絵巻物を中心に、東京・京都・奈良・九州の国立博物館、皇居三の丸尚蔵館、永青文庫、出光美術館ほかの出品目録を収録している。認証・クエリパラメータは不要。すべて GET で、UTF-8 の JSON が返る。該当がなければ 404。
+
+ベース URL: https://japan-museum-exhibition-db.chakkun1121.com
+
+## 使い方（作品の ID が分かっているとき）
+
+- `GET /by_base_id/{機関コード}/{ID}.json` … 作品（複数巻のセットなら全巻をまとめたもの）の展示履歴
+- `GET /by_id/{機関コード}/{ID}.json` … 1巻（枝番つき）だけの履歴
+- `GET /by_base_id/work/{名前}.json` … 管理番号のない国宝など（寺社蔵・個人蔵を含む）を、読みから決めた名前で引く。例: /by_base_id/work/shigisanengi.json（信貴山縁起絵巻）
+- `GET /by_ext/{hash12}.json` … 上のどれでもない作品。hash12 は entity_key の SHA-256 の先頭12桁（README に計算方法）
+
+レスポンスは `{lookup_key, title, holder, updated_at, exhibitions: [...]}`。`exhibitions` は新しい順で、各要素に会場（venue）、展示室（gallery）、展覧会名（exhibition_title）、特別展か（is_special）、巻（volume_or_part）、会期（start_date, end_date）、出典 URL（source_url）が入る。
+
+## 作品の ID を探すには
+
+この API に検索の入口はない（ID が分かっているものだけ引ける）。ID は次で探す。
+
+- 国宝・まほろばの絵巻の所蔵先と ID 一覧: https://raw.githubusercontent.com/chakkun1121/japan-museum-exhibition-db/main/data/holdings/works.json （約 400 KB。作品名・読み・所蔵者・ID）
+- 館の管理番号がある作品（東博の `A-12353` など）は、その番号をそのまま ID にする。全角英数字とハイフン類は半角の `-` にそろえる。
+
+## 注意
+
+- 収録は完全ではない（ベータ版）。展示の記録がない作品と、収録していない展示は区別できない。確認できなかった展示は GitHub の issue にまとめている。
+- 作品の解説文・画像は含まない（事実情報のみ）。
+- 会期は展示替えを含めた会期全体で記録している場合がある（備考は raw_note）。
+- ID の決め方は整理中で、今後 `work/` 以外の形が増える可能性がある。
+
+## 詳しい説明
+
+- README（エンドポイント、ID の決め方、レスポンス形式、出典、更新タイミング、免責事項）: https://github.com/chakkun1121/japan-museum-exhibition-db
+- データの出典一覧: 同 README の「データの出典」
+- 展示を紹介するサイト（この API の利用例）: https://emakimono.chakkun1121.com/
