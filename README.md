@@ -207,6 +207,7 @@ async function fetchExhibitions(normalizedCatalogId) {
 | `kyohaku` | 京都国立博物館 | 名品ギャラリー、特別展・特集展示 | [kyohaku.go.jp](https://www.kyohaku.go.jp/)（展覧会ページ、月別の展示作品一覧、出品目録 PDF） | 名品ギャラリーは週次で自動取得 |
 | `kyuhaku` | 九州国立博物館 | 文化交流展示、特別展 | [kyuhaku.jp](https://www.kyuhaku.jp/)、[collection.kyuhaku.jp](https://collection.kyuhaku.jp/)（収蔵品ギャラリー） | 文化交流展示の一部は [Wayback Machine](https://web.archive.org/) の保存ページから取得（`archived_from_wayback: true`）。週次で自動取得 |
 | `shozokan` | 皇居三の丸尚蔵館 | 展覧会（出品目録） | [shozokan.nich.go.jp](https://shozokan.nich.go.jp/)（出品目録 PDF、これまでの展覧会） | 展示替えごとの前期・中期・後期を区別 |
+| `osakashibi` | 大阪市立美術館 | 特別展・企画展示のうち、公式サイトに出品目録（作品リスト PDF）が公開されていて取り込めたもの | [osaka-art-museum.jp](https://www.osaka-art-museum.jp/)（展覧会ページ、出品目録 PDF） | 取り込めた展覧会のみ（一部）。展示替えの期間は目録の記載による |
 | `shigisan` | 朝護孫子寺 霊宝館 | 国宝・信貴山縁起絵巻の特別公開（里帰り）。毎年秋に1巻ずつ | [祈りの回廊](https://inori.nara-kankou.or.jp/)（奈良県）、[朝護孫子寺](https://www.sigisan.or.jp/)、[Wayback Machine](https://web.archive.org/) の保存ページ | 2019年以降の確認できた年のみ。年ごとに1ファイル |
 | `nezu` | 根津美術館 | 展覧会 | [nezu-muse.or.jp](https://www.nezu-muse.or.jp/) | |
 | `fujita` | 藤田美術館 | 展覧会 | [fujita-museum.or.jp](https://fujita-museum.or.jp/)、旧サイトの Wayback 保存ページ | 週次で自動取得。過去分の多くは Wayback |
