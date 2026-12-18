@@ -33,7 +33,6 @@ ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
 HOLDINGS = ROOT / "data" / "holdings" / "works.json"  # 所蔵先（scripts/holdings/）
 ALIASES = ROOT / "mappings" / "aliases.json"
-SITE_KEYS = ROOT / "mappings" / "site_keys.json"
 DIST = ROOT / "dist"
 
 INSTITUTION_CODE = "tnm"
@@ -317,22 +316,6 @@ def main() -> int:
                 "exhibitions": exhibitions,
             })
             counts["by_alias"] += 1
-
-    # 紐解く絵巻物が引く「{holderId}/{版の id}」から work: の履歴を引けるようにする（mappings/site_keys.json）
-    if SITE_KEYS.exists():
-        site_keys = json.loads(SITE_KEYS.read_text(encoding="utf-8"))
-        for site_key, work_key in site_keys.items():
-            if site_key.startswith("_"):
-                continue
-            org, _, ident = site_key.partition("/")
-            src = DIST / "by_base_id" / "work" / f"{work_key.removeprefix('work:')}.json"
-            dst = DIST / "by_base_id" / org / f"{ident}.json"
-            if not src.exists() or dst.exists():
-                print(f"site_keys をスキップ: {site_key} -> {work_key}", file=sys.stderr)
-                continue
-            data = json.loads(src.read_text(encoding="utf-8"))
-            write(dst, {**data, "site_key": site_key})
-            counts["by_base_id"] += 1
 
     # ルートへのアクセスは GitHub リポジトリへ転送（dist/ は毎回作り直すので、ここで書き出す）
     (DIST / "index.html").write_text(REDIRECT_HTML.format(url=REPO_URL), encoding="utf-8")

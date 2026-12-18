@@ -237,7 +237,6 @@ async function fetchExhibitions(normalizedCatalogId) {
 | 国立文化財機構などの作品メタデータ（`data/*/metadata.json`） | [ColBase](https://colbase.nich.go.jp/) の全作品一覧（東博・京博・奈良博・九博・東文研・奈文研） | 作品解説文・画像・音声は除外 |
 | 皇居三の丸尚蔵館の作品メタデータ | ColBase と皇居三の丸尚蔵館の公式サイト | `sources` で出典を区別 |
 | 読み（`kana`）の補い | `data/holdings/kana_supplement.json`（資料で確認したもの）。`kana_source` が `inferred` のものは推定 | |
-| 紐解く絵巻物との対応（`mappings/site_keys.json`） | [紐解く絵巻物](https://emakimono.chakkun1121.com/)側のキーと `work:` ID の対応 | |
 
 ## dist/ の生成方法
 
