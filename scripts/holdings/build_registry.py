@@ -109,6 +109,10 @@ def main() -> int:
         else:  # 読みが無いものだけ仮ID（AGENT.md 4.2）
             items[f"ext:{m.get('holder') or '所蔵者不明'}:{m['title']}:作者不詳:0"] = v
 
+    # 手動で登録する作品（模本など、国宝一覧・まほろばに無いもの）。ID は指定どおりに固定する
+    for key, v in json.loads((REGISTRY.parent / "manual_works.json").read_text(encoding="utf-8")).items():
+        items[key] = v
+
     count = collections.Counter(s for s, _ in new)
     for s, v in new:
         key = f"work:{s}"

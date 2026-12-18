@@ -8064,6 +8064,28 @@
    "collection": "まほろばコレクション",
    "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y38/shigisanengiemaki_sumiyoshimohon/limes/shigisanengiemaki_sumiyoshimohon1.html"
   },
+  "work:shigisanengiemakimohon_eisei": {
+   "title": "信貴山縁起絵巻（模本）",
+   "holder": "永青文庫",
+   "original": false,
+   "quantity": "3巻",
+   "source_url": "https://www.eiseibunko.com/images_exhibition/2023/2023Autumn_list.pdf"
+  },
+  "work:shigisanengiemakimohon_kotohira": {
+   "title": "信貴山縁起絵巻模本 冷泉為恭等筆",
+   "holder": "金刀比羅宮",
+   "original": false,
+   "source_url": "https://www.narahaku.go.jp/exhibition/special/201604_shigisan/"
+  },
+  "work:shigisanengifukugenmosha": {
+   "title": "信貴山縁起絵巻復元模写",
+   "kana": "しぎさんえんぎふくげんもしゃ",
+   "kana_source": "inferred",
+   "holder": "文化庁",
+   "original": false,
+   "quantity": "3巻",
+   "source_url": "https://www.narahaku.go.jp/exhibition/special/201604_shigisan/"
+  },
   "work:shiki_647": {
    "title": "史記〈孝文本紀第十／〉",
    "kana": "しき",

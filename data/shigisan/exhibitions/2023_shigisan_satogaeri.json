@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "shigisan",
+  "venue": "朝護孫子寺 霊宝館",
+  "exhibition_title": "国宝 信貴山縁起絵巻 特別公開（里帰り）",
+  "is_special": true,
+  "default_start_date": "2023-10-28",
+  "default_end_date": "2023-11-12",
+  "source_url": "http://inori.nara-kankou.or.jp/inori/hihou/shigisanchogosonshiji/event/5xjiomhby4/",
+  "archived_from_wayback": true,
+  "scraped_at": "2026-12-18T12:00:00+09:00",
+  "status_note": "当初は「飛倉の巻」を予定していたが、東京国立博物館の特別展への出陳の都合で「尼公の巻」に変更された（朝護孫子寺のお知らせ https://www.sigisan.or.jp/%e5%9b%bd%e5%ae%9d%e5%b1%95%e7%a4%ba%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/）",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "shigisanengi",
+      "normalized_catalog_id": "shigisanengi-3",
+      "volume_index": 3,
+      "entity_key": "work:shigisanengi-3",
+      "designation": "national-treasure",
+      "title": "信貴山縁起絵巻 尼公巻",
+      "volume_or_part": "1巻",
+      "artist": null,
+      "era": null,
+      "holder": "奈良・朝護孫子寺",
+      "gallery": null,
+      "start_date": "2023-10-28",
+      "end_date": "2023-11-12",
+      "raw_note": null
+    }
+  ]
+}
