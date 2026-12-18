@@ -63,7 +63,7 @@ def base_ids(table: dict[str, dict]) -> dict[str, str]:
     for spec in table.values():
         pairs = [(spec["id"], False)] if "id" in spec else []
         pairs += [(v, True) for v in spec.get("volumes", {}).values()]
-        pairs += [(v, False) for v in spec.get("unnumbered", [])]
+        pairs += [(v, True) for v in spec.get("unnumbered", [])]
         for new_id, is_vol in pairs:
             holder, _, key = new_id.partition(":")
             base = key

@@ -492,7 +492,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "tekagamiminuyonotomo-1",
+      "base_catalog_id": "tekagamiminuyonotomo",
       "normalized_catalog_id": "tekagamiminuyonotomo-1",
       "volume_index": null,
       "entity_key": "idemitsu:tekagamiminuyonotomo-1",
@@ -512,7 +512,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "tekagamiminuyonotomo-2",
+      "base_catalog_id": "tekagamiminuyonotomo",
       "normalized_catalog_id": "tekagamiminuyonotomo-2",
       "volume_index": null,
       "entity_key": "idemitsu:tekagamiminuyonotomo-2",
@@ -572,7 +572,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "bandainagonekotoba-1",
+      "base_catalog_id": "bandainagonekotoba",
       "normalized_catalog_id": "bandainagonekotoba-1",
       "volume_index": null,
       "entity_key": "idemitsu:bandainagonekotoba-1",
