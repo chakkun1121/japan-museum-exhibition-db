@@ -1,0 +1,20 @@
+{
+ "holder": "hikone",
+ "items": {
+  "hikone:fuuzokuzu_117": {
+   "title": "紙本金地著色風俗図〈／（彦根屏風）〉",
+   "kana": "ふうぞくず",
+   "kana_source": "inferred",
+   "holder": "彦根市",
+   "storage": "彦根城博物館",
+   "designation": "national-treasure",
+   "quantity": "6面",
+   "designation_id": "201/117",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/117",
+   "status": "unverified",
+   "id_note": "紙本金地著色風俗図〈／（彦根屏風）〉（6面）、所蔵者 彦根市。展示データ未使用。",
+   "id": "hikone:fuuzokuzu_117",
+   "key": "hikone:fuuzokuzu_117"
+  }
+ }
+}

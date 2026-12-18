@@ -1,0 +1,19 @@
+{
+ "holder": "osafune",
+ "items": {
+  "osafune:tachi_331": {
+   "title": "太刀〈無銘一文字（山鳥毛）／〉",
+   "kana": "たち〈むめいいちもんじ（やまとりげ）〉",
+   "kana_source": "kunishitei",
+   "storage": "備前長船刀剣博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/331",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/331",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "osafune:tachi_331",
+   "key": "osafune:tachi_331"
+  }
+ }
+}

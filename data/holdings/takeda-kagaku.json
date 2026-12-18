@@ -1,0 +1,50 @@
+{
+ "holder": "takeda-kagaku",
+ "items": {
+  "takeda-kagaku:setsumonmokubuzankan": {
+   "title": "説文木部残巻",
+   "kana": "せつもんもくぶざんかん",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人武田科学振興財団",
+   "storage": "財団法人武田科学振興財団",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/592",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/592",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "takeda-kagaku:setsumonmokubuzankan",
+   "key": "takeda-kagaku:setsumonmokubuzankan"
+  },
+  "takeda-kagaku:souhanmoushiseigi": {
+   "title": "宋版毛詩正義〈紹興九年刊／（金沢文庫本）〉",
+   "kana": "そうはんもうしせいぎ",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人武田科学振興財団",
+   "storage": "財団法人武田科学振興財団",
+   "designation": "national-treasure",
+   "quantity": "17冊",
+   "designation_id": "201/593",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/593",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "takeda-kagaku:souhanmoushiseigi",
+   "key": "takeda-kagaku:souhanmoushiseigi"
+  },
+  "takeda-kagaku:soukanbonshikishikkai": {
+   "title": "宋刊本史記集解",
+   "kana": "そうかんぼんしきしっかい",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人武田科学振興財団",
+   "storage": "財団法人武田科学振興財団",
+   "designation": "national-treasure",
+   "quantity": "11冊",
+   "designation_id": "201/676",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/676",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "takeda-kagaku:soukanbonshikishikkai",
+   "key": "takeda-kagaku:soukanbonshikishikkai"
+  }
+ }
+}

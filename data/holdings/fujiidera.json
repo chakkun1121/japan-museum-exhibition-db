@@ -1,0 +1,19 @@
+{
+ "holder": "fujiidera",
+ "items": {
+  "fujiidera:kanshitsusenjukannonzazou": {
+   "title": "乾漆千手観音坐像（本堂安置）",
+   "kana": "かんしつせんじゅかんのんざぞう",
+   "kana_source": "kunishitei",
+   "holder": "葛井寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/214",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/214",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "fujiidera:kanshitsusenjukannonzazou",
+   "key": "fujiidera:kanshitsusenjukannonzazou"
+  }
+ }
+}

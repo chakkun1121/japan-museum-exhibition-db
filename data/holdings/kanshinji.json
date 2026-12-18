@@ -1,0 +1,33 @@
+{
+ "holder": "kanshinji",
+ "items": {
+  "kanshinji:kanshinjiengishizaichou": {
+   "title": "観心寺縁起資財帳",
+   "kana": "かんしんじえんぎしざいちょう",
+   "kana_source": "kunishitei",
+   "holder": "観心寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/825",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/825",
+   "status": "unverified",
+   "id_note": "観心寺縁起資財帳（1巻）、所蔵者 観心寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "kanshinji:kanshinjiengishizaichou",
+   "key": "kanshinji:kanshinjiengishizaichou"
+  },
+  "kanshinji:mokuzounyorinkannonzazou": {
+   "title": "木造如意輪観音坐像（金堂安置）",
+   "kana": "もくぞうにょりんかんのんざぞう",
+   "kana_source": "kunishitei",
+   "holder": "観心寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/166",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/166",
+   "status": "unverified",
+   "id_note": "木造如意輪観音坐像（金堂安置）（1躯）、所蔵者 観心寺。展示データ未使用。",
+   "id": "kanshinji:mokuzounyorinkannonzazou",
+   "key": "kanshinji:mokuzounyorinkannonzazou"
+  }
+ }
+}

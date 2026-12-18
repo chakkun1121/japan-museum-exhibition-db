@@ -1,0 +1,41 @@
+{
+ "holder": "senjuji",
+ "items": {
+  "senjuji:002591-001-000": {
+   "title": "西方指南抄〈親鸞筆／〉",
+   "kana": "さいほうしなんしょう",
+   "kana_source": "kunishitei",
+   "holder": "専修寺",
+   "designation": "national-treasure",
+   "quantity": "6冊",
+   "designation_id": "201/695",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/695",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/002591-001-000.html ほか 002591-006-000.html（確認 2026-12-18）。002〜005 は同じ検索結果一覧で確認",
+   "id_note": "奈良博画像DBの「西方指南抄」（国宝・所蔵者 専修寺、上本・上末・中本・中末・下本・下末の6件）。展示データは巻なしの6冊一括のため unnumbered で6件に展開。",
+   "unnumbered": [
+    "senjuji:002591-001-000",
+    "senjuji:002591-002-000",
+    "senjuji:002591-003-000",
+    "senjuji:002591-004-000",
+    "senjuji:002591-005-000",
+    "senjuji:002591-006-000"
+   ],
+   "key": "senjuji:002591-001-000"
+  },
+  "senjuji:sanjouwasan": {
+   "title": "三帖和讃〈親鸞筆／〉",
+   "kana": "さんじょうわさん",
+   "kana_source": "kunishitei",
+   "holder": "専修寺",
+   "designation": "national-treasure",
+   "quantity": "3冊",
+   "designation_id": "201/696",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/696",
+   "status": "unverified",
+   "id_note": "三帖和讃〈親鸞筆／〉（3冊）、所蔵者 専修寺。展示データ未使用。",
+   "id": "senjuji:sanjouwasan",
+   "key": "senjuji:sanjouwasan"
+  }
+ }
+}

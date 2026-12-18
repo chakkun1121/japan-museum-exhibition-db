@@ -1,0 +1,20 @@
+{
+ "holder": "utokyo",
+ "items": {
+  "utokyo:shimazukemonjo": {
+   "title": "島津家文書（一万五千百三十三通）",
+   "kana": "しまづけもんじょ",
+   "kana_source": "kunishitei",
+   "holder": "国立大学法人東京大学",
+   "storage": "東京大学史料編纂所",
+   "designation": "national-treasure",
+   "quantity": "848巻、752帖、2629冊、2幅、4908通、160鋪、207枚",
+   "designation_id": "201/00010713",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010713",
+   "status": "unverified",
+   "id_note": "島津家文書（一万五千百三十三通）（848巻、752帖、2629冊、2幅、4908通、160鋪、207枚）、所蔵者 国立大学法人東京大学。展示データ未使用。",
+   "id": "utokyo:shimazukemonjo",
+   "key": "utokyo:shimazukemonjo"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "holder": "senoku",
+ "items": {
+  "senoku:senkokushakasanzontoukyouzou": {
+   "title": "線刻釈迦三尊等鏡像",
+   "kana": "せんこくしゃかさんぞんとうきょうぞう",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人泉屋博古館",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/443",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/443",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（線刻釈迦三尊等鏡像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "senoku:senkokushakasanzontoukyouzou",
+   "key": "senoku:senkokushakasanzontoukyouzou"
+  },
+  "senoku:shuuyabokugyuuzu": {
+   "title": "絹本著色秋野牧牛図",
+   "kana": "けんぽんちゃくしょくしゅうやぼくぎゅうず",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人泉屋博古館",
+   "storage": "公益財団法人泉屋博古館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/143",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/143",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（絹本著色秋野牧牛図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "senoku:shuuyabokugyuuzu",
+   "key": "senoku:shuuyabokugyuuzu"
+  }
+ }
+}

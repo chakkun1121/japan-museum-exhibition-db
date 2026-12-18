@@ -1,0 +1,19 @@
+{
+ "holder": "kawasakidaishi",
+ "items": {
+  "kawasakidaishi:kanimanjiengiemaki": {
+   "title": "蟹満寺縁起絵巻",
+   "kana": "かにまんじえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "川崎大師",
+   "original": false,
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y22/kanimanji_engi/limes/kanimanji_engi.html",
+   "status": "unverified",
+   "id_note": "川崎大師所蔵「蟹満寺縁起絵巻」（江戸・17世紀の写し、まほろば掲載）。奈良国立博物館の画像データベースで検索したが該当なし。展示データでは未使用。",
+   "id": "kawasakidaishi:kanimanjiengiemaki",
+   "key": "kawasakidaishi:kanimanjiengiemaki"
+  }
+ }
+}

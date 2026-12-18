@@ -1,0 +1,35 @@
+{
+ "holder": "chino",
+ "items": {
+  "chino:doguu": {
+   "title": "土偶",
+   "kana": "どぐう",
+   "kana_source": "kunishitei",
+   "holder": "茅野市",
+   "storage": "茅野市尖石縄文考古館",
+   "designation": "national-treasure",
+   "quantity": "1箇",
+   "designation_id": "201/10063",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10063",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chino:doguu",
+   "key": "chino:doguu"
+  },
+  "chino:doguunaganokennakapparaisekishutsudo": {
+   "title": "土偶／長野県中ッ原遺跡出土",
+   "kana": "どぐう／ながのけんなかっぱらいせきしゅつど",
+   "kana_source": "kunishitei",
+   "holder": "茅野市",
+   "storage": "茅野市尖石縄文考古館",
+   "designation": "national-treasure",
+   "quantity": "1箇",
+   "designation_id": "201/00011237",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011237",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chino:doguunaganokennakapparaisekishutsudo",
+   "key": "chino:doguunaganokennakapparaisekishutsudo"
+  }
+ }
+}

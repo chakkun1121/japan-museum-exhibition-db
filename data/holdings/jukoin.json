@@ -1,0 +1,20 @@
+{
+ "holder": "jukoin",
+ "items": {
+  "jukoin:houjoushouhekiga": {
+   "title": "方丈障壁画",
+   "kana": "ほうじょうしょうへきが",
+   "kana_source": "inferred",
+   "holder": "聚光院",
+   "storage": "聚光院",
+   "designation": "national-treasure",
+   "quantity": "38面",
+   "designation_id": "201/141",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/141",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "jukoin:houjoushouhekiga",
+   "key": "jukoin:houjoushouhekiga"
+  }
+ }
+}

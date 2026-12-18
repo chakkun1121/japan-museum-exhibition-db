@@ -1,0 +1,24 @@
+{
+ "holder": "ryukoku",
+ "items": {
+  "ryukoku:ruijuukoshuu": {
+   "title": "類聚古集",
+   "kana": "るいじゅうこしゅう",
+   "kana_source": "kunishitei",
+   "holder": "龍谷大学",
+   "storage": "龍谷大学",
+   "designation": "national-treasure",
+   "quantity": "16帖",
+   "designation_id": "201/683",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/683",
+   "status": "unverified",
+   "id_note": "展示データで巻枝番 -4, -6 が使われている。巻ごとの公開DB IDは未確認のため、旧IDの枝番を ryukoku:ruijuukoshuu-N とした。展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "ryukoku:ruijuukoshuu",
+   "volumes": {
+    "4": "ryukoku:ruijuukoshuu-4",
+    "6": "ryukoku:ruijuukoshuu-6"
+   },
+   "key": "ryukoku:ruijuukoshuu"
+  }
+ }
+}

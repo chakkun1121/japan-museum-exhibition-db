@@ -1,0 +1,50 @@
+{
+ "holder": "tanzanjinja",
+ "items": {
+  "tanzanjinja:tounomineengiemaki": {
+   "title": "絹本多武峯縁起絵巻",
+   "kana": "とうのみねえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "談山神社",
+   "original": true,
+   "quantity": "4巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/tounomine/TounomineKenpon_A1.html",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "tanzanjinja:tounomineengiemaki",
+   "key": "tanzanjinja:tounomineengiemaki"
+  },
+  "tanzanjinja:tounomineengiemaki_shahon": {
+   "title": "多武峯縁起絵巻（写本）",
+   "kana": "とうのみねえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "談山神社",
+   "original": false,
+   "quantity": "1巻",
+   "holder_confirmed": false,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/shahon/TounomineEngiEmaki.html",
+   "status": "unverified",
+   "id_note": "談山神社所蔵「多武峯縁起絵巻（写本）」。奈良国立博物館の画像データベースに「多武峯縁起」（000438-001〜004-000、談山神社、江戸時代、全4巻）があるが、巻数が登録（1巻）と合わないため同一とは断定しない。展示データでは未使用。",
+   "id": "tanzanjinja:tounomineengiemaki_shahon",
+   "key": "tanzanjinja:tounomineengiemaki_shahon"
+  },
+  "tanzanjinja:zougashouningyougoukiemaki": {
+   "title": "増賀上人行業記絵巻",
+   "kana": "ぞうがしょうにんぎょうごうきえまき",
+   "kana_source": "inferred",
+   "holder": "談山神社",
+   "original": true,
+   "quantity": "2巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/zoga/htmls/ZougaShounin_A.html",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（増賀上人行業記絵巻）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "tanzanjinja:zougashouningyougoukiemaki",
+   "key": "tanzanjinja:zougashouningyougoukiemaki"
+  }
+ }
+}

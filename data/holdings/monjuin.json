@@ -1,0 +1,20 @@
+{
+ "holder": "monjuin",
+ "items": {
+  "monjuin:kishimonjubosatsuoyobikyoujizou": {
+   "title": "木造騎獅文殊菩薩及脇侍像",
+   "kana": "きしもんじゅぼさつおよびきょうじぞう",
+   "kana_source": "inferred",
+   "holder": "文殊院",
+   "designation": "national-treasure",
+   "quantity": "4躯",
+   "designation_id": "201/4231",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/4231",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/4231（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造騎獅文殊菩薩及脇侍像（4躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "monjuin:kishimonjubosatsuoyobikyoujizou",
+   "key": "monjuin:kishimonjubosatsuoyobikyoujizou"
+  }
+ }
+}

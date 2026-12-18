@@ -1,0 +1,50 @@
+{
+ "holder": "hofu-mori",
+ "items": {
+  "hofu-mori:kikuzukurikoshigatanatoushinmumeidentaima": {
+   "title": "菊造腰刀〈刀身無銘伝当麻／〉",
+   "kana": "きくづくりこしがたな〈とうしんむめいでんたいま〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人防府毛利報公会",
+   "storage": "毛利博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/348",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/348",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hofu-mori:kikuzukurikoshigatanatoushinmumeidentaima",
+   "key": "hofu-mori:kikuzukurikoshigatanatoushinmumeidentaima"
+  },
+  "hofu-mori:kokinwakashuumakidaihachi": {
+   "title": "古今和歌集巻第八（高野切本）",
+   "kana": "こきんわかしゅうまきだいはち",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人防府毛利報公会",
+   "storage": "毛利博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/596",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/596",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hofu-mori:kokinwakashuumakidaihachi",
+   "key": "hofu-mori:kokinwakashuumakidaihachi"
+  },
+  "hofu-mori:shiki": {
+   "title": "史記〈呂后本紀第九／〉",
+   "kana": "しき",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人防府毛利報公会",
+   "storage": "毛利博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/679",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/679",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hofu-mori:shiki",
+   "key": "hofu-mori:shiki"
+  }
+ }
+}

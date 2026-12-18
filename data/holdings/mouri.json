@@ -1,0 +1,20 @@
+{
+ "holder": "mouri",
+ "items": {
+  "mouri:shihonbokugatansaishikisansuizusesshuuhitsu": {
+   "title": "紙本墨画淡彩四季山水図〈雪舟筆／〉",
+   "kana": "しほんぼくがたんさいしきさんすいず〈せっしゅうひつ／〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人毛利報公会",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/29",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/29",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/29（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紙本墨画淡彩四季山水図〈雪舟筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "mouri:shihonbokugatansaishikisansuizusesshuuhitsu",
+   "key": "mouri:shihonbokugatansaishikisansuizusesshuuhitsu"
+  }
+ }
+}

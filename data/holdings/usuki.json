@@ -1,0 +1,19 @@
+{
+ "holder": "usuki",
+ "items": {
+  "usuki:usukimagaibutsu": {
+   "title": "臼杵磨崖仏",
+   "kana": "うすきまがいぶつ",
+   "kana_source": "kunishitei",
+   "holder": "臼杵市",
+   "designation": "national-treasure",
+   "designation_id": "201/285",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/285",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/285（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "臼杵磨崖仏（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "usuki:usukimagaibutsu",
+   "key": "usuki:usukimagaibutsu"
+  }
+ }
+}

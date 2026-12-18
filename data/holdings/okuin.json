@@ -1,0 +1,21 @@
+{
+ "holder": "okuin",
+ "items": {
+  "okuin:kurikararyuumakiekyoubako": {
+   "title": "倶利伽羅竜蒔絵経箱",
+   "kana": "くりからりゅうまきえきょうばこ",
+   "kana_source": "kunishitei",
+   "holder": "奥院",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/446",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/446",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/446（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "倶利伽羅竜蒔絵経箱（1合）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "okuin:kurikararyuumakiekyoubako",
+   "key": "okuin:kurikararyuumakiekyoubako"
+  }
+ }
+}

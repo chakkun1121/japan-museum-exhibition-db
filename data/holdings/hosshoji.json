@@ -1,0 +1,19 @@
+{
+ "holder": "hosshoji",
+ "items": {
+  "hosshoji:mokuzousenjukannonryuuzou_209": {
+   "title": "木造千手観音立像",
+   "kana": "もくぞうせんじゅかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "法性寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/209",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/209",
+   "status": "unverified",
+   "id_note": "木造千手観音立像（1躯）、所蔵者 法性寺。展示データ未使用。",
+   "id": "hosshoji:mokuzousenjukannonryuuzou_209",
+   "key": "hosshoji:mokuzousenjukannonryuuzou_209"
+  }
+ }
+}

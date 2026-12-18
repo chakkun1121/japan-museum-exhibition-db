@@ -1,0 +1,19 @@
+{
+ "holder": "eiheiji",
+ "items": {
+  "eiheiji:fukanzazengi": {
+   "title": "普勧坐禅儀〈道元筆／〉",
+   "kana": "ふかんざぜんぎ",
+   "kana_source": "kunishitei",
+   "holder": "永平寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/615",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/615",
+   "status": "unverified",
+   "id_note": "普勧坐禅儀〈道元筆／〉（1巻）、所蔵者 永平寺。展示データ未使用。",
+   "id": "eiheiji:fukanzazengi",
+   "key": "eiheiji:fukanzazengi"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "holder": "izumishi",
+ "items": {
+  "izumishi:kasenutaawase": {
+   "title": "歌仙歌合",
+   "kana": "かせんうたあわせ",
+   "kana_source": "kunishitei",
+   "holder": "和泉市",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/614",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/614",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/614（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "歌仙歌合（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "izumishi:kasenutaawase",
+   "key": "izumishi:kasenutaawase"
+  },
+  "izumishi:seijihououmimihanaikemeibansei": {
+   "title": "青磁鳳凰耳花生〈銘万声／〉",
+   "kana": "せいじほうおうみみはないけ〈めいばんせい〉",
+   "kana_source": "kunishitei",
+   "holder": "和泉市",
+   "storage": "和泉市久保惣記念美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/314",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/314",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/314（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "青磁鳳凰耳花生〈銘万声／〉（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "izumishi:seijihououmimihanaikemeibansei",
+   "key": "izumishi:seijihououmimihanaikemeibansei"
+  }
+ }
+}

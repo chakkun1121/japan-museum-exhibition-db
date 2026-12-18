@@ -1,0 +1,19 @@
+{
+ "holder": "sensoji",
+ "items": {
+  "sensoji:hokekyou_561": {
+   "title": "法華経〈（開結共）／〉",
+   "kana": "ほけきょう",
+   "kana_source": "kunishitei",
+   "holder": "浅草寺",
+   "designation": "national-treasure",
+   "quantity": "10巻",
+   "designation_id": "201/561",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/561",
+   "status": "unverified",
+   "id_note": "法華経〈（開結共）／〉（10巻）、所蔵者 浅草寺。展示データ未使用。",
+   "id": "sensoji:hokekyou_561",
+   "key": "sensoji:hokekyou_561"
+  }
+ }
+}

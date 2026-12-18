@@ -1,0 +1,19 @@
+{
+ "holder": "kogenji",
+ "items": {
+  "kogenji:mokuzoujuuichimenkannonryuuzou_227": {
+   "title": "木造十一面観音立像（観音堂安置）",
+   "kana": "もくぞうじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "向源寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/227",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/227",
+   "status": "unverified",
+   "id_note": "木造十一面観音立像（観音堂安置）（1躯）、所蔵者 向源寺。展示データ未使用。",
+   "id": "kogenji:mokuzoujuuichimenkannonryuuzou_227",
+   "key": "kogenji:mokuzoujuuichimenkannonryuuzou_227"
+  }
+ }
+}

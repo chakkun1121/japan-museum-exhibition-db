@@ -1,0 +1,19 @@
+{
+ "holder": "komyoji",
+ "items": {
+  "komyoji:taimamandaraengi": {
+   "title": "紙本著色当麻曼荼羅縁起",
+   "kana": "たいままんだらえんぎ",
+   "kana_source": "source",
+   "holder": "光明寺",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/122",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/122",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（紙本著色当麻曼荼羅縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "komyoji:taimamandaraengi",
+   "key": "komyoji:taimamandaraengi"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "kurama",
+ "items": {
+  "kurama:mokuzoubishamontenkichijoutenzennishidoujiryuuzou": {
+   "title": "木造毘沙門天及〈吉祥天／善膩師童子〉立像〈／（本堂安置）〉",
+   "kana": "もくぞうびしゃもんてんきちじょうてんぜんにしどうじりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "鞍馬寺",
+   "designation": "national-treasure",
+   "quantity": "3躯",
+   "designation_id": "201/210",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/210",
+   "status": "unverified",
+   "id_note": "木造毘沙門天及〈吉祥天／善膩師童子〉立像〈／（本堂安置）〉（3躯）、所蔵者 鞍馬寺。展示データ未使用。",
+   "id": "kurama:mokuzoubishamontenkichijoutenzennishidoujiryuuzou",
+   "key": "kurama:mokuzoubishamontenkichijoutenzennishidoujiryuuzou"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "holder": "izumotaisha",
+ "items": {
+  "izumotaisha:akinoshikamakietebako": {
+   "title": "秋野鹿蒔絵手箱",
+   "kana": "あきのしかまきえてばこ",
+   "kana_source": "kunishitei",
+   "holder": "出雲大社",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/346",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/346",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/346（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "秋野鹿蒔絵手箱（1合）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "izumotaisha:akinoshikamakietebako",
+   "key": "izumotaisha:akinoshikamakietebako"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "holder": "daichiji",
+ "items": {
+  "daichiji:008717-001-000": {
+   "title": "橋柱寺縁起",
+   "kana": "きょうちゅうじえんぎ",
+   "kana_source": "inferred",
+   "holder": "大智寺",
+   "original": false,
+   "quantity": "3巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y21/kyouchuji_engi/limes/kyouchuji_engi_1.html",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/008717-001-000.html ほか 008717-002-000.html, 008717-003-000.html（確認 2026-12-18）",
+   "id_note": "「橋柱寺縁起(上巻)/(中巻)/(下巻)」、所蔵者 大智寺、各1巻・全3巻。2023年の「3巻・巻替えあり」（work:kyouchuujiengi-0）を3件に展開した。",
+   "unnumbered": [
+    "daichiji:008717-001-000",
+    "daichiji:008717-002-000",
+    "daichiji:008717-003-000"
+   ],
+   "key": "daichiji:008717-001-000"
+  }
+ }
+}

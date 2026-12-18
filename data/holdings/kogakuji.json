@@ -1,0 +1,19 @@
+{
+ "holder": "kogakuji",
+ "items": {
+  "kogakuji:kenponchakushokudarumazu": {
+   "title": "絹本著色達磨図",
+   "kana": "けんぽんちゃくしょくだるまず",
+   "kana_source": "kunishitei",
+   "holder": "向嶽寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/92",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/92",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kogakuji:kenponchakushokudarumazu",
+   "key": "kogakuji:kenponchakushokudarumazu"
+  }
+ }
+}

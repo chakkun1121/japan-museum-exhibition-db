@@ -1,0 +1,33 @@
+{
+ "holder": "tamukeyama-hachimangu",
+ "items": {
+  "tamukeyama-hachimangu:karakura": {
+   "title": "唐鞍",
+   "kana": "からくら",
+   "kana_source": "kunishitei",
+   "holder": "手向山八幡宮",
+   "designation": "national-treasure",
+   "quantity": "1具",
+   "designation_id": "201/509",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/509",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "tamukeyama-hachimangu:karakura",
+   "key": "tamukeyama-hachimangu:karakura"
+  },
+  "tamukeyama-hachimangu:tegaiezue": {
+   "title": "転害会図会",
+   "kana": "てがいえずえ",
+   "kana_source": "inferred",
+   "holder": "手向山八幡宮",
+   "quantity": "3巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y12/y12/lime/tengaiezue_1.html",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "tamukeyama-hachimangu:tegaiezue",
+   "key": "tamukeyama-hachimangu:tegaiezue"
+  }
+ }
+}

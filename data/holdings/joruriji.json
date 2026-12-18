@@ -1,0 +1,33 @@
+{
+ "holder": "joruriji",
+ "items": {
+  "joruriji:mokuzouamidanyoraizazou_213": {
+   "title": "木造阿弥陀如来坐像（本堂安置）",
+   "kana": "もくぞうあみだにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "浄瑠璃寺",
+   "designation": "national-treasure",
+   "quantity": "9躯",
+   "designation_id": "201/213",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/213",
+   "status": "unverified",
+   "id_note": "木造阿弥陀如来坐像（本堂安置）（9躯）、所蔵者 浄瑠璃寺。展示データ未使用。",
+   "id": "joruriji:mokuzouamidanyoraizazou_213",
+   "key": "joruriji:mokuzouamidanyoraizazou_213"
+  },
+  "joruriji:mokuzoushitennouryuuzou_241": {
+   "title": "木造四天王立像",
+   "kana": "もくぞうしてんのうりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "浄瑠璃寺",
+   "designation": "national-treasure",
+   "quantity": "4躯",
+   "designation_id": "201/241",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/241",
+   "status": "unverified",
+   "id_note": "木造四天王立像（4躯）、所蔵者 浄瑠璃寺。展示データ未使用。",
+   "id": "joruriji:mokuzoushitennouryuuzou_241",
+   "key": "joruriji:mokuzoushitennouryuuzou_241"
+  }
+ }
+}

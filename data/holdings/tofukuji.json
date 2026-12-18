@@ -1,0 +1,80 @@
+{
+ "holder": "tofukuji",
+ "items": {
+  "tofukuji:bujunshibanbokuseki": {
+   "title": "無準師範墨蹟〈円爾印可状（絹本）／（丁酉歳十月）〉",
+   "kana": "ぶじゅんしばんぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "東福寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/628",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/628",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/628（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "無準師範墨蹟〈円爾印可状（絹本）／（丁酉歳十月）〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tofukuji:bujunshibanbokuseki",
+   "key": "tofukuji:bujunshibanbokuseki"
+  },
+  "tofukuji:kenponchakushokubujunshibanzou": {
+   "title": "絹本著色無準師範像",
+   "kana": "けんぽんちゃくしょくぶじゅんしばんぞう",
+   "kana_source": "kunishitei",
+   "holder": "東福寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/49",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/49",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/49（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色無準師範像（1幅）。展示で4回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "tofukuji:kenponchakushokubujunshibanzou",
+   "key": "tofukuji:kenponchakushokubujunshibanzou"
+  },
+  "tofukuji:souhantaiheigyoran": {
+   "title": "宋版太平御覧",
+   "kana": "そうはんたいへいぎょらん",
+   "kana_source": "kunishitei",
+   "holder": "東福寺",
+   "designation": "national-treasure",
+   "quantity": "103冊",
+   "designation_id": "201/587",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/587",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/587（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "宋版太平御覧（103冊）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tofukuji:souhantaiheigyoran",
+   "key": "tofukuji:souhantaiheigyoran"
+  },
+  "tofukuji:soukanpongisorokujou": {
+   "title": "宋刊本義楚六帖",
+   "kana": "そうかんぽんぎそろくじょう",
+   "kana_source": "kunishitei",
+   "holder": "東福寺",
+   "designation": "national-treasure",
+   "quantity": "12冊",
+   "designation_id": "201/666",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/666",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/666（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "宋刊本義楚六帖（12冊）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tofukuji:soukanpongisorokujou",
+   "key": "tofukuji:soukanpongisorokujou"
+  },
+  "tofukuji:zeningakujinarabinihaiji": {
+   "title": "禅院額字并牌字",
+   "kana": "ぜんいんがくじならびにはいじ",
+   "kana_source": "kunishitei",
+   "holder": "東福寺",
+   "designation": "national-treasure",
+   "quantity": "19幅",
+   "designation_id": "201/771",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/771",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/771（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "禅院額字并牌字（19幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tofukuji:zeningakujinarabinihaiji",
+   "key": "tofukuji:zeningakujinarabinihaiji"
+  }
+ }
+}

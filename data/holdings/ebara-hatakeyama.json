@@ -1,0 +1,90 @@
+{
+ "holder": "ebara-hatakeyama",
+ "items": {
+  "ebara-hatakeyama:chouradenmakietebako": {
+   "title": "蝶螺鈿蒔絵手箱",
+   "kana": "ちょうらでんまきえてばこ",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人荏原畠山記念文化財団",
+   "storage": "畠山記念館",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/499",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/499",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "ebara-hatakeyama:chouradenmakietebako",
+   "key": "ebara-hatakeyama:chouradenmakietebako"
+  },
+  "ebara-hatakeyama:daiesoukoubokuseki": {
+   "title": "大慧宗杲墨蹟〈尺牘／四月八日〉",
+   "kana": "だいえそうこうぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人荏原畠山記念文化財団",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/692",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/692",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "ebara-hatakeyama:daiesoukoubokuseki",
+   "key": "ebara-hatakeyama:daiesoukoubokuseki"
+  },
+  "ebara-hatakeyama:enjibanshouzu": {
+   "title": "紙本墨画煙寺晩鐘図〈伝牧谿筆／〉",
+   "kana": "えんじばんしょうず",
+   "kana_source": "inferred",
+   "holder": "公益財団法人荏原畠山記念文化財団",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/102",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/102",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "ebara-hatakeyama:enjibanshouzu",
+   "key": "ebara-hatakeyama:enjibanshouzu"
+  },
+  "ebara-hatakeyama:fujiwaranosukemasahitsushojou": {
+   "title": "藤原佐理筆書状（離洛帖）",
+   "kana": "ふじわらのすけまさひつしょじょう",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人荏原畠山記念文化財団",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/785",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/785",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "ebara-hatakeyama:fujiwaranosukemasahitsushojou",
+   "key": "ebara-hatakeyama:fujiwaranosukemasahitsushojou"
+  },
+  "ebara-hatakeyama:kenponchakushokuringokazu": {
+   "title": "絹本著色林檎花図",
+   "kana": "けんぽんちゃくしょくりんごかず",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人荏原畠山記念文化財団",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/133",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/133",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "ebara-hatakeyama:kenponchakushokuringokazu",
+   "key": "ebara-hatakeyama:kenponchakushokuringokazu"
+  },
+  "ebara-hatakeyama:zenkizudankan": {
+   "title": "紙本墨画禅機図断簡〈因陀羅筆／（智常・李渤図）〉",
+   "kana": "ぜんきずだんかん",
+   "kana_source": "inferred",
+   "holder": "公益財団法人荏原畠山記念文化財団",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/131",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/131",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "ebara-hatakeyama:zenkizudankan",
+   "key": "ebara-hatakeyama:zenkizudankan"
+  }
+ }
+}

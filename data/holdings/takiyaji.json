@@ -1,0 +1,19 @@
+{
+ "holder": "takiyaji",
+ "items": {
+  "takiyaji:kondouhousougemonkei": {
+   "title": "金銅宝相華文磬",
+   "kana": "こんどうほうそうげもんけい",
+   "kana_source": "kunishitei",
+   "holder": "瀧谷寺",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/389",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/389",
+   "status": "unverified",
+   "id_note": "金銅宝相華文磬（1面）、所蔵者 瀧谷寺。展示データ未使用。",
+   "id": "takiyaji:kondouhousougemonkei",
+   "key": "takiyaji:kondouhousougemonkei"
+  }
+ }
+}

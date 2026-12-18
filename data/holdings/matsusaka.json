@@ -1,0 +1,20 @@
+{
+ "holder": "matsusaka",
+ "items": {
+  "matsusaka:miekentakarazukaichigoufunshutsudohaniwa": {
+   "title": "三重県宝塚１号墳出土埴輪",
+   "kana": "みえけんたからづかいちごうふんしゅつどはにわ",
+   "kana_source": "kunishitei",
+   "holder": "松阪市",
+   "storage": "松阪市文化財センター",
+   "designation": "national-treasure",
+   "quantity": "一括",
+   "designation_id": "201/00011238",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011238",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "matsusaka:miekentakarazukaichigoufunshutsudohaniwa",
+   "key": "matsusaka:miekentakarazukaichigoufunshutsudohaniwa"
+  }
+ }
+}

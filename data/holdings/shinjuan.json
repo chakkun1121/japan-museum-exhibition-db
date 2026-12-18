@@ -1,0 +1,19 @@
+{
+ "holder": "shinjuan",
+ "items": {
+  "shinjuan:daitoukokushibokuseki_577": {
+   "title": "大燈国師墨蹟〈看読真詮榜／〉",
+   "kana": "だいとうこくしぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "真珠庵",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/577",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/577",
+   "status": "unverified",
+   "id_note": "大燈国師墨蹟〈看読真詮榜／〉（1幅）、所蔵者 真珠庵。展示データ未使用。",
+   "id": "shinjuan:daitoukokushibokuseki_577",
+   "key": "shinjuan:daitoukokushibokuseki_577"
+  }
+ }
+}

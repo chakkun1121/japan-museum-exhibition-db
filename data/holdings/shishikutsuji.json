@@ -1,0 +1,19 @@
+{
+ "holder": "shishikutsuji",
+ "items": {
+  "shishikutsuji:mokuzouyakushinyoraizazou_280": {
+   "title": "木造薬師如来坐像（本堂安置）",
+   "kana": "もくぞうやくしにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "獅子窟寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/280",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/280",
+   "status": "unverified",
+   "id_note": "木造薬師如来坐像（本堂安置）（1躯）、所蔵者 獅子窟寺。展示データ未使用。",
+   "id": "shishikutsuji:mokuzouyakushinyoraizazou_280",
+   "key": "shishikutsuji:mokuzouyakushinyoraizazou_280"
+  }
+ }
+}

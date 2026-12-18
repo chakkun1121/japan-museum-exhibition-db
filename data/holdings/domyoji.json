@@ -1,0 +1,20 @@
+{
+ "holder": "domyoji",
+ "items": {
+  "domyoji:mokuzoujuuichimenkannonryuuzou": {
+   "title": "木造十一面観音立像〈／（本堂安置）〉",
+   "kana": "もくぞうじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "道明寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/215",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/215",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/215（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造十一面観音立像〈／（本堂安置）〉（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "domyoji:mokuzoujuuichimenkannonryuuzou",
+   "key": "domyoji:mokuzoujuuichimenkannonryuuzou"
+  }
+ }
+}

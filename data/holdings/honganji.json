@@ -1,0 +1,19 @@
+{
+ "holder": "honganji",
+ "items": {
+  "honganji:shinranshouninzou": {
+   "title": "紙本墨画親鸞聖人像（鏡御影）",
+   "kana": "しんらんしょうにんぞう",
+   "kana_source": "inferred",
+   "holder": "真宗本願寺派",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/135",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/135",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "honganji:shinranshouninzou",
+   "key": "honganji:shinranshouninzou"
+  }
+ }
+}

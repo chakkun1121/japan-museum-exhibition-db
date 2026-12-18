@@ -1,0 +1,1273 @@
+{
+ "note": "所蔵者の識別子と、そのメタデータ。識別子は紐解く絵巻物の holderId に合わせる。name は代表の表記、aliases は所蔵先データでの別表記。",
+ "holders": {
+  "amanoyamakongoji": {
+   "name": "宗教法人天野山金剛寺",
+   "works": 1
+  },
+  "amidaji": {
+   "name": "阿弥陀寺",
+   "works": 1
+  },
+  "andosansan": {
+   "name": "安藤積産合資会社",
+   "works": 1
+  },
+  "anshoji": {
+   "name": "安祥寺",
+   "works": 1
+  },
+  "aoyama": {
+   "name": "学校法人大阪青山学園",
+   "works": 1
+  },
+  "arcenciel": {
+   "name": "公益財団法人アルカンシェール美術財団",
+   "works": 1
+  },
+  "ashikaga": {
+   "name": "足利市",
+   "works": 4
+  },
+  "atsuta": {
+   "name": "熱田神宮",
+   "works": 1
+  },
+  "bunkacho": {
+   "name": "国（文化庁）",
+   "aliases": [
+    "国（文化庁保管）",
+    "国（文部科学省所管）",
+    "文化庁"
+   ],
+   "works": 28
+  },
+  "byodoin": {
+   "name": "平等院",
+   "works": 6
+  },
+  "chidou": {
+   "name": "公益財団法人致道博物館",
+   "works": 2
+  },
+  "chino": {
+   "name": "茅野市",
+   "works": 2
+  },
+  "chionin": {
+   "name": "知恩院",
+   "aliases": [
+    "宗教法人知恩院"
+   ],
+   "emakimono_holder_id": "chionin",
+   "url": "https://www.chion-in.or.jp/",
+   "works": 5
+  },
+  "chishakuin": {
+   "name": "智積院",
+   "works": 6
+  },
+  "chofukuji": {
+   "name": "長福寺",
+   "works": 3
+  },
+  "chuguji": {
+   "name": "中宮寺",
+   "works": 2
+  },
+  "daichiji": {
+   "name": "大智寺",
+   "works": 1
+  },
+  "daichojuin": {
+   "name": "大長寿院",
+   "works": 4
+  },
+  "daigoji": {
+   "name": "醍醐寺",
+   "aliases": [
+    "宗教法人醍醐寺",
+    "醍醐寺（京都 三宝院旧蔵）",
+    "醍醐寺（京都 報恩院旧蔵）"
+   ],
+   "works": 15
+  },
+  "daihoonji": {
+   "name": "大報恩寺",
+   "works": 1
+  },
+  "daikakuji": {
+   "name": "大覚寺",
+   "works": 2
+  },
+  "dainenbutsuji": {
+   "name": "大念仏寺",
+   "works": 1
+  },
+  "daisenin": {
+   "name": "大仙院",
+   "works": 1
+  },
+  "daitokuji": {
+   "name": "大徳寺",
+   "works": 5
+  },
+  "dazaifu": {
+   "name": "太宰府天満宮",
+   "works": 1
+  },
+  "dojoji": {
+   "name": "道成寺",
+   "works": 2
+  },
+  "domyoji": {
+   "name": "道明寺",
+   "works": 1
+  },
+  "domyojitenmangu": {
+   "name": "道明寺天満宮",
+   "works": 6
+  },
+  "ebara-hatakeyama": {
+   "name": "公益財団法人荏原畠山記念文化財団",
+   "works": 6
+  },
+  "eiheiji": {
+   "name": "永平寺",
+   "works": 1
+  },
+  "eisanji": {
+   "name": "栄山寺",
+   "works": 1
+  },
+  "eisei": {
+   "name": "公益財団法人永青文庫",
+   "aliases": [
+    "永青文庫"
+   ],
+   "works": 9
+  },
+  "engakuji": {
+   "name": "円覚寺",
+   "works": 1
+  },
+  "engaru": {
+   "name": "遠軽町",
+   "works": 1
+  },
+  "enjoji": {
+   "name": "円成寺",
+   "works": 1
+  },
+  "enryakuji": {
+   "name": "延暦寺",
+   "works": 10
+  },
+  "fujii-seikakai": {
+   "name": "財団法人藤井斉成会",
+   "works": 1
+  },
+  "fujiidera": {
+   "name": "葛井寺",
+   "works": 1
+  },
+  "fujita-museum": {
+   "name": "藤田美術館",
+   "aliases": [
+    "公益財団法人藤田美術館"
+   ],
+   "emakimono_holder_id": "fujita-museum",
+   "url": "https://www.fujita-museum.or.jp/",
+   "works": 9
+  },
+  "fukuokashi": {
+   "name": "福岡市",
+   "works": 2
+  },
+  "fukuyama": {
+   "name": "福山市",
+   "works": 7
+  },
+  "fumonin": {
+   "name": "普門院",
+   "works": 1
+  },
+  "futarasan": {
+   "name": "二荒山神社",
+   "works": 2
+  },
+  "gangoji": {
+   "name": "元興寺",
+   "works": 2
+  },
+  "ganjojuin": {
+   "name": "願成就院",
+   "works": 1
+  },
+  "geidai": {
+   "name": "東京芸術大学",
+   "aliases": [
+    "国立大学法人東京芸術大学"
+   ],
+   "emakimono_holder_id": "geidai",
+   "url": "https://www.geidai.ac.jp/",
+   "works": 2
+  },
+  "gokokunoji": {
+   "name": "護国之寺",
+   "works": 1
+  },
+  "gotoh-museum": {
+   "name": "五島美術館",
+   "aliases": [
+    "公益財団法人五島美術館",
+    "財団法人五島美術館"
+   ],
+   "emakimono_holder_id": "gotoh-museum",
+   "url": "https://www.gotoh-museum.or.jp/",
+   "works": 6
+  },
+  "hachinohe": {
+   "name": "八戸市",
+   "works": 1
+  },
+  "hakodate": {
+   "name": "函館市",
+   "works": 1
+  },
+  "hakutsuru": {
+   "name": "財団法人白鶴美術館",
+   "works": 2
+  },
+  "hasedera": {
+   "name": "長谷寺",
+   "works": 6
+  },
+  "hayashibara": {
+   "name": "財団法人林原美術館",
+   "works": 2
+  },
+  "henshoin": {
+   "name": "遍照光院",
+   "works": 1
+  },
+  "hie-jinja": {
+   "name": "日枝神社",
+   "works": 1
+  },
+  "hikone": {
+   "name": "彦根市",
+   "works": 1
+  },
+  "hinomisaki-jinja": {
+   "name": "日御碕神社",
+   "works": 1
+  },
+  "hirataji": {
+   "name": "平田寺",
+   "works": 1
+  },
+  "hobodaiin": {
+   "name": "宝菩提院",
+   "works": 1
+  },
+  "hofu-mori": {
+   "name": "公益財団法人防府毛利報公会",
+   "works": 3
+  },
+  "hogonji": {
+   "name": "宝厳寺",
+   "works": 1
+  },
+  "hojoji": {
+   "name": "豊乗寺",
+   "works": 1
+  },
+  "hojuin": {
+   "name": "宝寿院",
+   "works": 1
+  },
+  "hokaiji": {
+   "name": "法界寺",
+   "works": 1
+  },
+  "hokkeji": {
+   "name": "法華寺",
+   "aliases": [
+    "光明宗法華寺"
+   ],
+   "works": 3
+  },
+  "hokkekyoji": {
+   "name": "法華経寺",
+   "works": 2
+  },
+  "hokongoin": {
+   "name": "法金剛院",
+   "works": 1
+  },
+  "honda-hachimangu": {
+   "name": "誉田八幡宮",
+   "works": 2
+  },
+  "honganji": {
+   "name": "真宗本願寺派",
+   "works": 1
+  },
+  "hongwanji": {
+   "name": "本願寺",
+   "works": 4
+  },
+  "honnoji": {
+   "name": "本能寺",
+   "works": 1
+  },
+  "horyuji": {
+   "name": "法隆寺",
+   "aliases": [
+    "宗教法人法隆寺"
+   ],
+   "works": 23
+  },
+  "hosshoin": {
+   "name": "宝生院",
+   "works": 4
+  },
+  "hosshoji": {
+   "name": "法性寺",
+   "works": 1
+  },
+  "ichijoji": {
+   "name": "一乗寺",
+   "works": 1
+  },
+  "idemitsu": {
+   "name": "出光美術館",
+   "aliases": [
+    "公益財団法人出光美術館"
+   ],
+   "emakimono_holder_id": "idemitsu",
+   "url": "https://www.idemitsu-museum.or.jp/",
+   "works": 2
+  },
+  "individual": {
+   "name": "個人蔵",
+   "aliases": [
+    "個人"
+   ],
+   "emakimono_holder_id": "individual",
+   "works": 25
+  },
+  "ishibashi": {
+   "name": "公益財団法人石橋財団",
+   "works": 1
+  },
+  "ishikawa": {
+   "name": "石川県",
+   "works": 1
+  },
+  "ishiyamadera": {
+   "name": "石山寺",
+   "works": 10
+  },
+  "itsukushima": {
+   "name": "厳島神社",
+   "emakimono_holder_id": "itsukushima",
+   "url": "https://www.itsukushimajinja.jp/",
+   "works": 12
+  },
+  "izumishi": {
+   "name": "和泉市",
+   "works": 2
+  },
+  "izumotaisha": {
+   "name": "出雲大社",
+   "works": 1
+  },
+  "jikoji": {
+   "name": "慈光寺",
+   "aliases": [
+    "持光寺"
+   ],
+   "works": 4
+  },
+  "jindaiji": {
+   "name": "深大寺",
+   "works": 1
+  },
+  "jingoji": {
+   "name": "神護寺",
+   "works": 11
+  },
+  "jingu": {
+   "name": "神宮文庫",
+   "aliases": [
+    "神宮"
+   ],
+   "emakimono_holder_id": "jingu",
+   "url": "https://www.isejingu.or.jp/",
+   "works": 1
+  },
+  "jisonin": {
+   "name": "慈尊院",
+   "works": 1
+  },
+  "jizoin": {
+   "name": "地蔵院",
+   "works": 1
+  },
+  "jobonrendaiji": {
+   "name": "上品蓮台寺",
+   "works": 1
+  },
+  "jodoji": {
+   "name": "浄土寺",
+   "works": 1
+  },
+  "jomyoji": {
+   "name": "常明寺",
+   "works": 1
+  },
+  "joruriji": {
+   "name": "浄瑠璃寺",
+   "works": 2
+  },
+  "jukoin": {
+   "name": "聚光院",
+   "works": 1
+  },
+  "kagawa": {
+   "name": "香川県",
+   "works": 1
+  },
+  "kaijusenji": {
+   "name": "海住山寺",
+   "works": 1
+  },
+  "kanmanji": {
+   "name": "蟹満寺",
+   "works": 1
+  },
+  "kannonji": {
+   "name": "観音寺",
+   "works": 1
+  },
+  "kanshinji": {
+   "name": "観心寺",
+   "works": 2
+  },
+  "kanzeonji": {
+   "name": "観世音寺",
+   "works": 1
+  },
+  "kasaishi-jinja": {
+   "name": "笠石神社",
+   "works": 1
+  },
+  "kashima-jingu": {
+   "name": "鹿島神宮",
+   "works": 1
+  },
+  "kashiwara": {
+   "name": "公益財団法人柏原美術館",
+   "works": 1
+  },
+  "kasuga": {
+   "name": "春日大社国宝殿",
+   "aliases": [
+    "宗教法人 春日大社",
+    "春日大社"
+   ],
+   "emakimono_holder_id": "kasuga",
+   "url": "https://www.kasugataisha.or.jp/",
+   "works": 14
+  },
+  "katori": {
+   "name": "香取神宮",
+   "aliases": [
+    "香取市"
+   ],
+   "works": 2
+  },
+  "kawabata": {
+   "name": "公益財団法人川端康成記念会",
+   "works": 3
+  },
+  "kawasakidaishi": {
+   "name": "川崎大師",
+   "works": 1
+  },
+  "keio": {
+   "name": "学校法人慶應義塾",
+   "works": 1
+  },
+  "kenchoji": {
+   "name": "建長寺",
+   "works": 3
+  },
+  "kenninji": {
+   "name": "建仁寺",
+   "works": 1
+  },
+  "kikkawa": {
+   "name": "公益財団法人吉川報效会",
+   "works": 1
+  },
+  "kinpu-jinja": {
+   "name": "金峯神社",
+   "works": 1
+  },
+  "kinpusenji": {
+   "name": "金峯山寺",
+   "aliases": [
+    "宗教法人金峯山寺"
+   ],
+   "works": 2
+  },
+  "kintetsu": {
+   "name": "近鉄グループホールディングス株式会社",
+   "works": 4
+  },
+  "kitanotenmangu": {
+   "name": "北野天満宮",
+   "emakimono_holder_id": "kitanotenmangu",
+   "url": "https://www.kitanotenmangu.or.jp/",
+   "works": 1
+  },
+  "kobe": {
+   "name": "神戸市立博物館",
+   "works": 2
+  },
+  "kobe-city": {
+   "name": "神戸市",
+   "works": 3
+  },
+  "kochi-pref": {
+   "name": "高知県",
+   "works": 1
+  },
+  "kofukuji": {
+   "name": "興福寺",
+   "works": 22
+  },
+  "kogakuji": {
+   "name": "向嶽寺",
+   "works": 1
+  },
+  "kogenji": {
+   "name": "向源寺",
+   "works": 1
+  },
+  "kohoan": {
+   "name": "孤篷庵",
+   "works": 1
+  },
+  "kojimaji": {
+   "name": "子島寺",
+   "works": 1
+  },
+  "kokawadera": {
+   "name": "粉河寺",
+   "emakimono_holder_id": "kokawadera",
+   "url": "https://www.kokawadera.org/",
+   "works": 1
+  },
+  "komurajinja": {
+   "name": "小村神社",
+   "works": 1
+  },
+  "komyoji": {
+   "name": "光明寺",
+   "emakimono_holder_id": "komyoji",
+   "works": 1
+  },
+  "konchiin": {
+   "name": "金地院",
+   "works": 2
+  },
+  "kongobuji": {
+   "name": "宗教法人金剛峯寺",
+   "aliases": [
+    "金剛峯寺"
+   ],
+   "works": 11
+  },
+  "kongoji": {
+   "name": "天野山金剛寺",
+   "works": 4
+  },
+  "konjikiin": {
+   "name": "金色院",
+   "works": 2
+  },
+  "konpira": {
+   "name": "金刀比羅宮",
+   "emakimono_holder_id": "konpira",
+   "url": "https://www.kotohira.or.jp/",
+   "works": 1
+  },
+  "koryuji": {
+   "name": "広隆寺",
+   "works": 8
+  },
+  "kotoin": {
+   "name": "高桐院",
+   "works": 1
+  },
+  "kotokuin": {
+   "name": "高徳院",
+   "works": 1
+  },
+  "kozanji": {
+   "name": "高山寺",
+   "aliases": [
+    "宗教法人高山寺"
+   ],
+   "emakimono_holder_id": "kozanji",
+   "url": "https://kosanji.com/",
+   "works": 7
+  },
+  "kumanohayatama": {
+   "name": "熊野速玉大社",
+   "works": 2
+  },
+  "kunitama": {
+   "name": "宗教法人国玉神社",
+   "works": 1
+  },
+  "kunozantoshogu": {
+   "name": "久能山東照宮",
+   "works": 1
+  },
+  "kuonji": {
+   "name": "久遠寺",
+   "works": 1
+  },
+  "kurama": {
+   "name": "鞍馬寺",
+   "works": 1
+  },
+  "kurokawa": {
+   "name": "公益財団法人黒川古文化研究所",
+   "works": 2
+  },
+  "kushibiki": {
+   "name": "櫛引八幡宮",
+   "works": 2
+  },
+  "kyohaku": {
+   "name": "京都国立博物館",
+   "emakimono_holder_id": "kyohaku",
+   "url": "https://www.kyohaku.go.jp/",
+   "works": 29,
+   "aliases": [
+    "独立行政法人国立文化財機構"
+   ]
+  },
+  "kyoto-pref": {
+   "name": "京都府",
+   "works": 1
+  },
+  "kyoto-univ": {
+   "name": "国立大学法人京都大学",
+   "works": 2
+  },
+  "kyuhaku": {
+   "name": "九州国立博物館",
+   "emakimono_holder_id": "kyuhaku",
+   "url": "https://www.kyuhaku.jp/",
+   "works": 4,
+   "aliases": [
+    "独立行政法人国立文化財機構"
+   ]
+  },
+  "kyukyodo": {
+   "name": "株式会社京都鳩居堂",
+   "works": 1
+  },
+  "kyushu-rekishi": {
+   "name": "九州歴史資料館",
+   "works": 1
+  },
+  "maeda": {
+   "name": "公益財団法人前田育徳会",
+   "works": 22
+  },
+  "makiri": {
+   "name": "株式会社マキリ",
+   "works": 1
+  },
+  "manshuin": {
+   "name": "曼殊院",
+   "works": 2
+  },
+  "masaki": {
+   "name": "公益財団法人正木美術館",
+   "works": 3
+  },
+  "matsuoji": {
+   "name": "松尾寺",
+   "works": 1
+  },
+  "matsusaka": {
+   "name": "松阪市",
+   "works": 1
+  },
+  "minasejingu": {
+   "name": "水無瀬神宮",
+   "works": 2
+  },
+  "mishima-taisha": {
+   "name": "三嶋大社",
+   "works": 1
+  },
+  "mitake": {
+   "name": "御嶽神社",
+   "works": 2
+  },
+  "mitsui-bunko": {
+   "name": "公益財団法人三井文庫",
+   "works": 5
+  },
+  "mitsui-kinenbijutsukan": {
+   "name": "三井記念美術館",
+   "works": 1
+  },
+  "mizu-jinja": {
+   "name": "水神社",
+   "works": 1
+  },
+  "monjuin": {
+   "name": "文殊院",
+   "works": 1
+  },
+  "mouri": {
+   "name": "公益財団法人毛利報公会",
+   "works": 1
+  },
+  "muroji": {
+   "name": "室生寺",
+   "works": 4
+  },
+  "myohoin": {
+   "name": "妙法院",
+   "works": 5
+  },
+  "myoshinji": {
+   "name": "妙心寺",
+   "works": 3
+  },
+  "nabeshima": {
+   "name": "公益財団法人鍋島報效会",
+   "works": 1
+  },
+  "nabunken": {
+   "name": "独立行政法人国立文化財機構",
+   "works": 1
+  },
+  "nagasevita": {
+   "name": "ナガセヴィータ株式会社",
+   "works": 1
+  },
+  "naha": {
+   "name": "那覇市",
+   "works": 1
+  },
+  "nanzenji": {
+   "name": "南禅寺",
+   "works": 1
+  },
+  "narahaku": {
+   "name": "奈良国立博物館",
+   "emakimono_holder_id": "narahaku",
+   "url": "https://www.narahaku.go.jp/",
+   "works": 13,
+   "aliases": [
+    "独立行政法人国立文化財機構"
+   ]
+  },
+  "nbthk": {
+   "name": "公益財団法人日本美術刀剣保存協会",
+   "works": 3
+  },
+  "nezu": {
+   "name": "根津美術館",
+   "aliases": [
+    "公益財団法人根津美術館"
+   ],
+   "emakimono_holder_id": "nezu",
+   "url": "https://www.nezu-muse.or.jp/",
+   "works": 8
+  },
+  "nijl": {
+   "name": "国文学研究資料館",
+   "aliases": [
+    "大学共同利用機関法人人間文化研究機構"
+   ],
+   "emakimono_holder_id": "nijl",
+   "url": "https://www.nijl.ac.jp/",
+   "works": 5
+  },
+  "ninnaji": {
+   "name": "仁和寺",
+   "works": 13
+  },
+  "niutsuhime": {
+   "name": "丹生都比売神社",
+   "works": 1
+  },
+  "okadera": {
+   "name": "岡寺",
+   "works": 1
+  },
+  "okayama-pref": {
+   "name": "岡山県",
+   "works": 1
+  },
+  "okuin": {
+   "name": "奥院",
+   "works": 1
+  },
+  "onjoji": {
+   "name": "園城寺",
+   "works": 7
+  },
+  "osafune": {
+   "name": "備前長船刀剣博物館",
+   "works": 1
+  },
+  "osaka-museum": {
+   "name": "地方独立行政法人 大阪市博物館機構",
+   "works": 1
+  },
+  "osaka-rekihaku": {
+   "name": "大阪歴史博物館",
+   "works": 1
+  },
+  "osakashi": {
+   "name": "大阪市",
+   "works": 2
+  },
+  "otaniha": {
+   "name": "真宗大谷派",
+   "works": 1
+  },
+  "oyamazumi": {
+   "name": "大山祇神社",
+   "works": 8
+  },
+  "raifuji": {
+   "name": "宗教法人来振寺",
+   "works": 1
+  },
+  "raigoin": {
+   "name": "来迎院",
+   "works": 2
+  },
+  "reizei": {
+   "name": "公益財団法人冷泉家時雨亭文庫",
+   "works": 5
+  },
+  "rinnoji": {
+   "name": "輪王寺",
+   "works": 1
+  },
+  "rokuharamitsuji": {
+   "name": "六波羅蜜寺",
+   "works": 1
+  },
+  "rozanji": {
+   "name": "廬山寺",
+   "works": 1
+  },
+  "ryukoin": {
+   "name": "竜光院",
+   "works": 8
+  },
+  "ryukoji": {
+   "name": "竜興寺",
+   "works": 1
+  },
+  "ryukoku": {
+   "name": "龍谷大学",
+   "works": 1
+  },
+  "saidaiji": {
+   "name": "西大寺",
+   "works": 14
+  },
+  "saikoji": {
+   "name": "西光寺",
+   "works": 1
+  },
+  "saineji": {
+   "name": "宗教法人斉年寺",
+   "works": 1
+  },
+  "saitama-pref": {
+   "name": "埼玉県",
+   "works": 2
+  },
+  "sanboin": {
+   "name": "三宝院",
+   "works": 1
+  },
+  "sano": {
+   "name": "公益財団法人佐野美術館",
+   "works": 1
+  },
+  "sanritsu-hattori": {
+   "name": "公益財団法人サンリツ服部美術館",
+   "works": 2
+  },
+  "sanzenin": {
+   "name": "三千院",
+   "works": 1
+  },
+  "seiganji": {
+   "name": "誓願寺",
+   "works": 1
+  },
+  "seijoin": {
+   "name": "清浄華院",
+   "works": 1
+  },
+  "seikado": {
+   "name": "静嘉堂文庫美術館",
+   "aliases": [
+    "公益財団法人静嘉堂"
+   ],
+   "emakimono_holder_id": "seikado",
+   "url": "https://www.seikado.or.jp/",
+   "works": 7
+  },
+  "seiryoji": {
+   "name": "清凉寺",
+   "emakimono_holder_id": "seiryoji",
+   "url": "http://seiryoji.or.jp/",
+   "works": 4
+  },
+  "sekaikyusei": {
+   "name": "世界救世教",
+   "works": 3
+  },
+  "sendai": {
+   "name": "仙台市",
+   "works": 1
+  },
+  "senjuji": {
+   "name": "専修寺",
+   "works": 2
+  },
+  "sennyuji": {
+   "name": "泉涌寺",
+   "works": 2
+  },
+  "senoku": {
+   "name": "公益財団法人泉屋博古館",
+   "works": 2
+  },
+  "sensoji": {
+   "name": "浅草寺",
+   "works": 1
+  },
+  "sgholdings": {
+   "name": "SGホールディングス株式会社",
+   "works": 1
+  },
+  "shigisan": {
+   "name": "朝護孫子寺",
+   "emakimono_holder_id": "shigisan",
+   "url": "https://www.sigisan.or.jp/",
+   "works": 3
+  },
+  "shinjuan": {
+   "name": "真珠庵",
+   "works": 1
+  },
+  "shinshogokurakuji": {
+   "name": "真正極楽寺",
+   "works": 1
+  },
+  "shinshoji": {
+   "name": "神照寺",
+   "works": 1
+  },
+  "shinyakushiji": {
+   "name": "新薬師寺",
+   "works": 2
+  },
+  "shirayama": {
+   "name": "白山比咩神社",
+   "works": 1
+  },
+  "shishikutsuji": {
+   "name": "獅子窟寺",
+   "works": 1
+  },
+  "shitennoji": {
+   "name": "四天王寺",
+   "works": 5
+  },
+  "shochiin": {
+   "name": "正智院",
+   "works": 1
+  },
+  "shojoji": {
+   "name": "勝常寺",
+   "works": 1
+  },
+  "shojokoji": {
+   "name": "清浄光寺",
+   "emakimono_holder_id": "shojokoji",
+   "url": "https://www.yugyoji.or.jp/",
+   "works": 1
+  },
+  "shokokuji": {
+   "name": "相国寺",
+   "works": 2
+  },
+  "shomyoji": {
+   "name": "称名寺",
+   "aliases": [
+    "宗教法人称名寺"
+   ],
+   "works": 6
+  },
+  "shorenin": {
+   "name": "青蓮院",
+   "works": 1
+  },
+  "shorenji": {
+   "name": "青蓮寺",
+   "works": 1
+  },
+  "shorinji": {
+   "name": "聖林寺",
+   "works": 1
+  },
+  "shoshurajuji": {
+   "name": "聖衆来迎寺",
+   "works": 1
+  },
+  "shukokan": {
+   "name": "大倉集古館",
+   "aliases": [
+    "公益財団法人大倉文化財団"
+   ],
+   "emakimono_holder_id": "shukokan",
+   "url": "https://www.shukokan.org/",
+   "works": 3
+  },
+  "sojiji": {
+   "name": "総持寺",
+   "works": 1
+  },
+  "suga": {
+   "name": "宗教法人須賀神社",
+   "works": 1
+  },
+  "sugatatenjin": {
+   "name": "菅田天神社",
+   "works": 1
+  },
+  "sukyomahikari": {
+   "name": "宗教法人崇教真光",
+   "works": 1
+  },
+  "suntory": {
+   "name": "サントリー美術館",
+   "aliases": [
+    "公益財団法人サントリー芸術財団"
+   ],
+   "emakimono_holder_id": "suntory",
+   "url": "https://www.suntory.co.jp/sma/",
+   "works": 1
+  },
+  "taiheiji": {
+   "name": "太平寺",
+   "works": 1
+  },
+  "taimadera": {
+   "name": "當麻寺",
+   "aliases": [
+    "当麻寺"
+   ],
+   "works": 4
+  },
+  "taizoin": {
+   "name": "退蔵院",
+   "works": 1
+  },
+  "takeda-kagaku": {
+   "name": "公益財団法人武田科学振興財団",
+   "works": 3
+  },
+  "takiyaji": {
+   "name": "瀧谷寺",
+   "works": 1
+  },
+  "tamagawa-kindai": {
+   "name": "玉川近代美術館",
+   "works": 1
+  },
+  "tamukeyama-hachimangu": {
+   "name": "手向山八幡宮",
+   "works": 2
+  },
+  "tanzanjinja": {
+   "name": "談山神社",
+   "works": 3
+  },
+  "teishuji": {
+   "name": "鉄舟寺",
+   "works": 1
+  },
+  "tenri": {
+   "name": "学校法人天理大学",
+   "works": 6
+  },
+  "terukuni": {
+   "name": "照国神社",
+   "works": 1
+  },
+  "tnm": {
+   "name": "東京国立博物館",
+   "aliases": [
+    "(独)国立文化財機構 東京国立博物館",
+    "独立行政法人国立文化財機構",
+    "独立行政法人国立文化財機構 東京国立博物館"
+   ],
+   "emakimono_holder_id": "tnm",
+   "url": "https://www.tnm.jp/",
+   "works": 96
+  },
+  "todaiji": {
+   "name": "東大寺",
+   "works": 23
+  },
+  "tofukuji": {
+   "name": "東福寺",
+   "works": 5
+  },
+  "tohoku": {
+   "name": "国立大学法人東北大学",
+   "works": 2
+  },
+  "toji": {
+   "name": "宗教法人教王護国寺",
+   "works": 23
+  },
+  "tokamachi": {
+   "name": "十日町市博物館新館",
+   "works": 1
+  },
+  "token": {
+   "name": "東建コーポレーション株式会社",
+   "works": 1
+  },
+  "tokiwamiya": {
+   "name": "常宮神社",
+   "works": 1
+  },
+  "tokiwayama": {
+   "name": "公益財団法人常盤山文庫",
+   "works": 2
+  },
+  "tokugawa": {
+   "name": "徳川美術館",
+   "aliases": [
+    "公益財団法人徳川黎明会"
+   ],
+   "emakimono_holder_id": "tokugawa",
+   "url": "https://www.tokugawa-art-museum.jp/",
+   "works": 9
+  },
+  "tokyu": {
+   "name": "東急株式会社",
+   "works": 2
+  },
+  "tomobuchi": {
+   "name": "鞆淵八幡神社",
+   "works": 1
+  },
+  "toshodaiji": {
+   "name": "唐招提寺",
+   "works": 8
+  },
+  "toshogu": {
+   "name": "東照宮",
+   "works": 2
+  },
+  "toyobunko": {
+   "name": "公益財団法人東洋文庫",
+   "works": 5
+  },
+  "tsuchiura": {
+   "name": "土浦市",
+   "works": 1
+  },
+  "tsurugaoka": {
+   "name": "鶴岡八幡宮",
+   "works": 4
+  },
+  "tsurugijinja": {
+   "name": "劔神社",
+   "works": 1
+  },
+  "unknown": {
+   "name": "京都国立博物館",
+   "works": 29
+  },
+  "usuki": {
+   "name": "臼杵市",
+   "works": 1
+  },
+  "utokyo": {
+   "name": "国立大学法人東京大学",
+   "works": 1
+  },
+  "waseda": {
+   "name": "早稲田大学",
+   "works": 2
+  },
+  "yakushiji": {
+   "name": "薬師寺",
+   "works": 5
+  },
+  "yamagata": {
+   "name": "山形県",
+   "works": 1
+  },
+  "yomei": {
+   "name": "陽明文庫",
+   "aliases": [
+    "公益財団法人陽明文庫",
+    "財団法人陽明文庫"
+   ],
+   "emakimono_holder_id": "yomei",
+   "url": "https://ymbk.sakura.ne.jp",
+   "works": 8
+  },
+  "yonezawa": {
+   "name": "米沢市",
+   "works": 2
+  },
+  "yoshinomikumari": {
+   "name": "吉野水分神社",
+   "works": 1
+  },
+  "yushihachiman": {
+   "name": "有志八幡講",
+   "works": 2
+  },
+  "zenrinji": {
+   "name": "禅林寺",
+   "works": 2
+  },
+  "zentsuji": {
+   "name": "善通寺",
+   "works": 2
+  }
+ }
+}

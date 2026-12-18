@@ -1,0 +1,20 @@
+{
+ "holder": "arcenciel",
+ "items": {
+  "arcenciel:seijishimokaburahanaike": {
+   "title": "青磁下蕪花生",
+   "kana": "せいじしもかぶらはないけ",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人アルカンシェール美術財団",
+   "storage": "原美術館ARC",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/299",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/299",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "arcenciel:seijishimokaburahanaike",
+   "key": "arcenciel:seijishimokaburahanaike"
+  }
+ }
+}

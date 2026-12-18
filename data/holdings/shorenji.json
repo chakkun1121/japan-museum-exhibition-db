@@ -1,0 +1,19 @@
+{
+ "holder": "shorenji",
+ "items": {
+  "shorenji:hibariyamaengiemaki": {
+   "title": "日張山縁起絵巻",
+   "kana": "ひばりやまえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "青蓮寺",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y26/hibariyama_engi/limes/hibariyama_engi.html",
+   "status": "unverified",
+   "id_source": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y26/hibariyama_engi/limes/hibariyama_engi.html（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "日張山縁起絵巻（員数不明）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "shorenji:hibariyamaengiemaki",
+   "key": "shorenji:hibariyamaengiemaki"
+  }
+ }
+}

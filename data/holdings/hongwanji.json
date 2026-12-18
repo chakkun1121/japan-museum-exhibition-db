@@ -1,0 +1,65 @@
+{
+ "holder": "hongwanji",
+ "items": {
+  "hongwanji:amidakyouchuu": {
+   "title": "阿弥陀経註〈親鸞筆／〉",
+   "kana": "あみだきょうちゅう",
+   "kana_source": "kunishitei",
+   "holder": "本願寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/624",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/624",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/624（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "阿弥陀経註〈親鸞筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hongwanji:amidakyouchuu",
+   "key": "hongwanji:amidakyouchuu"
+  },
+  "hongwanji:kanmuryoujukyouchuu": {
+   "title": "観無量寿経註〈親鸞筆／〉",
+   "kana": "かんむりょうじゅきょうちゅう",
+   "kana_source": "kunishitei",
+   "holder": "本願寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/623",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/623",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/623（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "観無量寿経註〈親鸞筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hongwanji:kanmuryoujukyouchuu",
+   "key": "hongwanji:kanmuryoujukyouchuu"
+  },
+  "hongwanji:kumanogaishi": {
+   "title": "熊野懐紙〈（後鳥羽天皇宸翰以下十一通）／〉",
+   "kana": "くまのがいし",
+   "kana_source": "kunishitei",
+   "holder": "本願寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/579",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/579",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/579（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "熊野懐紙〈（後鳥羽天皇宸翰以下十一通）／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hongwanji:kumanogaishi",
+   "key": "hongwanji:kumanogaishi"
+  },
+  "hongwanji:sanjuurokuninkashuu": {
+   "title": "三十六人家集",
+   "kana": "さんじゅうろくにんかしゅう",
+   "kana_source": "kunishitei",
+   "holder": "本願寺",
+   "designation": "national-treasure",
+   "quantity": "37帖",
+   "designation_id": "201/580",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/580",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/580（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "三十六人家集（37帖）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hongwanji:sanjuurokuninkashuu",
+   "key": "hongwanji:sanjuurokuninkashuu"
+  }
+ }
+}

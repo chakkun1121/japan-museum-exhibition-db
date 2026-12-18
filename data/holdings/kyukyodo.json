@@ -1,0 +1,20 @@
+{
+ "holder": "kyukyodo",
+ "items": {
+  "kyukyodo:denfujiwaranoyukinarihitsukanashousoku": {
+   "title": "伝藤原行成筆仮名消息（十二通）",
+   "kana": "でんふじわらのゆきなりひつかなしょうそく",
+   "kana_source": "kunishitei",
+   "holder": "株式会社京都鳩居堂",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/805",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/805",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/805（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "伝藤原行成筆仮名消息（十二通）（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kyukyodo:denfujiwaranoyukinarihitsukanashousoku",
+   "key": "kyukyodo:denfujiwaranoyukinarihitsukanashousoku"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "seijoin",
+ "items": {
+  "seijoin:amidasanzonzou_1363": {
+   "title": "絹本著色阿弥陀三尊像〈普悦筆／〉",
+   "kana": "けんぽんちゃくしょくあみださんぞんぞう",
+   "kana_source": "kunishitei",
+   "holder": "清浄華院",
+   "designation": "national-treasure",
+   "quantity": "3幅",
+   "designation_id": "201/1363",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/1363",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（絹本著色阿弥陀三尊像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "seijoin:amidasanzonzou_1363",
+   "key": "seijoin:amidasanzonzou_1363"
+  }
+ }
+}

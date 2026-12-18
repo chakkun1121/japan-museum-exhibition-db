@@ -1,0 +1,20 @@
+{
+ "holder": "rinnoji",
+ "items": {
+  "rinnoji:daihatsunehangyoushuuge": {
+   "title": "大般涅槃経集解",
+   "kana": "だいはつねはんぎょうしゅうげ",
+   "kana_source": "kunishitei",
+   "holder": "輪王寺",
+   "designation": "national-treasure",
+   "quantity": "59巻",
+   "designation_id": "201/737",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/737",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/737（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "大般涅槃経集解（59巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "rinnoji:daihatsunehangyoushuuge",
+   "key": "rinnoji:daihatsunehangyoushuuge"
+  }
+ }
+}

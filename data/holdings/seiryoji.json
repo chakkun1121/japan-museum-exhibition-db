@@ -1,0 +1,64 @@
+{
+ "holder": "seiryoji",
+ "items": {
+  "seiryoji:kenponchakushokujuurokurakanzou": {
+   "title": "絹本著色十六羅漢像",
+   "kana": "けんぽんちゃくしょくじゅうろくらかんぞう",
+   "kana_source": "kunishitei",
+   "holder": "清凉寺",
+   "designation": "national-treasure",
+   "quantity": "16幅",
+   "designation_id": "201/120",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/120",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/120（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色十六羅漢像（16幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "seiryoji:kenponchakushokujuurokurakanzou",
+   "key": "seiryoji:kenponchakushokujuurokurakanzou"
+  },
+  "seiryoji:mokuzouamidanyoraioyobiryoukyouzazou": {
+   "title": "木造阿弥陀如来及両脇侍坐像（棲霞寺旧本尊）",
+   "kana": "もくぞうあみだにょらいおよびりょうきょうざぞう",
+   "kana_source": "kunishitei",
+   "holder": "清凉寺",
+   "designation": "national-treasure",
+   "quantity": "3躯",
+   "designation_id": "201/281",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/281",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/281（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造阿弥陀如来及両脇侍坐像（棲霞寺旧本尊）（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "seiryoji:mokuzouamidanyoraioyobiryoukyouzazou",
+   "key": "seiryoji:mokuzouamidanyoraioyobiryoukyouzazou"
+  },
+  "seiryoji:mokuzoushakanyorairyuuzou": {
+   "title": "木造釈迦如来立像〈張延皎并張延襲作／奝然将来（本堂安置）〉",
+   "kana": "もくぞうしゃかにょらいりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "清凉寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/258",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/258",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/258（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造釈迦如来立像〈張延皎并張延襲作／奝然将来（本堂安置）〉（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "seiryoji:mokuzoushakanyorairyuuzou",
+   "key": "seiryoji:mokuzoushakanyorairyuuzou"
+  },
+  "seiryoji:zounainounyuuhinissai": {
+   "title": "像内納入品一切",
+   "kana": "ぞうないのうにゅうひんいっさい",
+   "kana_source": "kunishitei",
+   "holder": "清凉寺",
+   "designation": "national-treasure",
+   "designation_id": "201/00011037",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011037",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011037（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "像内納入品一切（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "seiryoji:zounainounyuuhinissai",
+   "key": "seiryoji:zounainounyuuhinissai"
+  }
+ }
+}

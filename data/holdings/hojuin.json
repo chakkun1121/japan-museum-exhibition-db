@@ -1,0 +1,20 @@
+{
+ "holder": "hojuin",
+ "items": {
+  "hojuin:bunkanshirinzankan_704": {
+   "title": "文館詞林残巻",
+   "kana": "ぶんかんしりんざんかん",
+   "kana_source": "kunishitei",
+   "holder": "宝寿院",
+   "storage": "高野山霊宝館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/704",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/704",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hojuin:bunkanshirinzankan_704",
+   "key": "hojuin:bunkanshirinzankan_704"
+  }
+ }
+}

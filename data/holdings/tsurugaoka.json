@@ -1,0 +1,60 @@
+{
+ "holder": "tsurugaoka",
+ "items": {
+  "tsurugaoka:007588-000-000": {
+   "title": "籬菊螺鈿蒔絵硯箱",
+   "kana": "まがきにきくらでんまきえすずりばこ",
+   "kana_source": "kunishitei",
+   "holder": "鶴岡八幡宮",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/304",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/304",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/007588-000-000.html（確認 2026-12-18）",
+   "id_note": "奈良博画像DBの「籬菊螺鈿蒔絵硯箱」（国宝・所蔵者 鶴岡八幡宮）。題名・所蔵者一致。",
+   "id": "tsurugaoka:007588-000-000",
+   "key": "tsurugaoka:007588-000-000"
+  },
+  "tsurugaoka:koshinpourui_477": {
+   "title": "古神宝類",
+   "kana": "こしんぽうるい",
+   "kana_source": "kunishitei",
+   "holder": "鶴岡八幡宮",
+   "designation": "national-treasure",
+   "designation_id": "201/477",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/477",
+   "status": "unverified",
+   "id_note": "古神宝類（員数不明）、所蔵者 鶴岡八幡宮。展示データ未使用。",
+   "id": "tsurugaoka:koshinpourui_477",
+   "key": "tsurugaoka:koshinpourui_477"
+  },
+  "tsurugaoka:koshinpourui_478": {
+   "title": "古神宝類",
+   "kana": "こしんぽうるい",
+   "kana_source": "kunishitei",
+   "holder": "鶴岡八幡宮",
+   "designation": "national-treasure",
+   "designation_id": "201/478",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/478",
+   "status": "unverified",
+   "id_note": "古神宝類（員数不明）、所蔵者 鶴岡八幡宮。展示データ未使用。",
+   "id": "tsurugaoka:koshinpourui_478",
+   "key": "tsurugaoka:koshinpourui_478"
+  },
+  "tsurugaoka:tachi_334": {
+   "title": "太刀〈銘正恒／〉",
+   "kana": "たち〈めいまさつね〉",
+   "kana_source": "kunishitei",
+   "holder": "鶴岡八幡宮",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/334",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/334",
+   "status": "unverified",
+   "id_note": "太刀〈銘正恒／〉（1口）、所蔵者 鶴岡八幡宮。展示データ未使用。",
+   "id": "tsurugaoka:tachi_334",
+   "key": "tsurugaoka:tachi_334"
+  }
+ }
+}

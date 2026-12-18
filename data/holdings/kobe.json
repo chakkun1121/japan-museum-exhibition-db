@@ -1,0 +1,35 @@
+{
+ "holder": "kobe",
+ "items": {
+  "kobe:doutaku": {
+   "title": "銅鐸",
+   "kana": "どうたく",
+   "kana_source": "kunishitei",
+   "storage": "神戸市立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/866",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/866",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/866（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "銅鐸（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "kobe:doutaku",
+   "key": "kobe:doutaku"
+  },
+  "kobe:ryuusuimondoutaku": {
+   "title": "流水文銅鐸",
+   "kana": "りゅうすいもんどうたく",
+   "kana_source": "kunishitei",
+   "storage": "神戸市立博物館",
+   "designation": "national-treasure",
+   "quantity": "3口",
+   "designation_id": "201/867",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/867",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/867（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "流水文銅鐸（3口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kobe:ryuusuimondoutaku",
+   "key": "kobe:ryuusuimondoutaku"
+  }
+ }
+}

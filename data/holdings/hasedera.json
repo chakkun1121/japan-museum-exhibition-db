@@ -1,0 +1,90 @@
+{
+ "holder": "hasedera",
+ "items": {
+  "hasedera:002269-000-000": {
+   "title": "銅板法華説相図（千佛多寶佛塔）",
+   "kana": "どうばんほっけせっそうず（せんぶつたほうぶっとう）",
+   "kana_source": "kunishitei",
+   "holder": "長谷寺",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/532",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/532",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/002269-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+   "id_note": "奈良博画像DB 作品ID 002269-000-000（銅板法華説相図、所蔵者 長谷寺、国宝、員数 1面）。",
+   "id": "hasedera:002269-000-000",
+   "key": "hasedera:002269-000-000"
+  },
+  "hasedera:amidakyou_741": {
+   "title": "阿弥陀経",
+   "kana": "あみだきょう",
+   "kana_source": "kunishitei",
+   "holder": "長谷寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/741",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/741",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hasedera:amidakyou_741",
+   "key": "hasedera:amidakyou_741"
+  },
+  "hasedera:hannyashingyou_740": {
+   "title": "般若心経",
+   "kana": "はんにゃしんぎょう",
+   "kana_source": "kunishitei",
+   "holder": "長谷寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/740",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/740",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hasedera:hannyashingyou_740",
+   "key": "hasedera:hannyashingyou_740"
+  },
+  "hasedera:hokekyou_742": {
+   "title": "法華経",
+   "kana": "ほけきょう",
+   "kana_source": "kunishitei",
+   "holder": "長谷寺",
+   "designation": "national-treasure",
+   "quantity": "28巻",
+   "designation_id": "201/742",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/742",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hasedera:hokekyou_742",
+   "key": "hasedera:hokekyou_742"
+  },
+  "hasedera:kanfugenkyou_744": {
+   "title": "観普賢経",
+   "kana": "かんふげんきょう",
+   "kana_source": "kunishitei",
+   "holder": "長谷寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/744",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/744",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hasedera:kanfugenkyou_744",
+   "key": "hasedera:kanfugenkyou_744"
+  },
+  "hasedera:muryougikyou_743": {
+   "title": "無量義経",
+   "kana": "むりょうぎきょう",
+   "kana_source": "kunishitei",
+   "holder": "長谷寺",
+   "designation": "national-treasure",
+   "quantity": "3巻",
+   "designation_id": "201/743",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/743",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hasedera:muryougikyou_743",
+   "key": "hasedera:muryougikyou_743"
+  }
+ }
+}

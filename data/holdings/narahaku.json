@@ -1,0 +1,148 @@
+{
+ "holder": "narahaku",
+ "items": {
+  "narahaku:1106-0": {
+   "title": "紙本著色辟邪絵",
+   "kana": "へきじゃえ",
+   "kana_source": "source",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "5幅",
+   "designation_id": "201/161",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/161"
+  },
+  "narahaku:1176-0": {
+   "title": "絹本著色十一面観音像",
+   "kana": "けんぽんちゃくしょくじゅういちめんかんのんぞう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/162",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/162"
+  },
+  "narahaku:1190-0": {
+   "title": "日本書紀巻第十残巻",
+   "kana": "にほんしょきまきだいじゅうざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/564",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/564"
+  },
+  "narahaku:1220-0": {
+   "title": "紙本墨画淡彩山水図〈伝周文筆／〉",
+   "kana": "しほんぼくがたんさいさんすいず",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/86",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/86"
+  },
+  "narahaku:1420-0": {
+   "title": "越中国射水郡鳴戸村墾田図（麻布）",
+   "kana": "えっちゅうのくにいみずぐんなるとむらこんでんず まふ",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1鋪",
+   "designation_id": "201/00011340",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011340"
+  },
+  "narahaku:644-0": {
+   "title": "紙本著色地獄草紙",
+   "kana": "じごくぞうし",
+   "kana_source": "source",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/128",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/128"
+  },
+  "narahaku:645-0": {
+   "title": "木造薬師如来坐像",
+   "kana": "もくぞうやくしにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/226",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/226"
+  },
+  "narahaku:646-0": {
+   "title": "蓮唐草蒔絵経箱",
+   "kana": "はすからくさまきえきょうばこ",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/473",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/473"
+  },
+  "narahaku:647-0": {
+   "title": "刺繍釈迦如来説法図",
+   "kana": "ししゅうしゃかにょらいせっぽうず",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/371",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/371"
+  },
+  "narahaku:648-0": {
+   "title": "伝教大師筆尺牘〈弘仁四年十一月廿五日／〉",
+   "kana": "でんきょうだいしひつせきとく",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/784",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/784"
+  },
+  "narahaku:649-0": {
+   "title": "金剛般若経開題残巻〈弘法大師筆／（三十八行）〉",
+   "kana": "こんごうはんにゃきょうかいだいざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/729",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/729"
+  },
+  "narahaku:751-0": {
+   "title": "牛皮華鬘",
+   "kana": "ごひけまん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "13枚",
+   "designation_id": "201/517",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/517"
+  },
+  "narahaku:759-0": {
+   "title": "紫紙金字金光明最勝王経",
+   "kana": "ししきんじこんこうみょうさいしょうおうきょう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "10巻",
+   "designation_id": "201/643",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/643"
+  }
+ }
+}

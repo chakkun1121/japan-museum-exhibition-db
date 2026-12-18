@@ -1,0 +1,20 @@
+{
+ "holder": "amidaji",
+ "items": {
+  "amidaji:tetsuhoutousuishougorintoutomo": {
+   "title": "鉄宝塔〈（水晶五輪塔共）／〉",
+   "kana": "てつほうとう〈（すいしょうごりんとうとも）〉",
+   "kana_source": "kunishitei",
+   "holder": "阿弥陀寺",
+   "designation": "national-treasure",
+   "quantity": "1基",
+   "designation_id": "201/449",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/449",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/449（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "鉄宝塔〈（水晶五輪塔共）／〉（1基）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "amidaji:tetsuhoutousuishougorintoutomo",
+   "key": "amidaji:tetsuhoutousuishougorintoutomo"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "holder": "sano",
+ "items": {
+  "sano:naginata": {
+   "title": "薙刀〈銘備前国長船住人長光造／〉",
+   "kana": "なぎなた〈めいびぜんのくにおさふねじゅうにんながみつぞう〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人佐野美術館",
+   "storage": "公益財団法人佐野美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/505",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/505",
+   "status": "unverified",
+   "id_note": "薙刀〈銘備前国長船住人長光造／〉（1口）、所蔵者 公益財団法人佐野美術館。展示データ未使用。",
+   "id": "sano:naginata",
+   "key": "sano:naginata"
+  }
+ }
+}

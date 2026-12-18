@@ -1,0 +1,20 @@
+{
+ "holder": "ganjojuin",
+ "items": {
+  "ganjojuin:mokuzouamidanyoraizazoumokuzoufudoumyouounidoujiryuuzoumokuzoubishamontenryuuzou": {
+   "title": "木造阿弥陀如来坐像〈運慶作／〉／木造不動明王及二童子立像〈運慶作／〉／木造毘沙門天立像〈運慶作／〉",
+   "kana": "もくぞうあみだにょらいざぞう／もくぞうふどうみょうおうにどうじりゅうぞう／もくぞうびしゃもんてんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "願成就院",
+   "designation": "national-treasure",
+   "quantity": "1躯／３躯／１躯",
+   "designation_id": "201/3024",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/3024",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/3024（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造阿弥陀如来坐像〈運慶作／〉／木造不動明王及二童子立像〈運慶作／〉／木造毘沙門天立像〈運慶作／〉（1躯／３躯／１躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "ganjojuin:mokuzouamidanyoraizazoumokuzoufudoumyouounidoujiryuuzoumokuzoubishamontenryuuzou",
+   "key": "ganjojuin:mokuzouamidanyoraizazoumokuzoufudoumyouounidoujiryuuzoumokuzoubishamontenryuuzou"
+  }
+ }
+}

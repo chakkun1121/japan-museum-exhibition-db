@@ -1,0 +1,50 @@
+{
+ "holder": "nbthk",
+ "items": {
+  "nbthk:tachimeikuniyuki": {
+   "title": "太刀〈銘国行／〉",
+   "kana": "たち〈めいくにゆき〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人日本美術刀剣保存協会",
+   "storage": "刀剣博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/388",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/388",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "nbthk:tachimeikuniyuki",
+   "key": "nbthk:tachimeikuniyuki"
+  },
+  "nbthk:tachimeikuniyuki-442": {
+   "title": "太刀〈銘国行／〉",
+   "kana": "たち〈めいくにゆき〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人日本美術刀剣保存協会",
+   "storage": "刀剣博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/442",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/442",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "nbthk:tachimeikuniyuki-442",
+   "key": "nbthk:tachimeikuniyuki-442"
+  },
+  "nbthk:tachimeinobuyoshi": {
+   "title": "太刀〈銘延吉／〉",
+   "kana": "たち〈めいのぶよし〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人日本美術刀剣保存協会",
+   "storage": "刀剣博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/380",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/380",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "nbthk:tachimeinobuyoshi",
+   "key": "nbthk:tachimeinobuyoshi"
+  }
+ }
+}

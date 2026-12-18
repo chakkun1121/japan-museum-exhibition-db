@@ -1,0 +1,19 @@
+{
+ "holder": "taizoin",
+ "items": {
+  "taizoin:hyounenzu": {
+   "title": "紙本墨画淡彩瓢鮎図〈如拙筆／〉",
+   "kana": "ひょうねんず",
+   "kana_source": "source",
+   "holder": "退蔵院",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/19",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/19",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "taizoin:hyounenzu",
+   "key": "taizoin:hyounenzu"
+  }
+ }
+}

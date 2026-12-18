@@ -1,0 +1,19 @@
+{
+ "holder": "fumonin",
+ "items": {
+  "fumonin:gonsousoujouzou": {
+   "title": "絹本著色勤操僧正像",
+   "kana": "けんぽんちゃくしょくごんそうそうじょうぞう",
+   "kana_source": "kunishitei",
+   "holder": "普門院",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/108",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/108",
+   "status": "unverified",
+   "id_note": "絹本著色勤操僧正像（1幅）、所蔵者 普門院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "fumonin:gonsousoujouzou",
+   "key": "fumonin:gonsousoujouzou"
+  }
+ }
+}

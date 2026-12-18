@@ -1,0 +1,62 @@
+{
+ "holder": "kongoji",
+ "items": {
+  "kongoji:engishiki": {
+   "title": "延喜式〈巻第十二残巻、第十四／第十六〉",
+   "kana": "えんぎしき",
+   "kana_source": "kunishitei",
+   "holder": "天野山金剛寺",
+   "designation": "national-treasure",
+   "quantity": "3巻",
+   "designation_id": "201/7429",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/7429",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "kongoji:engishiki",
+   "key": "kongoji:engishiki"
+  },
+  "kongoji:engishikijinmyouchou": {
+   "title": "延喜式神名帳",
+   "kana": "えんぎしきじんみょうちょう",
+   "kana_source": "kunishitei",
+   "holder": "天野山金剛寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/675",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/675",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（延喜式神名帳）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "kongoji:engishikijinmyouchou",
+   "key": "kongoji:engishikijinmyouchou"
+  },
+  "kongoji:ken_400": {
+   "title": "剣〈無銘／〉",
+   "kana": "けん〈むめい〉",
+   "kana_source": "kunishitei",
+   "holder": "天野山金剛寺",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/400",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/400",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（剣）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "kongoji:ken_400",
+   "key": "kongoji:ken_400"
+  },
+  "kongoji:mokuzoudainichinyoraizazoumokuzoufudougouzanzemyououzazou": {
+   "title": "木造大日如来坐像/木造不動降三世明王坐像/（金堂安置）",
+   "kana": "もくぞうだいにちにょらいざぞう/もくぞうふどうごうざんぜみょうおうざぞう/（こんどうあんち）",
+   "kana_source": "kunishitei",
+   "holder": "天野山金剛寺",
+   "designation": "national-treasure",
+   "quantity": "1躯/２躯",
+   "designation_id": "201/3789",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/3789",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "kongoji:mokuzoudainichinyoraizazoumokuzoufudougouzanzemyououzazou",
+   "key": "kongoji:mokuzoudainichinyoraizazoumokuzoufudougouzanzemyououzazou"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "ichijoji",
+ "items": {
+  "ichijoji:shoutokutaishioyobitendaikousouzou": {
+   "title": "絹本著色聖徳太子及天台高僧像",
+   "kana": "けんぽんちゃくしょくしょうとくたいしおよびてんだいこうそうぞう",
+   "kana_source": "kunishitei",
+   "holder": "一乗寺",
+   "designation": "national-treasure",
+   "quantity": "10幅",
+   "designation_id": "201/80",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/80",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "ichijoji:shoutokutaishioyobitendaikousouzou",
+   "key": "ichijoji:shoutokutaishioyobitendaikousouzou"
+  }
+ }
+}

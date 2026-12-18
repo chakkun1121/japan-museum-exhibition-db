@@ -1,0 +1,19 @@
+{
+ "holder": "sanboin",
+ "items": {
+  "sanboin:fukuukenjakujinpenshingonkyou": {
+   "title": "不空羂索神変真言経",
+   "kana": "ふくうけんじゃくじんぺんしんごんきょう",
+   "kana_source": "kunishitei",
+   "holder": "三宝院",
+   "designation": "national-treasure",
+   "quantity": "18巻",
+   "designation_id": "201/754",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/754",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "sanboin:fukuukenjakujinpenshingonkyou",
+   "key": "sanboin:fukuukenjakujinpenshingonkyou"
+  }
+ }
+}

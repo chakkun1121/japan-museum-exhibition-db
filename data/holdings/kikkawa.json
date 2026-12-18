@@ -1,0 +1,20 @@
+{
+ "holder": "kikkawa",
+ "items": {
+  "kikkawa:tachi_326": {
+   "title": "太刀〈銘為次（狐ヶ崎）〉",
+   "kana": "たち〈めいためつぐ（きつねがさき）〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人吉川報效会",
+   "storage": "吉川史料館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/326",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/326",
+   "status": "unverified",
+   "id_note": "太刀〈銘為次（狐ヶ崎）〉（1口）、所蔵者 公益財団法人吉川報效会。展示データ未使用。",
+   "id": "kikkawa:tachi_326",
+   "key": "kikkawa:tachi_326"
+  }
+ }
+}

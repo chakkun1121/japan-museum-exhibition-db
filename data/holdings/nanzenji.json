@@ -1,0 +1,20 @@
+{
+ "holder": "nanzenji",
+ "items": {
+  "nanzenji:kameyamatennoushinkanzenrinjigokiganmonan": {
+   "title": "亀山天皇宸翰禅林寺御起願文案〈永仁七年三月五日／〉",
+   "kana": "かめやまてんのうしんかんぜんりんじごきがんもんあん",
+   "kana_source": "kunishitei",
+   "holder": "南禅寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/804",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/804",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/804（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "亀山天皇宸翰禅林寺御起願文案〈永仁七年三月五日／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "nanzenji:kameyamatennoushinkanzenrinjigokiganmonan",
+   "key": "nanzenji:kameyamatennoushinkanzenrinjigokiganmonan"
+  }
+ }
+}

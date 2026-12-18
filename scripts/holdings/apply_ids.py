@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """展示データの仮ID・旧IDを正式な ID に置き換える。
 
-- ext: の仮ID: data/holdings/works.json の作品と一致するものを work: の ID に置き換える（Matcher）。
-- 派生物（模本・写本・復元模写・写し）の work: ID: data/holdings/derived_ids.json の対応表で
-  {所蔵者}:{キー} に置き換える。巻番号つきの旧ID（work:X-1）は volumes で、一括・巻不明の旧ID
-  （work:X / work:X-0）は unnumbered の全件に展開する（AGENT.md 4.1 のケースC）。
+- ext: の仮ID: data/holdings/{所蔵者}.json の作品と、所蔵者・題名が一意に一致するものを、その作品の
+  ID（{所蔵者}:{キー}）に置き換える（Matcher）。巻の番号は各作品の volumes から引く。巻が特定できない
+  複数巻の作品（unnumbered）は全件に展開する（AGENT.md 4.1 のケースC）。
+- 付け替え済みの項目は、親 ID（base_catalog_id）だけを登録に合わせて直す。
 
 使い方: python3 scripts/holdings/apply_ids.py [--dry-run]
-何度実行しても同じ結果になる（置き換え後のIDは対応表の旧IDに一致しないため再変換されない）。
+何度実行しても同じ結果になる（置き換え後の ID は ext: ではないので再変換されない）。
 各スクレイパーの後に実行する。
 """
 
@@ -18,61 +18,7 @@ import json
 import re
 import sys
 
-from common import ROOT, Matcher, load_registry
-
-DERIVED = ROOT / "data" / "holdings" / "derived_ids.json"
-
-
-def load_derived() -> dict[str, dict]:
-    """旧 work: ID → 新 ID の対応表。derived_ids.json（派生物）と ids_part*.json（国宝の本体など）を合わせる。"""
-    table: dict[str, dict] = {}
-    for f in [DERIVED, *sorted(DERIVED.parent.glob("ids_part*.json"))]:
-        if f.exists():
-            table.update(json.loads(f.read_text(encoding="utf-8"))["items"])
-    return table
-
-
-def resolve_derived(entity_key: str, table: dict[str, dict]) -> list[str] | None:
-    """旧 work: ID を新 ID の一覧にする。対応表に無ければ None。"""
-    m = re.fullmatch(r"(work:.+?)(?:-(\d+))?", entity_key)
-    if not m:
-        return None
-    base, num = m.group(1), m.group(2)
-    spec = table.get(base)
-    if not spec:
-        return None
-    if num is not None and num in spec.get("volumes", {}):
-        return [spec["volumes"][num]]
-    if "unnumbered" in spec and (num is None or num == "0"):
-        return list(spec["unnumbered"])
-    if "id" in spec:
-        # 作品に ID が1つだけ。巻の枝番（-1, -0 など）は展示データの volume_or_part に残る
-        return [spec["id"]]
-    if "volumes" in spec and num is None:
-        # 巻ごとの ID があるセットの、巻を指定しない出品。仮の巻番号つき slug は枝番を除いて親にする
-        first = next(iter(spec["volumes"].values()))
-        base = re.sub(r"-\d+$", "", first) if spec.get("status") == "unverified" else None
-        return [base] if base else None
-    return None
-
-
-def base_ids(table: dict[str, dict]) -> dict[str, str]:
-    """新 ID → 親 ID（by_base_id のキー）。巻・枝をまとめて引けるようにする。
-    公開DBの作品ID「NNNNNN-VVV-SSS」は先頭6桁、確認できていない巻ごとの仮 ID「slug-N」は枝番を除く。"""
-    out: dict[str, str] = {}
-    for spec in table.values():
-        pairs = [(spec["id"], False)] if "id" in spec else []
-        pairs += [(v, True) for v in spec.get("volumes", {}).values()]
-        pairs += [(v, True) for v in spec.get("unnumbered", [])]
-        for new_id, is_vol in pairs:
-            holder, _, key = new_id.partition(":")
-            base = key
-            if re.fullmatch(r"\d{6}-\d{3}-\d{3}", key):
-                base = key[:6]
-            elif is_vol and spec.get("status") == "unverified":
-                base = re.sub(r"-\d+$", "", key)
-            out[new_id] = base
-    return out
+from common import ROOT, Matcher, base_ids, load_registry, new_ids
 
 
 def retarget(item: dict, new_key: str, bases: dict[str, str]) -> dict:
@@ -89,9 +35,9 @@ def retarget(item: dict, new_key: str, bases: dict[str, str]) -> dict:
 
 def main() -> int:
     dry = "--dry-run" in sys.argv
-    matcher = Matcher(load_registry())
-    table = load_derived()
-    bases = base_ids(table)
+    registry = load_registry()
+    matcher = Matcher(registry)
+    bases = base_ids(registry)
     files = items = 0
     keys: dict[str, list[str]] = {}
     for path in sorted(ROOT.glob("data/*/*exhibitions/*.json")):
@@ -103,14 +49,6 @@ def main() -> int:
         new_items: list[dict] = []
         for item in data.get("items", []):
             old = item.get("entity_key") or ""
-            derived = resolve_derived(old, table)
-            if derived:
-                for new_key in derived:
-                    new_items.append(retarget(item, new_key, bases))
-                keys.setdefault(old, derived)
-                items += 1
-                changed = True
-                continue
             if old in bases and item.get("base_catalog_id") != bases[old]:
                 item["base_catalog_id"] = bases[old]  # 付け替え済みの項目の親 ID を直す
                 changed = True
@@ -119,6 +57,16 @@ def main() -> int:
             if not hit:
                 continue
             base, vol = hit
+            ids = new_ids(base, registry[base], vol)
+            if not ids:
+                continue
+            if any(k in registry[base] for k in ("id", "volumes", "unnumbered")):
+                new_items.pop()  # 元の項目を、新 ID の項目（複数なら全件）に置き換える
+                new_items.extend(retarget(item, new_id, bases) for new_id in ids)
+                keys.setdefault(old, ids)
+                items += 1
+                changed = True
+                continue
             namespace, _, base_id = base.partition(":")
             suffix = "" if vol is None else f"-{vol}"
             item["entity_key"] = base + suffix

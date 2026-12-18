@@ -1,0 +1,20 @@
+{
+ "holder": "osaka-museum",
+ "items": {
+  "osaka-museum:monogatarishitaeryoushikonkoumyoukyoukandaini": {
+   "title": "物語下絵料紙金光明経巻第二",
+   "kana": "ものがたりしたえりょうしこんこうみょうきょうかんだいに",
+   "kana_source": "kunishitei",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/1709",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/1709",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "osaka-museum:monogatarishitaeryoushikonkoumyoukyoukandaini",
+   "key": "osaka-museum:monogatarishitaeryoushikonkoumyoukyoukandaini"
+  }
+ }
+}

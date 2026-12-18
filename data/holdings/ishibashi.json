@@ -1,0 +1,20 @@
+{
+ "holder": "ishibashi",
+ "items": {
+  "ishibashi:zenkizudankan_100": {
+   "title": "紙本墨画禅機図断簡〈因陀羅筆／（丹霞焼仏図）〉",
+   "kana": "ぜんきずだんかん",
+   "kana_source": "inferred",
+   "holder": "公益財団法人石橋財団",
+   "storage": "石橋財団アートリサーチセンター",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/100",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/100",
+   "status": "unverified",
+   "id_note": "紙本墨画禅機図断簡〈因陀羅筆／（丹霞焼仏図）〉（1幅）、所蔵者 公益財団法人石橋財団。展示データ未使用。",
+   "id": "ishibashi:zenkizudankan_100",
+   "key": "ishibashi:zenkizudankan_100"
+  }
+ }
+}

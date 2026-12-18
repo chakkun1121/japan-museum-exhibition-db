@@ -1,0 +1,35 @@
+{
+ "holder": "yushihachiman",
+ "items": {
+  "yushihachiman:kenponchakushokuamidashoujuuraigouzu": {
+   "title": "絹本著色阿弥陀聖衆来迎図",
+   "kana": "けんぽんちゃくしょくあみだしょうじゅうらいごうず",
+   "kana_source": "kunishitei",
+   "holder": "有志八幡講",
+   "designation": "national-treasure",
+   "quantity": "3幅",
+   "designation_id": "201/28",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/28",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/28（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色阿弥陀聖衆来迎図（3幅）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "yushihachiman:kenponchakushokuamidashoujuuraigouzu",
+   "key": "yushihachiman:kenponchakushokuamidashoujuuraigouzu"
+  },
+  "yushihachiman:kenponchakushokugodairikibosatsuzou": {
+   "title": "絹本著色五大力菩薩像",
+   "kana": "けんぽんちゃくしょくごだいりきぼさつぞう",
+   "kana_source": "kunishitei",
+   "holder": "有志八幡講",
+   "designation": "national-treasure",
+   "quantity": "3幅",
+   "designation_id": "201/10236",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10236",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/10236（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色五大力菩薩像（3幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "yushihachiman:kenponchakushokugodairikibosatsuzou",
+   "key": "yushihachiman:kenponchakushokugodairikibosatsuzou"
+  }
+ }
+}

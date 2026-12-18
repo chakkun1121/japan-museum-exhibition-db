@@ -1,0 +1,19 @@
+{
+ "holder": "mitsui-kinenbijutsukan",
+ "items": {
+  "mitsui-kinenbijutsukan:douseifunashiougoboshi": {
+   "title": "銅製船氏王後墓誌",
+   "kana": "どうせいふなしおうごぼし",
+   "kana_source": "kunishitei",
+   "storage": "三井記念美術館",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/859",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/859",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "mitsui-kinenbijutsukan:douseifunashiougoboshi",
+   "key": "mitsui-kinenbijutsukan:douseifunashiougoboshi"
+  }
+ }
+}

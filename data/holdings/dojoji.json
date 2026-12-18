@@ -1,0 +1,33 @@
+{
+ "holder": "dojoji",
+ "items": {
+  "dojoji:mokuzoubosatsuryuuzou": {
+   "title": "木造菩薩立像（伝日光・月光菩薩）",
+   "kana": "もくぞうぼさつりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "道成寺",
+   "designation": "national-treasure",
+   "quantity": "2躯",
+   "designation_id": "201/284",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/284",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "dojoji:mokuzoubosatsuryuuzou",
+   "key": "dojoji:mokuzoubosatsuryuuzou"
+  },
+  "dojoji:mokuzousenjukannonryuuzou": {
+   "title": "木造千手観音立像",
+   "kana": "もくぞうせんじゅかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "道成寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/283",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/283",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "dojoji:mokuzousenjukannonryuuzou",
+   "key": "dojoji:mokuzousenjukannonryuuzou"
+  }
+ }
+}

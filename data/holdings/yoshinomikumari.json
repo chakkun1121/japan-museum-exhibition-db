@@ -1,0 +1,19 @@
+{
+ "holder": "yoshinomikumari",
+ "items": {
+  "yoshinomikumari:mokuzoutamayorihimezazou": {
+   "title": "木造玉依姫命坐像",
+   "kana": "もくぞうたまよりひめざぞう",
+   "kana_source": "kunishitei",
+   "holder": "吉野水分神社",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/266",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/266",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "yoshinomikumari:mokuzoutamayorihimezazou",
+   "key": "yoshinomikumari:mokuzoutamayorihimezazou"
+  }
+ }
+}

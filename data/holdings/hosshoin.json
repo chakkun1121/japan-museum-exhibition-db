@@ -1,0 +1,61 @@
+{
+ "holder": "hosshoin",
+ "items": {
+  "hosshoin:chougyoushuumakidaijuunidaijuuyon": {
+   "title": "〓玉集巻第十二、第十四",
+   "kana": "ちょうぎょうしゅうまきだいじゅうにだいじゅうよん",
+   "kana_source": "kunishitei",
+   "holder": "宝生院",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/573",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/573",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hosshoin:chougyoushuumakidaijuunidaijuuyon",
+   "key": "hosshoin:chougyoushuumakidaijuunidaijuuyon"
+  },
+  "hosshoin:kanjoshokukashidaiyon": {
+   "title": "漢書食貨志第四",
+   "kana": "かんじょしょくかしだいよん",
+   "kana_source": "kunishitei",
+   "holder": "宝生院",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/572",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/572",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hosshoin:kanjoshokukashidaiyon",
+   "key": "hosshoin:kanjoshokukashidaiyon"
+  },
+  "hosshoin:kanringakushishishuu": {
+   "title": "翰林学士詩集",
+   "kana": "かんりんがくしししゅう",
+   "kana_source": "kunishitei",
+   "holder": "宝生院",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/616",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/616",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hosshoin:kanringakushishishuu",
+   "key": "hosshoin:kanringakushishishuu"
+  },
+  "hosshoin:kojiki": {
+   "title": "古事記〈賢瑜筆／〉",
+   "kana": "こじき",
+   "kana_source": "kunishitei",
+   "holder": "宝生院",
+   "designation": "national-treasure",
+   "quantity": "3帖",
+   "designation_id": "201/574",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/574",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hosshoin:kojiki",
+   "key": "hosshoin:kojiki"
+  }
+ }
+}

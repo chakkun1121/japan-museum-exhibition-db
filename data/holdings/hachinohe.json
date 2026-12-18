@@ -1,0 +1,20 @@
+{
+ "holder": "hachinohe",
+ "items": {
+  "hachinohe:doguuaomorikenhachinoheshikazahariichiisekishutsudo": {
+   "title": "土偶／青森県八戸市風張１遺跡出土",
+   "kana": "どぐう／あおもりけんはちのへしかざはりいちいせきしゅつど",
+   "kana_source": "kunishitei",
+   "holder": "八戸市",
+   "storage": "八戸埋蔵文化財センター是川縄文館",
+   "designation": "national-treasure",
+   "quantity": "１箇",
+   "designation_id": "201/00011333",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011333",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hachinohe:doguuaomorikenhachinoheshikazahariichiisekishutsudo",
+   "key": "hachinohe:doguuaomorikenhachinoheshikazahariichiisekishutsudo"
+  }
+ }
+}

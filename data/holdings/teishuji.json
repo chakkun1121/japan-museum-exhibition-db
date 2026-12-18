@@ -1,0 +1,19 @@
+{
+ "holder": "teishuji",
+ "items": {
+  "teishuji:hokekyou_662": {
+   "title": "法華経〈（久能寺経）／〉",
+   "kana": "ほけきょう",
+   "kana_source": "kunishitei",
+   "holder": "鉄舟寺",
+   "designation": "national-treasure",
+   "quantity": "19巻",
+   "designation_id": "201/662",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/662",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（法華経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "teishuji:hokekyou_662",
+   "key": "teishuji:hokekyou_662"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "holder": "daichojuin",
+ "items": {
+  "daichojuin:chuusonjikyouzoudounaigu": {
+   "title": "中尊寺経蔵堂内具",
+   "kana": "ちゅうそんじきょうぞうどうないぐ",
+   "kana_source": "kunishitei",
+   "holder": "大長寿院",
+   "designation": "national-treasure",
+   "designation_id": "201/514",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/514",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/514（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "中尊寺経蔵堂内具（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "daichojuin:chuusonjikyouzoudounaigu",
+   "key": "daichojuin:chuusonjikyouzoudounaigu"
+  },
+  "daichojuin:konkoumyousaishououkyoukonjihoutoumandarazu": {
+   "title": "紺紙著色金光明最勝王経金字宝塔曼荼羅図",
+   "kana": "こんこうみょうさいしょうおうきょうこんじほうとうまんだらず",
+   "kana_source": "inferred",
+   "holder": "大長寿院",
+   "designation": "national-treasure",
+   "quantity": "10幀",
+   "designation_id": "201/874",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/874",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/874（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紺紙著色金光明最勝王経金字宝塔曼荼羅図（10幀）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "daichojuin:konkoumyousaishououkyoukonjihoutoumandarazu",
+   "key": "daichojuin:konkoumyousaishououkyoukonjihoutoumandarazu"
+  },
+  "daichojuin:konshikinjiissaikyou": {
+   "title": "紺紙金字一切経〈（内十五巻 金銀交書経）／〉",
+   "kana": "こんしきんじいっさいきょう",
+   "kana_source": "kunishitei",
+   "holder": "大長寿院",
+   "designation": "national-treasure",
+   "quantity": "2739巻",
+   "designation_id": "201/600",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/600",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/600（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紺紙金字一切経〈（内十五巻 金銀交書経）／〉（2739巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "daichojuin:konshikinjiissaikyou",
+   "key": "daichojuin:konshikinjiissaikyou"
+  },
+  "daichojuin:radenhakkakushumidan": {
+   "title": "螺鈿八角須弥壇",
+   "kana": "らでんはっかくしゅみだん",
+   "kana_source": "kunishitei",
+   "holder": "大長寿院",
+   "designation": "national-treasure",
+   "quantity": "1基",
+   "designation_id": "201/513",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/513",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/513（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "螺鈿八角須弥壇（1基）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "daichojuin:radenhakkakushumidan",
+   "key": "daichojuin:radenhakkakushumidan"
+  }
+ }
+}

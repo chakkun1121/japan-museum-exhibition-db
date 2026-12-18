@@ -1,0 +1,29 @@
+{
+ "holder": "kitanotenmangu",
+ "items": {
+  "kitanotenmangu:kitanotenjinengi-1": {
+   "title": "紙本著色北野天神縁起",
+   "kana": "きたのてんじんえんぎ",
+   "kana_source": "source",
+   "holder": "北野天満宮",
+   "designation": "national-treasure",
+   "quantity": "8巻",
+   "designation_id": "201/104",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/104",
+   "status": "unverified",
+   "id_note": "紙本著色北野天神縁起（8巻）、所蔵者 北野天満宮。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。展示データで -9 が使われているが、スライスの員数は8巻。-9 も対応表に含めた（要確認）。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "volumes": {
+    "1": "kitanotenmangu:kitanotenjinengi-1",
+    "2": "kitanotenmangu:kitanotenjinengi-2",
+    "3": "kitanotenmangu:kitanotenjinengi-3",
+    "4": "kitanotenmangu:kitanotenjinengi-4",
+    "5": "kitanotenmangu:kitanotenjinengi-5",
+    "6": "kitanotenmangu:kitanotenjinengi-6",
+    "7": "kitanotenmangu:kitanotenjinengi-7",
+    "8": "kitanotenmangu:kitanotenjinengi-8",
+    "9": "kitanotenmangu:kitanotenjinengi-9"
+   },
+   "key": "kitanotenmangu:kitanotenjinengi-1"
+  }
+ }
+}

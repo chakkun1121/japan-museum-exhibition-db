@@ -1,0 +1,33 @@
+{
+ "holder": "manshuin",
+ "items": {
+  "manshuin:kenponchakushokufudoumyououzou": {
+   "title": "絹本著色不動明王像",
+   "kana": "けんぽんちゃくしょくふどうみょうおうぞう",
+   "kana_source": "kunishitei",
+   "holder": "曼殊院",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/105",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/105",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "manshuin:kenponchakushokufudoumyououzou",
+   "key": "manshuin:kenponchakushokufudoumyououzou"
+  },
+  "manshuin:kokinwakashuu": {
+   "title": "古今和歌集〈（色紙）／（曼殊院本）〉",
+   "kana": "こきんわかしゅう",
+   "kana_source": "kunishitei",
+   "holder": "曼殊院",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/629",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/629",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "manshuin:kokinwakashuu",
+   "key": "manshuin:kokinwakashuu"
+  }
+ }
+}

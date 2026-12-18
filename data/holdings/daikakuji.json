@@ -1,0 +1,33 @@
+{
+ "holder": "daikakuji",
+ "items": {
+  "daikakuji:goudatennoushinkankouboudaishiden": {
+   "title": "後宇多天皇宸翰弘法大師伝（絹本）",
+   "kana": "ごうだてんのうしんかんこうぼうだいしでん",
+   "kana_source": "kunishitei",
+   "holder": "大覚寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/713",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/713",
+   "status": "unverified",
+   "id_note": "後宇多天皇宸翰弘法大師伝（絹本）（1幅）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "daikakuji:goudatennoushinkankouboudaishiden",
+   "key": "daikakuji:goudatennoushinkankouboudaishiden"
+  },
+  "daikakuji:goudatennoushinkanoteinyuigou": {
+   "title": "後宇多天皇宸翰御手印遺告",
+   "kana": "ごうだてんのうしんかんおていんゆいごう",
+   "kana_source": "kunishitei",
+   "holder": "大覚寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/824",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/824",
+   "status": "unverified",
+   "id_note": "後宇多天皇宸翰御手印遺告（1巻）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "daikakuji:goudatennoushinkanoteinyuigou",
+   "key": "daikakuji:goudatennoushinkanoteinyuigou"
+  }
+ }
+}

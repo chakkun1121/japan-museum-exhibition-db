@@ -1,0 +1,20 @@
+{
+ "holder": "amanoyamakongoji",
+ "items": {
+  "amanoyamakongoji:shihonchakushokujitsugetsushikisansuizu": {
+   "title": "紙本著色日月四季山水図",
+   "kana": "しほんちゃくしょくじつげつしきさんすいず",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人天野山金剛寺",
+   "designation": "national-treasure",
+   "quantity": "1双",
+   "designation_id": "201/00011841",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011841",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011841（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紙本著色日月四季山水図（1双）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "amanoyamakongoji:shihonchakushokujitsugetsushikisansuizu",
+   "key": "amanoyamakongoji:shihonchakushokujitsugetsushikisansuizu"
+  }
+ }
+}

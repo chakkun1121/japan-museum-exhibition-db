@@ -1,0 +1,19 @@
+{
+ "holder": "kokawadera",
+ "items": {
+  "kokawadera:kokawaderaengi": {
+   "title": "紙本著色粉河寺縁起",
+   "kana": "こかわでらえんぎ",
+   "kana_source": "source",
+   "holder": "粉河寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/83",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/83",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（紙本著色粉河寺縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "kokawadera:kokawaderaengi",
+   "key": "kokawadera:kokawaderaengi"
+  }
+ }
+}

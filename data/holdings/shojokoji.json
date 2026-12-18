@@ -1,0 +1,33 @@
+{
+ "holder": "shojokoji",
+ "items": {
+  "shojokoji:kenponchakushokuippenshounineden-1": {
+   "title": "絹本著色一遍上人絵伝〈法眼円伊筆／〉",
+   "kana": "けんぽんちゃくしょくいっぺんしょうにんえでん",
+   "kana_source": "kunishitei",
+   "holder": "清浄光寺",
+   "designation": "national-treasure",
+   "quantity": "12巻",
+   "designation_id": "201/43",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/43",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/43（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色一遍上人絵伝〈法眼円伊筆／〉（12巻）。展示データで巻番号 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 の付いた旧IDを使用。巻ごとの個別IDは未確認のため、slug に巻番号を付けた仮の値。展示で22回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "volumes": {
+    "1": "shojokoji:kenponchakushokuippenshounineden-1",
+    "2": "shojokoji:kenponchakushokuippenshounineden-2",
+    "3": "shojokoji:kenponchakushokuippenshounineden-3",
+    "4": "shojokoji:kenponchakushokuippenshounineden-4",
+    "5": "shojokoji:kenponchakushokuippenshounineden-5",
+    "6": "shojokoji:kenponchakushokuippenshounineden-6",
+    "7": "shojokoji:kenponchakushokuippenshounineden-7",
+    "8": "shojokoji:kenponchakushokuippenshounineden-8",
+    "9": "shojokoji:kenponchakushokuippenshounineden-9",
+    "10": "shojokoji:kenponchakushokuippenshounineden-10",
+    "11": "shojokoji:kenponchakushokuippenshounineden-11",
+    "12": "shojokoji:kenponchakushokuippenshounineden-12"
+   },
+   "key": "shojokoji:kenponchakushokuippenshounineden-1"
+  }
+ }
+}

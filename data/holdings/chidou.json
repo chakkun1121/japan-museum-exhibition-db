@@ -1,0 +1,35 @@
+{
+ "holder": "chidou",
+ "items": {
+  "chidou:tachi_327": {
+   "title": "太刀〈銘信房作／〉",
+   "kana": "たち〈めいのぶふささく〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人致道博物館",
+   "storage": "公益財団法人致道博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/327",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/327",
+   "status": "unverified",
+   "id_note": "太刀〈銘信房作／〉（1口）、所蔵者 公益財団法人致道博物館。展示データ未使用。",
+   "id": "chidou:tachi_327",
+   "key": "chidou:tachi_327"
+  },
+  "chidou:tachi_378": {
+   "title": "太刀〈銘真光／〉",
+   "kana": "たち〈めいさねみつ〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人致道博物館",
+   "storage": "公益財団法人致道博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/378",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/378",
+   "status": "unverified",
+   "id_note": "太刀〈銘真光／〉（1口）、所蔵者 公益財団法人致道博物館。展示データ未使用。",
+   "id": "chidou:tachi_378",
+   "key": "chidou:tachi_378"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "rokuharamitsuji",
+ "items": {
+  "rokuharamitsuji:mokuzoujuuichimenkannonryuuzou_3492": {
+   "title": "木造十一面観音立像（本堂安置）",
+   "kana": "もくぞうじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "六波羅蜜寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/3492",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/3492",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "rokuharamitsuji:mokuzoujuuichimenkannonryuuzou_3492",
+   "key": "rokuharamitsuji:mokuzoujuuichimenkannonryuuzou_3492"
+  }
+ }
+}

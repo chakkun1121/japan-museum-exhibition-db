@@ -1,0 +1,35 @@
+{
+ "holder": "fukuokashi",
+ "items": {
+  "fukuokashi:katanakurodachikuzennokami": {
+   "title": "刀〈金象嵌銘長谷部国重本阿花押（名物へし切長谷部）／黒田筑前守〉",
+   "kana": "かたな〈きんぞうがんめいはせべくにしげほんあかおう（めいぶつへしきりはせべ）／くろだちくぜんのかみ〉",
+   "kana_source": "kunishitei",
+   "holder": "福岡市",
+   "storage": "福岡市博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/385",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/385",
+   "status": "unverified",
+   "id_note": "刀〈金象嵌銘長谷部国重本阿花押（名物へし切長谷部）／黒田筑前守〉（1口）、所蔵者 福岡市。展示データ未使用。",
+   "id": "fukuokashi:katanakurodachikuzennokami",
+   "key": "fukuokashi:katanakurodachikuzennokami"
+  },
+  "fukuokashi:tachi_330": {
+   "title": "太刀〈無銘一文字（名物日光一文字）／〉",
+   "kana": "たち〈むめいいちもんじ（めいぶつにっこういちもんじ）〉",
+   "kana_source": "kunishitei",
+   "holder": "福岡市",
+   "storage": "福岡市博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/330",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/330",
+   "status": "unverified",
+   "id_note": "太刀〈無銘一文字（名物日光一文字）／〉（1口）、所蔵者 福岡市。展示データ未使用。",
+   "id": "fukuokashi:tachi_330",
+   "key": "fukuokashi:tachi_330"
+  }
+ }
+}

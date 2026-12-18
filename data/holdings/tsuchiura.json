@@ -1,0 +1,20 @@
+{
+ "holder": "tsuchiura",
+ "items": {
+  "tsuchiura:tantoumeichikushuunojuuyukihirokannougannenhachigatsuhi": {
+   "title": "短刀〈銘筑州住行弘／観応元年八月日〉",
+   "kana": "たんとう〈めいちくしゅうのじゅうゆきひろ／かんのうがんねんはちがつひ〉",
+   "kana_source": "kunishitei",
+   "holder": "土浦市",
+   "storage": "土浦市立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/503",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/503",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "tsuchiura:tantoumeichikushuunojuuyukihirokannougannenhachigatsuhi",
+   "key": "tsuchiura:tantoumeichikushuunojuuyukihirokannougannenhachigatsuhi"
+  }
+ }
+}

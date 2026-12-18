@@ -1,0 +1,19 @@
+{
+ "holder": "henshoin",
+ "items": {
+  "henshoin:sansuijinbutsuzu": {
+   "title": "紙本著色山水人物図〈池野大雅筆／襖貼付〉",
+   "kana": "さんすいじんぶつず",
+   "kana_source": "inferred",
+   "holder": "遍照光院",
+   "designation": "national-treasure",
+   "quantity": "10面",
+   "designation_id": "201/53",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/53",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "henshoin:sansuijinbutsuzu",
+   "key": "henshoin:sansuijinbutsuzu"
+  }
+ }
+}

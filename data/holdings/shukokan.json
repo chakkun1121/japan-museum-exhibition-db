@@ -1,0 +1,50 @@
+{
+ "holder": "shukokan",
+ "items": {
+  "shukokan:kokinwakashuujo": {
+   "title": "古今和歌集序（彩牋三十三枚）",
+   "kana": "こきんわかしゅうじょ",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人大倉文化財団",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/557",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/557",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/557（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "古今和歌集序（彩牋三十三枚）（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "shukokan:kokinwakashuujo",
+   "key": "shukokan:kokinwakashuujo"
+  },
+  "shukokan:mokuzoufugenbosatsukizouzou": {
+   "title": "木造普賢菩薩騎象像",
+   "kana": "もくぞうふげんぼさつきぞうぞう",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人大倉文化財団",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/276",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/276",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/276（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造普賢菩薩騎象像（1躯）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "shukokan:mokuzoufugenbosatsukizouzou",
+   "key": "shukokan:mokuzoufugenbosatsukizouzou"
+  },
+  "shukokan:zuishinteikiemaki": {
+   "title": "紙本淡彩随身庭騎絵巻",
+   "kana": "ずいしんていきえまき",
+   "kana_source": "source",
+   "holder": "公益財団法人大倉文化財団",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/74",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/74",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/74（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紙本淡彩随身庭騎絵巻（1巻）。展示で6回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "shukokan:zuishinteikiemaki",
+   "key": "shukokan:zuishinteikiemaki"
+  }
+ }
+}

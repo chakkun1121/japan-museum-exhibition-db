@@ -1,0 +1,19 @@
+{
+ "holder": "shochiin",
+ "items": {
+  "shochiin:bunkanshirinzankan_703": {
+   "title": "文館詞林残巻",
+   "kana": "ぶんかんしりんざんかん",
+   "kana_source": "kunishitei",
+   "holder": "正智院",
+   "designation": "national-treasure",
+   "quantity": "12巻",
+   "designation_id": "201/703",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/703",
+   "status": "unverified",
+   "id_note": "文館詞林残巻（12巻）、所蔵者 正智院。展示データ未使用。",
+   "id": "shochiin:bunkanshirinzankan_703",
+   "key": "shochiin:bunkanshirinzankan_703"
+  }
+ }
+}

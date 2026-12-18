@@ -1,0 +1,20 @@
+{
+ "holder": "sendai",
+ "items": {
+  "sendai:keichoukenoushisetsukankeishiryou": {
+   "title": "慶長遣欧使節関係資料",
+   "kana": "けいちょうけんおうしせつかんけいしりょう",
+   "kana_source": "kunishitei",
+   "holder": "仙台市",
+   "storage": "仙台市博物館",
+   "designation": "national-treasure",
+   "quantity": "47点",
+   "designation_id": "201/10147",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10147",
+   "status": "unverified",
+   "id_note": "慶長遣欧使節関係資料（47点）、所蔵者 仙台市。展示データ未使用。",
+   "id": "sendai:keichoukenoushisetsukankeishiryou",
+   "key": "sendai:keichoukenoushisetsukankeishiryou"
+  }
+ }
+}

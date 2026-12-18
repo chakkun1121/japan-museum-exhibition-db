@@ -1,0 +1,50 @@
+{
+ "holder": "masaki",
+ "items": {
+  "masaki:daitoukokushibokuseki_735": {
+   "title": "大燈国師墨蹟〈渓林 南獄偈／〉",
+   "kana": "だいとうこくしぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人正木美術館",
+   "storage": "公益財団法人正木美術館",
+   "designation": "national-treasure",
+   "quantity": "2幅",
+   "designation_id": "201/735",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/735",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "masaki:daitoukokushibokuseki_735",
+   "key": "masaki:daitoukokushibokuseki_735"
+  },
+  "masaki:fujiwaranoyukinarihitsuhakushishikan": {
+   "title": "藤原行成筆白氏詩巻",
+   "kana": "ふじわらのゆきなりひつはくししかん",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人正木美術館",
+   "storage": "公益財団法人正木美術館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/734",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/734",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "masaki:fujiwaranoyukinarihitsuhakushishikan",
+   "key": "masaki:fujiwaranoyukinarihitsuhakushishikan"
+  },
+  "masaki:ononomichikazehitsusantaihakushishikan": {
+   "title": "小野道風筆三体白氏詩巻",
+   "kana": "おののみちかぜひつさんたいはくししかん",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人正木美術館",
+   "storage": "公益財団法人正木美術館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/733",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/733",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "masaki:ononomichikazehitsusantaihakushishikan",
+   "key": "masaki:ononomichikazehitsusantaihakushishikan"
+  }
+ }
+}

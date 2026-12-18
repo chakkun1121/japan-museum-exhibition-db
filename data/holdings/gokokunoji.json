@@ -1,0 +1,19 @@
+{
+ "holder": "gokokunoji",
+ "items": {
+  "gokokunoji:kondoushishikarakusamonhachi": {
+   "title": "金銅獅子唐草文鉢",
+   "kana": "こんどうししからくさもんはち",
+   "kana_source": "kunishitei",
+   "holder": "護国之寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/461",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/461",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "gokokunoji:kondoushishikarakusamonhachi",
+   "key": "gokokunoji:kondoushishikarakusamonhachi"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "kunitama",
+ "items": {
+  "kunitama:doubako": {
+   "title": "銅筥",
+   "kana": "どうばこ",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人国玉神社",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/848",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/848",
+   "status": "unverified",
+   "id_note": "銅筥（1合）、所蔵者 宗教法人国玉神社。展示データ未使用。",
+   "id": "kunitama:doubako",
+   "key": "kunitama:doubako"
+  }
+ }
+}

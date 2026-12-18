@@ -1,0 +1,20 @@
+{
+ "holder": "kashima-jingu",
+ "items": {
+  "kashima-jingu:chokutoukokushitsuhyoumontachikoshirae": {
+   "title": "｛直刀／黒漆平文大刀拵｝",
+   "kana": "ちょくとう／こくしつひょうもんたちこしらえ",
+   "kana_source": "kunishitei",
+   "holder": "鹿島神宮",
+   "storage": "茨城県立歴史館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/467",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kashima-jingu:chokutoukokushitsuhyoumontachikoshirae",
+   "key": "kashima-jingu:chokutoukokushitsuhyoumontachikoshirae"
+  }
+ }
+}

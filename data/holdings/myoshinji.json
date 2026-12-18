@@ -1,0 +1,47 @@
+{
+ "holder": "myoshinji",
+ "items": {
+  "myoshinji:bonshou": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "妙心寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/313",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/313",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myoshinji:bonshou",
+   "key": "myoshinji:bonshou"
+  },
+  "myoshinji:daitoukokushibokuseki": {
+   "title": "大燈国師墨蹟〈関山字号／（嘉暦己巳仲春）〉",
+   "kana": "だいとうこくしぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "妙心寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/633",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/633",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myoshinji:daitoukokushibokuseki",
+   "key": "myoshinji:daitoukokushibokuseki"
+  },
+  "myoshinji:daitoukokushibokuseki-701": {
+   "title": "大燈国師墨蹟〈印可状／元徳二年仲夏上澣〉",
+   "kana": "だいとうこくしぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "妙心寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/701",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/701",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myoshinji:daitoukokushibokuseki-701",
+   "key": "myoshinji:daitoukokushibokuseki-701"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "holder": "kawabata",
+ "items": {
+  "kawabata:juubenzu": {
+   "title": "紙本淡彩十便図〈池大雅筆／〉",
+   "kana": "じゅうべんず",
+   "kana_source": "source",
+   "holder": "公益財団法人川端康成記念会",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/115",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/115",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（紙本淡彩十便図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "kawabata:juubenzu",
+   "key": "kawabata:juubenzu"
+  },
+  "kawabata:juugizu": {
+   "title": "紙本淡彩十宜図〈与謝蕪村筆／〉",
+   "kana": "じゅうぎず",
+   "kana_source": "source",
+   "holder": "公益財団法人川端康成記念会",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/00011000",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011000",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "kawabata:juugizu",
+   "key": "kawabata:juugizu"
+  },
+  "kawabata:touunshisetsuzu": {
+   "title": "紙本墨画凍雲篩雪図〈浦上玉堂筆／〉",
+   "kana": "とううんしせつず",
+   "kana_source": "source",
+   "holder": "公益財団法人川端康成記念会",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/148",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/148",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "kawabata:touunshisetsuzu",
+   "key": "kawabata:touunshisetsuzu"
+  }
+ }
+}

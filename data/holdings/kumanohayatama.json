@@ -1,0 +1,34 @@
+{
+ "holder": "kumanohayatama",
+ "items": {
+  "kumanohayatama:koshinpourui": {
+   "title": "古神宝類",
+   "kana": "こしんぽうるい",
+   "kana_source": "kunishitei",
+   "holder": "熊野速玉大社",
+   "designation": "national-treasure",
+   "designation_id": "201/469",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/469",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/469（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "古神宝類（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kumanohayatama:koshinpourui",
+   "key": "kumanohayatama:koshinpourui"
+  },
+  "kumanohayatama:mokuzoukumanohayatamaookamizazoumokuzoufusuminokamizazoumokuzouketsumikoookamizazoumokuzoukunitokotachinomikotozazou": {
+   "title": "木造熊野速玉大神坐像／木造夫須美大神坐像／木造家津御子大神坐像／木造国常立命坐像",
+   "kana": "もくぞうくまのはやたまおおかみざぞう／もくぞうふすみのかみざぞう／もくぞうけつみこおおかみざぞう／もくぞうくにとこたちのみことざぞう",
+   "kana_source": "kunishitei",
+   "holder": "熊野速玉大社",
+   "designation": "national-treasure",
+   "quantity": "1躯／1躯／1躯／1躯",
+   "designation_id": "201/00010615",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010615",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010615（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造熊野速玉大神坐像／木造夫須美大神坐像／木造家津御子大神坐像／木造国常立命坐像（1躯／1躯／1躯／1躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kumanohayatama:mokuzoukumanohayatamaookamizazoumokuzoufusuminokamizazoumokuzouketsumikoookamizazoumokuzoukunitokotachinomikotozazou",
+   "key": "kumanohayatama:mokuzoukumanohayatamaookamizazoumokuzoufusuminokamizazoumokuzouketsumikoookamizazoumokuzoukunitokotachinomikotozazou"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "holder": "keio",
+ "items": {
+  "keio:akikusamontsubo": {
+   "title": "秋草文壺",
+   "kana": "あきくさもんつぼ",
+   "kana_source": "kunishitei",
+   "holder": "学校法人慶應義塾",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/384",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/384",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "keio:akikusamontsubo",
+   "key": "keio:akikusamontsubo"
+  }
+ }
+}

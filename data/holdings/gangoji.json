@@ -1,0 +1,33 @@
+{
+ "holder": "gangoji",
+ "items": {
+  "gangoji:gangoujigokurakubouengiemaki": {
+   "title": "元興寺極楽坊縁起絵巻",
+   "kana": "がんごうじごくらくぼうえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "元興寺",
+   "quantity": "2巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y03/gokuraku/gokurakubou_A.html",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "gangoji:gangoujigokurakubouengiemaki",
+   "key": "gangoji:gangoujigokurakubouengiemaki"
+  },
+  "gangoji:mokuzouyakushinyorairyuuzou_220": {
+   "title": "木造薬師如来立像",
+   "kana": "もくぞうやくしにょらいりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "元興寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/220",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/220",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "gangoji:mokuzouyakushinyorairyuuzou_220",
+   "key": "gangoji:mokuzouyakushinyorairyuuzou_220"
+  }
+ }
+}

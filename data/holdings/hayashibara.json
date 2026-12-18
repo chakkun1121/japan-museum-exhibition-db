@@ -1,0 +1,35 @@
+{
+ "holder": "hayashibara",
+ "items": {
+  "hayashibara:tachi_470": {
+   "title": "太刀〈銘吉房／〉",
+   "kana": "たち〈めいよしふさ〉",
+   "kana_source": "kunishitei",
+   "holder": "財団法人林原美術館",
+   "storage": "財団法人林原美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/470",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/470",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hayashibara:tachi_470",
+   "key": "hayashibara:tachi_470"
+  },
+  "hayashibara:tachi_510": {
+   "title": "太刀〈銘備前国長船住左近将監長光造／〉",
+   "kana": "たち〈めいびぜんのくにおさふねじゅうさこんのしょうげんながみつぞう〉",
+   "kana_source": "kunishitei",
+   "holder": "財団法人林原美術館",
+   "storage": "財団法人林原美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/510",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/510",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hayashibara:tachi_510",
+   "key": "hayashibara:tachi_510"
+  }
+ }
+}

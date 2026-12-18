@@ -1,0 +1,19 @@
+{
+ "holder": "saikoji",
+ "items": {
+  "saikoji:bonshou": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "西光寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/451",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/451",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "saikoji:bonshou",
+   "key": "saikoji:bonshou"
+  }
+ }
+}

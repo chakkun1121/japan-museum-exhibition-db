@@ -1,0 +1,19 @@
+{
+ "holder": "dazaifu",
+ "items": {
+  "dazaifu:kanenmakidaisanjuu": {
+   "title": "翰苑巻第卅",
+   "kana": "かんえんまきだいさんじゅう",
+   "kana_source": "kunishitei",
+   "holder": "太宰府天満宮",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/717",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/717",
+   "status": "unverified",
+   "id_note": "翰苑巻第卅（1巻）、所蔵者 太宰府天満宮。展示データ未使用。",
+   "id": "dazaifu:kanenmakidaisanjuu",
+   "key": "dazaifu:kanenmakidaisanjuu"
+  }
+ }
+}

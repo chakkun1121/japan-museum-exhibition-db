@@ -1,0 +1,19 @@
+{
+ "holder": "sojiji",
+ "items": {
+  "sojiji:chuudoukokugazaougongenzou": {
+   "title": "鋳銅刻画蔵王権現像",
+   "kana": "ちゅうどうこくがざおうごんげんぞう",
+   "kana_source": "kunishitei",
+   "holder": "総持寺",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/300",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/300",
+   "status": "unverified",
+   "id_note": "鋳銅刻画蔵王権現像（1面）、所蔵者 総持寺。展示データ未使用。",
+   "id": "sojiji:chuudoukokugazaougongenzou",
+   "key": "sojiji:chuudoukokugazaougongenzou"
+  }
+ }
+}

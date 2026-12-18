@@ -1,0 +1,35 @@
+{
+ "holder": "yonezawa",
+ "items": {
+  "yonezawa:rakuchuurakugaizu": {
+   "title": "紙本金地著色洛中洛外図〈狩野永徳筆／六曲屏風〉",
+   "kana": "らくちゅうらくがいず",
+   "kana_source": "source",
+   "holder": "米沢市",
+   "storage": "米沢市上杉博物館",
+   "designation": "national-treasure",
+   "quantity": "一双",
+   "designation_id": "201/10332",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10332",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "yonezawa:rakuchuurakugaizu",
+   "key": "yonezawa:rakuchuurakugaizu"
+  },
+  "yonezawa:uesugikemonjo": {
+   "title": "上杉家文書",
+   "kana": "うえすぎけもんじょ",
+   "kana_source": "kunishitei",
+   "holder": "米沢市",
+   "storage": "米沢市上杉博物館",
+   "designation": "national-treasure",
+   "quantity": "2018通、4帖、26冊",
+   "designation_id": "201/9035",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9035",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "yonezawa:uesugikemonjo",
+   "key": "yonezawa:uesugikemonjo"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "hobodaiin",
+ "items": {
+  "hobodaiin:mokuzoubosatsuhankazou_267": {
+   "title": "木造菩薩半跏像〈（伝如意輪観音）／（本堂安置）〉",
+   "kana": "もくぞうぼさつはんかぞう",
+   "kana_source": "kunishitei",
+   "holder": "宝菩提院",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/267",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/267",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hobodaiin:mokuzoubosatsuhankazou_267",
+   "key": "hobodaiin:mokuzoubosatsuhankazou_267"
+  }
+ }
+}

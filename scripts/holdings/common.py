@@ -1,7 +1,7 @@
-"""所蔵先データ（data/holdings/works.json）の ID 生成と、展示データとの突き合わせ。
+"""所蔵先データ（data/holdings/{所蔵者}.json）の読み込みと、展示データとの突き合わせ。
 
-管理番号のない原本の ID は `work:{名称の読みのローマ字}`。巻が分かる場合は `-{巻番号}`、
-巻の指定はあるが番号が特定できない場合は `-0`（AGENT.md 4.1 と同じ）。
+管理番号のない作品の ID は `{所蔵者の識別子}:{キー}`。キーは公開DBの作品ID（status=verified）か、
+作品名の読みのローマ字（status=unverified）。巻ごとの ID は各項目の volumes / unnumbered にある。
 """
 
 from __future__ import annotations
@@ -12,7 +12,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-REGISTRY = ROOT / "data" / "holdings" / "works.json"
+HOLDINGS_DIR = ROOT / "data" / "holdings"
 
 # --- ローマ字 ---
 _BASE = dict(zip(
@@ -202,6 +202,48 @@ class Matcher:
 
 
 def load_registry() -> dict[str, dict]:
-    if not REGISTRY.exists():
-        return {}
-    return json.loads(REGISTRY.read_text(encoding="utf-8"))["items"]
+    """data/holdings/{所蔵者}.json の作品を、キー（所蔵者:キー）→ 項目 の辞書にする（`_` で始まるファイルは除く）。"""
+    items: dict[str, dict] = {}
+    for f in sorted(HOLDINGS_DIR.glob("*.json")):
+        if f.name.startswith("_"):
+            continue
+        for key, v in json.loads(f.read_text(encoding="utf-8"))["items"].items():
+            items[key] = v
+    return items
+
+
+def new_ids(key: str, item: dict, vol: int | None) -> list[str]:
+    """Matcher が決めた登録キーと巻番号から、展示データに書く ID を決める。
+    所蔵者:キー形式の項目は id / volumes / unnumbered を使い、ColBase などの管理番号の項目は `-{巻}` を付ける。"""
+    if not any(k in item for k in ("id", "volumes", "unnumbered")):
+        return [key if vol is None else f"{key}-{vol}"]
+    num = None if vol is None else str(vol)
+    if num is not None and num in item.get("volumes", {}):
+        return [item["volumes"][num]]
+    if "id" in item:
+        return [item["id"]]  # ID が1つだけ。巻は volume_or_part に残る
+    if "unnumbered" in item and num in (None, "0"):
+        return list(item["unnumbered"])
+    if "volumes" in item and num is None:
+        first = next(iter(item["volumes"].values()))
+        return [re.sub(r"-\d+$", "", first)] if item.get("status") == "unverified" else []
+    return []
+
+
+def base_ids(items: dict[str, dict]) -> dict[str, str]:
+    """新 ID → 親 ID（by_base_id のキー）。巻・枝をまとめて引けるようにする。
+    公開DBの作品ID「NNNNNN-VVV-SSS」は先頭6桁、確認できていない巻ごとの仮 ID「slug-N」は枝番を除く。"""
+    out: dict[str, str] = {}
+    for item in items.values():
+        pairs = [(item["id"], False)] if "id" in item else []
+        pairs += [(v, True) for v in item.get("volumes", {}).values()]
+        pairs += [(v, True) for v in item.get("unnumbered", [])]
+        for new_id, is_vol in pairs:
+            key = new_id.partition(":")[2]
+            base = key
+            if re.fullmatch(r"\d{6}-\d{3}-\d{3}", key):
+                base = key[:6]
+            elif is_vol and item.get("status") == "unverified":
+                base = re.sub(r"-\d+$", "", key)
+            out[new_id] = base
+    return out

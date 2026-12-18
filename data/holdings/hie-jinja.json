@@ -1,0 +1,19 @@
+{
+ "holder": "hie-jinja",
+ "items": {
+  "hie-jinja:tachimeinorimune": {
+   "title": "太刀〈銘則宗／〉",
+   "kana": "たち〈めいのりむね〉",
+   "kana_source": "kunishitei",
+   "holder": "日枝神社",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/291",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hie-jinja:tachimeinorimune",
+   "key": "hie-jinja:tachimeinorimune"
+  }
+ }
+}

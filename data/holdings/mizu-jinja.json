@@ -1,0 +1,19 @@
+{
+ "holder": "mizu-jinja",
+ "items": {
+  "mizu-jinja:senkokusenjukannontoukyouzou": {
+   "title": "線刻千手観音等鏡像",
+   "kana": "せんこくせんじゅかんのんとうきょうぞう",
+   "kana_source": "kunishitei",
+   "holder": "水神社",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/410",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/410",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "mizu-jinja:senkokusenjukannontoukyouzou",
+   "key": "mizu-jinja:senkokusenjukannontoukyouzou"
+  }
+ }
+}

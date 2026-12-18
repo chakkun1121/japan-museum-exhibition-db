@@ -1,0 +1,21 @@
+{
+ "holder": "kagawa",
+ "items": {
+  "kagawa:fujiwaranosukemasahitsushikaishi": {
+   "title": "藤原佐理筆詩懐紙",
+   "kana": "ふじわらのすけまさひつしかいし",
+   "kana_source": "kunishitei",
+   "holder": "香川県",
+   "storage": "香川県立ミュージアム",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/661",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/661",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/661（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "藤原佐理筆詩懐紙（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kagawa:fujiwaranosukemasahitsushikaishi",
+   "key": "kagawa:fujiwaranosukemasahitsushikaishi"
+  }
+ }
+}

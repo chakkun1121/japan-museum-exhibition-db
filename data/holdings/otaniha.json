@@ -1,0 +1,19 @@
+{
+ "holder": "otaniha",
+ "items": {
+  "otaniha:kyougyoushinshou": {
+   "title": "教行信証〈親鸞筆／（坂東本）〉",
+   "kana": "きょうぎょうしんしょう",
+   "kana_source": "kunishitei",
+   "holder": "真宗大谷派",
+   "designation": "national-treasure",
+   "quantity": "6冊",
+   "designation_id": "201/622",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/622",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "otaniha:kyougyoushinshou",
+   "key": "otaniha:kyougyoushinshou"
+  }
+ }
+}

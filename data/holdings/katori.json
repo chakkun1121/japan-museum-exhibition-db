@@ -1,0 +1,34 @@
+{
+ "holder": "katori",
+ "items": {
+  "katori:inoutadatakakankeishiryou": {
+   "title": "伊能忠敬関係資料",
+   "kana": "いのうただたかかんけいしりょう",
+   "kana_source": "kunishitei",
+   "holder": "香取市",
+   "storage": "伊能忠敬記念館",
+   "designation": "national-treasure",
+   "quantity": "2345点",
+   "designation_id": "201/10142",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10142",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "katori:inoutadatakakankeishiryou",
+   "key": "katori:inoutadatakakankeishiryou"
+  },
+  "katori:kaijuubudoukyou": {
+   "title": "海獣葡萄鏡",
+   "kana": "かいじゅうぶどうきょう",
+   "kana_source": "kunishitei",
+   "holder": "香取神宮",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/381",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/381",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（海獣葡萄鏡）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "katori:kaijuubudoukyou",
+   "key": "katori:kaijuubudoukyou"
+  }
+ }
+}

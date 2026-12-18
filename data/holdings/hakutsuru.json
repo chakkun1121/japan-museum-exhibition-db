@@ -1,0 +1,35 @@
+{
+ "holder": "hakutsuru",
+ "items": {
+  "hakutsuru:daihatsunehangyoushuuge_764": {
+   "title": "大般涅槃経集解",
+   "kana": "だいはつねはんぎょうしゅうげ",
+   "kana_source": "kunishitei",
+   "holder": "財団法人白鶴美術館",
+   "storage": "財団法人白鶴美術館",
+   "designation": "national-treasure",
+   "quantity": "71巻",
+   "designation_id": "201/764",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/764",
+   "status": "unverified",
+   "id_note": "大般涅槃経集解（71巻）、所蔵者 財団法人白鶴美術館。展示データ未使用。",
+   "id": "hakutsuru:daihatsunehangyoushuuge_764",
+   "key": "hakutsuru:daihatsunehangyoushuuge_764"
+  },
+  "hakutsuru:kengukyouzankan_763": {
+   "title": "賢愚経残巻（大聖武）",
+   "kana": "けんぐきょうざんかん",
+   "kana_source": "kunishitei",
+   "holder": "財団法人白鶴美術館",
+   "storage": "財団法人白鶴美術館",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/763",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/763",
+   "status": "unverified",
+   "id_note": "賢愚経残巻（大聖武）（2巻）、所蔵者 財団法人白鶴美術館。展示データ未使用。",
+   "id": "hakutsuru:kengukyouzankan_763",
+   "key": "hakutsuru:kengukyouzankan_763"
+  }
+ }
+}

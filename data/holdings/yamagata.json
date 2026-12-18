@@ -1,0 +1,21 @@
+{
+ "holder": "yamagata",
+ "items": {
+  "yamagata:doguuyamagatakennishinomaeisekishutsudo": {
+   "title": "土偶／山形県西ノ前遺跡出土",
+   "kana": "どぐう／やまがたけんにしのまえいせきしゅつど",
+   "kana_source": "kunishitei",
+   "holder": "山形県",
+   "storage": "山形県立博物館",
+   "designation": "national-treasure",
+   "quantity": "1箇",
+   "designation_id": "201/00011534",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011534",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011534（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "土偶／山形県西ノ前遺跡出土（1箇）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "yamagata:doguuyamagatakennishinomaeisekishutsudo",
+   "key": "yamagata:doguuyamagatakennishinomaeisekishutsudo"
+  }
+ }
+}

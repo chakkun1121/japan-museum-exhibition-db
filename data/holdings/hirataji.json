@@ -1,0 +1,20 @@
+{
+ "holder": "hirataji",
+ "items": {
+  "hirataji:shoumutennouchokusho": {
+   "title": "聖武天皇勅書（天平感宝元年閏五月廿日）",
+   "kana": "しょうむてんのうちょくしょ",
+   "kana_source": "kunishitei",
+   "holder": "平田寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/792",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/792",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/792（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "聖武天皇勅書（天平感宝元年閏五月廿日）（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hirataji:shoumutennouchokusho",
+   "key": "hirataji:shoumutennouchokusho"
+  }
+ }
+}

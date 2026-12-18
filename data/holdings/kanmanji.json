@@ -1,0 +1,19 @@
+{
+ "holder": "kanmanji",
+ "items": {
+  "kanmanji:douzoushakanyoraizazou": {
+   "title": "銅造釈迦如来坐像（本堂安置）",
+   "kana": "どうぞうしゃかにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "蟹満寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/240",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/240",
+   "status": "unverified",
+   "id_note": "銅造釈迦如来坐像（本堂安置）（1躯）、所蔵者 蟹満寺。展示データ未使用。",
+   "id": "kanmanji:douzoushakanyoraizazou",
+   "key": "kanmanji:douzoushakanyoraizazou"
+  }
+ }
+}

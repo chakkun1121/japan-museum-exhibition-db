@@ -1,0 +1,20 @@
+{
+ "holder": "kenninji",
+ "items": {
+  "kenninji:fuujinraijinzu": {
+   "title": "紙本金地著色風神雷神図〈俵屋宗達筆／二曲屏風〉",
+   "kana": "ふうじんらいじんず",
+   "kana_source": "source",
+   "holder": "建仁寺",
+   "designation": "national-treasure",
+   "quantity": "一双",
+   "designation_id": "201/48",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/48",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/48（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紙本金地著色風神雷神図〈俵屋宗達筆／二曲屏風〉（一双）。展示で4回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "kenninji:fuujinraijinzu",
+   "key": "kenninji:fuujinraijinzu"
+  }
+ }
+}

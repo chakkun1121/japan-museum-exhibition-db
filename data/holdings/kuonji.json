@@ -1,0 +1,19 @@
+{
+ "holder": "kuonji",
+ "items": {
+  "kuonji:kenponchakushokukakeisansuizu": {
+   "title": "絹本著色夏景山水図",
+   "kana": "けんぽんちゃくしょくかけいさんすいず",
+   "kana_source": "kunishitei",
+   "holder": "久遠寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/123",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/123",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kuonji:kenponchakushokukakeisansuizu",
+   "key": "kuonji:kenponchakushokukakeisansuizu"
+  }
+ }
+}

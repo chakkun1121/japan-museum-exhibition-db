@@ -1,0 +1,20 @@
+{
+ "holder": "kojimaji",
+ "items": {
+  "kojimaji:konayajikingindeieryougaimandarazu": {
+   "title": "紺綾地金銀泥絵両界曼荼羅図〈／（子島曼荼羅）〉",
+   "kana": "こんあやじきんぎんでいえりょうがいまんだらず",
+   "kana_source": "kunishitei",
+   "holder": "子島寺",
+   "designation": "national-treasure",
+   "quantity": "2幅",
+   "designation_id": "201/82",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/82",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/82（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紺綾地金銀泥絵両界曼荼羅図〈／（子島曼荼羅）〉（2幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kojimaji:konayajikingindeieryougaimandarazu",
+   "key": "kojimaji:konayajikingindeieryougaimandarazu"
+  }
+ }
+}

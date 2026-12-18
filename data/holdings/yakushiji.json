@@ -1,0 +1,81 @@
+{
+ "holder": "yakushiji",
+ "items": {
+  "yakushiji:douzoukannonbosatsuryuuzou": {
+   "title": "銅造観音菩薩立像（東院堂安置）",
+   "kana": "どうぞうかんのんぼさつりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "薬師寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/177",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/177",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/177（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "銅造観音菩薩立像（東院堂安置）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "yakushiji:douzoukannonbosatsuryuuzou",
+   "key": "yakushiji:douzoukannonbosatsuryuuzou"
+  },
+  "yakushiji:douzouyakushinyoraioyobiryoukyoujizou": {
+   "title": "銅造薬師如来及両脇侍像（金堂安置）",
+   "kana": "どうぞうやくしにょらいおよびりょうきょうじぞう",
+   "kana_source": "kunishitei",
+   "holder": "薬師寺",
+   "storage": "薬師寺",
+   "designation": "national-treasure",
+   "quantity": "3躯",
+   "designation_id": "201/176",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/176",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/176（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "銅造薬師如来及両脇侍像（金堂安置）（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "yakushiji:douzouyakushinyoraioyobiryoukyoujizou",
+   "key": "yakushiji:douzouyakushinyoraioyobiryoukyoujizou"
+  },
+  "yakushiji:kenponchakushokujiondaishizou": {
+   "title": "絹本著色慈恩大師像",
+   "kana": "けんぽんちゃくしょくじおんだいしぞう",
+   "kana_source": "kunishitei",
+   "holder": "薬師寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/65",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/65",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/65（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色慈恩大師像（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "yakushiji:kenponchakushokujiondaishizou",
+   "key": "yakushiji:kenponchakushokujiondaishizou"
+  },
+  "yakushiji:kisshoutenzou": {
+   "title": "麻布著色吉祥天像",
+   "kana": "きっしょうてんぞう",
+   "kana_source": "inferred",
+   "holder": "薬師寺",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/25",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/25",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/25（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "麻布著色吉祥天像（1面）。展示で3回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "yakushiji:kisshoutenzou",
+   "key": "yakushiji:kisshoutenzou"
+  },
+  "yakushiji:sougyouhachimanshinjinguukougounakatsuhimenomikotozazou": {
+   "title": "木造〈僧形八幡神／神功皇后／仲津姫命〉坐像",
+   "kana": "そうぎょうはちまんしんじんぐうこうごうなかつひめのみことざぞう",
+   "kana_source": "inferred",
+   "holder": "薬師寺",
+   "designation": "national-treasure",
+   "quantity": "3躯",
+   "designation_id": "201/178",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/178",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/178（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造〈僧形八幡神／神功皇后／仲津姫命〉坐像（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "yakushiji:sougyouhachimanshinjinguukougounakatsuhimenomikotozazou",
+   "key": "yakushiji:sougyouhachimanshinjinguukougounakatsuhimenomikotozazou"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "holder": "taimadera",
+ "items": {
+  "taimadera:bonshou_487": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "當麻寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/487",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/487",
+   "status": "unverified",
+   "id_note": "梵鐘（1口）、所蔵者 當麻寺。展示データ未使用。",
+   "id": "taimadera:bonshou_487",
+   "key": "taimadera:bonshou_487"
+  },
+  "taimadera:sozoumirokubutsuzazou": {
+   "title": "塑造弥勒仏坐像（金堂安置）",
+   "kana": "そぞうみろくぶつざぞう",
+   "kana_source": "kunishitei",
+   "holder": "当麻寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/205",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/205",
+   "status": "unverified",
+   "id_note": "塑造弥勒仏坐像（金堂安置）（1躯）、所蔵者 当麻寺。展示データ未使用。",
+   "id": "taimadera:sozoumirokubutsuzazou",
+   "key": "taimadera:sozoumirokubutsuzazou"
+  },
+  "taimadera:taimamandarazushi": {
+   "title": "当麻曼荼羅厨子",
+   "kana": "たいままんだらずし",
+   "kana_source": "kunishitei",
+   "holder": "當麻寺",
+   "designation": "national-treasure",
+   "quantity": "1基",
+   "designation_id": "201/529",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/529",
+   "status": "unverified",
+   "id_note": "当麻曼荼羅厨子（1基）、所蔵者 當麻寺。展示データ未使用。",
+   "id": "taimadera:taimamandarazushi",
+   "key": "taimadera:taimamandarazushi"
+  },
+  "taimadera:tsuzureoritaimamandarazu": {
+   "title": "綴織当麻曼荼羅図",
+   "kana": "つづれおりたいままんだらず",
+   "kana_source": "kunishitei",
+   "holder": "當麻寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/527",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/527",
+   "status": "unverified",
+   "id_note": "綴織当麻曼荼羅図（1幅）、所蔵者 當麻寺。展示データ未使用。",
+   "id": "taimadera:tsuzureoritaimamandarazu",
+   "key": "taimadera:tsuzureoritaimamandarazu"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "holder": "hinomisaki-jinja",
+ "items": {
+  "hinomisaki-jinja:shiraitoodoshiyoroikabutooosodetsuki": {
+   "title": "白絲威鎧〈兜、大袖付／〉",
+   "kana": "しらいとおどしよろい〈かぶと、おおそでつき〉",
+   "kana_source": "kunishitei",
+   "holder": "日御碕神社",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1領",
+   "designation_id": "201/401",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/401",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hinomisaki-jinja:shiraitoodoshiyoroikabutooosodetsuki",
+   "key": "hinomisaki-jinja:shiraitoodoshiyoroikabutooosodetsuki"
+  }
+ }
+}

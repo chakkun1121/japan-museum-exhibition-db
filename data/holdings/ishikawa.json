@@ -1,0 +1,20 @@
+{
+ "holder": "ishikawa",
+ "items": {
+  "ishikawa:iroekijikouro": {
+   "title": "色絵雉香炉〈仁清作／〉",
+   "kana": "いろえきじこうろ〈にんせいさく〉",
+   "kana_source": "kunishitei",
+   "holder": "石川県",
+   "storage": "石川県立美術館",
+   "designation": "national-treasure",
+   "quantity": "1合",
+   "designation_id": "201/307",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/307",
+   "status": "unverified",
+   "id_note": "色絵雉香炉〈仁清作／〉（1合）、所蔵者 石川県。展示データ未使用。",
+   "id": "ishikawa:iroekijikouro",
+   "key": "ishikawa:iroekijikouro"
+  }
+ }
+}

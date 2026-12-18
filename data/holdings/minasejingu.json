@@ -1,0 +1,35 @@
+{
+ "holder": "minasejingu",
+ "items": {
+  "minasejingu:gotobatennoushinkanoteinokibumi": {
+   "title": "後鳥羽天皇宸翰御手印置文〈暦仁二年二月九日／〉",
+   "kana": "ごとばてんのうしんかんおていんおきぶみ",
+   "kana_source": "kunishitei",
+   "holder": "水無瀬神宮",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/826",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/826",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/826（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "後鳥羽天皇宸翰御手印置文〈暦仁二年二月九日／〉（1巻）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "minasejingu:gotobatennoushinkanoteinokibumi",
+   "key": "minasejingu:gotobatennoushinkanoteinokibumi"
+  },
+  "minasejingu:gotobatennouzou": {
+   "title": "紙本著色後鳥羽天皇像〈伝藤原信実筆／〉",
+   "kana": "ごとばてんのうぞう",
+   "kana_source": "inferred",
+   "holder": "水無瀬神宮",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/79",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/79",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/79（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紙本著色後鳥羽天皇像〈伝藤原信実筆／〉（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "minasejingu:gotobatennouzou",
+   "key": "minasejingu:gotobatennouzou"
+  }
+ }
+}

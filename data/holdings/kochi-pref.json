@@ -1,0 +1,20 @@
+{
+ "holder": "kochi-pref",
+ "items": {
+  "kochi-pref:kokinwakashuumakidainijuu": {
+   "title": "古今和歌集巻第廿（高野切本）",
+   "kana": "こきんわかしゅうまきだいにじゅう",
+   "kana_source": "kunishitei",
+   "holder": "高知県",
+   "storage": "高知県立高知城歴史博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/569",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/569",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kochi-pref:kokinwakashuumakidainijuu",
+   "key": "kochi-pref:kokinwakashuumakidainijuu"
+  }
+ }
+}

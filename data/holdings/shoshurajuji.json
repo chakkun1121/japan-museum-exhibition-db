@@ -1,0 +1,19 @@
+{
+ "holder": "shoshurajuji",
+ "items": {
+  "shoshurajuji:rokudoue": {
+   "title": "絹本著色六道絵",
+   "kana": "けんぽんちゃくしょくろくどうえ",
+   "kana_source": "kunishitei",
+   "holder": "聖衆来迎寺",
+   "designation": "national-treasure",
+   "quantity": "15幅",
+   "designation_id": "201/145",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/145",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（絹本著色六道絵）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "shoshurajuji:rokudoue",
+   "key": "shoshurajuji:rokudoue"
+  }
+ }
+}

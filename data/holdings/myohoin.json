@@ -1,0 +1,75 @@
+{
+ "holder": "myohoin",
+ "items": {
+  "myohoin:mokuzoufuujinraijinzou": {
+   "title": "木造〈風神／雷神〉像（所在蓮華王院本堂）",
+   "kana": "もくぞうふうじんらいじんぞう",
+   "kana_source": "kunishitei",
+   "holder": "妙法院",
+   "designation": "national-treasure",
+   "quantity": "2躯",
+   "designation_id": "201/253",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/253",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myohoin:mokuzoufuujinraijinzou",
+   "key": "myohoin:mokuzoufuujinraijinzou"
+  },
+  "myohoin:mokuzounijuuhachibushuuryuuzou": {
+   "title": "木造二十八部衆立像（所在蓮華王院本堂）",
+   "kana": "もくぞうにじゅうはちぶしゅうりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "妙法院",
+   "designation": "national-treasure",
+   "quantity": "28躯",
+   "designation_id": "201/252",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/252",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myohoin:mokuzounijuuhachibushuuryuuzou",
+   "key": "myohoin:mokuzounijuuhachibushuuryuuzou"
+  },
+  "myohoin:mokuzousenjukannonryuuzou": {
+   "title": "木造千手観音立像（蓮華王院本堂安置）",
+   "kana": "もくぞうせんじゅかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "妙法院",
+   "designation": "national-treasure",
+   "quantity": "1001躯",
+   "designation_id": "201/3514",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/3514",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myohoin:mokuzousenjukannonryuuzou",
+   "key": "myohoin:mokuzousenjukannonryuuzou"
+  },
+  "myohoin:mokuzousenjukannonzazou": {
+   "title": "木造千手観音坐像〈湛慶作／（蓮華王院本堂安置）〉",
+   "kana": "もくぞうせんじゅかんのんざぞう",
+   "kana_source": "kunishitei",
+   "holder": "妙法院",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/165",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/165",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "myohoin:mokuzousenjukannonzazou",
+   "key": "myohoin:mokuzousenjukannonzazou"
+  },
+  "myohoin:porutogarukokuindofukuoushinsho": {
+   "title": "ポルトガル国印度副王信書（羊皮紙）",
+   "kana": "ぽるとがるこくいんどふくおうしんしょ",
+   "kana_source": "kunishitei",
+   "holder": "妙法院",
+   "designation": "national-treasure",
+   "quantity": "1通",
+   "designation_id": "201/808",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/808",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "myohoin:porutogarukokuindofukuoushinsho",
+   "key": "myohoin:porutogarukokuindofukuoushinsho"
+  }
+ }
+}

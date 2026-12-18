@@ -1,0 +1,19 @@
+{
+ "holder": "kohoan",
+ "items": {
+  "kohoan:idojawan": {
+   "title": "井戸茶碗〈銘喜左衛門／〉",
+   "kana": "いどぢゃわん（めいきさえもん）",
+   "kana_source": "kunishitei",
+   "holder": "孤篷庵",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/312",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/312",
+   "status": "unverified",
+   "id_note": "井戸茶碗〈銘喜左衛門／〉（1口）、所蔵者 孤篷庵。展示データ未使用。",
+   "id": "kohoan:idojawan",
+   "key": "kohoan:idojawan"
+  }
+ }
+}

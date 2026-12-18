@@ -1,0 +1,80 @@
+{
+ "holder": "mitsui-bunko",
+ "items": {
+  "mitsui-bunko:kumanogokouki": {
+   "title": "熊野御幸記〈藤原定家筆／建仁元年十月〉",
+   "kana": "くまのごこうき",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人三井文庫",
+   "storage": "三井記念美術館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/786",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/786",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "mitsui-bunko:kumanogokouki",
+   "key": "mitsui-bunko:kumanogokouki"
+  },
+  "mitsui-bunko:sesshouzu": {
+   "title": "紙本淡彩雪松図〈円山応挙筆／六曲屏風〉",
+   "kana": "せっしょうず",
+   "kana_source": "inferred",
+   "holder": "公益財団法人三井文庫",
+   "storage": "三井記念美術館",
+   "designation": "national-treasure",
+   "quantity": "一双",
+   "designation_id": "201/33",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/33",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "mitsui-bunko:sesshouzu",
+   "key": "mitsui-bunko:sesshouzu"
+  },
+  "mitsui-bunko:shinochawan": {
+   "title": "志野茶碗〈銘卯花墻／〉",
+   "kana": "しのちゃわん〈めいうのはながき〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人三井文庫",
+   "storage": "三井記念美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/521",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/521",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（志野茶碗）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "mitsui-bunko:shinochawan",
+   "key": "mitsui-bunko:shinochawan"
+  },
+  "mitsui-bunko:tantou_356": {
+   "title": "短刀〈無銘正宗（名物日向正宗）／〉",
+   "kana": "たんとう〈むめいまさむね（めいぶつひゅうがまさむね）〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人三井文庫",
+   "storage": "三井記念美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/356",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/356",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "mitsui-bunko:tantou_356",
+   "key": "mitsui-bunko:tantou_356"
+  },
+  "mitsui-bunko:tantou_357": {
+   "title": "短刀〈無銘貞宗（名物徳善院貞宗）／〉",
+   "kana": "たんとう〈むめいさだむね（めいぶつとくぜんいんさだむね）〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人三井文庫",
+   "storage": "三井記念美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/357",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/357",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "mitsui-bunko:tantou_357",
+   "key": "mitsui-bunko:tantou_357"
+  }
+ }
+}

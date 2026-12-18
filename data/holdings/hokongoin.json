@@ -1,0 +1,19 @@
+{
+ "holder": "hokongoin",
+ "items": {
+  "hokongoin:mokuzouamidanyoraizazou": {
+   "title": "木造阿弥陀如来坐像＜院覚作／＞",
+   "kana": "もくぞうあみだにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "法金剛院",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/3556",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/3556",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hokongoin:mokuzouamidanyoraizazou",
+   "key": "hokongoin:mokuzouamidanyoraizazou"
+  }
+ }
+}

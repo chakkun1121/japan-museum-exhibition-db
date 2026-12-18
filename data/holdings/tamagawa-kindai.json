@@ -1,0 +1,19 @@
+{
+ "holder": "tamagawa-kindai",
+ "items": {
+  "tamagawa-kindai:iyonokuninaraharayamakyouzukashutsudohin": {
+   "title": "伊予国奈良原山経塚出土品",
+   "kana": "いよのくにならはらやまきょうづかしゅつどひん",
+   "kana_source": "kunishitei",
+   "storage": "玉川近代美術館",
+   "designation": "national-treasure",
+   "quantity": "一括",
+   "designation_id": "201/854",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/854",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "tamagawa-kindai:iyonokuninaraharayamakyouzukashutsudohin",
+   "key": "tamagawa-kindai:iyonokuninaraharayamakyouzukashutsudohin"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "suga",
+ "items": {
+  "suga:sugauramonjosugauratooourashimonoshousakaiezu": {
+   "title": "菅浦文書（千二百八十一通）／菅浦与大浦下庄堺絵図",
+   "kana": "すがうらもんじょ（せんにひゃくはちじゅういっつう）／すがうらとおおうらしものしょうさかいえず",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人須賀神社",
+   "designation": "national-treasure",
+   "quantity": "65冊、1幅",
+   "designation_id": "201/8996",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/8996",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "suga:sugauramonjosugauratooourashimonoshousakaiezu",
+   "key": "suga:sugauramonjosugauratooourashimonoshousakaiezu"
+  }
+ }
+}

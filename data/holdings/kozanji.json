@@ -1,0 +1,116 @@
+{
+ "holder": "kozanji",
+ "items": {
+  "kozanji:choujuujinbutsugiga": {
+   "title": "紙本墨画鳥獣人物戯画",
+   "kana": "ちょうじゅうじんぶつぎが",
+   "kana_source": "source",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "4巻",
+   "designation_id": "201/51",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/51",
+   "status": "unverified",
+   "id_note": "展示データで巻枝番 -1, -2, -3, -4 が使われている。巻ごとの公開DB IDは未確認のため、旧IDの枝番を kozanji:choujuujinbutsugiga-N とした。展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kozanji:choujuujinbutsugiga",
+   "volumes": {
+    "1": "kozanji:choujuujinbutsugiga-1",
+    "2": "kozanji:choujuujinbutsugiga-2",
+    "3": "kozanji:choujuujinbutsugiga-3",
+    "4": "kozanji:choujuujinbutsugiga-4"
+   },
+   "key": "kozanji:choujuujinbutsugiga"
+  },
+  "kozanji:gyokuhenmakidainijuunana": {
+   "title": "玉篇巻第廿七〈前半／〉",
+   "kana": "ぎょくへんまきだいにじゅうなな",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/635",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/635",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kozanji:gyokuhenmakidainijuunana",
+   "key": "kozanji:gyokuhenmakidainijuunana"
+  },
+  "kozanji:kegonshuusoshieden": {
+   "title": "紙本著色華厳宗祖師絵伝〈／（華厳縁起）〉",
+   "kana": "けごんしゅうそしえでん",
+   "kana_source": "source",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "７巻",
+   "designation_id": "201/60",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/60",
+   "status": "unverified",
+   "id_note": "展示データで巻枝番 -2, -3, -5, -6, -7 が使われている。巻ごとの公開DB IDは未確認のため、旧IDの枝番を kozanji:kegonshuusoshieden-N とした。展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kozanji:kegonshuusoshieden",
+   "volumes": {
+    "2": "kozanji:kegonshuusoshieden-2",
+    "3": "kozanji:kegonshuusoshieden-3",
+    "5": "kozanji:kegonshuusoshieden-5",
+    "6": "kozanji:kegonshuusoshieden-6",
+    "7": "kozanji:kegonshuusoshieden-7"
+   },
+   "key": "kozanji:kegonshuusoshieden"
+  },
+  "kozanji:kenponchakushokubutsugenbutsumozou": {
+   "title": "絹本著色仏眼仏母像",
+   "kana": "けんぽんちゃくしょくぶつげんぶつもぞう",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/17",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/17",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kozanji:kenponchakushokubutsugenbutsumozou",
+   "key": "kozanji:kenponchakushokubutsugenbutsumozou"
+  },
+  "kozanji:meihouki": {
+   "title": "冥報記",
+   "kana": "めいほうき",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "3巻",
+   "designation_id": "201/671",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/671",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kozanji:meihouki",
+   "key": "kozanji:meihouki"
+  },
+  "kozanji:shihonchakushokumyoueshouninzou": {
+   "title": "紙本著色明恵上人像",
+   "kana": "しほんちゃくしょくみょうえしょうにんぞう",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/61",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/61",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kozanji:shihonchakushokumyoueshouninzou",
+   "key": "kozanji:shihonchakushokumyoueshouninzou"
+  },
+  "kozanji:tenreibanshoumyougi": {
+   "title": "篆隷万象名義",
+   "kana": "てんれいばんしょうみょうぎ",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人高山寺",
+   "designation": "national-treasure",
+   "quantity": "6冊",
+   "designation_id": "201/672",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/672",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kozanji:tenreibanshoumyougi",
+   "key": "kozanji:tenreibanshoumyougi"
+  }
+ }
+}

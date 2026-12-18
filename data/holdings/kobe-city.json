@@ -1,0 +1,50 @@
+{
+ "holder": "kobe-city",
+ "items": {
+  "kobe-city:douka": {
+   "title": "銅戈",
+   "kana": "どうか",
+   "kana_source": "kunishitei",
+   "holder": "神戸市",
+   "storage": "神戸市立博物館",
+   "designation": "national-treasure",
+   "quantity": "7口",
+   "designation_id": "201/868",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/868",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kobe-city:douka",
+   "key": "kobe-city:douka"
+  },
+  "kobe-city:kesadasukimondoutaku": {
+   "title": "袈裟襷文銅鐸",
+   "kana": "けさだすきもんどうたく",
+   "kana_source": "kunishitei",
+   "holder": "神戸市",
+   "storage": "神戸市立博物館",
+   "designation": "national-treasure",
+   "quantity": "8口",
+   "designation_id": "201/869",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/869",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kobe-city:kesadasukimondoutaku",
+   "key": "kobe-city:kesadasukimondoutaku"
+  },
+  "kobe-city:kesadasukimondoutaku-870": {
+   "title": "袈裟襷文銅鐸",
+   "kana": "けさだすきもんどうたく",
+   "kana_source": "kunishitei",
+   "holder": "神戸市",
+   "storage": "神戸市立博物館",
+   "designation": "national-treasure",
+   "quantity": "2口",
+   "designation_id": "201/870",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/870",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kobe-city:kesadasukimondoutaku-870",
+   "key": "kobe-city:kesadasukimondoutaku-870"
+  }
+ }
+}

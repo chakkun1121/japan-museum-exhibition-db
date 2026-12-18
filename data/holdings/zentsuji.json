@@ -1,0 +1,33 @@
+{
+ "holder": "zentsuji",
+ "items": {
+  "zentsuji:ichijiichibutsuhokekyoujohon": {
+   "title": "一字一仏法華経序品",
+   "kana": "いちじいちぶつほけきょうじょほん",
+   "kana_source": "kunishitei",
+   "holder": "善通寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/705",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/705",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "zentsuji:ichijiichibutsuhokekyoujohon",
+   "key": "zentsuji:ichijiichibutsuhokekyoujohon"
+  },
+  "zentsuji:kondoushakujoutou": {
+   "title": "金銅錫杖頭",
+   "kana": "こんどうしゃくじょうとう",
+   "kana_source": "kunishitei",
+   "holder": "善通寺",
+   "designation": "national-treasure",
+   "quantity": "1柄",
+   "designation_id": "201/10335",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10335",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "zentsuji:kondoushakujoutou",
+   "key": "zentsuji:kondoushakujoutou"
+  }
+ }
+}

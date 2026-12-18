@@ -1,0 +1,33 @@
+{
+ "holder": "honda-hachimangu",
+ "items": {
+  "honda-hachimangu:chirijiradenkondousoushinyo": {
+   "title": "塵地螺鈿金銅装神輿",
+   "kana": "ちりじらでんこんどうそうしんよ",
+   "kana_source": "kunishitei",
+   "holder": "誉田八幡宮",
+   "designation": "national-treasure",
+   "quantity": "1基",
+   "designation_id": "201/480",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/480",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "honda-hachimangu:chirijiradenkondousoushinyo",
+   "key": "honda-hachimangu:chirijiradenkondousoushinyo"
+  },
+  "honda-hachimangu:kondousukashiborikurakanagu": {
+   "title": "金銅透彫鞍金具",
+   "kana": "こんどうすかしぼりくらかなぐ",
+   "kana_source": "kunishitei",
+   "holder": "誉田八幡宮",
+   "designation": "national-treasure",
+   "quantity": "2具分",
+   "designation_id": "201/837",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/837",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "honda-hachimangu:kondousukashiborikurakanagu",
+   "key": "honda-hachimangu:kondousukashiborikurakanagu"
+  }
+ }
+}

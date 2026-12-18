@@ -1,0 +1,35 @@
+{
+ "holder": "sanritsu-hattori",
+ "items": {
+  "sanritsu-hattori:kanzanzu": {
+   "title": "紙本墨画寒山図〈可翁筆／〉",
+   "kana": "かんざんず",
+   "kana_source": "inferred",
+   "holder": "公益財団法人サンリツ服部美術館",
+   "storage": "サンリツ服部美術館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/10297",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10297",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "sanritsu-hattori:kanzanzu",
+   "key": "sanritsu-hattori:kanzanzu"
+  },
+  "sanritsu-hattori:rakuyakishirokatamigawarichawan": {
+   "title": "楽焼白片身変茶碗〈銘不二山／光悦作〉",
+   "kana": "らくやきしろかたみがわりちゃわん〈めいふじさん／こうえつさく〉",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人サンリツ服部美術館",
+   "storage": "公益財団法人サンリツ服部美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/362",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/362",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "sanritsu-hattori:rakuyakishirokatamigawarichawan",
+   "key": "sanritsu-hattori:rakuyakishirokatamigawarichawan"
+  }
+ }
+}

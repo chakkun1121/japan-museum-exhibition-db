@@ -1,0 +1,33 @@
+{
+ "holder": "kushibiki",
+ "items": {
+  "kushibiki:akaitoodoshiyoroi_408": {
+   "title": "赤絲威鎧〈兜、大袖付／〉",
+   "kana": "あかいとおどしよろい〈かぶと、おおそでつき〉",
+   "kana_source": "kunishitei",
+   "holder": "櫛引八幡宮",
+   "designation": "national-treasure",
+   "quantity": "1領",
+   "designation_id": "201/408",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/408",
+   "status": "unverified",
+   "id_note": "赤絲威鎧〈兜、大袖付／〉（1領）、所蔵者 櫛引八幡宮。展示データ未使用。",
+   "id": "kushibiki:akaitoodoshiyoroi_408",
+   "key": "kushibiki:akaitoodoshiyoroi_408"
+  },
+  "kushibiki:shiroitoodoshitsumatoriyoroi": {
+   "title": "白絲威褄取鎧〈兜、大袖付／〉",
+   "kana": "しろいとおどしつまとりよろい〈かぶと、おおそでつき〉",
+   "kana_source": "kunishitei",
+   "holder": "櫛引八幡宮",
+   "designation": "national-treasure",
+   "quantity": "1領",
+   "designation_id": "201/409",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/409",
+   "status": "unverified",
+   "id_note": "白絲威褄取鎧〈兜、大袖付／〉（1領）、所蔵者 櫛引八幡宮。展示データ未使用。",
+   "id": "kushibiki:shiroitoodoshitsumatoriyoroi",
+   "key": "kushibiki:shiroitoodoshitsumatoriyoroi"
+  }
+ }
+}

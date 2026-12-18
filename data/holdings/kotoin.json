@@ -1,0 +1,19 @@
+{
+ "holder": "kotoin",
+ "items": {
+  "kotoin:kenponbokugasansuizu": {
+   "title": "絹本墨画山水図",
+   "kana": "けんぽんぼくがさんすいず",
+   "kana_source": "kunishitei",
+   "holder": "高桐院",
+   "designation": "national-treasure",
+   "quantity": "2幅",
+   "designation_id": "201/59",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/59",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kotoin:kenponbokugasansuizu",
+   "key": "kotoin:kenponbokugasansuizu"
+  }
+ }
+}

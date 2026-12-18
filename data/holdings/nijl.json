@@ -1,0 +1,80 @@
+{
+ "holder": "nijl",
+ "items": {
+  "nijl:goudainshinki": {
+   "title": "後宇多院宸記〈（文保三年具注暦）／御自筆本〉",
+   "kana": "ごうだいんしんき",
+   "kana_source": "kunishitei",
+   "holder": "大学共同利用機関法人人間文化研究機構",
+   "storage": "国立歴史民俗博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/664",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/664",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "nijl:goudainshinki",
+   "key": "nijl:goudainshinki"
+  },
+  "nijl:kakudenjigarannarabinijourizu": {
+   "title": "額田寺伽籃並条里図（麻布）",
+   "kana": "かくでんじがらんならびにじょうりず",
+   "kana_source": "kunishitei",
+   "holder": "大学共同利用機関法人人間文化研究機構",
+   "storage": "国立歴史民俗博物館",
+   "designation": "national-treasure",
+   "quantity": "1鋪",
+   "designation_id": "201/778",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/778",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "nijl:kakudenjigarannarabinijourizu",
+   "key": "nijl:kakudenjigarannarabinijourizu"
+  },
+  "nijl:souhangokanjo": {
+   "title": "宋版後漢書（慶元刊本）",
+   "kana": "そうはんごかんじょ",
+   "kana_source": "kunishitei",
+   "holder": "大学共同利用機関法人人間文化研究機構",
+   "storage": "国立歴史民俗博物館",
+   "designation": "national-treasure",
+   "quantity": "60冊",
+   "designation_id": "201/10288",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10288",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（宋版後漢書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "nijl:souhangokanjo",
+   "key": "nijl:souhangokanjo"
+  },
+  "nijl:souhankanjo": {
+   "title": "宋版漢書（慶元刊本）",
+   "kana": "そうはんかんじょ",
+   "kana_source": "kunishitei",
+   "holder": "大学共同利用機関法人人間文化研究機構",
+   "storage": "国立歴史民俗博物館",
+   "designation": "national-treasure",
+   "quantity": "61冊",
+   "designation_id": "201/10287",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10287",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "nijl:souhankanjo",
+   "key": "nijl:souhankanjo"
+  },
+  "nijl:souhanshiki": {
+   "title": "宋版史記（黄善夫刊本）",
+   "kana": "そうはんしき",
+   "kana_source": "kunishitei",
+   "holder": "大学共同利用機関法人人間文化研究機構",
+   "storage": "国立歴史民俗博物館",
+   "designation": "national-treasure",
+   "quantity": "90冊",
+   "designation_id": "201/10286",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10286",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "nijl:souhanshiki",
+   "key": "nijl:souhanshiki"
+  }
+ }
+}

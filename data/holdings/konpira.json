@@ -1,0 +1,20 @@
+{
+ "holder": "konpira",
+ "items": {
+  "konpira:008195-001-000": {
+   "title": "信貴山縁起絵巻模本 冷泉為恭等筆",
+   "holder": "金刀比羅宮",
+   "original": false,
+   "source_url": "https://www.narahaku.go.jp/exhibition/special/201604_shigisan/",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/008195-001-000.html ほか 008195-002-000.html, 008195-003-000.html（確認 2026-12-18）",
+   "id_note": "所蔵者 金刀比羅宮。008195-001 は延喜加持巻模本（巻二）、-002 は山崎長者巻模本（巻一）、-003 は「信貴山縁起絵抜写」（全巻ではなく部分の抜き写し）。2016年の「一括」展示を3件に展開した（AGENT.md 4.1 のケースC）。-003 を含めてよいかは要確認。",
+   "unnumbered": [
+    "konpira:008195-001-000",
+    "konpira:008195-002-000",
+    "konpira:008195-003-000"
+   ],
+   "key": "konpira:008195-001-000"
+  }
+ }
+}

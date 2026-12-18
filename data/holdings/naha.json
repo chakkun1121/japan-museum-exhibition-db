@@ -1,0 +1,21 @@
+{
+ "holder": "naha",
+ "items": {
+  "naha:ryuukyuukokuoushoukekankeishiryou": {
+   "title": "琉球国王尚家関係資料",
+   "kana": "りゅうきゅうこくおうしょうけかんけいしりょう",
+   "kana_source": "kunishitei",
+   "holder": "那覇市",
+   "storage": "那覇市歴史博物館",
+   "designation": "national-treasure",
+   "quantity": "1292点",
+   "designation_id": "201/00010718",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010718",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010718（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "琉球国王尚家関係資料（1292点）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "naha:ryuukyuukokuoushoukekankeishiryou",
+   "key": "naha:ryuukyuukokuoushoukekankeishiryou"
+  }
+ }
+}

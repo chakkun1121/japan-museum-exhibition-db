@@ -1,0 +1,20 @@
+{
+ "holder": "niutsuhime",
+ "items": {
+  "niutsuhime:gindouhirumakitachikoshirae": {
+   "title": "銀銅蛭巻太刀拵",
+   "kana": "ぎんどうひるまきたちこしらえ",
+   "kana_source": "kunishitei",
+   "holder": "丹生都比売神社",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/465",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/465",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "niutsuhime:gindouhirumakitachikoshirae",
+   "key": "niutsuhime:gindouhirumakitachikoshirae"
+  }
+ }
+}

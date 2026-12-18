@@ -1,0 +1,61 @@
+{
+ "holder": "ashikaga",
+ "items": {
+  "ashikaga:souhanraikiseigi": {
+   "title": "宋版礼記正義",
+   "kana": "そうはんらいきせいぎ",
+   "kana_source": "kunishitei",
+   "holder": "足利市",
+   "storage": "足利学校遺蹟図書館",
+   "designation": "national-treasure",
+   "designation_id": "201/718",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/718",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "ashikaga:souhanraikiseigi",
+   "key": "ashikaga:souhanraikiseigi"
+  },
+  "ashikaga:souhanshoushoseigi": {
+   "title": "宋版尚書正義",
+   "kana": "そうはんしょうしょせいぎ",
+   "kana_source": "kunishitei",
+   "holder": "足利市",
+   "storage": "足利学校遺蹟図書館",
+   "designation": "national-treasure",
+   "designation_id": "201/730",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/730",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "ashikaga:souhanshoushoseigi",
+   "key": "ashikaga:souhanshoushoseigi"
+  },
+  "ashikaga:souhanshuuekichuuso": {
+   "title": "宋版周易注疏",
+   "kana": "そうはんしゅうえきちゅうそ",
+   "kana_source": "kunishitei",
+   "holder": "足利市",
+   "storage": "足利学校遺蹟図書館",
+   "designation": "national-treasure",
+   "designation_id": "201/731",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/731",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "ashikaga:souhanshuuekichuuso",
+   "key": "ashikaga:souhanshuuekichuuso"
+  },
+  "ashikaga:soukanbonmonzen": {
+   "title": "宋刊本文選（金沢文庫本）",
+   "kana": "そうかんぼんもんぜん",
+   "kana_source": "kunishitei",
+   "holder": "足利市",
+   "storage": "足利学校遺蹟図書館",
+   "designation": "national-treasure",
+   "designation_id": "201/602",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/602",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "ashikaga:soukanbonmonzen",
+   "key": "ashikaga:soukanbonmonzen"
+  }
+ }
+}

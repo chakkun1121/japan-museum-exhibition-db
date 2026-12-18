@@ -1,0 +1,51 @@
+{
+ "holder": "chofukuji",
+ "items": {
+  "chofukuji:hanazonotennouzou": {
+   "title": "紙本著色花園天皇像〈豪信筆／〉",
+   "kana": "はなぞのてんのうぞう",
+   "kana_source": "inferred",
+   "holder": "長福寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/96",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/96",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/96（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "紙本著色花園天皇像〈豪信筆／〉（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "chofukuji:hanazonotennouzou",
+   "key": "chofukuji:hanazonotennouzou"
+  },
+  "chofukuji:kondounousashoutou": {
+   "title": "金銅能作生塔",
+   "kana": "こんどうのうさしょうとう",
+   "kana_source": "kunishitei",
+   "holder": "長福寺",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1基",
+   "designation_id": "201/464",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/464",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/464（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "金銅能作生塔（1基）。展示で14回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "chofukuji:kondounousashoutou",
+   "key": "chofukuji:kondounousashoutou"
+  },
+  "chofukuji:kurinseimubokuseki": {
+   "title": "古林清茂墨蹟〈月林道号／泰定四年三月望日〉",
+   "kana": "くりんせいむぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "長福寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/685",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/685",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/685（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "古林清茂墨蹟〈月林道号／泰定四年三月望日〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "chofukuji:kurinseimubokuseki",
+   "key": "chofukuji:kurinseimubokuseki"
+  }
+ }
+}

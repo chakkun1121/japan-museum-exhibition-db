@@ -1,0 +1,19 @@
+{
+ "holder": "kotokuin",
+ "items": {
+  "kotokuin:douzouamidanyoraizazou": {
+   "title": "銅造阿弥陀如来坐像",
+   "kana": "どうぞうあみだにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "高徳院",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/270",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/270",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kotokuin:douzouamidanyoraizazou",
+   "key": "kotokuin:douzouamidanyoraizazou"
+  }
+ }
+}

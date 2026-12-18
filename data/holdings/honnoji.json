@@ -1,0 +1,19 @@
+{
+ "holder": "honnoji",
+ "items": {
+  "honnoji:denfujiwaranoyukinarihitsushokan": {
+   "title": "伝藤原行成筆書巻",
+   "kana": "でんふじわらのゆきなりひつしょかん",
+   "kana_source": "kunishitei",
+   "holder": "本能寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/684",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/684",
+   "status": "unverified",
+   "id_note": "伝藤原行成筆書巻（1巻）、所蔵者 本能寺。展示データ未使用。",
+   "id": "honnoji:denfujiwaranoyukinarihitsushokan",
+   "key": "honnoji:denfujiwaranoyukinarihitsushokan"
+  }
+ }
+}

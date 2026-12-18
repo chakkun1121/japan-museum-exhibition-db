@@ -1,0 +1,20 @@
+{
+ "holder": "seiganji",
+ "items": {
+  "seiganji:000581-000-000": {
+   "title": "誓願寺盂蘭盆縁起〈栄西筆／治承二年七月十五日〉",
+   "kana": "せいがんじうらぼんえんぎ",
+   "kana_source": "kunishitei",
+   "holder": "誓願寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/830",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/830",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/000581-000-000.html（確認 2026-12-18）",
+   "id_note": "奈良博画像DBの「誓願寺盂蘭盆縁起（栄西筆）」（国宝・所蔵者 誓願寺）。題名・所蔵者一致。",
+   "id": "seiganji:000581-000-000",
+   "key": "seiganji:000581-000-000"
+  }
+ }
+}

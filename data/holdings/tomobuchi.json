@@ -1,0 +1,19 @@
+{
+ "holder": "tomobuchi",
+ "items": {
+  "tomobuchi:ikakejiradenkondousoushinyo": {
+   "title": "沃懸地螺鈿金銅装神輿",
+   "kana": "いかけじらでんこんどうそうしんよ",
+   "kana_source": "kunishitei",
+   "holder": "鞆淵八幡神社",
+   "designation": "national-treasure",
+   "quantity": "1基",
+   "designation_id": "201/488",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/488",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（沃懸地螺鈿金銅装神輿）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "tomobuchi:ikakejiradenkondousoushinyo",
+   "key": "tomobuchi:ikakejiradenkondousoushinyo"
+  }
+ }
+}

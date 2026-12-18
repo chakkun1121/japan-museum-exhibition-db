@@ -1,0 +1,19 @@
+{
+ "holder": "jomyoji",
+ "items": {
+  "jomyoji:daihannyakyou": {
+   "title": "大般若経",
+   "kana": "だいはんにゃきょう",
+   "kana_source": "kunishitei",
+   "holder": "常明寺",
+   "designation": "national-treasure",
+   "quantity": "27帖",
+   "designation_id": "201/759",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/759",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "jomyoji:daihannyakyou",
+   "key": "jomyoji:daihannyakyou"
+  }
+ }
+}

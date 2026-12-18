@@ -1,0 +1,20 @@
+{
+ "holder": "nagasevita",
+ "items": {
+  "nagasevita:tantou_502": {
+   "title": "短刀〈無銘正宗（名物九鬼正宗）／〉",
+   "kana": "たんとう〈むめいまさむね（めいぶつくきまさむね）〉",
+   "kana_source": "kunishitei",
+   "holder": "ナガセヴィータ株式会社",
+   "storage": "一般財団法人林原美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/502",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/502",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "nagasevita:tantou_502",
+   "key": "nagasevita:tantou_502"
+  }
+ }
+}

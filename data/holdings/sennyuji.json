@@ -1,0 +1,35 @@
+{
+ "holder": "sennyuji",
+ "items": {
+  "sennyuji:fuhoujou": {
+   "title": "附法状〈俊〓筆／嘉禄三年三月廿二日〉",
+   "kana": "ふほうじょう",
+   "kana_source": "kunishitei",
+   "holder": "泉涌寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/806",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/806",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/806（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "附法状〈俊〓筆／嘉禄三年三月廿二日〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "sennyuji:fuhoujou",
+   "key": "sennyuji:fuhoujou"
+  },
+  "sennyuji:sennyuujikanenso": {
+   "title": "泉涌寺勧縁疏〈俊芿筆（蠟牋）／承久元年十月日〉",
+   "kana": "せんにゅうじかんえんそ",
+   "kana_source": "kunishitei",
+   "holder": "泉涌寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/807",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/807",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/807（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "泉涌寺勧縁疏〈俊芿筆（蠟牋）／承久元年十月日〉（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "sennyuji:sennyuujikanenso",
+   "key": "sennyuji:sennyuujikanenso"
+  }
+ }
+}

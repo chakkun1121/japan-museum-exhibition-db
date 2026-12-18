@@ -1,0 +1,79 @@
+{
+ "holder": "shitennoji",
+ "items": {
+  "shitennoji:heishishourinken": {
+   "title": "丙子椒林剣",
+   "kana": "へいししょうりんけん",
+   "kana_source": "kunishitei",
+   "holder": "四天王寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/341",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/341",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "shitennoji:heishishourinken",
+   "key": "shitennoji:heishishourinken"
+  },
+  "shitennoji:kakemamori": {
+   "title": "懸守",
+   "kana": "かけまもり",
+   "kana_source": "kunishitei",
+   "holder": "四天王寺",
+   "designation": "national-treasure",
+   "quantity": "7懸",
+   "designation_id": "201/340",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/340",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "shitennoji:kakemamori",
+   "key": "shitennoji:kakemamori"
+  },
+  "shitennoji:senmenhokekyousasshi": {
+   "title": "紙本著色扇面法華経冊子（九十八葉）",
+   "kana": "せんめんほけきょうさっし",
+   "kana_source": "source",
+   "holder": "四天王寺",
+   "designation": "national-treasure",
+   "quantity": "5帖",
+   "designation_id": "201/24",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/24",
+   "status": "unverified",
+   "id_note": "展示データで巻枝番 -1, -7 が使われている。巻ごとの公開DB IDは未確認のため、旧IDの枝番を shitennoji:senmenhokekyousasshi-N とした。展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "shitennoji:senmenhokekyousasshi",
+   "volumes": {
+    "1": "shitennoji:senmenhokekyousasshi-1",
+    "7": "shitennoji:senmenhokekyousasshi-7"
+   },
+   "key": "shitennoji:senmenhokekyousasshi"
+  },
+  "shitennoji:shichiseiken": {
+   "title": "七星剣",
+   "kana": "しちせいけん",
+   "kana_source": "kunishitei",
+   "holder": "四天王寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/342",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/342",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "shitennoji:shichiseiken",
+   "key": "shitennoji:shichiseiken"
+  },
+  "shitennoji:shitennoujiengi": {
+   "title": "四天王寺縁起〈根本本／後醍醐天皇宸翰本〉",
+   "kana": "してんのうじえんぎ",
+   "kana_source": "kunishitei",
+   "holder": "四天王寺",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/639",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/639",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "shitennoji:shitennoujiengi",
+   "key": "shitennoji:shitennoujiengi"
+  }
+ }
+}

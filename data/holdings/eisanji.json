@@ -1,0 +1,19 @@
+{
+ "holder": "eisanji",
+ "items": {
+  "eisanji:bonshou": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "栄山寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/345",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/345",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "eisanji:bonshou",
+   "key": "eisanji:bonshou"
+  }
+ }
+}

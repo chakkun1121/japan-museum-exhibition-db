@@ -1,0 +1,50 @@
+{
+ "holder": "kenchoji",
+ "items": {
+  "kenchoji:bonshou": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "建長寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/417",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/417",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/417（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "梵鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kenchoji:bonshou",
+   "key": "kenchoji:bonshou"
+  },
+  "kenchoji:daikakuzenjibokuseki": {
+   "title": "大覚禅師墨蹟〈法語規則／〉",
+   "kana": "だいかくぜんじぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "建長寺",
+   "designation": "national-treasure",
+   "quantity": "2幅",
+   "designation_id": "201/613",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/613",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/613（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "大覚禅師墨蹟〈法語規則／〉（2幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kenchoji:daikakuzenjibokuseki",
+   "key": "kenchoji:daikakuzenjibokuseki"
+  },
+  "kenchoji:kenpontansairankeidouryuuzou": {
+   "title": "絹本淡彩蘭溪道隆像",
+   "kana": "けんぽんたんさいらんけいどうりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "建長寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/36",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/36",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/36（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本淡彩蘭溪道隆像（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kenchoji:kenpontansairankeidouryuuzou",
+   "key": "kenchoji:kenpontansairankeidouryuuzou"
+  }
+ }
+}

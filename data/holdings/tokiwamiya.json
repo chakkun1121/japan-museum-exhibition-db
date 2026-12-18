@@ -1,0 +1,20 @@
+{
+ "holder": "tokiwamiya",
+ "items": {
+  "tokiwamiya:chousenshou": {
+   "title": "朝鮮鐘",
+   "kana": "ちょうせんしょう",
+   "kana_source": "kunishitei",
+   "holder": "常宮神社",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/366",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/366",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/366（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "朝鮮鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tokiwamiya:chousenshou",
+   "key": "tokiwamiya:chousenshou"
+  }
+ }
+}

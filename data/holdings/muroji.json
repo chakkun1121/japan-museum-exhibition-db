@@ -1,0 +1,61 @@
+{
+ "holder": "muroji",
+ "items": {
+  "muroji:dentaishakutenmandarazu": {
+   "title": "板絵著色伝帝釈天曼荼羅図（金堂来迎壁）",
+   "kana": "でんたいしゃくてんまんだらず",
+   "kana_source": "inferred",
+   "holder": "室生寺",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/160",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/160",
+   "status": "unverified",
+   "id_note": "板絵著色伝帝釈天曼荼羅図（金堂来迎壁）（1面）、所蔵者 室生寺。展示データ未使用。",
+   "id": "muroji:dentaishakutenmandarazu",
+   "key": "muroji:dentaishakutenmandarazu"
+  },
+  "muroji:mokuzoujuuichimenkannonryuuzou_224": {
+   "title": "木造十一面観音立像（所在金堂）",
+   "kana": "もくぞうじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "室生寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/224",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/224",
+   "status": "unverified",
+   "id_note": "木造十一面観音立像（所在金堂）（1躯）、所蔵者 室生寺。展示データ未使用。",
+   "id": "muroji:mokuzoujuuichimenkannonryuuzou_224",
+   "key": "muroji:mokuzoujuuichimenkannonryuuzou_224"
+  },
+  "muroji:mokuzoushakanyorairyuuzou_206": {
+   "title": "木造釈迦如来立像（金堂安置）",
+   "kana": "もくぞうしゃかにょらいりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "室生寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/206",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/206",
+   "status": "unverified",
+   "id_note": "木造釈迦如来立像（金堂安置）（1躯）、所蔵者 室生寺。展示データ未使用。",
+   "id": "muroji:mokuzoushakanyorairyuuzou_206",
+   "key": "muroji:mokuzoushakanyorairyuuzou_206"
+  },
+  "muroji:mokuzoushakanyoraizazou": {
+   "title": "木造釈迦如来坐像",
+   "kana": "もくぞうしゃかにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "室生寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/225",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/225",
+   "status": "unverified",
+   "id_note": "木造釈迦如来坐像（1躯）、所蔵者 室生寺。展示データ未使用。",
+   "id": "muroji:mokuzoushakanyoraizazou",
+   "key": "muroji:mokuzoushakanyoraizazou"
+  }
+ }
+}

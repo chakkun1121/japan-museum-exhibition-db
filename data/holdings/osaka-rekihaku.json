@@ -1,0 +1,19 @@
+{
+ "holder": "osaka-rekihaku",
+ "items": {
+  "osaka-rekihaku:kondouishikawatoshitariboshi": {
+   "title": "金銅石川年足墓誌",
+   "kana": "こんどういしかわとしたりぼし",
+   "kana_source": "kunishitei",
+   "storage": "大阪歴史博物館",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/835",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/835",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "osaka-rekihaku:kondouishikawatoshitariboshi",
+   "key": "osaka-rekihaku:kondouishikawatoshitariboshi"
+  }
+ }
+}

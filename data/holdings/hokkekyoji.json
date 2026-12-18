@@ -1,0 +1,35 @@
+{
+ "holder": "hokkekyoji",
+ "items": {
+  "hokkekyoji:kanjinhonzonshou": {
+   "title": "観心本尊抄〈日蓮筆／〉",
+   "kana": "かんじんほんぞんしょう",
+   "kana_source": "kunishitei",
+   "holder": "法華経寺",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/604",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/604",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/604（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "観心本尊抄〈日蓮筆／〉（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hokkekyoji:kanjinhonzonshou",
+   "key": "hokkekyoji:kanjinhonzonshou"
+  },
+  "hokkekyoji:risshouankokuron": {
+   "title": "立正安国論〈日蓮筆／〉",
+   "kana": "りっしょうあんこくろん",
+   "kana_source": "kunishitei",
+   "holder": "法華経寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/605",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/605",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/605（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "立正安国論〈日蓮筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "hokkekyoji:risshouankokuron",
+   "key": "hokkekyoji:risshouankokuron"
+  }
+ }
+}

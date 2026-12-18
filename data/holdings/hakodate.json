@@ -1,0 +1,20 @@
+{
+ "holder": "hakodate",
+ "items": {
+  "hakodate:doguuhokkaidouhakodateshichobonainoisekishutsudo": {
+   "title": "土偶／北海道函館市著保内野遺跡出土",
+   "kana": "どぐう／ほっかいどうはこだてしちょぼないのいせきしゅつど",
+   "kana_source": "kunishitei",
+   "holder": "函館市",
+   "storage": "函館市縄文文化交流センター",
+   "designation": "national-treasure",
+   "quantity": "1箇",
+   "designation_id": "201/9985",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9985",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "hakodate:doguuhokkaidouhakodateshichobonainoisekishutsudo",
+   "key": "hakodate:doguuhokkaidouhakodateshichobonainoisekishutsudo"
+  }
+ }
+}

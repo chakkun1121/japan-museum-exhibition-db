@@ -1,0 +1,33 @@
+{
+ "holder": "waseda",
+ "items": {
+  "waseda:gyokuhenmakidaikyuuzankan": {
+   "title": "玉篇巻第九残巻",
+   "kana": "ぎょくへんまきだいきゅうざんかん",
+   "kana_source": "kunishitei",
+   "holder": "早稲田大学",
+   "storage": "早稲田大学",
+   "designation": "national-treasure",
+   "designation_id": "201/563",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/563",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "waseda:gyokuhenmakidaikyuuzankan",
+   "key": "waseda:gyokuhenmakidaikyuuzankan"
+  },
+  "waseda:raikishihonsogimakidaigojuukyuu": {
+   "title": "礼記子本疏義巻第五十九",
+   "kana": "らいきしほんそぎまきだいごじゅうきゅう",
+   "kana_source": "kunishitei",
+   "holder": "早稲田大学",
+   "storage": "早稲田大学",
+   "designation": "national-treasure",
+   "designation_id": "201/660",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/660",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "waseda:raikishihonsogimakidaigojuukyuu",
+   "key": "waseda:raikishihonsogimakidaigojuukyuu"
+  }
+ }
+}

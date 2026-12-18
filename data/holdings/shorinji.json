@@ -1,0 +1,19 @@
+{
+ "holder": "shorinji",
+ "items": {
+  "shorinji:mokushinkanshitsujuuichimenkannonryuuzou_185": {
+   "title": "木心乾漆十一面観音立像",
+   "kana": "もくしんかんしつじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "聖林寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/185",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/185",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "shorinji:mokushinkanshitsujuuichimenkannonryuuzou_185",
+   "key": "shorinji:mokushinkanshitsujuuichimenkannonryuuzou_185"
+  }
+ }
+}

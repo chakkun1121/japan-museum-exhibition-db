@@ -1,0 +1,35 @@
+{
+ "holder": "geidai",
+ "items": {
+  "geidai:eingakyou_113": {
+   "title": "紙本著色絵因果経〈巻第四下／〉",
+   "kana": "えいんがきょう",
+   "kana_source": "source",
+   "holder": "国立大学法人東京芸術大学",
+   "storage": "国立大学法人東京芸術大学",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/113",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/113",
+   "status": "unverified",
+   "id_note": "紙本著色絵因果経〈巻第四下／〉（1巻）、所蔵者 国立大学法人東京芸術大学。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数1巻。展示データは -0 のため unnumbered の1件として扱う。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "geidai:eingakyou_113",
+   "key": "geidai:eingakyou_113"
+  },
+  "geidai:kanzeonjishizaichou": {
+   "title": "観世音寺資財帳",
+   "kana": "かんぜおんじしざいちょう",
+   "kana_source": "kunishitei",
+   "holder": "国立大学法人東京芸術大学",
+   "storage": "国立大学法人東京芸術大学",
+   "designation": "national-treasure",
+   "quantity": "3巻",
+   "designation_id": "201/779",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/779",
+   "status": "unverified",
+   "id_note": "観世音寺資財帳（3巻）、所蔵者 国立大学法人東京芸術大学。展示データ未使用。",
+   "id": "geidai:kanzeonjishizaichou",
+   "key": "geidai:kanzeonjishizaichou"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "holder": "jindaiji",
+ "items": {
+  "jindaiji:douzoushakanyoraiizou": {
+   "title": "銅造釈迦如来倚像",
+   "kana": "どうぞうしゃかにょらいいぞう",
+   "kana_source": "kunishitei",
+   "holder": "深大寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/4673",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/4673",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/4673（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "銅造釈迦如来倚像（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "jindaiji:douzoushakanyoraiizou",
+   "key": "jindaiji:douzoushakanyoraiizou"
+  }
+ }
+}

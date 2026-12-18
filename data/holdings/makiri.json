@@ -1,0 +1,20 @@
+{
+ "holder": "makiri",
+ "items": {
+  "makiri:tachimeiichi": {
+   "title": "太刀〈銘一／〉",
+   "kana": "たち〈めいいち〉",
+   "kana_source": "kunishitei",
+   "holder": "株式会社マキリ",
+   "storage": "公益財団法人佐野美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/368",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/368",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "makiri:tachimeiichi",
+   "key": "makiri:tachimeiichi"
+  }
+ }
+}

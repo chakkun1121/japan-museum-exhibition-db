@@ -1,0 +1,37 @@
+{
+ "holder": "tohoku",
+ "items": {
+  "tohoku:rujuukokushimakidainijuugo": {
+   "title": "類聚国史巻第廿五",
+   "kana": "るじゅうこくしまきだいにじゅうご",
+   "kana_source": "kunishitei",
+   "holder": "国立大学法人東北大学",
+   "storage": "国立大学法人東北大学",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/646",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/646",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/646（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "類聚国史巻第廿五（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tohoku:rujuukokushimakidainijuugo",
+   "key": "tohoku:rujuukokushimakidainijuugo"
+  },
+  "tohoku:shiki": {
+   "title": "史記〈孝文本紀第十／〉",
+   "kana": "しき",
+   "kana_source": "kunishitei",
+   "holder": "国立大学法人東北大学",
+   "storage": "国立大学法人東北大学",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/647",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/647",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/647（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "史記〈孝文本紀第十／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tohoku:shiki",
+   "key": "tohoku:shiki"
+  }
+ }
+}

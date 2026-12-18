@@ -1,0 +1,20 @@
+{
+ "holder": "engaru",
+ "items": {
+  "engaru:hokkaidouiratakiisekigunshutsudohin": {
+   "title": "北海道白滝遺跡群出土品",
+   "kana": "ほっかいどういらたきいせきぐんしゅつどひん",
+   "kana_source": "kunishitei",
+   "holder": "遠軽町",
+   "storage": "遠軽町埋蔵文化財センター",
+   "designation": "national-treasure",
+   "quantity": "一括",
+   "designation_id": "201/00011465",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011465",
+   "status": "unverified",
+   "id_note": "北海道白滝遺跡群出土品（一括）、所蔵者 遠軽町。展示データ未使用。",
+   "id": "engaru:hokkaidouiratakiisekigunshutsudohin",
+   "key": "engaru:hokkaidouiratakiisekigunshutsudohin"
+  }
+ }
+}

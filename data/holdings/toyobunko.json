@@ -1,0 +1,80 @@
+{
+ "holder": "toyobunko",
+ "items": {
+  "toyobunko:kobunshousho": {
+   "title": "古文尚書〈巻第三、第五、第十二／〉",
+   "kana": "こぶんしょうしょ",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人東洋文庫",
+   "storage": "公益財団法人東洋文庫",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/559",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/559",
+   "status": "unverified",
+   "id_note": "古文尚書〈巻第三、第五、第十二／〉（1巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。",
+   "id": "toyobunko:kobunshousho",
+   "key": "toyobunko:kobunshousho"
+  },
+  "toyobunko:monzenshicchuu_720": {
+   "title": "文選集注",
+   "kana": "もんぜんしっちゅう",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人東洋文庫",
+   "storage": "公益財団法人東洋文庫",
+   "designation": "national-treasure",
+   "quantity": "7巻",
+   "designation_id": "201/720",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/720",
+   "status": "unverified",
+   "id_note": "文選集注（7巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。",
+   "id": "toyobunko:monzenshicchuu_720",
+   "key": "toyobunko:monzenshicchuu_720"
+  },
+  "toyobunko:moushi": {
+   "title": "毛詩〈巻第六残巻／〉",
+   "kana": "もうし",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人東洋文庫",
+   "storage": "公益財団法人東洋文庫",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/607",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/607",
+   "status": "unverified",
+   "id_note": "毛詩〈巻第六残巻／〉（1巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。",
+   "id": "toyobunko:moushi",
+   "key": "toyobunko:moushi"
+  },
+  "toyobunko:shiki_654": {
+   "title": "史記〈夏本紀第二、秦本紀第五／（高山寺本）〉",
+   "kana": "しき",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人東洋文庫",
+   "storage": "公益財団法人東洋文庫",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/654",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/654",
+   "status": "unverified",
+   "id_note": "史記〈夏本紀第二、秦本紀第五／（高山寺本）〉（2巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。",
+   "id": "toyobunko:shiki_654",
+   "key": "toyobunko:shiki_654"
+  },
+  "toyobunko:shuunjuukyoudenshikkaimakidaijuu": {
+   "title": "春秋経伝集解巻第十",
+   "kana": "しゅうんじゅうきょうでんしっかいまきだいじゅう",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人東洋文庫",
+   "storage": "公益財団法人東洋文庫",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/608",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/608",
+   "status": "unverified",
+   "id_note": "春秋経伝集解巻第十（1巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。",
+   "id": "toyobunko:shuunjuukyoudenshikkaimakidaijuu",
+   "key": "toyobunko:shuunjuukyoudenshikkaimakidaijuu"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "holder": "okadera",
+ "items": {
+  "okadera:mokushinkanshitsugiensoujouzazou": {
+   "title": "木心乾漆義淵僧正坐像",
+   "kana": "もくしんかんしつぎえんそうじょうざぞう",
+   "kana_source": "kunishitei",
+   "holder": "岡寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/269",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/269",
+   "status": "unverified",
+   "id_note": "木心乾漆義淵僧正坐像（1躯）、所蔵者 岡寺。展示データ未使用。",
+   "id": "okadera:mokushinkanshitsugiensoujouzazou",
+   "key": "okadera:mokushinkanshitsugiensoujouzazou"
+  }
+ }
+}

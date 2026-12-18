@@ -1,0 +1,19 @@
+{
+ "holder": "shinshogokurakuji",
+ "items": {
+  "shinshogokurakuji:hokekyou": {
+   "title": "法華経〈自巻第二／至巻第七〉",
+   "kana": "ほけきょう",
+   "kana_source": "kunishitei",
+   "holder": "真正極楽寺",
+   "designation": "national-treasure",
+   "quantity": "6巻",
+   "designation_id": "201/667",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/667",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "shinshogokurakuji:hokekyou",
+   "key": "shinshogokurakuji:hokekyou"
+  }
+ }
+}

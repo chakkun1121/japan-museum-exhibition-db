@@ -1,0 +1,19 @@
+{
+ "holder": "jizoin",
+ "items": {
+  "jizoin:kujakumonkei_377": {
+   "title": "孔雀文磬",
+   "kana": "くじゃくもんけい",
+   "kana_source": "kunishitei",
+   "holder": "地蔵院",
+   "designation": "national-treasure",
+   "quantity": "1面",
+   "designation_id": "201/377",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/377",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "jizoin:kujakumonkei_377",
+   "key": "jizoin:kujakumonkei_377"
+  }
+ }
+}

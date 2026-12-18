@@ -1,0 +1,20 @@
+{
+ "holder": "atsuta",
+ "items": {
+  "atsuta:tantou_462": {
+   "title": "短刀〈銘来国俊／正和五年十一月日〉",
+   "kana": "たんとう〈めいらいくにとし／しょうわごねんじゅういちがつひ〉",
+   "kana_source": "kunishitei",
+   "holder": "熱田神宮",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/462",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/462",
+   "status": "unverified",
+   "id_note": "短刀〈銘来国俊／正和五年十一月日〉（1口）、所蔵者 熱田神宮。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "atsuta:tantou_462",
+   "key": "atsuta:tantou_462"
+  }
+ }
+}

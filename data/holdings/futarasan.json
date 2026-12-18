@@ -1,0 +1,33 @@
+{
+ "holder": "futarasan",
+ "items": {
+  "futarasan:kodachikokushitsuhirumakitachikoshirae": {
+   "title": "｛小太刀〈銘来国俊／〉／黒漆蛭巻太刀拵｝",
+   "kana": "こだち〈めいらいくにとし〉／こくしつひるまきたちこしらえ",
+   "kana_source": "kunishitei",
+   "holder": "二荒山神社",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/498",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/498",
+   "status": "unverified",
+   "id_note": "｛小太刀〈銘来国俊／〉／黒漆蛭巻太刀拵｝（1口）、所蔵者 二荒山神社。展示データ未使用。",
+   "id": "futarasan:kodachikokushitsuhirumakitachikoshirae",
+   "key": "futarasan:kodachikokushitsuhirumakitachikoshirae"
+  },
+  "futarasan:ootachi_379": {
+   "title": "大太刀〈銘備州長船倫光／貞治五年二月日〉",
+   "kana": "おおたち〈めいびしゅうおさふねともみつ／じょうじごねんにがつひ〉",
+   "kana_source": "kunishitei",
+   "holder": "二荒山神社",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/379",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/379",
+   "status": "unverified",
+   "id_note": "大太刀〈銘備州長船倫光／貞治五年二月日〉（1口）、所蔵者 二荒山神社。展示データ未使用。",
+   "id": "futarasan:ootachi_379",
+   "key": "futarasan:ootachi_379"
+  }
+ }
+}

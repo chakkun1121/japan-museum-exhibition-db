@@ -1,0 +1,20 @@
+{
+ "holder": "okayama-pref",
+ "items": {
+  "okayama-pref:akakawaodoshiyoroikabutooosodetsuki": {
+   "title": "赤韋威鎧〈兜、大袖付／〉",
+   "kana": "あかかわおどしよろい〈かぶと、おおそでつき〉",
+   "kana_source": "kunishitei",
+   "holder": "岡山県",
+   "storage": "岡山県立博物館",
+   "designation": "national-treasure",
+   "quantity": "1領",
+   "designation_id": "201/6968",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6968",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "okayama-pref:akakawaodoshiyoroikabutooosodetsuki",
+   "key": "okayama-pref:akakawaodoshiyoroikabutooosodetsuki"
+  }
+ }
+}

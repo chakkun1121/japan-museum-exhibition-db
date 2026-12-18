@@ -1,0 +1,35 @@
+{
+ "holder": "osakashi",
+ "items": {
+  "osakashi:tobiseijihanaike": {
+   "title": "飛青磁花生",
+   "kana": "とびせいじはないけ",
+   "kana_source": "kunishitei",
+   "holder": "大阪市",
+   "storage": "大阪市立東洋陶磁美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/339",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/339",
+   "status": "unverified",
+   "id_note": "飛青磁花生（1口）、所蔵者 大阪市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "osakashi:tobiseijihanaike",
+   "key": "osakashi:tobiseijihanaike"
+  },
+  "osakashi:yutekitenmokuchawan": {
+   "title": "油滴天目茶碗",
+   "kana": "ゆてきてんもくちゃわん",
+   "kana_source": "kunishitei",
+   "holder": "大阪市",
+   "storage": "大阪市立東洋陶磁美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/296",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/296",
+   "status": "unverified",
+   "id_note": "油滴天目茶碗（1口）、所蔵者 大阪市。展示データ未使用。",
+   "id": "osakashi:yutekitenmokuchawan",
+   "key": "osakashi:yutekitenmokuchawan"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "holder": "chishakuin",
+ "items": {
+  "chishakuin:kongoukyou": {
+   "title": "金剛経〈張即之筆／〉",
+   "kana": "こんごうきょう",
+   "kana_source": "kunishitei",
+   "holder": "智積院",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/588",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/588",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chishakuin:kongoukyou",
+   "key": "chishakuin:kongoukyou"
+  },
+  "chishakuin:matsunisoukazu": {
+   "title": "紙本金地著色松に草花図〈／二曲屏風〉",
+   "kana": "まつにそうかず",
+   "kana_source": "inferred",
+   "holder": "智積院",
+   "designation": "national-treasure",
+   "quantity": "一双",
+   "designation_id": "201/10382",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10382",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chishakuin:matsunisoukazu",
+   "key": "chishakuin:matsunisoukazu"
+  },
+  "chishakuin:matsunisoukazu-44": {
+   "title": "紙本金地著色松に草花図〈床貼付四／壁貼付二〉",
+   "kana": "まつにそうかず",
+   "kana_source": "inferred",
+   "holder": "智積院",
+   "designation": "national-treasure",
+   "designation_id": "201/44",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/44",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chishakuin:matsunisoukazu-44",
+   "key": "chishakuin:matsunisoukazu-44"
+  },
+  "chishakuin:matsunitororoaoioyobikikuzu": {
+   "title": "紙本金地著色松に黄蜀葵及菊図〈床貼付四／〉",
+   "kana": "まつにとろろあおいおよびきくず",
+   "kana_source": "inferred",
+   "holder": "智積院",
+   "designation": "national-treasure",
+   "designation_id": "201/47",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/47",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chishakuin:matsunitororoaoioyobikikuzu",
+   "key": "chishakuin:matsunitororoaoioyobikikuzu"
+  },
+  "chishakuin:matsuniumezu": {
+   "title": "紙本金地著色松に梅図〈襖貼付四／〉",
+   "kana": "まつにうめず",
+   "kana_source": "inferred",
+   "holder": "智積院",
+   "designation": "national-treasure",
+   "designation_id": "201/46",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/46",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chishakuin:matsuniumezu",
+   "key": "chishakuin:matsuniumezu"
+  },
+  "chishakuin:oufuuzu": {
+   "title": "紙本金地著色桜楓図〈壁貼付九／襖貼付二〉",
+   "kana": "おうふうず",
+   "kana_source": "inferred",
+   "holder": "智積院",
+   "designation": "national-treasure",
+   "designation_id": "201/45",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/45",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "chishakuin:oufuuzu",
+   "key": "chishakuin:oufuuzu"
+  }
+ }
+}

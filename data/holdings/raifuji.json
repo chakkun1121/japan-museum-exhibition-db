@@ -1,0 +1,20 @@
+{
+ "holder": "raifuji",
+ "items": {
+  "raifuji:kenponchakushokugodaisonzou": {
+   "title": "絹本著色五大尊像",
+   "kana": "けんぽんちゃくしょくごだいそんぞう",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人来振寺",
+   "designation": "national-treasure",
+   "quantity": "5幅",
+   "designation_id": "201/00010661",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010661",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010661（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "絹本著色五大尊像（5幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "raifuji:kenponchakushokugodaisonzou",
+   "key": "raifuji:kenponchakushokugodaisonzou"
+  }
+ }
+}

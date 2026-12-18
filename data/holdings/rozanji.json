@@ -1,0 +1,19 @@
+{
+ "holder": "rozanji",
+ "items": {
+  "rozanji:jiedaishijihitsuyuigou": {
+   "title": "慈恵大師自筆遺告〈天禄三年五月／〉",
+   "kana": "じえだいしじひつゆいごう",
+   "kana_source": "kunishitei",
+   "holder": "廬山寺",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/802",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/802",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "rozanji:jiedaishijihitsuyuigou",
+   "key": "rozanji:jiedaishijihitsuyuigou"
+  }
+ }
+}

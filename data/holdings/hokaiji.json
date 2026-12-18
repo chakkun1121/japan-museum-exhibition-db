@@ -1,0 +1,19 @@
+{
+ "holder": "hokaiji",
+ "items": {
+  "hokaiji:mokuzouamidanyoraizazou_187": {
+   "title": "木造阿弥陀如来坐像（阿弥陀堂安置）",
+   "kana": "もくぞうあみだにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "法界寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/187",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/187",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hokaiji:mokuzouamidanyoraizazou_187",
+   "key": "hokaiji:mokuzouamidanyoraizazou_187"
+  }
+ }
+}

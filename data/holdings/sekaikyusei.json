@@ -1,0 +1,50 @@
+{
+ "holder": "sekaikyusei",
+ "items": {
+  "sekaikyusei:iroefujibanamonchatsubo": {
+   "title": "色絵藤花文茶壺〈仁清作／〉",
+   "kana": "いろえふじばなもんちゃつぼ〈にんせいさく〉",
+   "kana_source": "kunishitei",
+   "holder": "世界救世教",
+   "storage": "財団法人エム・オー・エー美術文化財団MOA美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/306",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/306",
+   "status": "unverified",
+   "id_note": "色絵藤花文茶壺〈仁清作／〉（1口）、所蔵者 世界救世教。展示データ未使用。",
+   "id": "sekaikyusei:iroefujibanamonchatsubo",
+   "key": "sekaikyusei:iroefujibanamonchatsubo"
+  },
+  "sekaikyusei:kouhakubaizu": {
+   "title": "紙本金地著色紅白梅図〈尾形光琳筆／二曲屏風〉",
+   "kana": "こうはくばいず",
+   "kana_source": "source",
+   "holder": "世界救世教",
+   "storage": "財団法人エム・オー・エー美術文化財団MOA美術館",
+   "designation": "national-treasure",
+   "quantity": "一双",
+   "designation_id": "201/134",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/134",
+   "status": "unverified",
+   "id_note": "紙本金地著色紅白梅図〈尾形光琳筆／二曲屏風〉（一双）、所蔵者 世界救世教。展示データ未使用。",
+   "id": "sekaikyusei:kouhakubaizu",
+   "key": "sekaikyusei:kouhakubaizu"
+  },
+  "sekaikyusei:tekagamikanbokujou": {
+   "title": "手鑑「翰墨城」（三百十一葉）",
+   "kana": "てかがみかんぼくじょう",
+   "kana_source": "kunishitei",
+   "holder": "世界救世教",
+   "storage": "財団法人エム・オー・エー美術文化財団MOA美術館",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/755",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/755",
+   "status": "unverified",
+   "id_note": "手鑑「翰墨城」（三百十一葉）（1帖）、所蔵者 世界救世教。展示データ未使用。",
+   "id": "sekaikyusei:tekagamikanbokujou",
+   "key": "sekaikyusei:tekagamikanbokujou"
+  }
+ }
+}

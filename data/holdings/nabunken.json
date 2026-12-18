@@ -1,0 +1,20 @@
+{
+ "holder": "nabunken",
+ "items": {
+  "nabunken:heijoukyuusekishutsudomokkan": {
+   "title": "平城宮跡出土木簡",
+   "kana": "へいじょうきゅうせきしゅつどもっかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "奈良文化財研究所",
+   "designation": "national-treasure",
+   "quantity": "3184点",
+   "designation_id": "201/00011762",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011762",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "nabunken:heijoukyuusekishutsudomokkan",
+   "key": "nabunken:heijoukyuusekishutsudomokkan"
+  }
+ }
+}

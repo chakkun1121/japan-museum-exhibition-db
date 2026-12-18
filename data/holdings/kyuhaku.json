@@ -1,0 +1,53 @@
+{
+ "holder": "kyuhaku",
+ "items": {
+  "kyuhaku:A35": {
+   "title": "紙本墨画淡彩周茂叔愛蓮図〈狩野正信筆／〉",
+   "kana": "しゅうもしゅくあいれんず",
+   "kana_source": "inferred",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "九州国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/89",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/89"
+  },
+  "kyuhaku:F1": {
+   "title": "太刀〈銘来国光／〉",
+   "kana": "たち〈めいらいくにみつ〉",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "九州国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/453",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/453"
+  },
+  "kyuhaku:F57": {
+   "title": "刀〈無銘則房／〉",
+   "kana": "かたな〈むめいのりふさ〉",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "九州国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/468",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/468"
+  },
+  "kyuhaku:miyajidakekofunshutsudohin": {
+   "title": "宮地嶽古墳出土品",
+   "kana": "みやじだけこふんしゅつどひん",
+   "kana_source": "kunishitei",
+   "storage": "九州国立博物館",
+   "designation": "national-treasure",
+   "quantity": "一括",
+   "designation_id": "201/841",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/841",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/841（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "宮地嶽古墳出土品（一括）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "kyuhaku:miyajidakekofunshutsudohin",
+   "key": "kyuhaku:miyajidakekofunshutsudohin"
+  }
+ }
+}

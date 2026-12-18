@@ -16,9 +16,9 @@ class MatcherTest(unittest.TestCase):
     def test_series_volumes(self) -> None:
         # 華厳宗祖師絵伝: 義湘絵 巻1〜4 → -1〜-4、元暁絵 巻1〜3 → -5〜-7
         cases = {
-            "ext:京都・高山寺蔵:華厳宗祖師絵伝 義湘絵 巻三:作者不詳:0": ("work:kegonshuusoshieden", 3),
-            "ext:京都・高山寺蔵:華厳宗祖師絵伝 元暁絵 巻二:作者不詳:0": ("work:kegonshuusoshieden", 6),
-            "ext:京都・高山寺蔵:華厳宗祖師絵伝 元暁絵 巻下:作者不詳:0": ("work:kegonshuusoshieden", 7),
+            "ext:京都・高山寺蔵:華厳宗祖師絵伝 義湘絵 巻三:作者不詳:0": ("kozanji:kegonshuusoshieden", 3),
+            "ext:京都・高山寺蔵:華厳宗祖師絵伝 元暁絵 巻二:作者不詳:0": ("kozanji:kegonshuusoshieden", 6),
+            "ext:京都・高山寺蔵:華厳宗祖師絵伝 元暁絵 巻下:作者不詳:0": ("kozanji:kegonshuusoshieden", 7),
         }
         for key, want in cases.items():
             with self.subTest(key=key):
@@ -39,7 +39,7 @@ class MatcherTest(unittest.TestCase):
 
     def test_jisuihon_is_original_work(self) -> None:
         self.assertEqual(self.m.resolve("ext:京都・陽明文庫:御堂関白記（自筆本）:作者不詳:0"),
-                         ("work:midoukanpakuki", None))
+                         ("yomei:midoukanpakuki", None))
 
     def test_copies_do_not_link_to_original(self) -> None:
         # 模本・写本・（模）は原本の ID に結び付けない

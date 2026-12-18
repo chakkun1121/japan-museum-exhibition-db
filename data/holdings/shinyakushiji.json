@@ -1,0 +1,35 @@
+{
+ "holder": "shinyakushiji",
+ "items": {
+  "shinyakushiji:mokuzouyakushinyoraizazou": {
+   "title": "木造薬師如来坐像（本堂安置）",
+   "kana": "もくぞうやくしにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "新薬師寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/174",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/174",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/174（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造薬師如来坐像（本堂安置）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "shinyakushiji:mokuzouyakushinyoraizazou",
+   "key": "shinyakushiji:mokuzouyakushinyoraizazou"
+  },
+  "shinyakushiji:sozoujuunishinshouryuuzou": {
+   "title": "塑造十二神将立像〈（宮毘羅大将像を除く）／（所在本堂）〉",
+   "kana": "そぞうじゅうにしんしょうりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "新薬師寺",
+   "designation": "national-treasure",
+   "quantity": "11躯",
+   "designation_id": "201/232",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/232",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/232（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "塑造十二神将立像〈（宮毘羅大将像を除く）／（所在本堂）〉（11躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "shinyakushiji:sozoujuunishinshouryuuzou",
+   "key": "shinyakushiji:sozoujuunishinshouryuuzou"
+  }
+ }
+}

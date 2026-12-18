@@ -31,8 +31,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INPUT_DIR = ROOT / "data" / "tnm" / "exhibitions"
-HOLDINGS = ROOT / "data" / "holdings" / "works.json"  # 所蔵先（scripts/holdings/）
-DERIVED = ROOT / "data" / "holdings" / "derived_ids.json"  # 派生物の ID 対応表
+HOLDINGS_DIR = ROOT / "data" / "holdings"  # 所蔵者ごとの作品（{所蔵者}.json）と所蔵者のメタデータ（_holders.json）
+# ColBase などの作品メタデータ（data/{機関コード}/metadata.json）がある機関と、その名前
+INSTITUTIONS = {
+    "tnm": "東京国立博物館", "kyohaku": "京都国立博物館", "narahaku": "奈良国立博物館",
+    "kyuhaku": "九州国立博物館", "shozokan": "皇居三の丸尚蔵館", "nabunken": "奈良文化財研究所",
+    "tobunken": "東京文化財研究所",
+}
 ALIASES = ROOT / "mappings" / "aliases.json"
 DIST = ROOT / "dist"
 
@@ -193,6 +198,43 @@ def write(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def write_holders(registry: dict[str, dict], bases: dict[str, str], now: str) -> None:
+    """dist/holders/{所蔵者}.json（その所蔵者の作品の一覧）と dist/holders/index.json を作る。
+    利用側が、所蔵者ごとの一覧から作品を探して ID を得るための入口（検索は利用側で行う）。"""
+    meta = json.loads((HOLDINGS_DIR / "_holders.json").read_text(encoding="utf-8"))["holders"]
+    out: dict[str, list[dict]] = {}
+    for key, w in registry.items():
+        holder, _, cid = key.partition(":")
+        ids = ([w["id"]] if "id" in w else []) + list(w.get("volumes", {}).values()) + list(w.get("unnumbered", []))
+        if not ids:  # ColBase などの管理番号の項目は、各館の metadata.json の作品に重ねる
+            continue
+        base = bases.get(ids[0], ids[0].partition(":")[2])
+        entry = {"id": key, "lookup": f"by_base_id/{ids[0].partition(':')[0]}/{base}.json", "ids": ids}
+        entry.update({k: v for k, v in w.items() if k not in ("id", "volumes", "unnumbered", "key") and v is not None})
+        out.setdefault(holder, []).append(entry)
+    index = []
+    for inst, name in INSTITUTIONS.items():
+        path = ROOT / "data" / inst / "metadata.json"
+        if not path.exists():
+            continue
+        extra = {k.partition(":")[2]: v for k, v in registry.items() if k.startswith(inst + ":")}
+        works = []
+        for v in json.loads(path.read_text(encoding="utf-8"))["items"].values():
+            ck = v["organization_item_key"]
+            e = {"id": f"{inst}:{ck}", "lookup": f"by_base_id/{inst}/{ck}.json"}
+            e.update({k: x for k, x in v["facts"].items() if x is not None})
+            e.update({k: x for k, x in extra.get(ck, {}).items() if k in ("kana", "designation", "designation_id", "source_url")})
+            works.append(e)
+        out[inst] = works
+        meta.setdefault(inst, {})["name"] = name
+    for holder, works in sorted(out.items()):
+        info = {k: v for k, v in meta.get(holder, {}).items() if k != "works"}
+        write(DIST / "holders" / f"{holder}.json", {"holder": holder, **info, "updated_at": now,
+                                                  "works": sorted(works, key=lambda x: x["id"])})
+        index.append({"id": holder, **info, "works": len(works), "path": f"holders/{holder}.json"})
+    write(DIST / "holders" / "index.json", {"updated_at": now, "holders": index})
+
+
 def main() -> int:
     if not INPUT_DIR.is_dir():
         print(f"input not found: {INPUT_DIR}", file=sys.stderr)
@@ -242,24 +284,21 @@ def main() -> int:
             })
 
     # 所蔵先データの作品は、展示履歴がまだなくても引けるようにする
-    holdings = json.loads(HOLDINGS.read_text(encoding="utf-8"))["items"] if HOLDINGS.exists() else {}
-    # 派生物の旧 work: ID は derived_ids.json で新 ID に置き換えるので、旧 ID では一覧を作らない
-    retired: set[str] = set()
-    for f in [DERIVED, *sorted(DERIVED.parent.glob("ids_part*.json"))]:
-        if f.exists():
-            retired |= set(json.loads(f.read_text(encoding="utf-8"))["items"])
-    for key, work in holdings.items():
-        if key in retired:
-            continue
-        inst, _, cid = key.partition(":")
+    sys.path.insert(0, str(ROOT / "scripts" / "holdings"))
+    from common import base_ids, load_registry  # noqa: E402
+
+    registry = load_registry()
+    bases = base_ids(registry)
+    for key, work in registry.items():
         info = {"title": work.get("title"), "holder": work.get("holder"), "artist": None}
-        if inst == "ext":
-            by_ext.setdefault(key, [])
-            meta.setdefault(key, info)
-        else:
+        ids = ([work["id"]] if "id" in work else []) + list(work.get("volumes", {}).values()) \
+            + list(work.get("unnumbered", [])) or [key]
+        for new_id in ids:
+            inst, _, cid = new_id.partition(":")
+            base = bases.get(new_id, cid)
             by_id.setdefault((inst, cid), [])
-            by_base.setdefault((inst, cid), [])
-            for m in (meta.setdefault(key, info), base_meta.setdefault((inst, cid), info)):
+            by_base.setdefault((inst, base), [])
+            for m in (meta.setdefault(new_id, dict(info)), base_meta.setdefault((inst, base), dict(info))):
                 m["holder"] = m["holder"] or info["holder"]  # 展示データに所蔵者がなければ補う
 
     # 出力先を作り直す（dist は生成物なので丸ごと置き換える）
@@ -327,6 +366,8 @@ def main() -> int:
                 "exhibitions": exhibitions,
             })
             counts["by_alias"] += 1
+
+    write_holders(registry, bases, now)
 
     # ルートへのアクセスは GitHub リポジトリへ転送（dist/ は毎回作り直すので、ここで書き出す）
     (DIST / "index.html").write_text(REDIRECT_HTML.format(url=REPO_URL), encoding="utf-8")

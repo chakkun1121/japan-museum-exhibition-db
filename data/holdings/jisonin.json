@@ -1,0 +1,19 @@
+{
+ "holder": "jisonin",
+ "items": {
+  "jisonin:mokuzoumirokubutsuzazou": {
+   "title": "木造弥勒仏坐像〈／（廟所安置）〉",
+   "kana": "もくぞうみろくぶつざぞう",
+   "kana_source": "kunishitei",
+   "holder": "慈尊院",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/273",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/273",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "jisonin:mokuzoumirokubutsuzazou",
+   "key": "jisonin:mokuzoumirokubutsuzazou"
+  }
+ }
+}

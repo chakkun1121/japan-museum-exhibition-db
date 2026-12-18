@@ -1,0 +1,33 @@
+{
+ "holder": "konchiin",
+ "items": {
+  "konchiin:keiinshouchikuzu": {
+   "title": "紙本墨画渓陰小築図",
+   "kana": "けいいんしょうちくず",
+   "kana_source": "inferred",
+   "holder": "金地院",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/13",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/13",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "konchiin:keiinshouchikuzu",
+   "key": "konchiin:keiinshouchikuzu"
+  },
+  "konchiin:shuukeitoukeisansuizu": {
+   "title": "絹本著色秋景冬景山水図",
+   "kana": "けんぽんちゃくしょくしゅうけいとうけいさんすいず",
+   "kana_source": "kunishitei",
+   "holder": "金地院",
+   "designation": "national-treasure",
+   "quantity": "2幅",
+   "designation_id": "201/125",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/125",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（絹本著色秋景冬景山水図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "konchiin:shuukeitoukeisansuizu",
+   "key": "konchiin:shuukeitoukeisansuizu"
+  }
+ }
+}

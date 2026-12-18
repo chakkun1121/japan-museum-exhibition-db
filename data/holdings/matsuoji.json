@@ -1,0 +1,19 @@
+{
+ "holder": "matsuoji",
+ "items": {
+  "matsuoji:kenponchakushokufugenenmeizou": {
+   "title": "絹本著色普賢延命像",
+   "kana": "けんぽんちゃくしょくふげんえんめいぞう",
+   "kana_source": "kunishitei",
+   "holder": "松尾寺",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/62",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/62",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "matsuoji:kenponchakushokufugenenmeizou",
+   "key": "matsuoji:kenponchakushokufugenenmeizou"
+  }
+ }
+}

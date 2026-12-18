@@ -1,0 +1,51 @@
+{
+ "holder": "idemitsu",
+ "items": {
+  "idemitsu:bandainagonekotoba-1": {
+   "title": "紙本著色伴大納言絵詞",
+   "kana": "ばんだいなごんえことば",
+   "kana_source": "source",
+   "holder": "公益財団法人出光美術館",
+   "storage": "公益財団法人出光美術館",
+   "designation": "national-treasure",
+   "quantity": "3巻",
+   "designation_id": "201/5",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5",
+   "status": "unverified",
+   "id_note": "紙本著色伴大納言絵詞（3巻）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数3巻。展示データは -0（一括）と -1〜-3 が混在。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "volumes": {
+    "1": "idemitsu:bandainagonekotoba-1",
+    "2": "idemitsu:bandainagonekotoba-2",
+    "3": "idemitsu:bandainagonekotoba-3"
+   },
+   "unnumbered": [
+    "idemitsu:bandainagonekotoba-1",
+    "idemitsu:bandainagonekotoba-2",
+    "idemitsu:bandainagonekotoba-3"
+   ],
+   "key": "idemitsu:bandainagonekotoba-1"
+  },
+  "idemitsu:tekagamiminuyonotomo-1": {
+   "title": "手鑑「見ぬ世の友」（二百二十九葉）",
+   "kana": "てかがみみぬよのとも",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人出光美術館",
+   "storage": "公益財団法人出光美術館",
+   "designation": "national-treasure",
+   "quantity": "2帖",
+   "designation_id": "201/650",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/650",
+   "status": "unverified",
+   "id_note": "手鑑「見ぬ世の友」（二百二十九葉）（2帖）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数2帖。展示データは -0（一括）のため unnumbered で展開。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "volumes": {
+    "1": "idemitsu:tekagamiminuyonotomo-1",
+    "2": "idemitsu:tekagamiminuyonotomo-2"
+   },
+   "unnumbered": [
+    "idemitsu:tekagamiminuyonotomo-1",
+    "idemitsu:tekagamiminuyonotomo-2"
+   ],
+   "key": "idemitsu:tekagamiminuyonotomo-1"
+  }
+ }
+}

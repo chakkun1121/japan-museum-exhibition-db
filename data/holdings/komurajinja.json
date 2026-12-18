@@ -1,0 +1,20 @@
+{
+ "holder": "komurajinja",
+ "items": {
+  "komurajinja:kondousoukantoutachikoshiraetachinomi": {
+   "title": "｛金銅荘環頭大刀拵／大刀身｝",
+   "kana": "こんどうそうかんとうたちこしらえ／たちのみ",
+   "kana_source": "kunishitei",
+   "holder": "小村神社",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/519",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/519",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/519（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "｛金銅荘環頭大刀拵／大刀身｝（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "komurajinja:kondousoukantoutachikoshiraetachinomi",
+   "key": "komurajinja:kondousoukantoutachikoshiraetachinomi"
+  }
+ }
+}

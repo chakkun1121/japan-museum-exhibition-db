@@ -1,0 +1,19 @@
+{
+ "holder": "taiheiji",
+ "items": {
+  "taiheiji:daihannyakyou_758": {
+   "title": "大般若経",
+   "kana": "だいはんにゃきょう",
+   "kana_source": "kunishitei",
+   "holder": "太平寺",
+   "designation": "national-treasure",
+   "quantity": "142帖",
+   "designation_id": "201/758",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/758",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（大般若経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "taiheiji:daihannyakyou_758",
+   "key": "taiheiji:daihannyakyou_758"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "holder": "saitama-pref",
+ "items": {
+  "saitama-pref:tachimeibizennokuniosafunenojuusahyouenojoukagemitsusakushashinshisaburoukagemasakaryakuyonentsuchinotomishichigatsuhi": {
+   "title": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉",
+   "kana": "たち〈めいびぜんのくにおさふねのじゅうさひょうえのじょうかげみつ、さくしゃしんしさぶろうかげまさ、かりゃくよねんつちのとみしちがつひ〉",
+   "kana_source": "kunishitei",
+   "holder": "埼玉県",
+   "storage": "埼玉県立歴史と民俗の博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/5263",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5263",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "saitama-pref:tachimeibizennokuniosafunenojuusahyouenojoukagemitsusakushashinshisaburoukagemasakaryakuyonentsuchinotomishichigatsuhi",
+   "key": "saitama-pref:tachimeibizennokuniosafunenojuusahyouenojoukagemitsusakushashinshisaburoukagemasakaryakuyonentsuchinotomishichigatsuhi"
+  },
+  "saitama-pref:tantoumeibishuuosafunenojuukagemitsugenkousannensangatsuhi": {
+   "title": "短刀〈銘備州長船住景光／元亨三年三月日〉",
+   "kana": "たんとう〈めいびしゅうおさふねのじゅうかげみつ／げんこうさんねんさんがつひ〉",
+   "kana_source": "kunishitei",
+   "holder": "埼玉県",
+   "storage": "埼玉県立歴史と民俗の博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/476",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/476",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "saitama-pref:tantoumeibishuuosafunenojuukagemitsugenkousannensangatsuhi",
+   "key": "saitama-pref:tantoumeibishuuosafunenojuukagemitsugenkousannensangatsuhi"
+  }
+ }
+}

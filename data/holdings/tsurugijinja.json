@@ -1,0 +1,21 @@
+{
+ "holder": "tsurugijinja",
+ "items": {
+  "tsurugijinja:bonshou": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "劔神社",
+   "storage": "越前町織田文化歴史館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/479",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/479",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/479（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "梵鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tsurugijinja:bonshou",
+   "key": "tsurugijinja:bonshou"
+  }
+ }
+}

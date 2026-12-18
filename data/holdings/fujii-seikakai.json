@@ -1,0 +1,20 @@
+{
+ "holder": "fujii-seikakai",
+ "items": {
+  "fujii-seikakai:shunjuukyoudenshikkaimakidainizankan": {
+   "title": "春秋経伝集解巻第二残巻",
+   "kana": "しゅんじゅうきょうでんしっかいまきだいにざんかん",
+   "kana_source": "kunishitei",
+   "holder": "財団法人藤井斉成会",
+   "storage": "財団法人藤井斉成会",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/630",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/630",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "fujii-seikakai:shunjuukyoudenshikkaimakidainizankan",
+   "key": "fujii-seikakai:shunjuukyoudenshikkaimakidainizankan"
+  }
+ }
+}

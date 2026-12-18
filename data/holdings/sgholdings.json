@@ -1,0 +1,20 @@
+{
+ "holder": "sgholdings",
+ "items": {
+  "sgholdings:bonshou_421": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "SGホールディングス株式会社",
+   "storage": "佐川美術館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/421",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/421",
+   "status": "unverified",
+   "id_note": "梵鐘（1口）、所蔵者 SGホールディングス株式会社。展示データ未使用。",
+   "id": "sgholdings:bonshou_421",
+   "key": "sgholdings:bonshou_421"
+  }
+ }
+}

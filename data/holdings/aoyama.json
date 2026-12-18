@@ -1,0 +1,20 @@
+{
+ "holder": "aoyama",
+ "items": {
+  "aoyama:tosanikki_8898": {
+   "title": "土左日記",
+   "kana": "とさにっき",
+   "kana_source": "kunishitei",
+   "holder": "学校法人大阪青山学園",
+   "storage": "大阪青山歴史文学博物館",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/8898",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/8898",
+   "status": "unverified",
+   "id_note": "土左日記（1帖）、所蔵者 学校法人大阪青山学園。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "aoyama:tosanikki_8898",
+   "key": "aoyama:tosanikki_8898"
+  }
+ }
+}

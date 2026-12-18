@@ -1,0 +1,20 @@
+{
+ "holder": "kanzeonji",
+ "items": {
+  "kanzeonji:000569-000-000": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "観世音寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/431",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/431",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/000569-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+   "id_note": "奈良博画像DB 作品ID 000569-000-000（梵鐘、所蔵者 観世音寺、国宝、員数 1口）。",
+   "id": "kanzeonji:000569-000-000",
+   "key": "kanzeonji:000569-000-000"
+  }
+ }
+}

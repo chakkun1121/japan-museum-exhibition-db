@@ -1,0 +1,62 @@
+{
+ "holder": "shigisan",
+ "items": {
+  "shigisan:000439-000-000": {
+   "title": "紙本著色信貴山縁起",
+   "kana": "しぎさんえんぎ",
+   "kana_source": "source",
+   "holder": "朝護孫子寺",
+   "designation": "national-treasure",
+   "quantity": "3巻",
+   "designation_id": "201/26",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/26",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/000439-000-000.html ほか 000439-001-000.html（巻第一）, 000439-002-000.html（巻第二）, 000439-003-000.html（巻第三）（確認 2026-12-18）",
+   "id_note": "奈良国立博物館 画像データベースの「信貴山縁起絵巻（巻第一〜巻第三）」（作品ID 000439-000-000、所蔵者 朝護孫子寺、国宝、員数3巻）。各巻の題名（山崎長者巻・延喜加持巻・尼公巻）と所蔵者を確認。旧IDの -1/-2/-3 を巻第一/二/三とみなした。",
+   "id": "shigisan:000439-000-000",
+   "volumes": {
+    "1": "shigisan:000439-001-000",
+    "2": "shigisan:000439-002-000",
+    "3": "shigisan:000439-003-000"
+   },
+   "key": "shigisan:000439-000-000"
+  },
+  "shigisan:008194-001-000": {
+   "title": "信貴山縁起絵巻模本 住吉廣保筆（住吉模本）",
+   "kana": "しぎさんえんぎえまきもほん",
+   "kana_source": "inferred",
+   "holder": "朝護孫子寺",
+   "storage": "奈良国立博物館",
+   "original": false,
+   "quantity": "3巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y38/shigisanengiemaki_sumiyoshimohon/limes/shigisanengiemaki_sumiyoshimohon1.html",
+   "status": "verified",
+   "id_source": "https://imagedb.narahaku.go.jp/008194-001-000.html ほか 008194-002-000.html, 008194-003-000.html（確認 2026-12-18）",
+   "id_note": "「信貴山縁起絵巻(巻第一〜三)(模写)」、所蔵者 朝護孫子寺。説明に「住吉模本」「元禄模本」とある（住吉廣保筆）。",
+   "volumes": {
+    "1": "shigisan:008194-001-000",
+    "2": "shigisan:008194-002-000",
+    "3": "shigisan:008194-003-000"
+   },
+   "key": "shigisan:008194-001-000"
+  },
+  "shigisan:taishigunemaki": {
+   "title": "太子軍絵巻",
+   "kana": "たいしぐんえまき",
+   "kana_source": "inferred",
+   "holder": "朝護孫子寺",
+   "storage": "奈良国立博物館",
+   "original": true,
+   "quantity": "1巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y38/taishigun-emaki/limes/index.html",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "shigisan:taishigunemaki",
+   "key": "shigisan:taishigunemaki"
+  }
+ }
+}

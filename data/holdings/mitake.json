@@ -1,0 +1,35 @@
+{
+ "holder": "mitake",
+ "items": {
+  "mitake:akaitoodoshiyoroi_363": {
+   "title": "赤絲威鎧〈兜、大袖付／〉",
+   "kana": "あかいとおどしよろい〈かぶと、おおそでつき〉",
+   "kana_source": "kunishitei",
+   "holder": "御嶽神社",
+   "designation": "national-treasure",
+   "quantity": "1領",
+   "designation_id": "201/363",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/363",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/363（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "赤絲威鎧〈兜、大袖付／〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "mitake:akaitoodoshiyoroi_363",
+   "key": "mitake:akaitoodoshiyoroi_363"
+  },
+  "mitake:enmonradenkagamikura": {
+   "title": "円文螺鈿鏡鞍",
+   "kana": "えんもんらでんかがみくら",
+   "kana_source": "kunishitei",
+   "holder": "御嶽神社",
+   "designation": "national-treasure",
+   "quantity": "1具",
+   "designation_id": "201/504",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/504",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/504（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "円文螺鈿鏡鞍（1具）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "mitake:enmonradenkagamikura",
+   "key": "mitake:enmonradenkagamikura"
+  }
+ }
+}

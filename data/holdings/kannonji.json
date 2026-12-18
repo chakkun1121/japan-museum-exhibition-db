@@ -1,0 +1,19 @@
+{
+ "holder": "kannonji",
+ "items": {
+  "kannonji:mokushinkanshitsujuuichimenkannonryuuzou": {
+   "title": "木心乾漆十一面観音立像（本堂安置）",
+   "kana": "もくしんかんしつじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "観音寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/230",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/230",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kannonji:mokushinkanshitsujuuichimenkannonryuuzou",
+   "key": "kannonji:mokushinkanshitsujuuichimenkannonryuuzou"
+  }
+ }
+}

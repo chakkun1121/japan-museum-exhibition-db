@@ -1,0 +1,35 @@
+{
+ "holder": "tokyu",
+ "items": {
+  "tokyu:genjimonogatariemaki": {
+   "title": "紙本著色源氏物語絵巻〈絵四面／詞九面〉",
+   "kana": "げんじものがたりえまき",
+   "kana_source": "source",
+   "holder": "東急株式会社",
+   "storage": "公益財団法人五島美術館",
+   "designation": "national-treasure",
+   "quantity": "13面",
+   "designation_id": "201/37",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/37",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "tokyu:genjimonogatariemaki",
+   "key": "tokyu:genjimonogatariemaki"
+  },
+  "tokyu:murasakishikibunikkiekotoba": {
+   "title": "紙本著色紫式部日記絵詞〈絵三面／詞三面〉",
+   "kana": "むらさきしきぶにっきえことば",
+   "kana_source": "source",
+   "holder": "東急株式会社",
+   "storage": "公益財団法人五島美術館",
+   "designation": "national-treasure",
+   "quantity": "6面",
+   "designation_id": "201/132",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/132",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "tokyu:murasakishikibunikkiekotoba",
+   "key": "tokyu:murasakishikibunikkiekotoba"
+  }
+ }
+}

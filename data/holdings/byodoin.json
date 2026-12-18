@@ -1,0 +1,91 @@
+{
+ "holder": "byodoin",
+ "items": {
+  "byodoin:bonshou_338": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "平等院",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/338",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/338",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "byodoin:bonshou_338",
+   "key": "byodoin:bonshou_338"
+  },
+  "byodoin:hououdouchuudouhekihiga": {
+   "title": "鳳凰堂中堂壁扉画（板絵著色）",
+   "kana": "ほうおうどうちゅうどうへきひが",
+   "kana_source": "inferred",
+   "holder": "平等院",
+   "designation": "national-treasure",
+   "quantity": "14面",
+   "designation_id": "201/155",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/155",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "byodoin:hououdouchuudouhekihiga",
+   "key": "byodoin:hououdouchuudouhekihiga"
+  },
+  "byodoin:kondouhouou": {
+   "title": "金銅鳳凰（鳳凰堂中堂旧棟飾）",
+   "kana": "こんどうほうおう（ほうおうどうちゅうどうきゅうむねかざり）",
+   "kana_source": "kunishitei",
+   "holder": "平等院",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1対",
+   "designation_id": "201/552",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/552",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "byodoin:kondouhouou",
+   "key": "byodoin:kondouhouou"
+  },
+  "byodoin:mokuzouamidanyoraizazou_11036": {
+   "title": "木造阿弥陀如来坐像〈定朝作／（鳳凰堂安置）〉",
+   "kana": "もくぞうあみだにょらいざぞう",
+   "kana_source": "kunishitei",
+   "holder": "平等院",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/00011036",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011036",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "byodoin:mokuzouamidanyoraizazou_11036",
+   "key": "byodoin:mokuzouamidanyoraizazou_11036"
+  },
+  "byodoin:mokuzoutengai_263": {
+   "title": "木造天蓋（所在鳳凰堂）",
+   "kana": "もくぞうてんがい",
+   "kana_source": "kunishitei",
+   "holder": "平等院",
+   "designation": "national-treasure",
+   "quantity": "1具",
+   "designation_id": "201/263",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/263",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "byodoin:mokuzoutengai_263",
+   "key": "byodoin:mokuzoutengai_263"
+  },
+  "byodoin:mokuzouunchuukuyoubosatsuzou": {
+   "title": "木造雲中供養菩薩像（所在鳳凰堂）",
+   "kana": "もくぞううんちゅうくようぼさつぞう",
+   "kana_source": "kunishitei",
+   "holder": "平等院",
+   "designation": "national-treasure",
+   "quantity": "52躯",
+   "designation_id": "201/259",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/259",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（木造雲中供養菩薩像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "byodoin:mokuzouunchuukuyoubosatsuzou",
+   "key": "byodoin:mokuzouunchuukuyoubosatsuzou"
+  }
+ }
+}

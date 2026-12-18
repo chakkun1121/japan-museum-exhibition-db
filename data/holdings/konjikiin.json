@@ -1,0 +1,33 @@
+{
+ "holder": "konjikiin",
+ "items": {
+  "konjikiin:chuusonjikonjikidoudounaigu": {
+   "title": "中尊寺金色堂堂内具",
+   "kana": "ちゅうそんじこんじきどうどうないぐ",
+   "kana_source": "kunishitei",
+   "holder": "金色院",
+   "designation": "national-treasure",
+   "designation_id": "201/515",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/515",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/515（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "中尊寺金色堂堂内具（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "konjikiin:chuusonjikonjikidoudounaigu",
+   "key": "konjikiin:chuusonjikonjikidoudounaigu"
+  },
+  "konjikiin:konjikidoudounaishozouoyobitengai": {
+   "title": "金色堂堂内諸像及天蓋",
+   "kana": "こんじきどうどうないしょぞうおよびてんがい",
+   "kana_source": "kunishitei",
+   "holder": "金色院",
+   "designation": "national-treasure",
+   "designation_id": "201/00010640",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010640",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010640（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "金色堂堂内諸像及天蓋（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "konjikiin:konjikidoudounaishozouoyobitengai",
+   "key": "konjikiin:konjikidoudounaishozouoyobitengai"
+  }
+ }
+}

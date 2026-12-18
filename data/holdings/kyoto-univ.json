@@ -1,0 +1,34 @@
+{
+ "holder": "kyoto-univ",
+ "items": {
+  "kyoto-univ:konjakumonogatarishuu": {
+   "title": "今昔物語集",
+   "kana": "こんじゃくものがたりしゅう",
+   "kana_source": "kunishitei",
+   "holder": "国立大学法人京都大学",
+   "storage": "国立大学法人京都大学",
+   "designation": "national-treasure",
+   "quantity": "9冊",
+   "designation_id": "201/8969",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/8969",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kyoto-univ:konjakumonogatarishuu",
+   "key": "kyoto-univ:konjakumonogatarishuu"
+  },
+  "kyoto-univ:yamashinanishinoyamakofunshutsudohin": {
+   "title": "山科西野山古墳出土品",
+   "kana": "やましなにしのやまこふんしゅつどひん",
+   "kana_source": "kunishitei",
+   "storage": "国立大学法人京都大学",
+   "designation": "national-treasure",
+   "quantity": "一括",
+   "designation_id": "201/843",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/843",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。所蔵者欄が空のため保管先（国立大学法人京都大学）で所蔵者を判断。",
+   "id": "kyoto-univ:yamashinanishinoyamakofunshutsudohin",
+   "key": "kyoto-univ:yamashinanishinoyamakofunshutsudohin"
+  }
+ }
+}

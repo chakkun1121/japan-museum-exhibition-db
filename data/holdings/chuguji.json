@@ -1,0 +1,33 @@
+{
+ "holder": "chuguji",
+ "items": {
+  "chuguji:mokuzoubosatsuhankazou_184": {
+   "title": "木造菩薩半跏像〈（伝如意輪観音）／（本堂安置）〉",
+   "kana": "もくぞうぼさつはんかぞう",
+   "kana_source": "kunishitei",
+   "holder": "中宮寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/184",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/184",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "chuguji:mokuzoubosatsuhankazou_184",
+   "key": "chuguji:mokuzoubosatsuhankazou_184"
+  },
+  "chuguji:tenjukokushuuchouzanketsu": {
+   "title": "天寿国繡帳残闕",
+   "kana": "てんじゅこくしゅうちょうざんけつ",
+   "kana_source": "kunishitei",
+   "holder": "中宮寺",
+   "designation": "national-treasure",
+   "quantity": "1帳",
+   "designation_id": "201/344",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/344",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "chuguji:tenjukokushuuchouzanketsu",
+   "key": "chuguji:tenjukokushuuchouzanketsu"
+  }
+ }
+}

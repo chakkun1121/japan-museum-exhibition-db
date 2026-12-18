@@ -1,0 +1,20 @@
+{
+ "holder": "engakuji",
+ "items": {
+  "engakuji:bonshou": {
+   "title": "梵鐘",
+   "kana": "ぼんしょう",
+   "kana_source": "kunishitei",
+   "holder": "円覚寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/416",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/416",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/416（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "梵鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "engakuji:bonshou",
+   "key": "engakuji:bonshou"
+  }
+ }
+}

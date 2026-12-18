@@ -1,0 +1,20 @@
+{
+ "holder": "kinpu-jinja",
+ "items": {
+  "kinpu-jinja:kinpusenkyouzukashutsudokonshikinjikyou": {
+   "title": "金峯山経塚出土紺紙金字経",
+   "kana": "きんぷせんきょうづかしゅつどこんしきんじきょう",
+   "kana_source": "kunishitei",
+   "holder": "金峯神社",
+   "storage": "奈良国立博物館",
+   "designation": "national-treasure",
+   "quantity": "8巻",
+   "designation_id": "201/00012063",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012063",
+   "status": "unverified",
+   "id_note": "奈良国立博物館 画像データベースに「金峯山経塚出土紺紙金字経」の該当が複数（道長経・師通経などの別セット、001072-, 005489-, 011176- など）あり、8巻の全体を1つの作品IDに特定できなかった（確認 2026-12-18）。",
+   "id": "kinpu-jinja:kinpusenkyouzukashutsudokonshikinjikyou",
+   "key": "kinpu-jinja:kinpusenkyouzukashutsudokonshikinjikyou"
+  }
+ }
+}

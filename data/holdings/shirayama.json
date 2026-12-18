@@ -1,0 +1,19 @@
+{
+ "holder": "shirayama",
+ "items": {
+  "shirayama:ken_335": {
+   "title": "剣〈銘吉光／〉",
+   "kana": "けん〈めいよしみつ〉",
+   "kana_source": "kunishitei",
+   "holder": "白山比咩神社",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/335",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/335",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "shirayama:ken_335",
+   "key": "shirayama:ken_335"
+  }
+ }
+}

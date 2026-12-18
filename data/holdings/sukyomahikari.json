@@ -1,0 +1,20 @@
+{
+ "holder": "sukyomahikari",
+ "items": {
+  "sukyomahikari:tachimeiyasutsugu": {
+   "title": "太刀〈銘康次／〉",
+   "kana": "たち〈めいやすつぐ〉",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人崇教真光",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/459",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/459",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/459（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "太刀〈銘康次／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "sukyomahikari:tachimeiyasutsugu",
+   "key": "sukyomahikari:tachimeiyasutsugu"
+  }
+ }
+}

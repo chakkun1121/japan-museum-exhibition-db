@@ -1,0 +1,20 @@
+{
+ "holder": "shinshoji",
+ "items": {
+  "shinshoji:kingintosukashiborikeko": {
+   "title": "金銀鍍透彫華籠",
+   "kana": "きんぎんとすかしぼりけこ",
+   "kana_source": "kunishitei",
+   "holder": "神照寺",
+   "designation": "national-treasure",
+   "quantity": "16枚",
+   "designation_id": "201/370",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/370",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/370（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "金銀鍍透彫華籠（16枚）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。",
+   "id": "shinshoji:kingintosukashiborikeko",
+   "key": "shinshoji:kingintosukashiborikeko"
+  }
+ }
+}

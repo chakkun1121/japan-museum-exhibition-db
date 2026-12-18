@@ -1,0 +1,19 @@
+{
+ "holder": "jingu",
+ "items": {
+  "jingu:gyokuhenmakidainijuuni": {
+   "title": "玉篇巻第廿ニ",
+   "kana": "ぎょくへんまきだいにじゅうに",
+   "kana_source": "kunishitei",
+   "holder": "神宮",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/575",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/575",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "jingu:gyokuhenmakidainijuuni",
+   "key": "jingu:gyokuhenmakidainijuuni"
+  }
+ }
+}

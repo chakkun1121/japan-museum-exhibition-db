@@ -1,0 +1,323 @@
+{
+ "holder": "kyohaku",
+ "items": {
+  "kyohaku:A甲227": {
+   "title": "絹本著色山水屏風〈／六曲屏風〉",
+   "kana": "けんぽんちゃくしょくせんずいびょうぶ",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "一隻",
+   "designation_id": "201/20",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/20"
+  },
+  "kyohaku:A甲228": {
+   "title": "紙本墨画淡彩天橋立図〈雪舟筆／〉",
+   "kana": "あまのはしだてず",
+   "kana_source": "inferred",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/34",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/34"
+  },
+  "kyohaku:A甲229": {
+   "title": "紙本著色餓鬼草紙",
+   "kana": "がきぞうし",
+   "kana_source": "source",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/84",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/84"
+  },
+  "kyohaku:A甲260": {
+   "title": "白描絵料紙墨書金光明経〈巻第三／〉",
+   "kana": "こんこうみょうきょう",
+   "kana_source": "inferred",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/93",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/93"
+  },
+  "kyohaku:A甲261": {
+   "title": "紙本墨画蓮池水禽図〈俵屋宗達筆／〉",
+   "kana": "れんちすいきんず",
+   "kana_source": "inferred",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/146",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/146"
+  },
+  "kyohaku:A甲282": {
+   "title": "絹本著色山越阿弥陀図",
+   "kana": "けんぽんちゃくしょくやまごしあみだず",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/10380",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10380"
+  },
+  "kyohaku:A甲283": {
+   "title": "絹本著色十二天像",
+   "kana": "けんぽんちゃくしょくじゅうにてんぞう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "12幅",
+   "designation_id": "201/10381",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10381"
+  },
+  "kyohaku:A甲373": {
+   "title": "絹本著色釈迦金棺出現図",
+   "kana": "けんぽんちゃくしょくしゃかきんかんしゅつげんず",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/23",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/23"
+  },
+  "kyohaku:A甲679": {
+   "title": "紙本著色病草紙",
+   "kana": "やまいのそうし",
+   "kana_source": "source",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "10面",
+   "designation_id": "201/38",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/38"
+  },
+  "kyohaku:B甲1000": {
+   "title": "一品経懐紙（西行、寂蓮等十四枚）",
+   "kana": "いっぽんぎょうがいし",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅、1帖",
+   "designation_id": "201/631",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/631"
+  },
+  "kyohaku:B甲1113": {
+   "title": "漢書楊雄伝第五十七",
+   "kana": "かんじょようゆうでんだいごじゅうなな",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/591",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/591"
+  },
+  "kyohaku:B甲414": {
+   "title": "手鑑「藻塩草」（二百四十一葉）",
+   "kana": "てかがみもしおぐさ",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1帖",
+   "designation_id": "201/606",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/606"
+  },
+  "kyohaku:B甲415": {
+   "title": "藤原忠通筆書状案",
+   "kana": "ふじわらのただみちひつしょじょうあん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/783",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/783"
+  },
+  "kyohaku:B甲416": {
+   "title": "稿本北山抄〈巻第十／〉",
+   "kana": "こうほんほくざんしょう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/612",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/612"
+  },
+  "kyohaku:B甲548": {
+   "title": "古今和歌集巻第十二残巻（本阿弥切本）",
+   "kana": "こきんわかしゅうまきだいじゅうにざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/766",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/766"
+  },
+  "kyohaku:B甲549": {
+   "title": "世説新書巻第六残巻",
+   "kana": "せせつしんしょまきだいろくざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/581",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/581"
+  },
+  "kyohaku:B甲550": {
+   "title": "金剛般若経開題残巻〈弘法大師筆／（六十三行）〉",
+   "kana": "こんごうはんにゃきょうかいだいざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/618",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/618"
+  },
+  "kyohaku:B甲597": {
+   "title": "万葉集巻第九残巻（藍紙本）",
+   "kana": "まんようしゅうまきだいきゅうざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/10333",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10333"
+  },
+  "kyohaku:B甲598": {
+   "title": "芦手絵和漢朗詠抄〈藤原伊行筆／〉",
+   "kana": "あしでえわかんろうえいしょう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/10331",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10331"
+  },
+  "kyohaku:B甲616": {
+   "title": "新撰類林抄巻第四残巻",
+   "kana": "しんせんるいりんしょうまきだいよんざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/10518",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10518"
+  },
+  "kyohaku:B甲62": {
+   "title": "千手千眼陀羅尼経残巻（天平十三年七月十五日玄昉願経）",
+   "kana": "せんじゅせんげんだらにきょうざんかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/621",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/621"
+  },
+  "kyohaku:B甲671": {
+   "title": "浄名玄論",
+   "kana": "じょうみょうげんろん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "8巻",
+   "designation_id": "201/770",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/770"
+  },
+  "kyohaku:B甲678": {
+   "title": "紺紙金字大宝積経〈巻第三十二／（高麗国金字大蔵経）〉",
+   "kana": "こんしきんじだいほうしゃくきょう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/8831",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/8831"
+  },
+  "kyohaku:B甲768": {
+   "title": "日本書紀神代巻〈上下／（吉田本）〉",
+   "kana": "にほんしょきじんだいかん",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/620",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/620"
+  },
+  "kyohaku:B甲769": {
+   "title": "日本書紀〈巻第二十二、第二十四／〉",
+   "kana": "にほんしょき",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "2巻",
+   "designation_id": "201/560",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/560"
+  },
+  "kyohaku:B甲773": {
+   "title": "明恵上人歌集〈高信筆／〉",
+   "kana": "みょうえしょうにんかしゅう",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/653",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/653"
+  },
+  "kyohaku:E甲204": {
+   "title": "太刀〈銘則国／〉",
+   "kana": "たち〈めいのりくに〉",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/447",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/447"
+  },
+  "kyohaku:E甲208": {
+   "title": "太刀〈銘安家／〉",
+   "kana": "たち〈めいやすいえ〉",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/426",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/426"
+  },
+  "kyohaku:I甲68": {
+   "title": "古神宝類（阿須賀神社伝来）",
+   "kana": "こしんぽうるい（あすかじんじゃでんらい）",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "designation_id": "201/466",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/466"
+  }
+ }
+}

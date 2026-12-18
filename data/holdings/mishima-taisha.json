@@ -1,0 +1,19 @@
+{
+ "holder": "mishima-taisha",
+ "items": {
+  "mishima-taisha:umemakietebako": {
+   "title": "梅蒔絵手箱",
+   "kana": "うめまきえてばこ",
+   "kana_source": "kunishitei",
+   "holder": "三嶋大社",
+   "designation": "national-treasure",
+   "quantity": "1具",
+   "designation_id": "201/369",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/369",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "mishima-taisha:umemakietebako",
+   "key": "mishima-taisha:umemakietebako"
+  }
+ }
+}

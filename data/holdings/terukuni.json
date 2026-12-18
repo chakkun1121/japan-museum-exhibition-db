@@ -1,0 +1,20 @@
+{
+ "holder": "terukuni",
+ "items": {
+  "terukuni:tachi_541": {
+   "title": "太刀〈銘国宗／〉",
+   "kana": "たち〈めいくにむね〉",
+   "kana_source": "kunishitei",
+   "holder": "照国神社",
+   "storage": "鹿児島県歴史資料センター黎明館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/541",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/541",
+   "status": "unverified",
+   "id_note": "太刀〈銘国宗／〉（1口）、所蔵者 照国神社。展示データ未使用。",
+   "id": "terukuni:tachi_541",
+   "key": "terukuni:tachi_541"
+  }
+ }
+}

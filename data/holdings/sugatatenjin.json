@@ -1,0 +1,19 @@
+{
+ "holder": "sugatatenjin",
+ "items": {
+  "sugatatenjin:kozakurakawaodoshiyoroi": {
+   "title": "小桜韋威鎧〈兜、大袖付／〉",
+   "kana": "こざくらかわおどしよろい〈かぶと、おおそでつき〉",
+   "kana_source": "kunishitei",
+   "holder": "菅田天神社",
+   "designation": "national-treasure",
+   "quantity": "1領",
+   "designation_id": "201/367",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/367",
+   "status": "unverified",
+   "id_note": "小桜韋威鎧〈兜、大袖付／〉（1領）、所蔵者 菅田天神社。展示データ未使用。",
+   "id": "sugatatenjin:kozakurakawaodoshiyoroi",
+   "key": "sugatatenjin:kozakurakawaodoshiyoroi"
+  }
+ }
+}

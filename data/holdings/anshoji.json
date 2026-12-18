@@ -1,0 +1,20 @@
+{
+ "holder": "anshoji",
+ "items": {
+  "anshoji:gochinyoraizazou": {
+   "title": "木造五智如来坐像",
+   "kana": "ごちにょらいざぞう",
+   "kana_source": "inferred",
+   "holder": "安祥寺",
+   "storage": "京都国立博物館",
+   "designation": "national-treasure",
+   "quantity": "5躯",
+   "designation_id": "201/3507",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/3507",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "anshoji:gochinyoraizazou",
+   "key": "anshoji:gochinyoraizazou"
+  }
+ }
+}

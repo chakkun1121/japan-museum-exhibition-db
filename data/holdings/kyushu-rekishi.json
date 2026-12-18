@@ -1,0 +1,19 @@
+{
+ "holder": "kyushu-rekishi",
+ "items": {
+  "kyushu-rekishi:tantoumeiyoshimitsu": {
+   "title": "短刀〈銘吉光／〉 附 腰刀拵",
+   "kana": "たんとう〈めいよしみつ〉",
+   "kana_source": "kunishitei",
+   "storage": "九州歴史資料館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/432",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/432",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。所蔵者欄が空のため保管先（九州歴史資料館）で所蔵者を判断。",
+   "id": "kyushu-rekishi:tantoumeiyoshimitsu",
+   "key": "kyushu-rekishi:tantoumeiyoshimitsu"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "holder": "shokokuji",
+ "items": {
+  "shokokuji:mugakusogenbokuseki": {
+   "title": "無学祖元墨蹟〈与長楽寺一翁偈語／弘安二年十一月一日〉",
+   "kana": "むがくそげんぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "相国寺",
+   "designation": "national-treasure",
+   "designation_id": "201/576",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/576",
+   "status": "unverified",
+   "id_note": "無学祖元墨蹟〈与長楽寺一翁偈語／弘安二年十一月一日〉（員数不明）、所蔵者 相国寺。展示データ未使用。",
+   "id": "shokokuji:mugakusogenbokuseki",
+   "key": "shokokuji:mugakusogenbokuseki"
+  },
+  "shokokuji:taihitenmokuchawan": {
+   "title": "玳玻天目茶碗",
+   "kana": "たいひてんもくちゃわん",
+   "kana_source": "kunishitei",
+   "holder": "相国寺",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/382",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/382",
+   "status": "unverified",
+   "id_note": "玳玻天目茶碗（1口）、所蔵者 相国寺。展示データ未使用。",
+   "id": "shokokuji:taihitenmokuchawan",
+   "key": "shokokuji:taihitenmokuchawan"
+  }
+ }
+}

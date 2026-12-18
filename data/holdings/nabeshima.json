@@ -1,0 +1,20 @@
+{
+ "holder": "nabeshima",
+ "items": {
+  "nabeshima:saibarafu": {
+   "title": "催馬楽譜",
+   "kana": "さいばらふ",
+   "kana_source": "kunishitei",
+   "holder": "公益財団法人鍋島報效会",
+   "storage": "公益財団法人鍋島報效会",
+   "designation": "national-treasure",
+   "quantity": "1冊",
+   "designation_id": "201/659",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/659",
+   "status": "unverified",
+   "id_note": "催馬楽譜（1冊）、所蔵者 公益財団法人鍋島報效会。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id": "nabeshima:saibarafu",
+   "key": "nabeshima:saibarafu"
+  }
+ }
+}

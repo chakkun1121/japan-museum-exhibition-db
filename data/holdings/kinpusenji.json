@@ -1,0 +1,34 @@
+{
+ "holder": "kinpusenji",
+ "items": {
+  "kinpusenji:hanakueshikiemaki": {
+   "title": "花供会式絵巻",
+   "kana": "はなくえしきえまき",
+   "kana_source": "inferred",
+   "holder": "金峯山寺",
+   "quantity": "2巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y19/hanakuesiki/limes/hanakuesiki_A.html",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kinpusenji:hanakueshikiemaki",
+   "key": "kinpusenji:hanakueshikiemaki"
+  },
+  "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020": {
+   "title": "金峯山経塚出土紺紙金字経",
+   "kana": "きんぷせんきょうづかしゅつどこんしきんじきょう",
+   "kana_source": "kunishitei",
+   "holder": "宗教法人金峯山寺",
+   "storage": "金峯山寺",
+   "designation": "national-treasure",
+   "quantity": "18巻",
+   "designation_id": "201/00012020",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012020",
+   "status": "unverified",
+   "id_note": "奈良博画像DBを検索（金峯山経塚出土紺紙金字経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id": "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020",
+   "key": "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "holder": "hokkeji",
+ "items": {
+  "hokkeji:amidasanzonoyobidoujizou": {
+   "title": "絹本著色阿弥陀三尊及童子像",
+   "kana": "けんぽんちゃくしょくあみださんぞんおよびどうじぞう",
+   "kana_source": "kunishitei",
+   "holder": "法華寺",
+   "designation": "national-treasure",
+   "quantity": "3幅",
+   "designation_id": "201/52",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/52",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hokkeji:amidasanzonoyobidoujizou",
+   "key": "hokkeji:amidasanzonoyobidoujizou"
+  },
+  "hokkeji:mokuzoujuuichimenkannonryuuzou_175": {
+   "title": "木造十一面観音立像（本堂安置）",
+   "kana": "もくぞうじゅういちめんかんのんりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "法華寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/175",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/175",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hokkeji:mokuzoujuuichimenkannonryuuzou_175",
+   "key": "hokkeji:mokuzoujuuichimenkannonryuuzou_175"
+  },
+  "hokkeji:mokuzouyuimakojizazou_4005": {
+   "title": "木造維摩居士坐像",
+   "kana": "もくぞうゆいまこじざぞう",
+   "kana_source": "kunishitei",
+   "holder": "光明宗法華寺",
+   "designation": "national-treasure",
+   "quantity": "1躯",
+   "designation_id": "201/4005",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/4005",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "hokkeji:mokuzouyuimakojizazou_4005",
+   "key": "hokkeji:mokuzouyuimakojizazou_4005"
+  }
+ }
+}

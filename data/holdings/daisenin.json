@@ -1,0 +1,19 @@
+{
+ "holder": "daisenin",
+ "items": {
+  "daisenin:daitoukokushibokuseki_726": {
+   "title": "大燈国師墨蹟〈元徳二年五月十三日／与宗悟大姉法語〉",
+   "kana": "だいとうこくしぼくせき",
+   "kana_source": "kunishitei",
+   "holder": "大仙院",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/726",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/726",
+   "status": "unverified",
+   "id_note": "未使用。",
+   "id": "daisenin:daitoukokushibokuseki_726",
+   "key": "daisenin:daitoukokushibokuseki_726"
+  }
+ }
+}

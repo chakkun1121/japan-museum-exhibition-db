@@ -1,0 +1,23 @@
+{
+ "holder": "kaijusenji",
+ "items": {
+  "kaijusenji:kaijusenjiengiemaki-1": {
+   "title": "海住山寺縁起絵巻",
+   "kana": "かいじゅせんじえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "海住山寺",
+   "original": true,
+   "quantity": "2巻",
+   "holder_confirmed": true,
+   "collection": "まほろばコレクション",
+   "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y20/kaijusenji_engi/limes/kaijusenji_engi_A.html",
+   "status": "unverified",
+   "id_note": "海住山寺縁起絵巻（2巻）、所蔵者 海住山寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "volumes": {
+    "1": "kaijusenji:kaijusenjiengiemaki-1",
+    "2": "kaijusenji:kaijusenjiengiemaki-2"
+   },
+   "key": "kaijusenji:kaijusenjiengiemaki-1"
+  }
+ }
+}

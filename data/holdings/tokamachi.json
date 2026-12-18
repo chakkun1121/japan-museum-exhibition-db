@@ -1,0 +1,20 @@
+{
+ "holder": "tokamachi",
+ "items": {
+  "tokamachi:niigatakensasayamaisekishutsudofukabachigatadoki": {
+   "title": "新潟県笹山遺跡出土深鉢形土器",
+   "kana": "にいがたけんささやまいせきしゅつどふかばちがたどき",
+   "kana_source": "kunishitei",
+   "storage": "十日町市博物館新館",
+   "designation": "national-treasure",
+   "quantity": "57点",
+   "designation_id": "201/10315",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10315",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/10315（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "新潟県笹山遺跡出土深鉢形土器（57点）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "tokamachi:niigatakensasayamaisekishutsudofukabachigatadoki",
+   "key": "tokamachi:niigatakensasayamaisekishutsudofukabachigatadoki"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "holder": "daihoonji",
+ "items": {
+  "daihoonji:mokuzourokukannonbosatsuzoumokuzoujizoubosatsuryuuzou": {
+   "title": "木造六観音菩薩像 木造地蔵菩薩立像",
+   "kana": "もくぞうろくかんのんぼさつぞう もくぞうじぞうぼさつりゅうぞう",
+   "kana_source": "kunishitei",
+   "holder": "大報恩寺",
+   "designation": "national-treasure",
+   "quantity": "7躯",
+   "designation_id": "201/4710",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/4710",
+   "status": "unverified",
+   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/4710（文化遺産オンライン。所蔵先のDBではない）",
+   "id_note": "木造六観音菩薩像 木造地蔵菩薩立像（7躯）。展示データで未使用のため Web 確認なし（slug のまま）。",
+   "id": "daihoonji:mokuzourokukannonbosatsuzoumokuzoujizoubosatsuryuuzou",
+   "key": "daihoonji:mokuzourokukannonbosatsuzoumokuzoujizoubosatsuryuuzou"
+  }
+ }
+}

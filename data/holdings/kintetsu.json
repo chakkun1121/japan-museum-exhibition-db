@@ -1,0 +1,65 @@
+{
+ "holder": "kintetsu",
+ "items": {
+  "kintetsu:fuuzokuzu": {
+   "title": "紙本金地著色風俗図〈／六曲屏風〉",
+   "kana": "ふうぞくず",
+   "kana_source": "inferred",
+   "holder": "近鉄グループホールディングス株式会社",
+   "storage": "公益財団法人大和文華館",
+   "designation": "national-treasure",
+   "quantity": "一双",
+   "designation_id": "201/107",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/107",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kintetsu:fuuzokuzu",
+   "key": "kintetsu:fuuzokuzu"
+  },
+  "kintetsu:ichijirendaihokekyou": {
+   "title": "一字蓮台法華経〈（普賢勧発品）／〉",
+   "kana": "いちじれんだいほけきょう",
+   "kana_source": "kunishitei",
+   "holder": "近鉄グループホールディングス株式会社",
+   "storage": "公益財団法人大和文華館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/638",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/638",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kintetsu:ichijirendaihokekyou",
+   "key": "kintetsu:ichijirendaihokekyou"
+  },
+  "kintetsu:kenponchakushokukibokuzu": {
+   "title": "絹本著色帰牧図〈李迪筆／（騎牛）〉",
+   "kana": "けんぽんちゃくしょくきぼくず",
+   "kana_source": "kunishitei",
+   "holder": "近鉄グループホールディングス株式会社",
+   "storage": "公益財団法人大和文華館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "designation_id": "201/137",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/137",
+   "status": "unverified",
+   "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
+   "id": "kintetsu:kenponchakushokukibokuzu",
+   "key": "kintetsu:kenponchakushokukibokuzu"
+  },
+  "kintetsu:nezamemonogatariemaki": {
+   "title": "紙本著色寝覚物語絵巻",
+   "kana": "ねざめものがたりえまき",
+   "kana_source": "source",
+   "holder": "近鉄グループホールディングス株式会社",
+   "storage": "公益財団法人大和文華館",
+   "designation": "national-treasure",
+   "quantity": "1巻",
+   "designation_id": "201/63",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/63",
+   "status": "unverified",
+   "id_note": "展示データで使用。公開DBでの作品ID確認は今回未実施。",
+   "id": "kintetsu:nezamemonogatariemaki",
+   "key": "kintetsu:nezamemonogatariemaki"
+  }
+ }
+}
