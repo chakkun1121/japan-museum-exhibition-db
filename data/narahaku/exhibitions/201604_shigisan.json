@@ -11,7 +11,7 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-001-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-001-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-001-000",
@@ -28,7 +28,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-002-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-002-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-002-000",
@@ -45,7 +45,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-003-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-003-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-003-000",
@@ -147,7 +147,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008194-001-000",
+      "base_catalog_id": "008194",
       "normalized_catalog_id": "008194-001-000",
       "volume_index": null,
       "entity_key": "shigisan:008194-001-000",
@@ -164,7 +164,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008194-002-000",
+      "base_catalog_id": "008194",
       "normalized_catalog_id": "008194-002-000",
       "volume_index": null,
       "entity_key": "shigisan:008194-002-000",
@@ -181,7 +181,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008194-003-000",
+      "base_catalog_id": "008194",
       "normalized_catalog_id": "008194-003-000",
       "volume_index": null,
       "entity_key": "shigisan:008194-003-000",
@@ -198,7 +198,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008195-001-000",
+      "base_catalog_id": "008195",
       "normalized_catalog_id": "008195-001-000",
       "volume_index": null,
       "entity_key": "konpira:008195-001-000",
@@ -215,7 +215,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008195-002-000",
+      "base_catalog_id": "008195",
       "normalized_catalog_id": "008195-002-000",
       "volume_index": null,
       "entity_key": "konpira:008195-002-000",
@@ -232,7 +232,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008195-003-000",
+      "base_catalog_id": "008195",
       "normalized_catalog_id": "008195-003-000",
       "volume_index": null,
       "entity_key": "konpira:008195-003-000",
@@ -249,7 +249,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008196-001-000",
+      "base_catalog_id": "008196",
       "normalized_catalog_id": "008196-001-000",
       "volume_index": null,
       "entity_key": "bunkacho:008196-001-000",
@@ -266,7 +266,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008196-002-000",
+      "base_catalog_id": "008196",
       "normalized_catalog_id": "008196-002-000",
       "volume_index": null,
       "entity_key": "bunkacho:008196-002-000",
@@ -283,7 +283,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008196-003-000",
+      "base_catalog_id": "008196",
       "normalized_catalog_id": "008196-003-000",
       "volume_index": null,
       "entity_key": "bunkacho:008196-003-000",

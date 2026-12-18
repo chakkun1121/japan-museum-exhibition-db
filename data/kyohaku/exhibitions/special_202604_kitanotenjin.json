@@ -1151,7 +1151,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-1",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-1",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-1",
@@ -1170,7 +1170,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-2",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-2",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-2",
@@ -1189,7 +1189,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-3",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-3",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-3",
@@ -1208,7 +1208,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-4",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-4",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-4",
@@ -1227,7 +1227,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-5",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-5",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-5",
@@ -1246,7 +1246,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-6",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-6",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-6",
@@ -1265,7 +1265,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-7",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-7",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-7",
@@ -1284,7 +1284,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-8",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-8",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-8",
@@ -1303,7 +1303,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kitanotenjinengi-9",
+      "base_catalog_id": "kitanotenjinengi",
       "normalized_catalog_id": "kitanotenjinengi-9",
       "volume_index": null,
       "entity_key": "kitanotenmangu:kitanotenjinengi-9",

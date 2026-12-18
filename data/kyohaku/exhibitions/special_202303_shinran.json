@@ -1550,7 +1550,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-001-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-001-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-001-000",
@@ -1569,7 +1569,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-002-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-002-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-002-000",
@@ -1588,7 +1588,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-003-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-003-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-003-000",
@@ -1607,7 +1607,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-004-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-004-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-004-000",
@@ -1626,7 +1626,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-005-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-005-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-005-000",
@@ -1645,7 +1645,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-006-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-006-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-006-000",
@@ -1664,7 +1664,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-001-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-001-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-001-000",
@@ -1683,7 +1683,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-002-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-002-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-002-000",
@@ -1702,7 +1702,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-003-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-003-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-003-000",
@@ -1721,7 +1721,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-004-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-004-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-004-000",
@@ -1740,7 +1740,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-005-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-005-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-005-000",
@@ -1759,7 +1759,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-006-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-006-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-006-000",
@@ -3146,7 +3146,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-001-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-001-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-001-000",
@@ -3165,7 +3165,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-002-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-002-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-002-000",
@@ -3184,7 +3184,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-003-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-003-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-003-000",
@@ -3203,7 +3203,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-004-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-004-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-004-000",
@@ -3222,7 +3222,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-005-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-005-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-005-000",
@@ -3241,7 +3241,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-006-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-006-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-006-000",
@@ -3260,7 +3260,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-001-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-001-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-001-000",
@@ -3279,7 +3279,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-002-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-002-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-002-000",
@@ -3298,7 +3298,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-003-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-003-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-003-000",
@@ -3317,7 +3317,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-004-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-004-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-004-000",
@@ -3336,7 +3336,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-005-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-005-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-005-000",
@@ -3355,7 +3355,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-006-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-006-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-006-000",
@@ -3374,7 +3374,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-001-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-001-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-001-000",
@@ -3393,7 +3393,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-002-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-002-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-002-000",
@@ -3412,7 +3412,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-003-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-003-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-003-000",
@@ -3431,7 +3431,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-004-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-004-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-004-000",
@@ -3450,7 +3450,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-005-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-005-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-005-000",
@@ -3469,7 +3469,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002591-006-000",
+      "base_catalog_id": "002591",
       "normalized_catalog_id": "002591-006-000",
       "volume_index": null,
       "entity_key": "senjuji:002591-006-000",

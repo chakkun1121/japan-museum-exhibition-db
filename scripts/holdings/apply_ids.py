@@ -56,12 +56,31 @@ def resolve_derived(entity_key: str, table: dict[str, dict]) -> list[str] | None
     return None
 
 
-def retarget(item: dict, new_key: str) -> dict:
+def base_ids(table: dict[str, dict]) -> dict[str, str]:
+    """新 ID → 親 ID（by_base_id のキー）。巻・枝をまとめて引けるようにする。
+    公開DBの作品ID「NNNNNN-VVV-SSS」は先頭6桁、確認できていない巻ごとの仮 ID「slug-N」は枝番を除く。"""
+    out: dict[str, str] = {}
+    for spec in table.values():
+        pairs = [(spec["id"], False)] if "id" in spec else []
+        pairs += [(v, True) for v in spec.get("volumes", {}).values()]
+        pairs += [(v, False) for v in spec.get("unnumbered", [])]
+        for new_id, is_vol in pairs:
+            holder, _, key = new_id.partition(":")
+            base = key
+            if re.fullmatch(r"\d{6}-\d{3}-\d{3}", key):
+                base = key[:6]
+            elif is_vol and spec.get("status") == "unverified":
+                base = re.sub(r"-\d+$", "", key)
+            out[new_id] = base
+    return out
+
+
+def retarget(item: dict, new_key: str, bases: dict[str, str]) -> dict:
     """新 ID の item を作る（一括展開のため複製もする）。巻番号は持たない（キーに巻を含む）。"""
     out = copy.deepcopy(item)
     base_id = new_key.partition(":")[2]
     out["entity_key"] = new_key
-    out["base_catalog_id"] = base_id
+    out["base_catalog_id"] = bases.get(new_key, base_id)
     out["normalized_catalog_id"] = base_id
     out["volume_index"] = None
     out.pop("entity_key_hash", None)
@@ -72,6 +91,7 @@ def main() -> int:
     dry = "--dry-run" in sys.argv
     matcher = Matcher(load_registry())
     table = load_derived()
+    bases = base_ids(table)
     files = items = 0
     keys: dict[str, list[str]] = {}
     for path in sorted(ROOT.glob("data/*/*exhibitions/*.json")):
@@ -86,11 +106,14 @@ def main() -> int:
             derived = resolve_derived(old, table)
             if derived:
                 for new_key in derived:
-                    new_items.append(retarget(item, new_key))
+                    new_items.append(retarget(item, new_key, bases))
                 keys.setdefault(old, derived)
                 items += 1
                 changed = True
                 continue
+            if old in bases and item.get("base_catalog_id") != bases[old]:
+                item["base_catalog_id"] = bases[old]  # 付け替え済みの項目の親 ID を直す
+                changed = True
             new_items.append(item)
             hit = matcher.resolve(old)
             if not hit:

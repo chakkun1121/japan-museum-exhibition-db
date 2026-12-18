@@ -1119,7 +1119,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-001-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-001-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-001-000",
@@ -1136,7 +1136,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-002-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-002-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-002-000",
@@ -1153,7 +1153,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-003-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-003-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-003-000",
@@ -1442,7 +1442,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-1",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-1",
       "volume_index": null,
       "entity_key": "kozanji:choujuujinbutsugiga-1",
@@ -1459,7 +1459,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-2",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-2",
       "volume_index": null,
       "entity_key": "kozanji:choujuujinbutsugiga-2",
@@ -1476,7 +1476,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-3",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-3",
       "volume_index": null,
       "entity_key": "kozanji:choujuujinbutsugiga-3",
@@ -1493,7 +1493,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-4",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-4",
       "volume_index": null,
       "entity_key": "kozanji:choujuujinbutsugiga-4",
@@ -2870,7 +2870,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kegonshuusoshieden-2",
+      "base_catalog_id": "kegonshuusoshieden",
       "normalized_catalog_id": "kegonshuusoshieden-2",
       "volume_index": null,
       "entity_key": "kozanji:kegonshuusoshieden-2",
@@ -2887,7 +2887,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kegonshuusoshieden-5",
+      "base_catalog_id": "kegonshuusoshieden",
       "normalized_catalog_id": "kegonshuusoshieden-5",
       "volume_index": null,
       "entity_key": "kozanji:kegonshuusoshieden-5",

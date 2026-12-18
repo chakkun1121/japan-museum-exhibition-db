@@ -296,7 +296,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "roukoshiiki-1",
+      "base_catalog_id": "roukoshiiki",
       "normalized_catalog_id": "roukoshiiki-1",
       "volume_index": null,
       "entity_key": "kongobuji:roukoshiiki-1",
@@ -1208,7 +1208,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000581-000-000",
+      "base_catalog_id": "000581",
       "normalized_catalog_id": "000581-000-000",
       "volume_index": null,
       "entity_key": "seiganji:000581-000-000",

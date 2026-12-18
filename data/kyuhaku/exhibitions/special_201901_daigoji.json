@@ -30,7 +30,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "009431-000-000",
+      "base_catalog_id": "009431",
       "normalized_catalog_id": "009431-000-000",
       "volume_index": null,
       "entity_key": "daigoji:009431-000-000",
@@ -1227,7 +1227,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "souhanissaikyou-1",
+      "base_catalog_id": "souhanissaikyou",
       "normalized_catalog_id": "souhanissaikyou-1",
       "volume_index": null,
       "entity_key": "daigoji:souhanissaikyou-1",
@@ -1246,7 +1246,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "souhanissaikyou-1",
+      "base_catalog_id": "souhanissaikyou",
       "normalized_catalog_id": "souhanissaikyou-1",
       "volume_index": null,
       "entity_key": "daigoji:souhanissaikyou-1",

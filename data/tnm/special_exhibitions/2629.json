@@ -286,7 +286,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-6",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-6",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-6",
@@ -303,7 +303,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-14",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-14",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-14",
@@ -320,7 +320,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-31",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-31",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-31",
@@ -337,7 +337,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-42",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-42",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-42",

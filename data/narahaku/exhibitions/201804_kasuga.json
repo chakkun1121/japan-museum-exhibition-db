@@ -1014,7 +1014,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "001406-000-000",
+      "base_catalog_id": "001406",
       "normalized_catalog_id": "001406-000-000",
       "volume_index": null,
       "entity_key": "kasuga:001406-000-000",

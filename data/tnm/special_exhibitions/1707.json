@@ -2272,7 +2272,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-1",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-1",
       "volume_index": null,
       "list_number": 114,
@@ -2292,7 +2292,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-2",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-2",
       "volume_index": null,
       "list_number": 115,
@@ -2312,7 +2312,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-3",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-3",
       "volume_index": null,
       "list_number": 116,
@@ -2332,7 +2332,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "choujuujinbutsugiga-4",
+      "base_catalog_id": "choujuujinbutsugiga",
       "normalized_catalog_id": "choujuujinbutsugiga-4",
       "volume_index": null,
       "list_number": 117,

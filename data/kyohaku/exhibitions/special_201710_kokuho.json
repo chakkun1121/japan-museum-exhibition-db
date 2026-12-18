@@ -1512,7 +1512,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "senmenhokekyousasshi-1",
+      "base_catalog_id": "senmenhokekyousasshi",
       "normalized_catalog_id": "senmenhokekyousasshi-1",
       "volume_index": null,
       "entity_key": "shitennoji:senmenhokekyousasshi-1",
@@ -1531,7 +1531,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "senmenhokekyousasshi-7",
+      "base_catalog_id": "senmenhokekyousasshi",
       "normalized_catalog_id": "senmenhokekyousasshi-7",
       "volume_index": null,
       "entity_key": "shitennoji:senmenhokekyousasshi-7",
@@ -1759,7 +1759,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-001-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-001-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-001-000",
@@ -1778,7 +1778,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-003-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-003-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-003-000",
@@ -1797,7 +1797,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-002-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-002-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-002-000",
@@ -1873,7 +1873,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kenponchakushokuippenshounineden-8",
+      "base_catalog_id": "kenponchakushokuippenshounineden",
       "normalized_catalog_id": "kenponchakushokuippenshounineden-8",
       "volume_index": null,
       "entity_key": "shojokoji:kenponchakushokuippenshounineden-8",
@@ -1892,7 +1892,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kenponchakushokuippenshounineden-9",
+      "base_catalog_id": "kenponchakushokuippenshounineden",
       "normalized_catalog_id": "kenponchakushokuippenshounineden-9",
       "volume_index": null,
       "entity_key": "shojokoji:kenponchakushokuippenshounineden-9",
@@ -1911,7 +1911,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-7",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-7",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-7",
@@ -1930,7 +1930,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-36",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-36",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-36",
@@ -2994,7 +2994,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002269-000-000",
+      "base_catalog_id": "002269",
       "normalized_catalog_id": "002269-000-000",
       "volume_index": null,
       "entity_key": "hasedera:002269-000-000",
@@ -3868,7 +3868,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "001504-000-000",
+      "base_catalog_id": "001504",
       "normalized_catalog_id": "001504-000-000",
       "volume_index": null,
       "entity_key": "todaiji:001504-000-000",
@@ -3963,7 +3963,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "007588-000-000",
+      "base_catalog_id": "007588",
       "normalized_catalog_id": "007588-000-000",
       "volume_index": null,
       "entity_key": "tsurugaoka:007588-000-000",
@@ -4457,7 +4457,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "roukoshiiki-1",
+      "base_catalog_id": "roukoshiiki",
       "normalized_catalog_id": "roukoshiiki-1",
       "volume_index": null,
       "entity_key": "kongobuji:roukoshiiki-1",
@@ -4476,7 +4476,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-8",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-8",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-8",
@@ -4495,7 +4495,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-16",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-16",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-16",
@@ -4514,7 +4514,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-14",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-14",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-14",
@@ -4533,7 +4533,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-20",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-20",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-20",

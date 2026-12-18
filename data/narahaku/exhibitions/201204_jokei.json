@@ -11,7 +11,7 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kaijusenjiengiemaki-1",
+      "base_catalog_id": "kaijusenjiengiemaki",
       "normalized_catalog_id": "kaijusenjiengiemaki-1",
       "volume_index": null,
       "entity_key": "kaijusenji:kaijusenjiengiemaki-1",
@@ -28,7 +28,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kaijusenjiengiemaki-2",
+      "base_catalog_id": "kaijusenjiengiemaki",
       "normalized_catalog_id": "kaijusenjiengiemaki-2",
       "volume_index": null,
       "entity_key": "kaijusenji:kaijusenjiengiemaki-2",

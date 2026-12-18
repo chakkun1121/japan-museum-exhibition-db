@@ -12,7 +12,7 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-10",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-10",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-10",
@@ -31,7 +31,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-11",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-11",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-11",
@@ -126,7 +126,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-5",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-5",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-5",

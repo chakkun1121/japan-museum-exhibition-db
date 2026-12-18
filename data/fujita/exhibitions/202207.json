@@ -88,7 +88,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-6",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-6",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-6",
@@ -107,7 +107,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-9",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-9",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-9",

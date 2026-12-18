@@ -82,7 +82,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-6",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-6",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-6",
@@ -99,7 +99,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-18",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-18",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-18",
@@ -116,7 +116,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-22",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-22",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-22",
@@ -133,7 +133,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sanjuujousasshi-24",
+      "base_catalog_id": "sanjuujousasshi",
       "normalized_catalog_id": "sanjuujousasshi-24",
       "volume_index": null,
       "entity_key": "ninnaji:sanjuujousasshi-24",
@@ -1273,7 +1273,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-001-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-001-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-001-000",
@@ -1290,7 +1290,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-002-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-002-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-002-000",

@@ -13,7 +13,7 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-003-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-003-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-003-000",

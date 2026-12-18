@@ -92,7 +92,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002269-000-000",
+      "base_catalog_id": "002269",
       "normalized_catalog_id": "002269-000-000",
       "volume_index": null,
       "list_number": 5,
@@ -1352,7 +1352,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-003-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-003-000",
       "volume_index": null,
       "list_number": 69,

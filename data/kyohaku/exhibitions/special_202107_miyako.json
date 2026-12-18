@@ -866,7 +866,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-3",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-3",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-3",
@@ -885,7 +885,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "hounenshounineden-9",
+      "base_catalog_id": "hounenshounineden",
       "normalized_catalog_id": "hounenshounineden-9",
       "volume_index": null,
       "entity_key": "chionin:hounenshounineden-9",
@@ -904,7 +904,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-5",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-5",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-5",
@@ -923,7 +923,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-6",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-6",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-6",
@@ -1208,7 +1208,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "ruijuukoshuu-6",
+      "base_catalog_id": "ruijuukoshuu",
       "normalized_catalog_id": "ruijuukoshuu-6",
       "volume_index": null,
       "entity_key": "ryukoku:ruijuukoshuu-6",
@@ -1227,7 +1227,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "ruijuukoshuu-4",
+      "base_catalog_id": "ruijuukoshuu",
       "normalized_catalog_id": "ruijuukoshuu-4",
       "volume_index": null,
       "entity_key": "ryukoku:ruijuukoshuu-4",
@@ -1588,7 +1588,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "toubouki-4",
+      "base_catalog_id": "toubouki",
       "normalized_catalog_id": "toubouki-4",
       "volume_index": null,
       "entity_key": "toji:toubouki-4",
@@ -1607,7 +1607,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "toubouki-5",
+      "base_catalog_id": "toubouki",
       "normalized_catalog_id": "toubouki-5",
       "volume_index": null,
       "entity_key": "toji:toubouki-5",

@@ -132,7 +132,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "001504-000-000",
+      "base_catalog_id": "001504",
       "normalized_catalog_id": "001504-000-000",
       "volume_index": null,
       "entity_key": "todaiji:001504-000-000",
@@ -329,7 +329,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000439-003-000",
+      "base_catalog_id": "000439",
       "normalized_catalog_id": "000439-003-000",
       "volume_index": null,
       "entity_key": "shigisan:000439-003-000",
@@ -1137,7 +1137,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "002269-000-000",
+      "base_catalog_id": "002269",
       "normalized_catalog_id": "002269-000-000",
       "volume_index": null,
       "entity_key": "hasedera:002269-000-000",
@@ -1877,7 +1877,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "007239-000-000",
+      "base_catalog_id": "007239",
       "normalized_catalog_id": "007239-000-000",
       "volume_index": null,
       "entity_key": "oyamazumi:007239-000-000",
@@ -2088,7 +2088,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kasugagongengenkie-18",
+      "base_catalog_id": "kasugagongengenkie",
       "normalized_catalog_id": "kasugagongengenkie-18",
       "volume_index": null,
       "entity_key": "bunkacho:kasugagongengenkie-18",
@@ -2106,7 +2106,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kenponchakushokuippenshounineden-3",
+      "base_catalog_id": "kenponchakushokuippenshounineden",
       "normalized_catalog_id": "kenponchakushokuippenshounineden-3",
       "volume_index": null,
       "entity_key": "shojokoji:kenponchakushokuippenshounineden-3",
@@ -2124,7 +2124,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue-6",
+      "base_catalog_id": "genjousanzoue",
       "normalized_catalog_id": "genjousanzoue-6",
       "volume_index": null,
       "entity_key": "fujita-museum:genjousanzoue-6",
@@ -2195,7 +2195,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-001-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-001-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-001-000",
@@ -2213,7 +2213,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-002-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-002-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-002-000",
@@ -2231,7 +2231,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-003-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-003-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-003-000",
@@ -2249,7 +2249,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-004-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-004-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-004-000",
@@ -2267,7 +2267,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-005-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-005-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-005-000",
@@ -2285,7 +2285,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-006-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-006-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-006-000",
@@ -2303,7 +2303,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-007-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-007-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-007-000",
@@ -2321,7 +2321,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-008-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-008-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-008-000",
@@ -2339,7 +2339,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-009-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-009-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-009-000",
@@ -2357,7 +2357,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "000467-010-000",
+      "base_catalog_id": "000467",
       "normalized_catalog_id": "000467-010-000",
       "volume_index": null,
       "entity_key": "saidaiji:000467-010-000",

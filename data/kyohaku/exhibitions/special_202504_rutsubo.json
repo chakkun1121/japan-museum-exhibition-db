@@ -1550,7 +1550,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kegonshuusoshieden-2",
+      "base_catalog_id": "kegonshuusoshieden",
       "normalized_catalog_id": "kegonshuusoshieden-2",
       "volume_index": null,
       "entity_key": "kozanji:kegonshuusoshieden-2",

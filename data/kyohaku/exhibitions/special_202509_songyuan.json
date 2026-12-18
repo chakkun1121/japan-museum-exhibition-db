@@ -2975,7 +2975,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kenponchakushokuippenshounineden-10",
+      "base_catalog_id": "kenponchakushokuippenshounineden",
       "normalized_catalog_id": "kenponchakushokuippenshounineden-10",
       "volume_index": null,
       "entity_key": "shojokoji:kenponchakushokuippenshounineden-10",
@@ -2994,7 +2994,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kenponchakushokuippenshounineden-11",
+      "base_catalog_id": "kenponchakushokuippenshounineden",
       "normalized_catalog_id": "kenponchakushokuippenshounineden-11",
       "volume_index": null,
       "entity_key": "shojokoji:kenponchakushokuippenshounineden-11",

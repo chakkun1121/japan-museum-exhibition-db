@@ -145,8 +145,11 @@ def load_special_exhibitions(input_dir: Path, use_item_ids: bool = False) -> lis
                 "entity_key": entity_key,
                 "institution": None if institution == "ext" else institution,
                 "catalog_id": None if institution == "ext" else catalog_id,
+                # 東博の管理番号（A-12353 など、先頭が大文字の英字）以外の ID（所蔵者:キー形式）は、記録側の親 ID を使う
                 "base_catalog_id": (item.get("base_catalog_id")
-                                    if use_item_ids or institution == "work" else None),
+                                    if use_item_ids or institution == "work"
+                                    or institution != INSTITUTION_CODE
+                                    or not re.match(r"[A-Z]", catalog_id or "") else None),
                 "volume_index": item.get("volume_index"),
             })
     return records

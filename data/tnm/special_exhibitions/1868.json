@@ -54,7 +54,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "omurosoushouki-1",
+      "base_catalog_id": "omurosoushouki",
       "normalized_catalog_id": "omurosoushouki-1",
       "volume_index": null,
       "entity_key": "ninnaji:omurosoushouki-1",
@@ -73,7 +73,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "omurosoushouki-2",
+      "base_catalog_id": "omurosoushouki",
       "normalized_catalog_id": "omurosoushouki-2",
       "volume_index": null,
       "entity_key": "ninnaji:omurosoushouki-2",
@@ -2125,7 +2125,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "shinshuuhonzou-4",
+      "base_catalog_id": "shinshuuhonzou",
       "normalized_catalog_id": "shinshuuhonzou-4",
       "volume_index": null,
       "entity_key": "ninnaji:shinshuuhonzou-4",
@@ -2144,7 +2144,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "shinshuuhonzou-12",
+      "base_catalog_id": "shinshuuhonzou",
       "normalized_catalog_id": "shinshuuhonzou-12",
       "volume_index": null,
       "entity_key": "ninnaji:shinshuuhonzou-12",

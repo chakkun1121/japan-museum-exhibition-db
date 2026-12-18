@@ -1745,7 +1745,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kaijusenjiengiemaki-1",
+      "base_catalog_id": "kaijusenjiengiemaki",
       "normalized_catalog_id": "kaijusenjiengiemaki-1",
       "volume_index": null,
       "entity_key": "kaijusenji:kaijusenjiengiemaki-1",
@@ -1762,7 +1762,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kaijusenjiengiemaki-2",
+      "base_catalog_id": "kaijusenjiengiemaki",
       "normalized_catalog_id": "kaijusenjiengiemaki-2",
       "volume_index": null,
       "entity_key": "kaijusenji:kaijusenjiengiemaki-2",
@@ -2272,7 +2272,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008717-001-000",
+      "base_catalog_id": "008717",
       "normalized_catalog_id": "008717-001-000",
       "volume_index": null,
       "entity_key": "daichiji:008717-001-000",
@@ -2289,7 +2289,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008717-002-000",
+      "base_catalog_id": "008717",
       "normalized_catalog_id": "008717-002-000",
       "volume_index": null,
       "entity_key": "daichiji:008717-002-000",
@@ -2306,7 +2306,7 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "008717-003-000",
+      "base_catalog_id": "008717",
       "normalized_catalog_id": "008717-003-000",
       "volume_index": null,
       "entity_key": "daichiji:008717-003-000",
