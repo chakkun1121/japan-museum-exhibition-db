@@ -8,7 +8,7 @@
   "default_end_date": "2009-09-27",
   "source_url": "https://www.kyuhaku.jp/exhibition/exhibition_s16.html",
   "scraped_at": "2026-12-19T08:26:50+09:00",
-  "status_note": "出品目録から読み取れた件のみ収録（目録番号 01〜16 は目視転記、17 以降はテキスト層）。未収録の目録番号: 13, 38, 42, 47, 48, 53, 54, 57, 58, 61, 64, 65。段組みに解説文が混ざり、項目を確定できなかった。",
+  "status_note": "出品目録（画像目視転記）。番号 01〜65 のうち、目録に掲載のない番号（欠番）: 13, 48, 53, 54, 57, 58, 61, 64。番号 39〜42・43〜47 の見出しは出土の区分名のため項目に含めない。収録 57件。",
   "items": [
     {
       "raw_catalog_id": null,
@@ -16,7 +16,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:瑞花双鳳八花鏡:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "瑞花双鳳八花鏡",
       "volume_or_part": null,
       "artist": null,
@@ -27,7 +27,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1面; 指定:◉",
+      "raw_note": "員数:1面",
       "list_number": "01"
     },
     {
@@ -36,7 +36,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:草花双蝶八花鏡:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "草花双蝶八花鏡",
       "volume_or_part": null,
       "artist": null,
@@ -47,7 +47,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1面; 指定:◉",
+      "raw_note": "員数:1面",
       "list_number": "02"
     },
     {
@@ -56,7 +56,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:金銅唐花文婉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "金銅唐花文婉",
       "volume_or_part": null,
       "artist": null,
@@ -67,7 +67,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:3口; 指定:◉",
+      "raw_note": "員数:3口",
       "list_number": "03"
     },
     {
@@ -76,7 +76,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀碗:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀碗",
       "volume_or_part": null,
       "artist": null,
@@ -87,7 +87,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 指定:◉",
+      "raw_note": "員数:1口",
       "list_number": "04"
     },
     {
@@ -96,7 +96,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:金銅大盤:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "金銅大盤",
       "volume_or_part": null,
       "artist": null,
@@ -107,7 +107,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 指定:◉",
+      "raw_note": "員数:1口",
       "list_number": "05"
     },
     {
@@ -116,7 +116,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀大盤:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀大盤",
       "volume_or_part": null,
       "artist": null,
@@ -127,7 +127,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 指定:◉",
+      "raw_note": "員数:1口",
       "list_number": "06"
     },
     {
@@ -136,7 +136,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:響銅盤:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "響銅盤",
       "volume_or_part": null,
       "artist": null,
@@ -147,7 +147,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2口; 指定:◉",
+      "raw_note": "員数:2口",
       "list_number": "07"
     },
     {
@@ -156,7 +156,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀匙:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀匙",
       "volume_or_part": null,
       "artist": null,
@@ -167,7 +167,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2本; 指定:◉",
+      "raw_note": "員数:2本",
       "list_number": "08"
     },
     {
@@ -176,7 +176,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀（判読困難）子:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀（判読困難）子",
       "volume_or_part": null,
       "artist": null,
@@ -187,7 +187,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 指定:◉; 目録画像から目視転記（判読困難の文字あり）",
+      "raw_note": "員数:1口; 目録画像から目視転記（判読困難の文字あり）",
       "list_number": "09"
     },
     {
@@ -196,7 +196,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:金銅唐草文脚付杯:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "金銅唐草文脚付杯",
       "volume_or_part": null,
       "artist": null,
@@ -207,7 +207,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 指定:◉",
+      "raw_note": "員数:1口",
       "list_number": "10"
     },
     {
@@ -216,7 +216,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀葛形裁文飾金具:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀葛形裁文飾金具",
       "volume_or_part": null,
       "artist": null,
@@ -227,7 +227,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1個; 指定:◉",
+      "raw_note": "員数:1個",
       "list_number": "11"
     },
     {
@@ -236,7 +236,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀大刀柄頭:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀大刀柄頭",
       "volume_or_part": null,
       "artist": null,
@@ -247,7 +247,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 指定:◉",
+      "raw_note": "員数:1口",
       "list_number": "12"
     },
     {
@@ -256,7 +256,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:水晶念珠:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶念珠",
       "volume_or_part": null,
       "artist": null,
@@ -267,7 +267,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1連; 指定:◉",
+      "raw_note": "員数:1連",
       "list_number": "14"
     },
     {
@@ -276,7 +276,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:水晶念珠親玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶念珠親玉",
       "volume_or_part": null,
       "artist": null,
@@ -287,7 +287,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:4個; 指定:◉",
+      "raw_note": "員数:4個",
       "list_number": "15"
     },
     {
@@ -296,7 +296,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:水晶丸玉・水晶面取玉・水晶碁石形玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶丸玉・水晶面取玉・水晶碁石形玉",
       "volume_or_part": null,
       "artist": null,
@@ -307,7 +307,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:94個; 指定:◉",
+      "raw_note": "員数:94個",
       "list_number": "16"
     },
     {
@@ -316,7 +316,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:琥珀念珠:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "琥珀念珠",
       "volume_or_part": null,
       "artist": null,
@@ -327,7 +327,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1連; 指定:◉",
+      "raw_note": "員数:1連",
       "list_number": "17"
     },
     {
@@ -336,7 +336,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:琥珀丸玉・琥珀面取玉・琥珀碁石形玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "琥珀丸玉・琥珀面取玉・琥珀碁石形玉",
       "volume_or_part": null,
       "artist": null,
@@ -347,7 +347,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:22個; 指定:◉",
+      "raw_note": "員数:22個",
       "list_number": "18"
     },
     {
@@ -356,7 +356,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:瑪瑙念珠:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "瑪瑙念珠",
       "volume_or_part": null,
       "artist": null,
@@ -367,7 +367,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1連; 指定:◉",
+      "raw_note": "員数:1連",
       "list_number": "19"
     },
     {
@@ -376,7 +376,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:瑪瑙丸玉・瑪瑙碁石形玉・瑪瑙面取玉・瑪瑙念珠玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "瑪瑙丸玉・瑪瑙碁石形玉・瑪瑙面取玉・瑪瑙念珠玉",
       "volume_or_part": null,
       "artist": null,
@@ -387,7 +387,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:14個; 指定:◉",
+      "raw_note": "員数:14個",
       "list_number": "20"
     },
     {
@@ -396,7 +396,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:舎利石:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "舎利石",
       "volume_or_part": null,
       "artist": null,
@@ -407,7 +407,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:22個; 指定:◉",
+      "raw_note": "員数:22個",
       "list_number": "21"
     },
     {
@@ -416,7 +416,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:黒石玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "黒石玉",
       "volume_or_part": null,
       "artist": null,
@@ -427,7 +427,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:100個; 指定:◉",
+      "raw_note": "員数:100個",
       "list_number": "22"
     },
     {
@@ -436,7 +436,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:黒水晶玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "黒水晶玉",
       "volume_or_part": null,
       "artist": null,
@@ -447,7 +447,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:6個; 指定:◉",
+      "raw_note": "員数:6個",
       "list_number": "23"
     },
     {
@@ -456,7 +456,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:青緑石玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "青緑石玉",
       "volume_or_part": null,
       "artist": null,
@@ -467,7 +467,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:7個; 指定:◉",
+      "raw_note": "員数:7個",
       "list_number": "24"
     },
     {
@@ -476,7 +476,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:水晶柱:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶柱",
       "volume_or_part": null,
       "artist": null,
@@ -487,7 +487,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2個; 指定:◉",
+      "raw_note": "員数:2個",
       "list_number": "25"
     },
     {
@@ -496,7 +496,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:水晶蓋付筒:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶蓋付筒",
       "volume_or_part": null,
       "artist": null,
@@ -507,7 +507,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1合; 指定:◉",
+      "raw_note": "員数:1合",
       "list_number": "26"
     },
     {
@@ -516,7 +516,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:水晶六角柱:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶六角柱",
       "volume_or_part": null,
       "artist": null,
@@ -527,7 +527,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1個; 指定:◉",
+      "raw_note": "員数:1個",
       "list_number": "27"
     },
     {
@@ -536,7 +536,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:琥珀櫛形:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "琥珀櫛形",
       "volume_or_part": null,
       "artist": null,
@@ -547,7 +547,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1個; 指定:◉",
+      "raw_note": "員数:1個",
       "list_number": "28"
     },
     {
@@ -556,7 +556,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:琥珀六角柱:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "琥珀六角柱",
       "volume_or_part": null,
       "artist": null,
@@ -567,7 +567,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2個; 指定:◉",
+      "raw_note": "員数:2個",
       "list_number": "29"
     },
     {
@@ -576,7 +576,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:琥珀円柱:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "琥珀円柱",
       "volume_or_part": null,
       "artist": null,
@@ -587,7 +587,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2個; 指定:◉",
+      "raw_note": "員数:2個",
       "list_number": "30"
     },
     {
@@ -596,7 +596,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:砂金:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "砂金",
       "volume_or_part": null,
       "artist": null,
@@ -607,7 +607,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1括; 指定:◉",
+      "raw_note": "員数:1括",
       "list_number": "31"
     },
     {
@@ -616,7 +616,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:金塊:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "金塊",
       "volume_or_part": null,
       "artist": null,
@@ -627,7 +627,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:10個; 指定:◉",
+      "raw_note": "員数:10個",
       "list_number": "32"
     },
     {
@@ -636,7 +636,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:延金:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "延金",
       "volume_or_part": null,
       "artist": null,
@@ -647,7 +647,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:8枚; 指定:◉",
+      "raw_note": "員数:8枚",
       "list_number": "33"
     },
     {
@@ -656,7 +656,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:金小玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "金小玉",
       "volume_or_part": null,
       "artist": null,
@@ -667,7 +667,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:5個; 指定:◉",
+      "raw_note": "員数:5個",
       "list_number": "34"
     },
     {
@@ -676,7 +676,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:銀鋌:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀鋌",
       "volume_or_part": null,
       "artist": null,
@@ -687,7 +687,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:4枚; 指定:◉",
+      "raw_note": "員数:4枚",
       "list_number": "35"
     },
     {
@@ -696,7 +696,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:和同開珎:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "和同開珎",
       "volume_or_part": null,
       "artist": null,
@@ -707,7 +707,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:134枚; 指定:◉",
+      "raw_note": "員数:134枚",
       "list_number": "36"
     },
     {
@@ -716,7 +716,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:開元通宝:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "開元通宝",
       "volume_or_part": null,
       "artist": null,
@@ -727,7 +727,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1枚; 指定:◉",
+      "raw_note": "員数:1枚",
       "list_number": "37"
     },
     {
@@ -735,8 +735,28 @@
       "base_catalog_id": null,
       "normalized_catalog_id": null,
       "volume_index": null,
+      "entity_key": "ext:東京国立博物館:開元通宝:作者不詳:1",
+      "designation": "national-treasure",
+      "title": "開元通宝",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "唐時代 8世紀",
+      "holder": "東京国立博物館",
+      "gallery": null,
+      "start_date": "2009-07-14",
+      "end_date": "2009-09-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "員数:1枚",
+      "list_number": "38"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
       "entity_key": "ext:興福寺:銀鍍金唐花文鋺:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀鍍金唐花文鋺",
       "volume_or_part": null,
       "artist": null,
@@ -747,7 +767,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2口; 指定:◉",
+      "raw_note": "員数:2口",
       "list_number": "39"
     },
     {
@@ -756,7 +776,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:銀鋺:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "銀鋺",
       "volume_or_part": null,
       "artist": null,
@@ -767,7 +787,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:7口; 指定:◉",
+      "raw_note": "員数:7口",
       "list_number": "40"
     },
     {
@@ -776,7 +796,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:水晶丸玉・水晶碁石形玉・水晶念珠玉:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "水晶丸玉・水晶碁石形玉・水晶念珠玉",
       "volume_or_part": null,
       "artist": null,
@@ -787,8 +807,28 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:10個; 指定:◉",
+      "raw_note": "員数:10個",
       "list_number": "41"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:興福寺:水晶丸玉・水晶碁石形玉・水晶念珠玉:作者不詳:1",
+      "designation": "national-treasure",
+      "title": "水晶丸玉・水晶碁石形玉・水晶念珠玉",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "奈良時代 8世紀",
+      "holder": "興福寺",
+      "gallery": null,
+      "start_date": "2009-07-14",
+      "end_date": "2009-09-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "員数:10個; 出土:興福寺中金堂鎮壇具（明治17年(1884)発見）",
+      "list_number": "42"
     },
     {
       "raw_catalog_id": null,
@@ -875,6 +915,26 @@
       "base_catalog_id": null,
       "normalized_catalog_id": null,
       "volume_index": null,
+      "entity_key": "ext:興福寺:和同開珎:作者不詳:1",
+      "designation": "none",
+      "title": "和同開珎",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "奈良時代 8世紀",
+      "holder": "興福寺",
+      "gallery": null,
+      "start_date": "2009-07-14",
+      "end_date": "2009-09-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "員数:5枚; 出土:興福寺中金堂鎮壇具（平成13年(2001)発見）",
+      "list_number": "47"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
       "entity_key": "ext:興福寺:波羅門立像 源三郎作:作者不詳:0",
       "designation": "none",
       "title": "波羅門立像 源三郎作",
@@ -896,7 +956,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:阿修羅立像（八部衆のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "阿修羅立像（八部衆のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -907,7 +967,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "50"
     },
     {
@@ -916,7 +976,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:沙羯羅立像（八部衆のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "沙羯羅立像（八部衆のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -927,7 +987,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "51"
     },
     {
@@ -936,7 +996,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:乾闥婆立像（八部衆のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "乾闥婆立像（八部衆のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -947,7 +1007,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "52"
     },
     {
@@ -956,7 +1016,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:緊那羅立像（八部衆のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "緊那羅立像（八部衆のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -967,7 +1027,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "55"
     },
     {
@@ -976,7 +1036,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:迦楼羅立像（八部衆のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "迦楼羅立像（八部衆のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -987,7 +1047,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "56"
     },
     {
@@ -996,7 +1056,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:須菩提立像（十大弟子のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "須菩提立像（十大弟子のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -1007,7 +1067,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "59"
     },
     {
@@ -1016,7 +1076,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:舎利弗立像（十大弟子のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "舎利弗立像（十大弟子のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -1027,7 +1087,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "60"
     },
     {
@@ -1036,7 +1096,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:目犍連立像（十大弟子のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "目犍連立像（十大弟子のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -1047,7 +1107,7 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "62"
     },
     {
@@ -1056,7 +1116,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:興福寺:富楼那立像（十大弟子のうち）:作者不詳:0",
-      "designation": null,
+      "designation": "national-treasure",
       "title": "富楼那立像（十大弟子のうち）",
       "volume_or_part": null,
       "artist": null,
@@ -1067,8 +1127,28 @@
       "end_date": "2009-09-27",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 指定:◉",
+      "raw_note": "員数:1軀",
       "list_number": "63"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:興福寺:富楼那立像（十大弟子のうち）:作者不詳:1",
+      "designation": "national-treasure",
+      "title": "富楼那立像（十大弟子のうち）",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "奈良時代 天平6年（734）",
+      "holder": "興福寺",
+      "gallery": null,
+      "start_date": "2009-07-14",
+      "end_date": "2009-09-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "員数:1躯",
+      "list_number": "65"
     }
   ]
 }
