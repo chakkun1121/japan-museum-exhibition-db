@@ -17,7 +17,7 @@
 
 この API に検索の入口はない（ID が分かっているものだけ引ける）。ID は次で探す。
 
-- 国宝・まほろばの絵巻の所蔵先と ID 一覧: https://raw.githubusercontent.com/chakkun1121/japan-museum-exhibition-db/main/data/holdings/works.json （約 400 KB。作品名・読み・所蔵者・ID）
+- 所蔵者ごとの作品一覧（ID・作品名・読み・指定。検索は利用側で行う）: /holders/index.json から /holders/{所蔵者}.json をたどる（東博・京博・奈良博・九博などの全作品を含む。tnm.json は約 38 MB）
 - 館の管理番号がある作品（東博の `A-12353` など）は、その番号をそのまま ID にする。全角英数字とハイフン類は半角の `-` にそろえる。
 
 ## 注意

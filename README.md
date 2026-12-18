@@ -191,21 +191,31 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 ## 所蔵先データと ID
 
-[data/holdings/works.json](data/holdings/works.json) に、国宝（美術工芸品）の所蔵先をまとめています。まほろばコレクション（奈良女子大学）掲載の絵巻も含みます。
+所蔵者ごとの作品（国宝、まほろばコレクション掲載の絵巻、模本など）は、[data/holdings/](data/holdings/) の `{所蔵者の識別子}.json` にあります。所蔵者の識別子とメタデータ（名前、別名、紐解く絵巻物の `holderId` との対応、URL）は [data/holdings/_holders.json](data/holdings/_holders.json) です。
 
 管理番号のない作品の ID は `{所蔵者の識別子}:{キー}`（`by_base_id` では `/{所蔵者}/{キー}.json`）です。
 
 | 種類 | キー | 例 |
 | --- | --- | --- |
-| 公開DBに作品IDがあるもの（`status: verified`） | その公開DBの作品ID。確認したページを `source` に記録 | `shigisan:000439-000-000`（奈良国立博物館 画像データベースの作品ID） |
+| 公開DBに作品IDがあるもの（`status: verified`） | その公開DBの作品ID。確認したページを `id_source` に記録 | `shigisan:000439-000-000`（奈良国立博物館 画像データベースの作品ID） |
 | 公開DBで確認できなかったもの（`status: unverified`） | 作品名の読みのローマ字 | `chionin:hounenshounineden` |
 | 国立文化財機構などの管理番号 | 管理番号そのもの | `tnm:A-12353` |
 
-- **親 ID**：複数巻の作品は、巻ごとの ID を持てますが、`by_base_id` では巻をまとめた親 ID で引けます。公開DBの作品ID `NNNNNN-VVV-SSS` は、先頭6桁が親です（`shigisan/000439` は信貴山縁起絵巻の3巻）。確認できていない作品の仮の巻番号つき ID `slug-N` は、`-N` を除いたものが親です。
+- **親 ID**：複数巻の作品は、巻ごとの ID（`volumes`）を持てますが、`by_base_id` では巻をまとめた親 ID で引けます。公開DBの作品ID `NNNNNN-VVV-SSS` は、先頭6桁が親です（`shigisan/000439` は信貴山縁起絵巻の3巻）。確認できていない作品の仮の巻番号つき ID `slug-N` は、`-N` を除いたものが親です。
 - **模本・写本・復元模写**も、同じ形式で、それぞれの所蔵者のキーを付けます。どの作品の派生かは、このデータベースでは扱いません（結び付けません）。
-- 対応表は [data/holdings/derived_ids.json](data/holdings/derived_ids.json)（派生物）と `data/holdings/ids_part*.json`（国宝の本体など）です。`status`（`verified` / `unverified`）と、確認した出典 `source` を持ちます。確認できなかったものは GitHub の issue に所蔵者ごとにまとめています。
-- 展示データの仮 ID（`ext:` や旧 `work:`）は `python3 scripts/holdings/apply_ids.py` で置き換えます（週次の更新でも実行します）。一覧の作り直しは [scripts/holdings/build_registry.py](scripts/holdings/build_registry.py) の冒頭を参照してください。
+- 展示データの仮 ID（`ext:`）は `python3 scripts/holdings/apply_ids.py` で、所蔵者・題名が一意に一致する作品の ID に置き換えます（週次の更新でも実行します）。新しい作品は、所蔵者のファイルに項目を足します。
 - 所蔵者の識別子は、紐解く絵巻物サイトの `holderId` に合わせています。未確認のキーは、確認できた時点で実在の ID に置き換わることがあります（その場合、旧 ID は引けなくなります）。
+
+### 所蔵者ごとの作品一覧（`dist/holders/`）
+
+利用側が作品を探すための入口です。作品名による検索は DB では行いません（表記ゆれや同名の派生品が多いため）。所蔵者ごとの一覧から、利用側が読み（`kana`）や題名で探してください。
+
+| パス | 内容 |
+| --- | --- |
+| `GET /holders/index.json` | 所蔵者の一覧（識別子、名前、作品数、一覧のパス） |
+| `GET /holders/{所蔵者}.json` | その所蔵者の作品の一覧。作品ごとに `id`、`lookup`（展示履歴の `by_base_id` のパス）、題名、読み、指定、員数など |
+
+`tnm`、`kyohaku`、`narahaku`、`kyuhaku`、`shozokan`、`nabunken`、`tobunken` は、ColBase などの作品メタデータ（`data/{機関}/metadata.json`）の全件です（東博は約 38 MB）。解説文・画像は含まず、題名・指定・員数・作者・時代・材質・法量・銘文などの事実だけです。
 
 読みのうち `kana_source` が `inferred` のものは、資料で確認していない推定です。
 
@@ -252,11 +262,11 @@ async function fetchExhibitions(normalizedCatalogId) {
 
 | データ | 出典 | 備考 |
 | --- | --- | --- |
-| 国宝の所蔵先（`data/holdings/works.json`） | 「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）。[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由 | 上の[所蔵先データと ID](#所蔵先データと-id)の「出典」を参照 |
-| まほろばコレクション掲載の絵巻（`data/holdings/mahoroba.json`） | [まほろばコレクション](https://www.nara-wu.ac.jp/aic/gdb/mahoroba/)（奈良女子大学が奈良国立博物館などと共同で公開） | 大学は公開元で、所蔵者ではありません。所蔵者は `holder` の寺社などです |
+| 国宝の所蔵先（`data/holdings/{所蔵者}.json`） | 「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）。[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由 | 上の[所蔵先データと ID](#所蔵先データと-id)と、下の「出典」を参照 |
+| まほろばコレクション掲載の絵巻（`data/holdings/{所蔵者}.json` に統合） | [まほろばコレクション](https://www.nara-wu.ac.jp/aic/gdb/mahoroba/)（奈良女子大学が奈良国立博物館などと共同で公開） | 大学は公開元で、所蔵者ではありません。所蔵者は `holder` の寺社などです |
 | 国立文化財機構などの作品メタデータ（`data/*/metadata.json`） | [ColBase](https://colbase.nich.go.jp/) の全作品一覧（東博・京博・奈良博・九博・東文研・奈文研） | 作品解説文・画像・音声は除外 |
 | 皇居三の丸尚蔵館の作品メタデータ | ColBase と皇居三の丸尚蔵館の公式サイト | `sources` で出典を区別 |
-| 読み（`kana`）の補い | `data/holdings/kana_supplement.json`（資料で確認したもの）。`kana_source` が `inferred` のものは推定 | |
+| 読み（`kana`） | 各項目の `kana`。`kana_source` が `inferred` のものは推定 | |
 
 ## dist/ の生成方法
 
