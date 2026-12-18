@@ -111,12 +111,12 @@
       "holder": "山梨・久遠寺蔵",
       "raw_catalog_id": null,
       "catalog_id": "kakeisansuizu",
-      "entity_key": "work:kakeisansuizu",
+      "entity_key": "kuonji:kenponchakushokukakeisansuizu",
       "start_date": "2009-09-15",
       "end_date": "2009-11-08",
       "date_overridden_by_note": true,
-      "base_catalog_id": "kakeisansuizu",
-      "normalized_catalog_id": "kakeisansuizu",
+      "base_catalog_id": "kenponchakushokukakeisansuizu",
+      "normalized_catalog_id": "kenponchakushokukakeisansuizu",
       "volume_index": null
     },
     {

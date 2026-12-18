@@ -1166,10 +1166,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "tetsuhoutou_430",
-      "normalized_catalog_id": "tetsuhoutou_430",
+      "base_catalog_id": "002557-000-000",
+      "normalized_catalog_id": "002557-000-000",
       "volume_index": null,
-      "entity_key": "work:tetsuhoutou_430",
+      "entity_key": "saidaiji:002557-000-000",
       "designation": "national-treasure",
       "title": "鉄宝塔",
       "volume_or_part": "1基",

@@ -1,0 +1,1408 @@
+{
+  "note": "国宝の正本 work: ID を {所蔵者の識別子}:{キー} に付け替える対応表（作品どうしの派生関係は扱わない）。所蔵者の識別子は emakimono の src/content/museum/ と emakimono/*.md の holderId に合わせ、無いものは寺社名・館名の romaji。キーは公開DBの作品IDを実際に取得して題名・所蔵者の一致を確認したものだけ status=verified。確認できなかったものは、旧キーの romaji（work: と「_番号」を除いた読み）を slug にした {所蔵者}:{slug} で status=unverified。巻ごとのIDは volumes、一括・巻不明の複数は unnumbered。scripts/holdings/apply_ids.py が展示データの旧 ID を置き換える。所蔵者不明（holder=unknown）の作品は所蔵者判明後に識別子を直す。",
+  "items": {
+    "work:amidasanzonzou_67": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:amidasanzonzou_67",
+      "note": "絹本著色阿弥陀三尊像（1幅）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:bussokuseki": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:bussokuseki",
+      "note": "仏足石（1基）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:bussokusekikahi": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:bussokusekikahi",
+      "note": "仏足跡歌碑（1基）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:denfukuokakenmunakatataishaokitsuguusaishiisekishutsudohin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:denfukuokakenmunakatataishaokitsuguusaishiisekishutsudohin",
+      "note": "伝福岡県宗像大社沖津宮祭祀遺跡出土品（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:doubanhokekyou": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:doubanhokekyou",
+      "note": "銅板法華経（33枚）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:fukuokakenmunakatataishaokitsuguusaishiisekishutsudohin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:fukuokakenmunakatataishaokitsuguusaishiisekishutsudohin",
+      "note": "福岡県宗像大社沖津宮祭祀遺跡出土品（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:hokekyou_677": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:hokekyou_677",
+      "note": "法華経巻第八（1巻）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:hokekyoukunoujikyou": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:hokekyoukunoujikyou",
+      "note": "法華経 (久能寺経)（4巻）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:houkiichinomiyakyouzukashutsudohin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:houkiichinomiyakyouzukashutsudohin",
+      "note": "伯耆一宮経塚出土品（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:isenokuniasamayamakyougaminekyouzukashutsudohin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:isenokuniasamayamakyougaminekyouzukashutsudohin",
+      "note": "伊勢国朝熊山経ケ峯経塚出土品（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:kondouononoemishiboshi": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:kondouononoemishiboshi",
+      "note": "金銅小野毛人墓誌（1面）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:koufukujikondouchindangu_858": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:koufukujikondouchindangu_858",
+      "note": "興福寺金堂鎮壇具（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:kuramaderakyouzukaibutsu": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:kuramaderakyouzukaibutsu",
+      "note": "鞍馬寺経塚遺物（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:kyuujozu": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:kyuujozu",
+      "note": "絹本著色宮女図〈／伝桓野王図〉（1幅）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:oubotsushuumakidainijuuhachi": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:oubotsushuumakidainijuuhachi",
+      "note": "王勃集巻第二十八（1巻）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:sansuizu_99": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:sansuizu_99",
+      "note": "紙本墨画淡彩山水図〈雪舟筆／〉（1幅）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:sekidou": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:sekidou",
+      "note": "石幢（1基）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:shichishitou": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:shichishitou",
+      "note": "七支刀（1口）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:suufukujitoushinsonouchihin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:suufukujitoushinsonouchihin",
+      "note": "崇福寺塔心礎納置品（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:tachi_531": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:tachi_531",
+      "note": "太刀〈銘吉平／〉（1口）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:tantou_390": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:tantou_390",
+      "note": "短刀〈銘国光／〉（1口）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:toudaijikondouchindangu": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:toudaijikondouchindangu",
+      "note": "東大寺金堂鎭壇具（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:wakanroueishuu_12113": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:wakanroueishuu_12113",
+      "note": "和漢朗詠集（唐紙）（2帖）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:yamatonokunioubaraderasanjuunotoufusebachi": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:yamatonokunioubaraderasanjuunotoufusebachi",
+      "note": "大和国粟原寺三重塔伏鉢（1箇）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:yashokuroudaizu": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:yashokuroudaizu",
+      "note": "紙本墨画淡彩夜色楼台図〈与謝蕪村筆／〉（1幅）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:fukuokakenhirabaruhoukeishuukouboshutsudohin": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:fukuokakenhirabaruhoukeishuukouboshutsudohin",
+      "note": "福岡県平原方形周溝墓出土品（一括）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:gunmakenwatanukikannonyamakofunshutsudohin": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:gunmakenwatanukikannonyamakofunshutsudohin",
+      "note": "群馬県綿貫観音山古墳出土品（一括）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:katana_511": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:katana_511",
+      "note": "刀〈金象嵌銘正宗本阿花押／本多中務所持〉（名物中務正宗）（1口）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:kegonkyouongi": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:kegonkyouongi",
+      "note": "華厳経音義〈巻上下／〉（2巻）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:kongoujoudaranikyou": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:kongoujoudaranikyou",
+      "note": "金剛場陀羅尼経（1巻）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:musashisakitamainariyamakofunshutsudohin": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:musashisakitamainariyamakofunshutsudohin",
+      "note": "武蔵埼玉稲荷山古墳出土品（一括）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:narakenfujinokikofunshutsudohin": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:narakenfujinokikofunshutsudohin",
+      "note": "奈良県藤ノ木古墳出土品（一括）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:sesetsushinshomakidairokuzankan_583": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:sesetsushinshomakidairokuzankan_583",
+      "note": "世説新書巻第六残巻（1巻）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:shimanekenkamoiwakuraisekishutsudodoutaku": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:shimanekenkamoiwakuraisekishutsudodoutaku",
+      "note": "島根県加茂岩倉遺跡出土銅鐸（39口）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:shimanekenkoujindaniisekishutsudohin": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:shimanekenkoujindaniisekishutsudohin",
+      "note": "島根県荒神谷遺跡出土品（一括）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:soukousoushokisoubunshuujo": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:soukousoushokisoubunshuujo",
+      "note": "宋高宗書徽宗文集序（1巻）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:tachi_295": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:tachi_295",
+      "note": "太刀〈銘久国／〉（1口）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:tachi_333": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:tachi_333",
+      "note": "太刀〈銘正恒／〉（1口）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:tachi_528": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:tachi_528",
+      "note": "太刀〈銘正恒／〉（1口）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:tagajouhi": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:tagajouhi",
+      "note": "多賀城碑〈天平宝字六年十二月一日／〉（1基）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:tantou_365": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:tantou_365",
+      "note": "短刀〈無銘貞宗（名物寺沢貞宗）／〉（1口）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:wakanroueishuu_12062": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:wakanroueishuu_12062",
+      "note": "和漢朗詠集（雲紙）（2巻）、所蔵者 国（文化庁）。展示データ未使用。"
+    },
+    "work:akajinijuudasukihanamonnishikikobukuro": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:akajinijuudasukihanamonnishikikobukuro",
+      "note": "一、赤地二重襷花文錦小袋（1合）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:daibirushanajoubutsujinpenkajikyou": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:daibirushanajoubutsujinpenkajikyou",
+      "note": "大毘遮那成佛神変加持経（7巻）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:juunitenzou_66": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:juunitenzou_66",
+      "note": "絹本著色十二天像（12幅）、所蔵者 西大寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kondouhoujugatasharitou": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:kondouhoujugatasharitou",
+      "note": "一、金銅宝珠形舎利塔（1基）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:kondouhoutou": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:kondouhoutou",
+      "note": "一、金銅宝塔（1基）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:kondousukashiborisharitou": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:kondousukashiborisharitou",
+      "note": "金銅透彫舎利塔（1基）、所蔵者 西大寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kondoutsutsugatayouki": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:kondoutsutsugatayouki",
+      "note": "一、金銅筒形容器（1基）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:konkoumyousaishououkyou": {
+      "holder": "saidaiji",
+      "status": "verified",
+      "unnumbered": [
+        "saidaiji:000467-001-000",
+        "saidaiji:000467-002-000",
+        "saidaiji:000467-003-000",
+        "saidaiji:000467-004-000",
+        "saidaiji:000467-005-000",
+        "saidaiji:000467-006-000",
+        "saidaiji:000467-007-000",
+        "saidaiji:000467-008-000",
+        "saidaiji:000467-009-000",
+        "saidaiji:000467-010-000"
+      ],
+      "source": "https://imagedb.narahaku.go.jp/000467-001-000.html ほか 000467-010-000.html（確認 2026-12-18）。002〜009 は同じ検索結果一覧で確認",
+      "note": "「金光明最勝王経（巻第一〜十）（百済豊虫願経）」、所蔵者 西大寺、10巻。展示データは巻番号なしの一括のため unnumbered で10件に展開（AGENT.md 4.1 のケースC）。"
+    },
+    "work:mokuzoueisonzazou": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:mokuzoueisonzazou",
+      "note": "木造叡尊坐像〈善春作／〉（1躯）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:sharibyou": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:sharibyou",
+      "note": "舎利瓶（5具）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:suishougorintou_495": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:suishougorintou_495",
+      "note": "一、水晶五輪塔〈赤地錦小袋共／〉（1基）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:suishougorintou_496": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:suishougorintou_496",
+      "note": "一、水晶五輪塔（織物縫合小裹共）（1基）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:tetsuhoutou_430": {
+      "holder": "saidaiji",
+      "status": "verified",
+      "id": "saidaiji:002557-000-000",
+      "source": "https://imagedb.narahaku.go.jp/002557-000-000.html（確認 2026-12-18）",
+      "note": "奈良国立博物館 画像データベースの「鉄宝塔」（国宝・所蔵者 西大寺・奈良博寄託）。題名・所蔵者一致。展示データでは旧 ID 1件。"
+    },
+    "work:zounainounyuuhin": {
+      "holder": "saidaiji",
+      "status": "unverified",
+      "id": "saidaiji:zounainounyuuhin",
+      "note": "像内納入品（員数不明）、所蔵者 西大寺。展示データ未使用。"
+    },
+    "work:bonshou_337": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:bonshou_337",
+      "note": "梵鐘（1口）、所蔵者 神護寺。展示データ未使用。"
+    },
+    "work:denfujiwaramitsuyoshizou": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:denfujiwaramitsuyoshizou",
+      "note": "絹本著色伝藤原光能像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:dentairanoshigemorizou": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:dentairanoshigemorizou",
+      "note": "絹本著色伝平重盛像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kanjourekimei": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:kanjourekimei",
+      "note": "潅頂歴名〈弘法大師筆／〉（1巻）、所蔵者 神護寺。展示データ未使用。"
+    },
+    "work:minamotonoyoritomozou": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:minamotonoyoritomozou",
+      "note": "絹本著色伝源頼朝像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:mokuzougodaikokuuzoubosatsuzazou": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:mokuzougodaikokuuzoubosatsuzazou",
+      "note": "木造五大虚空蔵菩薩坐像（多宝塔安置）（5躯）、所蔵者 神護寺。展示データ未使用。"
+    },
+    "work:mokuzouyakushinyorairyuuzou_164": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:mokuzouyakushinyorairyuuzou_164",
+      "note": "木造薬師如来立像（本堂安置）（1躯）、所蔵者 神護寺。展示データ未使用。"
+    },
+    "work:mongakushijuugokajoukishoumon": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:mongakushijuugokajoukishoumon",
+      "note": "文覚四十五箇条起請文〈藤原忠親筆／〉（1巻）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:ryoukaimandarazu": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:ryoukaimandarazu",
+      "note": "紫綾金銀泥絵両界曼荼羅図〈／（高雄曼荼羅）〉（2幅）、所蔵者 神護寺。展示データ未使用。"
+    },
+    "work:senzuibyoubu": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:senzuibyoubu",
+      "note": "絹本著色山水屏風〈／六曲屏風〉（一隻）、所蔵者 神護寺。展示データ未使用。"
+    },
+    "work:shakanyoraizou": {
+      "holder": "jingoji",
+      "status": "unverified",
+      "id": "jingoji:shakanyoraizou",
+      "note": "絹本著色釈迦如来像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:ecchuunokunikansounoukokukoutaikizankan": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:ecchuunokunikansounoukokukoutaikizankan",
+      "note": "越中国官倉納穀交替記残巻（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:enryakukoutaishiki": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:enryakukoutaishiki",
+      "note": "延暦交替式（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:gyokuhenmakidainijuunana_617": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:gyokuhenmakidainijuunana_617",
+      "note": "玉篇巻第廿七〈後半／〉（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:kanjo": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:kanjo",
+      "note": "漢書〈高帝紀下、列伝第四残巻／〉（2巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:shakumakaenron": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:shakumakaenron",
+      "note": "釈摩訶衍論（5帖）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:shikimakidaikyuujuurokukyuujuunanazankan": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:shikimakidaikyuujuurokukyuujuunanazankan",
+      "note": "史記巻第九十六、九十七残巻（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:shunjuukyoudenshikkaimakidainijuurokuzankan": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:shunjuukyoudenshikkaimakidainijuurokuzankan",
+      "note": "春秋経伝集解巻第廿六残巻（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:shunyuunaikuhitsushougyou": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:shunyuunaikuhitsushougyou",
+      "note": "淳祐内供筆聖教（薫聖教）（83巻・１帖）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:shuujuukyoudenshikkaimakidainijuukyuuzankan": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:shuujuukyoudenshikkaimakidainijuukyuuzankan",
+      "note": "春秋経伝集解巻第廿九残巻（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:suounokunikugagungugagouengihachinenkosekizankan": {
+      "holder": "ishiyamadera",
+      "status": "unverified",
+      "id": "ishiyamadera:suounokunikugagungugagouengihachinenkosekizankan",
+      "note": "周防国玖珂郡玖珂郷延喜八年戸籍残巻（1巻）、所蔵者 石山寺。展示データ未使用。"
+    },
+    "work:byoubudodai": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:byoubudodai",
+      "note": "屏風土代〈小野道風筆/〉（1巻）、所蔵者 国（文化庁保管）。展示データ未使用。"
+    },
+    "work:doushokusaie": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:doushokusaie",
+      "note": "絹本著色動植綵絵〈伊藤若冲筆／〉（三十幅）、所蔵者 国（文化庁保管）。展示データ未使用。"
+    },
+    "work:karajishizu": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:karajishizu",
+      "note": "紙本金地著色唐獅子図〈狩野永徳筆／六曲屛風〉（一隻）、所蔵者 国（文化庁保管）。展示データ未使用。"
+    },
+    "work:kasugagongengenkie": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "volumes": {
+        "1": "bunkacho:kasugagongengenkie-1",
+        "2": "bunkacho:kasugagongengenkie-2",
+        "3": "bunkacho:kasugagongengenkie-3",
+        "4": "bunkacho:kasugagongengenkie-4",
+        "5": "bunkacho:kasugagongengenkie-5",
+        "6": "bunkacho:kasugagongengenkie-6",
+        "7": "bunkacho:kasugagongengenkie-7",
+        "8": "bunkacho:kasugagongengenkie-8",
+        "9": "bunkacho:kasugagongengenkie-9",
+        "10": "bunkacho:kasugagongengenkie-10",
+        "11": "bunkacho:kasugagongengenkie-11",
+        "12": "bunkacho:kasugagongengenkie-12",
+        "13": "bunkacho:kasugagongengenkie-13",
+        "14": "bunkacho:kasugagongengenkie-14",
+        "15": "bunkacho:kasugagongengenkie-15",
+        "16": "bunkacho:kasugagongengenkie-16",
+        "17": "bunkacho:kasugagongengenkie-17",
+        "18": "bunkacho:kasugagongengenkie-18",
+        "19": "bunkacho:kasugagongengenkie-19",
+        "20": "bunkacho:kasugagongengenkie-20"
+      },
+      "note": "絹本著色春日権現験記絵〈高階隆兼筆／〉（二十巻）、所蔵者 国（文化庁保管）。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:manyoushuumakinodainidaiyonzankankanazawabonfujiwaranosadanobuhitsusaisen": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:manyoushuumakinodainidaiyonzankankanazawabonfujiwaranosadanobuhitsusaisen",
+      "note": "万葉集巻第二、第四残巻（金沢本）〈藤原定信筆／彩牋〉 附 浦景蒔絵冊子箱 桐冊子箱 宝永丁亥仲春望日前田綱紀箱書（2帖）、所蔵者 国（文化庁保管）。展示データ未使用。"
+    },
+    "work:moukoshuuraiekotoba": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "volumes": {
+        "1": "bunkacho:moukoshuuraiekotoba-1",
+        "2": "bunkacho:moukoshuuraiekotoba-2"
+      },
+      "unnumbered": [
+        "bunkacho:moukoshuuraiekotoba-1",
+        "bunkacho:moukoshuuraiekotoba-2"
+      ],
+      "note": "紙本著色蒙古襲来絵詞（二巻）、所蔵者 国（文化庁保管）。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数二巻。展示データは一括（bare）と -0・-1 が混在。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:sarashinanikki": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:sarashinanikki",
+      "note": "更級日記〈藤原定家筆／〉 附 波に月蒔絵冊子箱（1帖）、所蔵者 国（文化庁保管）。展示データ未使用。"
+    },
+    "work:souranjou": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "id": "bunkacho:souranjou",
+      "note": "喪乱帖〈原跡王羲之／〉（1幅）、所蔵者 国（文化庁保管）。展示データ未使用。"
+    },
+    "work:kanshitsuganjinwajouzazou": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:kanshitsuganjinwajouzazou",
+      "note": "乾漆鑑真和上坐像（開山堂安置）（1躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:kanshitsurushanabutsuzazou": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:kanshitsurushanabutsuzazou",
+      "note": "乾漆盧舎那仏坐像（金堂安置）（1躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:mokushinkanshitsusenjukannonryuuzou": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:mokushinkanshitsusenjukannonryuuzou",
+      "note": "木心乾漆千手観音立像（金堂安置）（1躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:mokushinkanshitsuyakushinyorairyuuzou": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:mokushinkanshitsuyakushinyorairyuuzou",
+      "note": "木心乾漆薬師如来立像（金堂安置）（1躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:mokuzoubontentaishakutenryuuzou": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:mokuzoubontentaishakutenryuuzou",
+      "note": "木造〈梵天／帝釈天〉立像（所在金堂）（2躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:mokuzoushitennouryuuzou_234": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:mokuzoushitennouryuuzou_234",
+      "note": "木造四天王立像（所在金堂）（4躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:mokuzouyakushinyorairyuuzou_4023": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:mokuzouyakushinyorairyuuzou_4023",
+      "note": "木造薬師如来立像 木造伝衆宝王菩薩立像 木造伝獅子吼菩薩立像 木造伝大自在王菩薩立像 木造二天王立像（1躯 1躯 1躯 1躯 2躯）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:shariuyouki": {
+      "holder": "toshodaiji",
+      "status": "unverified",
+      "id": "toshodaiji:shariuyouki",
+      "note": "舎利容器（員数不明）、所蔵者 唐招提寺。展示データ未使用。"
+    },
+    "work:tachi_305": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tachi_305",
+      "note": "太刀〈銘筑州住左（江雪左文字）／〉（1口）、所蔵者 福山市。展示データ未使用。"
+    },
+    "work:tachi_329": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tachi_329",
+      "note": "太刀〈銘正恒／〉（1口）、所蔵者 福山市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tachi_383": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tachi_383",
+      "note": "太刀〈銘則房／〉（1口）、所蔵者 福山市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tachi_411": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tachi_411",
+      "note": "太刀〈銘国宗／〉（1口）、所蔵者 福山市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tachi_455": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tachi_455",
+      "note": "太刀〈銘吉房／〉（1口）、所蔵者 福山市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tantou_292": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tantou_292",
+      "note": "短刀〈銘国光（名物会津新藤五）／〉（1口）、所蔵者 福山市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tantou_364": {
+      "holder": "fukuyama",
+      "status": "unverified",
+      "id": "fukuyama:tantou_364",
+      "note": "短刀〈銘左／筑州住〉（1口）、所蔵者 福山市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:harimanokunifudoki": {
+      "holder": "tenri",
+      "status": "verified",
+      "id": "tenri:005550-000-000",
+      "source": "https://imagedb.narahaku.go.jp/005550-000-000.html（確認 2026-12-18）",
+      "note": "奈良博画像DBの「播磨国風土記」（国宝・所蔵者 天理大学附属天理図書館）。題名・所蔵者一致。"
+    },
+    "work:nankaikikinaihouden": {
+      "holder": "tenri",
+      "status": "unverified",
+      "id": "tenri:nankaikikinaihouden",
+      "note": "南海寄帰内法伝〈巻第一、第二／〉（1巻）、所蔵者 学校法人天理大学。展示データ未使用。"
+    },
+    "work:nihonshokijindaikan": {
+      "holder": "tenri",
+      "status": "unverified",
+      "id": "tenri:nihonshokijindaikan",
+      "note": "日本書紀神代巻〈上下／（吉田本）〉（2巻）、所蔵者 学校法人天理大学。展示データ未使用。"
+    },
+    "work:ruijuumyougishou": {
+      "holder": "tenri",
+      "status": "unverified",
+      "id": "tenri:ruijuumyougishou",
+      "note": "類聚名義抄（11帖）、所蔵者 学校法人天理大学。展示データ未使用。"
+    },
+    "work:souhanryuuboutokubunshuu": {
+      "holder": "tenri",
+      "status": "unverified",
+      "id": "tenri:souhanryuuboutokubunshuu",
+      "note": "宋版劉夢得文集（12冊）、所蔵者 学校法人天理大学。展示データ未使用。"
+    },
+    "work:soukanbonouyoubunchuukoushuu": {
+      "holder": "tenri",
+      "status": "unverified",
+      "id": "tenri:soukanbonouyoubunchuukoushuu",
+      "note": "宋刊本欧陽文忠公集（金沢文庫本）（39冊）、所蔵者 学校法人天理大学。展示データ未使用。"
+    },
+    "work:daitoukokushizou": {
+      "holder": "daitokuji",
+      "status": "unverified",
+      "id": "daitokuji:daitoukokushizou",
+      "note": "絹本著色大燈国師像（1幅）、所蔵者 大徳寺。展示データ未使用。"
+    },
+    "work:enkakuzu": {
+      "holder": "daitokuji",
+      "status": "unverified",
+      "id": "daitokuji:enkakuzu",
+      "note": "絹本墨画淡彩猿鶴図〈牧谿筆／〉（3幅）、所蔵者 大徳寺。展示データ未使用。"
+    },
+    "work:godaigotennoushinkanokibumi": {
+      "holder": "daitokuji",
+      "status": "unverified",
+      "id": "daitokuji:godaigotennoushinkanokibumi",
+      "note": "後醍醐天皇宸翰御置文〈／元弘三年八月廿四日〉（1幅）、所蔵者 大徳寺。展示データ未使用。"
+    },
+    "work:kannonzu": {
+      "holder": "daitokuji",
+      "status": "unverified",
+      "id": "daitokuji:kannonzu",
+      "note": "絹本墨画淡彩観音図〈牧谿筆／〉（1幅）、所蔵者 大徳寺。展示データ未使用。"
+    },
+    "work:kidouchigubokuseki": {
+      "holder": "daitokuji",
+      "status": "unverified",
+      "id": "daitokuji:kidouchigubokuseki",
+      "note": "虚堂智愚墨蹟〈達磨忌拈香語／〉（1幅）、所蔵者 大徳寺。展示データ未使用。"
+    },
+    "work:gosenwakashuu": {
+      "holder": "reizei",
+      "status": "unverified",
+      "id": "reizei:gosenwakashuu",
+      "note": "後撰和歌集〈藤原定家筆／〉（1帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kokinwakashuu_775": {
+      "holder": "reizei",
+      "status": "unverified",
+      "id": "reizei:kokinwakashuu_775",
+      "note": "古今和歌集〈藤原定家筆／〉（1帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:koraifuuteishou": {
+      "holder": "reizei",
+      "status": "unverified",
+      "id": "reizei:koraifuuteishou",
+      "note": "古来風躰抄〈上下（初撰本）／自筆本〉（2帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:meigetsuki": {
+      "holder": "reizei",
+      "status": "unverified",
+      "id": "reizei:meigetsuki",
+      "note": "明月記〈自筆本／〉（58巻、1幅）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:shuuigusou": {
+      "holder": "reizei",
+      "status": "unverified",
+      "id": "reizei:shuuigusou",
+      "note": "拾遺愚草〈上中下／自筆本〉（3帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データ未使用。"
+    },
+    "work:kobunshousho": {
+      "holder": "toyobunko",
+      "status": "unverified",
+      "id": "toyobunko:kobunshousho",
+      "note": "古文尚書〈巻第三、第五、第十二／〉（1巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。"
+    },
+    "work:monzenshicchuu_720": {
+      "holder": "toyobunko",
+      "status": "unverified",
+      "id": "toyobunko:monzenshicchuu_720",
+      "note": "文選集注（7巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。"
+    },
+    "work:moushi": {
+      "holder": "toyobunko",
+      "status": "unverified",
+      "id": "toyobunko:moushi",
+      "note": "毛詩〈巻第六残巻／〉（1巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。"
+    },
+    "work:shiki_654": {
+      "holder": "toyobunko",
+      "status": "unverified",
+      "id": "toyobunko:shiki_654",
+      "note": "史記〈夏本紀第二、秦本紀第五／（高山寺本）〉（2巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。"
+    },
+    "work:shuunjuukyoudenshikkaimakidaijuu": {
+      "holder": "toyobunko",
+      "status": "unverified",
+      "id": "toyobunko:shuunjuukyoudenshikkaimakidaijuu",
+      "note": "春秋経伝集解巻第十（1巻）、所蔵者 公益財団法人東洋文庫。展示データ未使用。"
+    },
+    "work:bosatsushotaikyou": {
+      "holder": "chionin",
+      "status": "unverified",
+      "id": "chionin:bosatsushotaikyou",
+      "note": "菩薩処胎経（5帖）、所蔵者 知恩院。展示データ未使用。"
+    },
+    "work:dairoutankyou": {
+      "holder": "chionin",
+      "status": "unverified",
+      "id": "chionin:dairoutankyou",
+      "note": "大楼炭経〈巻第三／〉（1冊）、所蔵者 知恩院。展示データ未使用。"
+    },
+    "work:hounenshounineden": {
+      "holder": "chionin",
+      "status": "unverified",
+      "volumes": {
+        "1": "chionin:hounenshounineden-1",
+        "2": "chionin:hounenshounineden-2",
+        "3": "chionin:hounenshounineden-3",
+        "4": "chionin:hounenshounineden-4",
+        "5": "chionin:hounenshounineden-5",
+        "6": "chionin:hounenshounineden-6",
+        "7": "chionin:hounenshounineden-7",
+        "8": "chionin:hounenshounineden-8",
+        "9": "chionin:hounenshounineden-9",
+        "10": "chionin:hounenshounineden-10",
+        "11": "chionin:hounenshounineden-11",
+        "12": "chionin:hounenshounineden-12",
+        "13": "chionin:hounenshounineden-13",
+        "14": "chionin:hounenshounineden-14",
+        "15": "chionin:hounenshounineden-15",
+        "16": "chionin:hounenshounineden-16",
+        "17": "chionin:hounenshounineden-17",
+        "18": "chionin:hounenshounineden-18",
+        "19": "chionin:hounenshounineden-19",
+        "20": "chionin:hounenshounineden-20",
+        "21": "chionin:hounenshounineden-21",
+        "22": "chionin:hounenshounineden-22",
+        "23": "chionin:hounenshounineden-23",
+        "24": "chionin:hounenshounineden-24",
+        "25": "chionin:hounenshounineden-25",
+        "26": "chionin:hounenshounineden-26",
+        "27": "chionin:hounenshounineden-27",
+        "28": "chionin:hounenshounineden-28",
+        "29": "chionin:hounenshounineden-29",
+        "30": "chionin:hounenshounineden-30",
+        "31": "chionin:hounenshounineden-31",
+        "32": "chionin:hounenshounineden-32",
+        "33": "chionin:hounenshounineden-33",
+        "34": "chionin:hounenshounineden-34",
+        "35": "chionin:hounenshounineden-35",
+        "36": "chionin:hounenshounineden-36",
+        "37": "chionin:hounenshounineden-37",
+        "38": "chionin:hounenshounineden-38",
+        "39": "chionin:hounenshounineden-39",
+        "40": "chionin:hounenshounineden-40",
+        "41": "chionin:hounenshounineden-41",
+        "42": "chionin:hounenshounineden-42",
+        "43": "chionin:hounenshounineden-43",
+        "44": "chionin:hounenshounineden-44",
+        "45": "chionin:hounenshounineden-45",
+        "46": "chionin:hounenshounineden-46",
+        "47": "chionin:hounenshounineden-47",
+        "48": "chionin:hounenshounineden-48"
+      },
+      "note": "紙本著色法然上人絵伝〈／詞伏見天皇外 七筆〉（48巻）、所蔵者 知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:jouguushoutokuhououteisetsu": {
+      "holder": "chionin",
+      "status": "verified",
+      "id": "chionin:000329-000-000",
+      "source": "https://imagedb.narahaku.go.jp/000329-000-000.html（確認 2026-12-18）",
+      "note": "奈良博画像DBの「上宮聖徳法王帝説」（国宝・所蔵者 知恩院）。題名・所蔵者一致。"
+    },
+    "work:dentaishakutenmandarazu": {
+      "holder": "muroji",
+      "status": "unverified",
+      "id": "muroji:dentaishakutenmandarazu",
+      "note": "板絵著色伝帝釈天曼荼羅図（金堂来迎壁）（1面）、所蔵者 室生寺。展示データ未使用。"
+    },
+    "work:mokuzoujuuichimenkannonryuuzou_224": {
+      "holder": "muroji",
+      "status": "unverified",
+      "id": "muroji:mokuzoujuuichimenkannonryuuzou_224",
+      "note": "木造十一面観音立像（所在金堂）（1躯）、所蔵者 室生寺。展示データ未使用。"
+    },
+    "work:mokuzoushakanyorairyuuzou_206": {
+      "holder": "muroji",
+      "status": "unverified",
+      "id": "muroji:mokuzoushakanyorairyuuzou_206",
+      "note": "木造釈迦如来立像（金堂安置）（1躯）、所蔵者 室生寺。展示データ未使用。"
+    },
+    "work:mokuzoushakanyoraizazou": {
+      "holder": "muroji",
+      "status": "unverified",
+      "id": "muroji:mokuzoushakanyoraizazou",
+      "note": "木造釈迦如来坐像（1躯）、所蔵者 室生寺。展示データ未使用。"
+    },
+    "work:koshinpourui_477": {
+      "holder": "tsurugaoka",
+      "status": "unverified",
+      "id": "tsurugaoka:koshinpourui_477",
+      "note": "古神宝類（員数不明）、所蔵者 鶴岡八幡宮。展示データ未使用。"
+    },
+    "work:koshinpourui_478": {
+      "holder": "tsurugaoka",
+      "status": "unverified",
+      "id": "tsurugaoka:koshinpourui_478",
+      "note": "古神宝類（員数不明）、所蔵者 鶴岡八幡宮。展示データ未使用。"
+    },
+    "work:magakinikikuradenmakiesuzuribako": {
+      "holder": "tsurugaoka",
+      "status": "verified",
+      "id": "tsurugaoka:007588-000-000",
+      "source": "https://imagedb.narahaku.go.jp/007588-000-000.html（確認 2026-12-18）",
+      "note": "奈良博画像DBの「籬菊螺鈿蒔絵硯箱」（国宝・所蔵者 鶴岡八幡宮）。題名・所蔵者一致。"
+    },
+    "work:tachi_334": {
+      "holder": "tsurugaoka",
+      "status": "unverified",
+      "id": "tsurugaoka:tachi_334",
+      "note": "太刀〈銘正恒／〉（1口）、所蔵者 鶴岡八幡宮。展示データ未使用。"
+    },
+    "work:bonshou_487": {
+      "holder": "taimadera",
+      "status": "unverified",
+      "id": "taimadera:bonshou_487",
+      "note": "梵鐘（1口）、所蔵者 當麻寺。展示データ未使用。"
+    },
+    "work:taimamandarazushi": {
+      "holder": "taimadera",
+      "status": "unverified",
+      "id": "taimadera:taimamandarazushi",
+      "note": "当麻曼荼羅厨子（1基）、所蔵者 當麻寺。展示データ未使用。"
+    },
+    "work:tsuzureoritaimamandarazu": {
+      "holder": "taimadera",
+      "status": "unverified",
+      "id": "taimadera:tsuzureoritaimamandarazu",
+      "note": "綴織当麻曼荼羅図（1幅）、所蔵者 當麻寺。展示データ未使用。"
+    },
+    "work:iroefujibanamonchatsubo": {
+      "holder": "sekaikyusei",
+      "status": "unverified",
+      "id": "sekaikyusei:iroefujibanamonchatsubo",
+      "note": "色絵藤花文茶壺〈仁清作／〉（1口）、所蔵者 世界救世教。展示データ未使用。"
+    },
+    "work:kouhakubaizu": {
+      "holder": "sekaikyusei",
+      "status": "unverified",
+      "id": "sekaikyusei:kouhakubaizu",
+      "note": "紙本金地著色紅白梅図〈尾形光琳筆／二曲屏風〉（一双）、所蔵者 世界救世教。展示データ未使用。"
+    },
+    "work:tekagamikanbokujou": {
+      "holder": "sekaikyusei",
+      "status": "unverified",
+      "id": "sekaikyusei:tekagamikanbokujou",
+      "note": "手鑑「翰墨城」（三百十一葉）（1帖）、所蔵者 世界救世教。展示データ未使用。"
+    },
+    "work:kondoufujiwaranomichinagakyouzutsu": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:kondoufujiwaranomichinagakyouzutsu",
+      "note": "金銅藤原道長経筒（1口）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:kondouinanooomurakotsuzouki": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:kondouinanooomurakotsuzouki",
+      "note": "金銅威奈大村骨蔵器（1合）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:narakenkinpusenjikyouzukashutsudohin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:narakenkinpusenjikyouzukashutsudohin",
+      "note": "奈良県金峯山経塚出土品（一括）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:akaitoodoshiyoroi_408": {
+      "holder": "kushibiki",
+      "status": "unverified",
+      "id": "kushibiki:akaitoodoshiyoroi_408",
+      "note": "赤絲威鎧〈兜、大袖付／〉（1領）、所蔵者 櫛引八幡宮。展示データ未使用。"
+    },
+    "work:shiroitoodoshitsumatoriyoroi": {
+      "holder": "kushibiki",
+      "status": "unverified",
+      "id": "kushibiki:shiroitoodoshitsumatoriyoroi",
+      "note": "白絲威褄取鎧〈兜、大袖付／〉（1領）、所蔵者 櫛引八幡宮。展示データ未使用。"
+    },
+    "work:bandainagonekotoba": {
+      "holder": "idemitsu",
+      "status": "unverified",
+      "volumes": {
+        "1": "idemitsu:bandainagonekotoba-1",
+        "2": "idemitsu:bandainagonekotoba-2",
+        "3": "idemitsu:bandainagonekotoba-3"
+      },
+      "unnumbered": [
+        "idemitsu:bandainagonekotoba-1",
+        "idemitsu:bandainagonekotoba-2",
+        "idemitsu:bandainagonekotoba-3"
+      ],
+      "note": "紙本著色伴大納言絵詞（3巻）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数3巻。展示データは -0（一括）と -1〜-3 が混在。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tekagamiminuyonotomo": {
+      "holder": "idemitsu",
+      "status": "unverified",
+      "volumes": {
+        "1": "idemitsu:tekagamiminuyonotomo-1",
+        "2": "idemitsu:tekagamiminuyonotomo-2"
+      },
+      "unnumbered": [
+        "idemitsu:tekagamiminuyonotomo-1",
+        "idemitsu:tekagamiminuyonotomo-2"
+      ],
+      "note": "手鑑「見ぬ世の友」（二百二十九葉）（2帖）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数2帖。展示データは -0（一括）のため unnumbered で展開。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:daihatsunehangyoushuuge_764": {
+      "holder": "hakutsuru",
+      "status": "unverified",
+      "id": "hakutsuru:daihatsunehangyoushuuge_764",
+      "note": "大般涅槃経集解（71巻）、所蔵者 財団法人白鶴美術館。展示データ未使用。"
+    },
+    "work:kengukyouzankan_763": {
+      "holder": "hakutsuru",
+      "status": "unverified",
+      "id": "hakutsuru:kengukyouzankan_763",
+      "note": "賢愚経残巻（大聖武）（2巻）、所蔵者 財団法人白鶴美術館。展示データ未使用。"
+    },
+    "work:eingakyou_113": {
+      "holder": "geidai",
+      "status": "unverified",
+      "id": "geidai:eingakyou_113",
+      "note": "紙本著色絵因果経〈巻第四下／〉（1巻）、所蔵者 国立大学法人東京芸術大学。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数1巻。展示データは -0 のため unnumbered の1件として扱う。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kanzeonjishizaichou": {
+      "holder": "geidai",
+      "status": "unverified",
+      "id": "geidai:kanzeonjishizaichou",
+      "note": "観世音寺資財帳（3巻）、所蔵者 国立大学法人東京芸術大学。展示データ未使用。"
+    },
+    "work:fuushishinbokuseki": {
+      "holder": "tokiwayama",
+      "status": "unverified",
+      "id": "tokiwayama:fuushishinbokuseki",
+      "note": "馮子振墨蹟〈画跋／〉（1幅）、所蔵者 公益財団法人常盤山文庫。展示データ未使用。"
+    },
+    "work:seisetsushouchoubokuseki": {
+      "holder": "tokiwayama",
+      "status": "unverified",
+      "id": "tokiwayama:seisetsushouchoubokuseki",
+      "note": "清拙正澄墨蹟〈遺偈／暦応二年正月十七日〉（1幅）、所蔵者 公益財団法人常盤山文庫。展示データ未使用。"
+    },
+    "work:goudatennoushinkankouboudaishiden": {
+      "holder": "daikakuji",
+      "status": "unverified",
+      "id": "daikakuji:goudatennoushinkankouboudaishiden",
+      "note": "後宇多天皇宸翰弘法大師伝（絹本）（1幅）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:goudatennoushinkanoteinyuigou": {
+      "holder": "daikakuji",
+      "status": "unverified",
+      "id": "daikakuji:goudatennoushinkanoteinyuigou",
+      "note": "後宇多天皇宸翰御手印遺告（1巻）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kanshinjiengishizaichou": {
+      "holder": "kanshinji",
+      "status": "unverified",
+      "id": "kanshinji:kanshinjiengishizaichou",
+      "note": "観心寺縁起資財帳（1巻）、所蔵者 観心寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:mokuzounyorinkannonzazou": {
+      "holder": "kanshinji",
+      "status": "unverified",
+      "id": "kanshinji:mokuzounyorinkannonzazou",
+      "note": "木造如意輪観音坐像（金堂安置）（1躯）、所蔵者 観心寺。展示データ未使用。"
+    },
+    "work:katanakurodachikuzennokami": {
+      "holder": "fukuokashi",
+      "status": "unverified",
+      "id": "fukuokashi:katanakurodachikuzennokami",
+      "note": "刀〈金象嵌銘長谷部国重本阿花押（名物へし切長谷部）／黒田筑前守〉（1口）、所蔵者 福岡市。展示データ未使用。"
+    },
+    "work:tachi_330": {
+      "holder": "fukuokashi",
+      "status": "unverified",
+      "id": "fukuokashi:tachi_330",
+      "note": "太刀〈無銘一文字（名物日光一文字）／〉（1口）、所蔵者 福岡市。展示データ未使用。"
+    },
+    "work:kodachikokushitsuhirumakitachikoshirae": {
+      "holder": "futarasan",
+      "status": "unverified",
+      "id": "futarasan:kodachikokushitsuhirumakitachikoshirae",
+      "note": "｛小太刀〈銘来国俊／〉／黒漆蛭巻太刀拵｝（1口）、所蔵者 二荒山神社。展示データ未使用。"
+    },
+    "work:ootachi_379": {
+      "holder": "futarasan",
+      "status": "unverified",
+      "id": "futarasan:ootachi_379",
+      "note": "大太刀〈銘備州長船倫光／貞治五年二月日〉（1口）、所蔵者 二荒山神社。展示データ未使用。"
+    },
+    "work:mokuzouamidanyoraizazou_213": {
+      "holder": "joruriji",
+      "status": "unverified",
+      "id": "joruriji:mokuzouamidanyoraizazou_213",
+      "note": "木造阿弥陀如来坐像（本堂安置）（9躯）、所蔵者 浄瑠璃寺。展示データ未使用。"
+    },
+    "work:mokuzoushitennouryuuzou_241": {
+      "holder": "joruriji",
+      "status": "unverified",
+      "id": "joruriji:mokuzoushitennouryuuzou_241",
+      "note": "木造四天王立像（4躯）、所蔵者 浄瑠璃寺。展示データ未使用。"
+    },
+    "work:mugakusogenbokuseki": {
+      "holder": "shokokuji",
+      "status": "unverified",
+      "id": "shokokuji:mugakusogenbokuseki",
+      "note": "無学祖元墨蹟〈与長楽寺一翁偈語／弘安二年十一月一日〉（員数不明）、所蔵者 相国寺。展示データ未使用。"
+    },
+    "work:taihitenmokuchawan": {
+      "holder": "shokokuji",
+      "status": "unverified",
+      "id": "shokokuji:taihitenmokuchawan",
+      "note": "玳玻天目茶碗（1口）、所蔵者 相国寺。展示データ未使用。"
+    },
+    "work:saihoushinanshou": {
+      "holder": "senjuji",
+      "status": "verified",
+      "unnumbered": [
+        "senjuji:002591-001-000",
+        "senjuji:002591-002-000",
+        "senjuji:002591-003-000",
+        "senjuji:002591-004-000",
+        "senjuji:002591-005-000",
+        "senjuji:002591-006-000"
+      ],
+      "source": "https://imagedb.narahaku.go.jp/002591-001-000.html ほか 002591-006-000.html（確認 2026-12-18）。002〜005 は同じ検索結果一覧で確認",
+      "note": "奈良博画像DBの「西方指南抄」（国宝・所蔵者 専修寺、上本・上末・中本・中末・下本・下末の6件）。展示データは巻なしの6冊一括のため unnumbered で6件に展開。"
+    },
+    "work:sanjouwasan": {
+      "holder": "senjuji",
+      "status": "unverified",
+      "id": "senjuji:sanjouwasan",
+      "note": "三帖和讃〈親鸞筆／〉（3冊）、所蔵者 専修寺。展示データ未使用。"
+    },
+    "work:tachi_327": {
+      "holder": "chidou",
+      "status": "unverified",
+      "id": "chidou:tachi_327",
+      "note": "太刀〈銘信房作／〉（1口）、所蔵者 公益財団法人致道博物館。展示データ未使用。"
+    },
+    "work:tachi_378": {
+      "holder": "chidou",
+      "status": "unverified",
+      "id": "chidou:tachi_378",
+      "note": "太刀〈銘真光／〉（1口）、所蔵者 公益財団法人致道博物館。展示データ未使用。"
+    },
+    "work:tobiseijihanaike": {
+      "holder": "osakashi",
+      "status": "unverified",
+      "id": "osakashi:tobiseijihanaike",
+      "note": "飛青磁花生（1口）、所蔵者 大阪市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:yutekitenmokuchawan": {
+      "holder": "osakashi",
+      "status": "unverified",
+      "id": "osakashi:yutekitenmokuchawan",
+      "note": "油滴天目茶碗（1口）、所蔵者 大阪市。展示データ未使用。"
+    },
+    "work:amidanijuugobosatsuraigouzu": {
+      "holder": "chionin",
+      "status": "unverified",
+      "id": "chionin:amidanijuugobosatsuraigouzu",
+      "note": "絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉（1幅）、所蔵者 宗教法人知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:bonshou_421": {
+      "holder": "sgholdings",
+      "status": "unverified",
+      "id": "sgholdings:bonshou_421",
+      "note": "梵鐘（1口）、所蔵者 SGホールディングス株式会社。展示データ未使用。"
+    },
+    "work:bunkanshirinzankan_703": {
+      "holder": "shochiin",
+      "status": "unverified",
+      "id": "shochiin:bunkanshirinzankan_703",
+      "note": "文館詞林残巻（12巻）、所蔵者 正智院。展示データ未使用。"
+    },
+    "work:chuudoukokugazaougongenzou": {
+      "holder": "sojiji",
+      "status": "unverified",
+      "id": "sojiji:chuudoukokugazaougongenzou",
+      "note": "鋳銅刻画蔵王権現像（1面）、所蔵者 総持寺。展示データ未使用。"
+    },
+    "work:daitoukokushibokuseki_577": {
+      "holder": "shinjuan",
+      "status": "unverified",
+      "id": "shinjuan:daitoukokushibokuseki_577",
+      "note": "大燈国師墨蹟〈看読真詮榜／〉（1幅）、所蔵者 真珠庵。展示データ未使用。"
+    },
+    "work:denfujiwaranoyukinarihitsushokan": {
+      "holder": "honnoji",
+      "status": "unverified",
+      "id": "honnoji:denfujiwaranoyukinarihitsushokan",
+      "note": "伝藤原行成筆書巻（1巻）、所蔵者 本能寺。展示データ未使用。"
+    },
+    "work:doubako": {
+      "holder": "kunitama",
+      "status": "unverified",
+      "id": "kunitama:doubako",
+      "note": "銅筥（1合）、所蔵者 宗教法人国玉神社。展示データ未使用。"
+    },
+    "work:douzoushakanyoraizazou": {
+      "holder": "kanmanji",
+      "status": "unverified",
+      "id": "kanmanji:douzoushakanyoraizazou",
+      "note": "銅造釈迦如来坐像（本堂安置）（1躯）、所蔵者 蟹満寺。展示データ未使用。"
+    },
+    "work:fugenbosatsuzou": {
+      "holder": "hojoji",
+      "status": "unverified",
+      "id": "hojoji:fugenbosatsuzou",
+      "note": "絹本著色普賢菩薩像（1幀）、所蔵者 豊乗寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:fukanzazengi": {
+      "holder": "eiheiji",
+      "status": "unverified",
+      "id": "eiheiji:fukanzazengi",
+      "note": "普勧坐禅儀〈道元筆／〉（1巻）、所蔵者 永平寺。展示データ未使用。"
+    },
+    "work:fuuzokuzu_117": {
+      "holder": "hikone",
+      "status": "unverified",
+      "id": "hikone:fuuzokuzu_117",
+      "note": "紙本金地著色風俗図〈／（彦根屏風）〉（6面）、所蔵者 彦根市。展示データ未使用。"
+    },
+    "work:gonsousoujouzou": {
+      "holder": "fumonin",
+      "status": "unverified",
+      "id": "fumonin:gonsousoujouzou",
+      "note": "絹本著色勤操僧正像（1幅）、所蔵者 普門院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:hokekyou_561": {
+      "holder": "sensoji",
+      "status": "unverified",
+      "id": "sensoji:hokekyou_561",
+      "note": "法華経〈（開結共）／〉（10巻）、所蔵者 浅草寺。展示データ未使用。"
+    },
+    "work:hokkaidouiratakiisekigunshutsudohin": {
+      "holder": "engaru",
+      "status": "unverified",
+      "id": "engaru:hokkaidouiratakiisekigunshutsudohin",
+      "note": "北海道白滝遺跡群出土品（一括）、所蔵者 遠軽町。展示データ未使用。"
+    },
+    "work:idojawan": {
+      "holder": "kohoan",
+      "status": "unverified",
+      "id": "kohoan:idojawan",
+      "note": "井戸茶碗〈銘喜左衛門／〉（1口）、所蔵者 孤篷庵。展示データ未使用。"
+    },
+    "work:iroekijikouro": {
+      "holder": "ishikawa",
+      "status": "unverified",
+      "id": "ishikawa:iroekijikouro",
+      "note": "色絵雉香炉〈仁清作／〉（1合）、所蔵者 石川県。展示データ未使用。"
+    },
+    "work:kaijusenjiengiemaki": {
+      "holder": "kaijusenji",
+      "status": "unverified",
+      "volumes": {
+        "1": "kaijusenji:kaijusenjiengiemaki-1",
+        "2": "kaijusenji:kaijusenjiengiemaki-2"
+      },
+      "note": "海住山寺縁起絵巻（2巻）、所蔵者 海住山寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kanenmakidaisanjuu": {
+      "holder": "dazaifu",
+      "status": "unverified",
+      "id": "dazaifu:kanenmakidaisanjuu",
+      "note": "翰苑巻第卅（1巻）、所蔵者 太宰府天満宮。展示データ未使用。"
+    },
+    "work:keichoukenoushisetsukankeishiryou": {
+      "holder": "sendai",
+      "status": "unverified",
+      "id": "sendai:keichoukenoushisetsukankeishiryou",
+      "note": "慶長遣欧使節関係資料（47点）、所蔵者 仙台市。展示データ未使用。"
+    },
+    "work:kinin": {
+      "holder": "unknown",
+      "status": "unverified",
+      "id": "unknown:kinin",
+      "note": "金印〈印文「漢委奴國王」／〉（1顆）、所蔵者 不明（スライスに所蔵者なし）。展示データ未使用。 所蔵者が特定できていないため holder=unknown。所蔵者判明後に識別子を直す。"
+    },
+    "work:kitanotenjinengi": {
+      "holder": "kitanotenmangu",
+      "status": "unverified",
+      "volumes": {
+        "1": "kitanotenmangu:kitanotenjinengi-1",
+        "2": "kitanotenmangu:kitanotenjinengi-2",
+        "3": "kitanotenmangu:kitanotenjinengi-3",
+        "4": "kitanotenmangu:kitanotenjinengi-4",
+        "5": "kitanotenmangu:kitanotenjinengi-5",
+        "6": "kitanotenmangu:kitanotenjinengi-6",
+        "7": "kitanotenmangu:kitanotenjinengi-7",
+        "8": "kitanotenmangu:kitanotenjinengi-8",
+        "9": "kitanotenmangu:kitanotenjinengi-9"
+      },
+      "note": "紙本著色北野天神縁起（8巻）、所蔵者 北野天満宮。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。展示データで -9 が使われているが、スライスの員数は8巻。-9 も対応表に含めた（要確認）。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:kondouhousougemonkei": {
+      "holder": "takiyaji",
+      "status": "unverified",
+      "id": "takiyaji:kondouhousougemonkei",
+      "note": "金銅宝相華文磬（1面）、所蔵者 瀧谷寺。展示データ未使用。"
+    },
+    "work:kozakurakawaodoshiyoroi": {
+      "holder": "sugatatenjin",
+      "status": "unverified",
+      "id": "sugatatenjin:kozakurakawaodoshiyoroi",
+      "note": "小桜韋威鎧〈兜、大袖付／〉（1領）、所蔵者 菅田天神社。展示データ未使用。"
+    },
+    "work:kurokawaodoshidoumarukabutooosodetsuki": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:kurokawaodoshidoumarukabutooosodetsuki",
+      "note": "黒韋威胴丸〈兜、大袖付／〉（1領）、所蔵者 宗教法人 春日大社。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:mokushinkanshitsugiensoujouzazou": {
+      "holder": "okadera",
+      "status": "unverified",
+      "id": "okadera:mokushinkanshitsugiensoujouzazou",
+      "note": "木心乾漆義淵僧正坐像（1躯）、所蔵者 岡寺。展示データ未使用。"
+    },
+    "work:mokuzouamidanyoraioyobiryoukyouzazou_3545": {
+      "holder": "sanzenin",
+      "status": "unverified",
+      "id": "sanzenin:mokuzouamidanyoraioyobiryoukyouzazou_3545",
+      "note": "木造阿弥陀如来及両脇侍坐像（往生極楽院阿弥陀堂安置）（3躯）、所蔵者 三千院。展示データ未使用。"
+    },
+    "work:mokuzoubishamontenkichijoutenzennishidoujiryuuzou": {
+      "holder": "kurama",
+      "status": "unverified",
+      "id": "kurama:mokuzoubishamontenkichijoutenzennishidoujiryuuzou",
+      "note": "木造毘沙門天及〈吉祥天／善膩師童子〉立像〈／（本堂安置）〉（3躯）、所蔵者 鞍馬寺。展示データ未使用。"
+    },
+    "work:mokuzoujuuichimenkannonryuuzou_227": {
+      "holder": "kogenji",
+      "status": "unverified",
+      "id": "kogenji:mokuzoujuuichimenkannonryuuzou_227",
+      "note": "木造十一面観音立像（観音堂安置）（1躯）、所蔵者 向源寺。展示データ未使用。"
+    },
+    "work:mokuzousenjukannonryuuzou_209": {
+      "holder": "hosshoji",
+      "status": "unverified",
+      "id": "hosshoji:mokuzousenjukannonryuuzou_209",
+      "note": "木造千手観音立像（1躯）、所蔵者 法性寺。展示データ未使用。"
+    },
+    "work:mokuzouyakushinyoraizazou_280": {
+      "holder": "shishikutsuji",
+      "status": "unverified",
+      "id": "shishikutsuji:mokuzouyakushinyoraizazou_280",
+      "note": "木造薬師如来坐像（本堂安置）（1躯）、所蔵者 獅子窟寺。展示データ未使用。"
+    },
+    "work:naginata": {
+      "holder": "sano",
+      "status": "unverified",
+      "id": "sano:naginata",
+      "note": "薙刀〈銘備前国長船住人長光造／〉（1口）、所蔵者 公益財団法人佐野美術館。展示データ未使用。"
+    },
+    "work:nittouguhoujunreikouki": {
+      "holder": "andosansan",
+      "status": "unverified",
+      "id": "andosansan:nittouguhoujunreikouki",
+      "note": "入唐求法巡礼行記〈円仁記／兼胤筆〉（4帖）、所蔵者 安藤積産合資会社。展示データ未使用。"
+    },
+    "work:saibarafu": {
+      "holder": "nabeshima",
+      "status": "unverified",
+      "id": "nabeshima:saibarafu",
+      "note": "催馬楽譜（1冊）、所蔵者 公益財団法人鍋島報效会。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:seiganjiurabonengi": {
+      "holder": "seiganji",
+      "status": "verified",
+      "id": "seiganji:000581-000-000",
+      "source": "https://imagedb.narahaku.go.jp/000581-000-000.html（確認 2026-12-18）",
+      "note": "奈良博画像DBの「誓願寺盂蘭盆縁起（栄西筆）」（国宝・所蔵者 誓願寺）。題名・所蔵者一致。"
+    },
+    "work:shimazukemonjo": {
+      "holder": "utokyo",
+      "status": "unverified",
+      "id": "utokyo:shimazukemonjo",
+      "note": "島津家文書（一万五千百三十三通）（848巻、752帖、2629冊、2幅、4908通、160鋪、207枚）、所蔵者 国立大学法人東京大学。展示データ未使用。"
+    },
+    "work:shoumyoujishougyoukanazawabunkomonjo": {
+      "holder": "shomyoji",
+      "status": "unverified",
+      "id": "shomyoji:shoumyoujishougyoukanazawabunkomonjo",
+      "note": "称名寺聖教／金沢文庫文書（16692点 4149通）、所蔵者 宗教法人称名寺。展示データ未使用。"
+    },
+    "work:sozoumirokubutsuzazou": {
+      "holder": "taimadera",
+      "status": "unverified",
+      "id": "taimadera:sozoumirokubutsuzazou",
+      "note": "塑造弥勒仏坐像（金堂安置）（1躯）、所蔵者 当麻寺。展示データ未使用。"
+    },
+    "work:tachi_326": {
+      "holder": "kikkawa",
+      "status": "unverified",
+      "id": "kikkawa:tachi_326",
+      "note": "太刀〈銘為次（狐ヶ崎）〉（1口）、所蔵者 公益財団法人吉川報效会。展示データ未使用。"
+    },
+    "work:tachi_541": {
+      "holder": "terukuni",
+      "status": "unverified",
+      "id": "terukuni:tachi_541",
+      "note": "太刀〈銘国宗／〉（1口）、所蔵者 照国神社。展示データ未使用。"
+    },
+    "work:tantou_462": {
+      "holder": "atsuta",
+      "status": "unverified",
+      "id": "atsuta:tantou_462",
+      "note": "短刀〈銘来国俊／正和五年十一月日〉（1口）、所蔵者 熱田神宮。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:tosanikki_8898": {
+      "holder": "aoyama",
+      "status": "unverified",
+      "id": "aoyama:tosanikki_8898",
+      "note": "土左日記（1帖）、所蔵者 学校法人大阪青山学園。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。"
+    },
+    "work:zenkizudankan_100": {
+      "holder": "ishibashi",
+      "status": "unverified",
+      "id": "ishibashi:zenkizudankan_100",
+      "note": "紙本墨画禅機図断簡〈因陀羅筆／（丹霞焼仏図）〉（1幅）、所蔵者 公益財団法人石橋財団。展示データ未使用。"
+    }
+  }
+}

@@ -19,13 +19,13 @@
       "holder": "和歌山・金剛峯寺蔵",
       "raw_catalog_id": null,
       "catalog_id": "houkanshuu-2",
-      "entity_key": "work:houkanshuu-2",
+      "entity_key": "kongobuji:houkanshuu-2",
       "start_date": "2011-07-12",
       "end_date": "2011-08-21",
       "date_overridden_by_note": false,
-      "base_catalog_id": "houkanshuu",
+      "base_catalog_id": "houkanshuu-2",
       "normalized_catalog_id": "houkanshuu-2",
-      "volume_index": 2
+      "volume_index": null
     }
   ]
 }

@@ -164,10 +164,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "youhentenmokuchawan_423",
-      "normalized_catalog_id": "youhentenmokuchawan_423",
+      "base_catalog_id": "youhentenmokuchawan",
+      "normalized_catalog_id": "youhentenmokuchawan",
       "volume_index": null,
-      "entity_key": "work:youhentenmokuchawan_423",
+      "entity_key": "fujita-museum:youhentenmokuchawan",
       "designation": "national-treasure",
       "title": "曜変天目茶碗",
       "volume_or_part": null,

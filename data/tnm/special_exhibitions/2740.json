@@ -907,10 +907,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-05-17",
       "raw_catalog_id": null,
-      "base_catalog_id": "kengukyouzankan_738",
-      "normalized_catalog_id": "kengukyouzankan_738",
+      "base_catalog_id": "kengukyouzankan",
+      "normalized_catalog_id": "kengukyouzankan",
       "volume_index": null,
-      "entity_key": "work:kengukyouzankan_738",
+      "entity_key": "maeda:kengukyouzankan",
       "raw_note": "①～⑤"
     },
     {
@@ -1131,7 +1131,7 @@
       "base_catalog_id": "juugobanutaawase",
       "normalized_catalog_id": "juugobanutaawase",
       "volume_index": null,
-      "entity_key": "work:juugobanutaawase",
+      "entity_key": "maeda:juugobanutaawase",
       "raw_note": "①～⑤"
     },
     {
@@ -1233,7 +1233,7 @@
       "base_catalog_id": "nyuudouudaijinshuu",
       "normalized_catalog_id": "nyuudouudaijinshuu",
       "volume_index": null,
-      "entity_key": "work:nyuudouudaijinshuu",
+      "entity_key": "maeda:nyuudouudaijinshuu",
       "raw_note": "⑤～⑧"
     },
     {
@@ -1604,10 +1604,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": "tachi_501",
-      "normalized_catalog_id": "tachi_501",
+      "base_catalog_id": "tachimeimitsuyosakumeibutsuoodenta",
+      "normalized_catalog_id": "tachimeimitsuyosakumeibutsuoodenta",
       "volume_index": null,
-      "entity_key": "work:tachi_501",
+      "entity_key": "maeda:tachimeimitsuyosakumeibutsuoodenta",
       "raw_note": null
     },
     {
@@ -1689,10 +1689,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": "katana_500",
-      "normalized_catalog_id": "katana_500",
+      "base_catalog_id": "katanamumeimasamunemeibutsutarousakumasamune",
+      "normalized_catalog_id": "katanamumeimasamunemeibutsutarousakumasamune",
       "volume_index": null,
-      "entity_key": "work:katana_500",
+      "entity_key": "maeda:katanamumeimasamunemeibutsutarousakumasamune",
       "raw_note": null
     },
     {
@@ -1706,10 +1706,10 @@
       "start_date": "2026-04-14",
       "end_date": "2026-06-07",
       "raw_catalog_id": null,
-      "base_catalog_id": "katana_475",
-      "normalized_catalog_id": "katana_475",
+      "base_catalog_id": "katanamumeiyoshihiromeibutsutomitagou",
+      "normalized_catalog_id": "katanamumeiyoshihiromeibutsutomitagou",
       "volume_index": null,
-      "entity_key": "work:katana_475",
+      "entity_key": "maeda:katanamumeiyoshihiromeibutsutomitagou",
       "raw_note": null
     },
     {
@@ -3341,7 +3341,7 @@
       "base_catalog_id": "ninnajiomurogomotsujitsuroku",
       "normalized_catalog_id": "ninnajiomurogomotsujitsuroku",
       "volume_index": null,
-      "entity_key": "work:ninnajiomurogomotsujitsuroku",
+      "entity_key": "maeda:ninnajiomurogomotsujitsuroku",
       "raw_note": "⑤～⑧"
     },
     {
@@ -3358,7 +3358,7 @@
       "base_catalog_id": "nihonshoki",
       "normalized_catalog_id": "nihonshoki",
       "volume_index": null,
-      "entity_key": "work:nihonshoki",
+      "entity_key": "maeda:nihonshoki",
       "raw_note": "★"
     },
     {
@@ -3392,7 +3392,7 @@
       "base_catalog_id": "hokuzanshou",
       "normalized_catalog_id": "hokuzanshou",
       "volume_index": null,
-      "entity_key": "work:hokuzanshou",
+      "entity_key": "maeda:hokuzanshou",
       "raw_note": "★"
     },
     {
@@ -3443,7 +3443,7 @@
       "base_catalog_id": "ruijuukokushi",
       "normalized_catalog_id": "ruijuukokushi",
       "volume_index": null,
-      "entity_key": "work:ruijuukokushi",
+      "entity_key": "maeda:ruijuukokushi",
       "raw_note": "★"
     },
     {
@@ -3477,7 +3477,7 @@
       "base_catalog_id": "houshakukyouyouhon",
       "normalized_catalog_id": "houshakukyouyouhon",
       "volume_index": null,
-      "entity_key": "work:houshakukyouyouhon",
+      "entity_key": "maeda:houshakukyouyouhon",
       "raw_note": null
     },
     {
@@ -3494,7 +3494,7 @@
       "base_catalog_id": "sanchoushinkan",
       "normalized_catalog_id": "sanchoushinkan",
       "volume_index": null,
-      "entity_key": "work:sanchoushinkan",
+      "entity_key": "maeda:sanchoushinkan",
       "raw_note": "★"
     },
     {
@@ -3511,7 +3511,7 @@
       "base_catalog_id": "toujihyakugoumonjo",
       "normalized_catalog_id": "toujihyakugoumonjo",
       "volume_index": null,
-      "entity_key": "work:toujihyakugoumonjo",
+      "entity_key": "kyoto-pref:toujihyakugoumonjo",
       "raw_note": null
     },
     {

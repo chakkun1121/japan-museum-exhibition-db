@@ -184,10 +184,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "bujunshibanzou",
-      "normalized_catalog_id": "bujunshibanzou",
+      "base_catalog_id": "kenponchakushokubujunshibanzou",
+      "normalized_catalog_id": "kenponchakushokubujunshibanzou",
       "volume_index": null,
-      "entity_key": "work:bujunshibanzou",
+      "entity_key": "tofukuji:kenponchakushokubujunshibanzou",
       "designation": "national-treasure",
       "title": "無準師範像",
       "volume_or_part": null,

@@ -241,7 +241,10 @@ def main() -> int:
     # 所蔵先データの作品は、展示履歴がまだなくても引けるようにする
     holdings = json.loads(HOLDINGS.read_text(encoding="utf-8"))["items"] if HOLDINGS.exists() else {}
     # 派生物の旧 work: ID は derived_ids.json で新 ID に置き換えるので、旧 ID では一覧を作らない
-    retired = set(json.loads(DERIVED.read_text(encoding="utf-8"))["items"]) if DERIVED.exists() else set()
+    retired: set[str] = set()
+    for f in [DERIVED, *sorted(DERIVED.parent.glob("ids_part*.json"))]:
+        if f.exists():
+            retired |= set(json.loads(f.read_text(encoding="utf-8"))["items"])
     for key, work in holdings.items():
         if key in retired:
             continue

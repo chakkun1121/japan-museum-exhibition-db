@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjimonogatariemaki_37",
-      "normalized_catalog_id": "genjimonogatariemaki_37",
+      "base_catalog_id": "genjimonogatariemaki",
+      "normalized_catalog_id": "genjimonogatariemaki",
       "volume_index": null,
-      "entity_key": "work:genjimonogatariemaki_37",
+      "entity_key": "tokyu:genjimonogatariemaki",
       "designation": "national-treasure",
       "title": "源氏物語絵巻",
       "volume_or_part": null,

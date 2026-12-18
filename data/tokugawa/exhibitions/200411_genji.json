@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjimonogatariemaki_35",
-      "normalized_catalog_id": "genjimonogatariemaki_35",
+      "base_catalog_id": "genjimonogatariemaki",
+      "normalized_catalog_id": "genjimonogatariemaki",
       "volume_index": null,
-      "entity_key": "work:genjimonogatariemaki_35",
+      "entity_key": "tokugawa:genjimonogatariemaki",
       "designation": "national-treasure",
       "title": "源氏物語絵巻",
       "volume_or_part": "橋姫・宿木(二)",

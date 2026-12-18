@@ -217,7 +217,7 @@
       "holder": "埼玉・慈光寺蔵",
       "raw_catalog_id": null,
       "catalog_id": "hokekyouippongyou",
-      "entity_key": "work:hokekyouippongyou",
+      "entity_key": "jikoji:hokekyouippongyou",
       "start_date": "2006-07-19",
       "end_date": "2006-08-27",
       "date_overridden_by_note": false,

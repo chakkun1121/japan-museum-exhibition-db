@@ -1831,10 +1831,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "bonshou_431",
-      "normalized_catalog_id": "bonshou_431",
+      "base_catalog_id": "000569-000-000",
+      "normalized_catalog_id": "000569-000-000",
       "volume_index": null,
-      "entity_key": "work:bonshou_431",
+      "entity_key": "kanzeonji:000569-000-000",
       "designation": "national-treasure",
       "title": "梵鐘",
       "volume_or_part": null,

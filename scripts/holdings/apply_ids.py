@@ -24,9 +24,12 @@ DERIVED = ROOT / "data" / "holdings" / "derived_ids.json"
 
 
 def load_derived() -> dict[str, dict]:
-    if not DERIVED.exists():
-        return {}
-    return json.loads(DERIVED.read_text(encoding="utf-8"))["items"]
+    """旧 work: ID → 新 ID の対応表。derived_ids.json（派生物）と ids_part*.json（国宝の本体など）を合わせる。"""
+    table: dict[str, dict] = {}
+    for f in [DERIVED, *sorted(DERIVED.parent.glob("ids_part*.json"))]:
+        if f.exists():
+            table.update(json.loads(f.read_text(encoding="utf-8"))["items"])
+    return table
 
 
 def resolve_derived(entity_key: str, table: dict[str, dict]) -> list[str] | None:
@@ -42,8 +45,14 @@ def resolve_derived(entity_key: str, table: dict[str, dict]) -> list[str] | None
         return [spec["volumes"][num]]
     if "unnumbered" in spec and (num is None or num == "0"):
         return list(spec["unnumbered"])
-    if "id" in spec and num is None:
+    if "id" in spec:
+        # 作品に ID が1つだけ。巻の枝番（-1, -0 など）は展示データの volume_or_part に残る
         return [spec["id"]]
+    if "volumes" in spec and num is None:
+        # 巻ごとの ID があるセットの、巻を指定しない出品。仮の巻番号つき slug は枝番を除いて親にする
+        first = next(iter(spec["volumes"].values()))
+        base = re.sub(r"-\d+$", "", first) if spec.get("status") == "unverified" else None
+        return [base] if base else None
     return None
 
 

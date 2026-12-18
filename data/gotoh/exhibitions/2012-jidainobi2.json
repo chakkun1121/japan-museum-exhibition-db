@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "murasakishikibunikkiekotoba_132",
-      "normalized_catalog_id": "murasakishikibunikkiekotoba_132",
+      "base_catalog_id": "murasakishikibunikkiekotoba",
+      "normalized_catalog_id": "murasakishikibunikkiekotoba",
       "volume_index": null,
-      "entity_key": "work:murasakishikibunikkiekotoba_132",
+      "entity_key": "tokyu:murasakishikibunikkiekotoba",
       "designation": "national-treasure",
       "title": "紫式部日記絵巻",
       "volume_or_part": null,

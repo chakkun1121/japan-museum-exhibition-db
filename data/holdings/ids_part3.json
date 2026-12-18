@@ -1,0 +1,1277 @@
+{
+  "note": "国宝の work: ID（原本）を {所蔵者の識別子}:{キー} に付け替える対応表。キーは公開DB（奈良国立博物館 画像データベース）の作品IDを実際に取得して題名・所蔵者が一致したものだけ（status=verified）。確認できなかったものは旧IDの読みslugを使い（status=unverified）、{所蔵者}:{slug} とする。所蔵者の識別子は紐解く絵巻物サイトの holderId（src/content/museum/*.md のファイル名）に合わせ、無いものは寺社名・館名の romaji。対応表の旧ID（work:）は scripts/holdings/apply_ids.py で置き換える。",
+  "items": {
+    "work:bonshou_315": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:bonshou_315",
+      "note": "未使用。"
+    },
+    "work:budoukarakusamonsomekawa": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:budoukarakusamonsomekawa",
+      "note": "奈良博画像DBを検索（葡萄唐草文染韋）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:douzoukanjouban": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:douzoukanjouban",
+      "note": "未使用。"
+    },
+    "work:douzourushanabutsuzazou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:douzourushanabutsuzazou",
+      "note": "未使用。"
+    },
+    "work:douzoutanjoushakabutsuryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:douzoutanjoushakabutsuryuuzou",
+      "note": "未使用。"
+    },
+    "work:kachousaieyushokubako": {
+      "holder": "todaiji",
+      "status": "verified",
+      "id": "todaiji:001504-000-000",
+      "source": "https://imagedb.narahaku.go.jp/001504-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+      "note": "奈良博画像DB 作品ID 001504-000-000（花鳥彩絵油色箱、所蔵者 東大寺、国宝、員数 1合）。"
+    },
+    "work:kanshitsubontentaishakutenryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kanshitsubontentaishakutenryuuzou",
+      "note": "未使用。"
+    },
+    "work:kanshitsufukuukensakukannonryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kanshitsufukuukensakukannonryuuzou",
+      "note": "未使用。"
+    },
+    "work:kanshitsukongourikishiryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kanshitsukongourikishiryuuzou",
+      "note": "未使用。"
+    },
+    "work:kanshitsushitennouryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kanshitsushitennouryuuzou",
+      "note": "未使用。"
+    },
+    "work:kegongojuugoshoemaki": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kegongojuugoshoemaki",
+      "note": "奈良博画像DBを検索（紙本著色華厳五十五所絵巻）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kengukyoukandaijuugo": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kengukyoukandaijuugo",
+      "note": "奈良博画像DBを検索（賢愚経巻第十五）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kondouhakkakutourou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kondouhakkakutourou",
+      "note": "未使用。"
+    },
+    "work:kushamandarazu": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:kushamandarazu",
+      "note": "未使用。"
+    },
+    "work:mokuzoukongourikishiryuuzou_196": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:mokuzoukongourikishiryuuzou_196",
+      "note": "未使用。"
+    },
+    "work:mokuzoumirokubutsuzazou_3932": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:mokuzoumirokubutsuzazou_3932",
+      "note": "未使用。"
+    },
+    "work:mokuzouroubensoujouzazou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:mokuzouroubensoujouzazou",
+      "note": "未使用。"
+    },
+    "work:mokuzoushunjoushouninzazou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:mokuzoushunjoushouninzazou",
+      "note": "未使用。"
+    },
+    "work:mokuzousougyouhachimanshinzazou_268": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:mokuzousougyouhachimanshinzazou_268",
+      "note": "未使用。"
+    },
+    "work:sozounikkoubutsugakkoubutsuryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:sozounikkoubutsugakkoubutsuryuuzou",
+      "note": "未使用。"
+    },
+    "work:sozoushitennouryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:sozoushitennouryuuzou",
+      "note": "未使用。"
+    },
+    "work:sozoushukongoushinryuuzou": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:sozoushukongoushinryuuzou",
+      "note": "未使用。"
+    },
+    "work:toudaijimonjo": {
+      "holder": "todaiji",
+      "status": "unverified",
+      "id": "todaiji:toudaijimonjo",
+      "note": "未使用。"
+    },
+    "work:bonshou_373": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:bonshou_373",
+      "note": "未使用。"
+    },
+    "work:douzoubuttou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:douzoubuttou",
+      "note": "未使用。"
+    },
+    "work:itaborijuunishinshouryuuzou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:itaborijuunishinshouryuuzou",
+      "note": "未使用。"
+    },
+    "work:kagenkei": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:kagenkei",
+      "note": "未使用。"
+    },
+    "work:kanshitsuhachibushuuryuuzou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:kanshitsuhachibushuuryuuzou",
+      "note": "未使用。"
+    },
+    "work:kanshitsujuudaideshiryuuzou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:kanshitsujuudaideshiryuuzou",
+      "note": "未使用。"
+    },
+    "work:kondoutourou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:kondoutourou",
+      "note": "奈良博画像DBを検索（金銅燈籠）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:mokushinkanshitsushitennouryuuzou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokushinkanshitsushitennouryuuzou",
+      "note": "未使用。"
+    },
+    "work:mokuzoufukuukensakukannonzazou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoufukuukensakukannonzazou",
+      "note": "未使用。"
+    },
+    "work:mokuzouhossourokusozazou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzouhossourokusozazou",
+      "note": "未使用。"
+    },
+    "work:mokuzoujuunishinshouryuuzou_242": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoujuunishinshouryuuzou_242",
+      "note": "未使用。"
+    },
+    "work:mokuzoukongourikishiryuuzou_199": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoukongourikishiryuuzou_199",
+      "note": "未使用。"
+    },
+    "work:mokuzoumirokubutsuzazou_170": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoumirokubutsuzazou_170",
+      "note": "未使用。"
+    },
+    "work:mokuzoumonjubosatsuzazou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoumonjubosatsuzazou",
+      "note": "未使用。"
+    },
+    "work:mokuzoumuchakubosatsuseshinbosatsuryuuzou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoumuchakubosatsuseshinbosatsuryuuzou",
+      "note": "未使用。"
+    },
+    "work:mokuzousenjukannonryuuzou_279": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzousenjukannonryuuzou_279",
+      "note": "未使用。"
+    },
+    "work:mokuzoushitennouryuuzou_219": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoushitennouryuuzou_219",
+      "note": "未使用。"
+    },
+    "work:mokuzoushitennouryuuzou_250": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoushitennouryuuzou_250",
+      "note": "未使用。"
+    },
+    "work:mokuzoushitennouryuuzou_3977": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoushitennouryuuzou_3977",
+      "note": "未使用。"
+    },
+    "work:mokuzoutentoukiryuutoukiryuuzou": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzoutentoukiryuutoukiryuuzou",
+      "note": "未使用。"
+    },
+    "work:mokuzouyuimakojizazou_197": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:mokuzouyuimakojizazou_197",
+      "note": "未使用。"
+    },
+    "work:nihonryouikijoukan": {
+      "holder": "kofukuji",
+      "status": "unverified",
+      "id": "kofukuji:nihonryouikijoukan",
+      "note": "未使用。"
+    },
+    "work:akaitoodoshiyoroi_317": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:akaitoodoshiyoroi_317",
+      "note": "未使用。"
+    },
+    "work:akaitoodoshiyoroi_318": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:akaitoodoshiyoroi_318",
+      "note": "未使用。"
+    },
+    "work:dadaiko": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:dadaiko",
+      "note": "未使用。"
+    },
+    "work:hishitsukuriuchigatana": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:hishitsukuriuchigatana",
+      "note": "奈良博画像DBを検索（菱作打刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:honguugoryoukoshinpourui": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:honguugoryoukoshinpourui",
+      "note": "未使用。"
+    },
+    "work:ikakejikatabamihyoumonhyougogusaritachi": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:ikakejikatabamihyoumonhyougogusaritachi",
+      "note": "奈良博画像DBを検索（沃懸地酢漿平文兵庫鎖太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:ikakejikatabamimonhyougogusaritachi": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:ikakejikatabamimonhyougogusaritachi",
+      "note": "奈良博画像DBを検索（沃懸地酢漿紋兵庫鎖太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:ikakejishishimonkenukigatatachi": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:ikakejishishimonkenukigatatachi",
+      "note": "奈良博画像DBを検索（沃懸地獅子文毛抜形太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kinjiradenkenukigatatachi": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:kinjiradenkenukigatatachi",
+      "note": "奈良博画像DBを検索（金地螺鈿毛抜形太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kinsoukaouchirashihyougogusaritachi": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:kinsoukaouchirashihyougogusaritachi",
+      "note": "奈良博画像DBを検索（金装花押散兵庫鎖太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kote": {
+      "holder": "kasuga",
+      "status": "verified",
+      "id": "kasuga:001406-000-000",
+      "source": "https://imagedb.narahaku.go.jp/001406-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+      "note": "奈良博画像DB 作品ID 001406-000-000（籠手、所蔵者 春日大社、国宝、員数 1双）。"
+    },
+    "work:kurokawaodoshiyahazuzanedoumaru": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:kurokawaodoshiyahazuzanedoumaru",
+      "note": "未使用。"
+    },
+    "work:wakamiyagoryoukoshinpourui": {
+      "holder": "kasuga",
+      "status": "unverified",
+      "id": "kasuga:wakamiyagoryoukoshinpourui",
+      "note": "未使用。"
+    },
+    "work:daigojimonjoshougyou": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:daigojimonjoshougyou",
+      "note": "奈良博画像DBを検索（醍醐寺文書聖教）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:dainichikyoukaidai": {
+      "holder": "daigoji",
+      "status": "verified",
+      "id": "daigoji:009431-000-000",
+      "source": "https://imagedb.narahaku.go.jp/009431-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+      "note": "奈良博画像DB 作品ID 009431-000-000（大日経開題、所蔵者 醍醐寺、国宝、員数 1巻）。"
+    },
+    "work:enmatenzou": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:enmatenzou",
+      "note": "奈良博画像DBを検索（絹本著色閻魔天像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:godaigotennoushinkantenchouinjin": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:godaigotennoushinkantenchouinjin",
+      "note": "奈良博画像DBを検索（後醍醐天皇宸翰天長印信）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:godaisonzou_114": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:godaisonzou_114",
+      "note": "奈良博画像DBを検索（絹本著色五大尊像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:gojuunotoushojuuhekiga": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:gojuunotoushojuuhekiga",
+      "note": "未使用。"
+    },
+    "work:goudatennoushinkantouryuushouryuukyoukai": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:goudatennoushinkantouryuushouryuukyoukai",
+      "note": "未使用。"
+    },
+    "work:mokuzoukokuuzoubosatsuryuuzou": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:mokuzoukokuuzoubosatsuryuuzou",
+      "note": "未使用。"
+    },
+    "work:mokuzouyakushinyoraioyobiryoukyoujizou_239": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:mokuzouyakushinyoraioyobiryoukyoujizou_239",
+      "note": "未使用。"
+    },
+    "work:rigendaishihitsushobunjou": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:rigendaishihitsushobunjou",
+      "note": "未使用。"
+    },
+    "work:rimouhitsuhoukenhyou": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:rimouhitsuhoukenhyou",
+      "note": "奈良博画像DBを検索（狸毛筆奉献表）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:akaitoodoshiyoroi_350": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:akaitoodoshiyoroi_350",
+      "note": "未使用。"
+    },
+    "work:botankarakusamonhyougogusaritachikoshirae": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:botankarakusamonhyougogusaritachikoshirae",
+      "note": "未使用。"
+    },
+    "work:kinjuubudoukyou": {
+      "holder": "oyamazumi",
+      "status": "verified",
+      "id": "oyamazumi:007239-000-000",
+      "source": "https://imagedb.narahaku.go.jp/007239-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+      "note": "奈良博画像DB 作品ID 007239-000-000（禽獣葡萄鏡、所蔵者 大山祇神社、国宝、員数 1面）。"
+    },
+    "work:konitoodoshiyoroi_349": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:konitoodoshiyoroi_349",
+      "note": "未使用。"
+    },
+    "work:murasakiayaodoshiyoroi": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:murasakiayaodoshiyoroi",
+      "note": "未使用。"
+    },
+    "work:omodakaodoshiyoroi": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:omodakaodoshiyoroi",
+      "note": "未使用。"
+    },
+    "work:ootachi_403": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:ootachi_403",
+      "note": "未使用。"
+    },
+    "work:ootachi_518": {
+      "holder": "oyamazumi",
+      "status": "unverified",
+      "id": "oyamazumi:ootachi_518",
+      "note": "未使用。"
+    },
+    "work:daijihokekyou": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:daijihokekyou",
+      "note": "未使用。"
+    },
+    "work:daikakuzenjibokusekihitsukongoukyou": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:daikakuzenjibokusekihitsukongoukyou",
+      "note": "未使用。"
+    },
+    "work:densenchuuyuugenkannonzou": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:densenchuuyuugenkannonzou",
+      "note": "未使用。"
+    },
+    "work:jikusenbonsenbokuseki": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:jikusenbonsenbokuseki",
+      "note": "未使用。"
+    },
+    "work:mittankanketsubokuseki": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:mittankanketsubokuseki",
+      "note": "未使用。"
+    },
+    "work:saijikonkoumyousaishououkyou": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:saijikonkoumyousaishououkyou",
+      "note": "未使用。"
+    },
+    "work:shishikinjikonkoumyousaishououkyou": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:shishikinjikonkoumyousaishououkyou",
+      "note": "未使用。"
+    },
+    "work:youhentenmokujawan": {
+      "holder": "ryukoin",
+      "status": "unverified",
+      "id": "ryukoin:youhentenmokujawan",
+      "note": "未使用。"
+    },
+    "work:kouryuujiengishizaichou": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:kouryuujiengishizaichou",
+      "note": "未使用。"
+    },
+    "work:kouryuujishizaikoutaijitsurokuchou": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:kouryuujishizaikoutaijitsurokuchou",
+      "note": "未使用。"
+    },
+    "work:mokuzouamidanyoraizazou_188": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:mokuzouamidanyoraizazou_188",
+      "note": "未使用。"
+    },
+    "work:mokuzoufukuukensakukannonryuuzou": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:mokuzoufukuukensakukannonryuuzou",
+      "note": "未使用。"
+    },
+    "work:mokuzoujuunishinshouryuuzou_229": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:mokuzoujuunishinshouryuuzou_229",
+      "note": "未使用。"
+    },
+    "work:mokuzoumirokubosatsuhankazou_163": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:mokuzoumirokubosatsuhankazou_163",
+      "note": "未使用。"
+    },
+    "work:mokuzoumirokubosatsuhankazou_211": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:mokuzoumirokubosatsuhankazou_211",
+      "note": "未使用。"
+    },
+    "work:mokuzousenjukannonryuuzou_228": {
+      "holder": "koryuji",
+      "status": "unverified",
+      "id": "koryuji:mokuzousenjukannonryuuzou_228",
+      "note": "未使用。"
+    },
+    "work:amidakyou_741": {
+      "holder": "hasedera",
+      "status": "unverified",
+      "id": "hasedera:amidakyou_741",
+      "note": "未使用。"
+    },
+    "work:doubanhokkesessouzu": {
+      "holder": "hasedera",
+      "status": "verified",
+      "id": "hasedera:002269-000-000",
+      "source": "https://imagedb.narahaku.go.jp/002269-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+      "note": "奈良博画像DB 作品ID 002269-000-000（銅板法華説相図、所蔵者 長谷寺、国宝、員数 1面）。"
+    },
+    "work:hannyashingyou_740": {
+      "holder": "hasedera",
+      "status": "unverified",
+      "id": "hasedera:hannyashingyou_740",
+      "note": "未使用。"
+    },
+    "work:hokekyou_742": {
+      "holder": "hasedera",
+      "status": "unverified",
+      "id": "hasedera:hokekyou_742",
+      "note": "未使用。"
+    },
+    "work:kanfugenkyou_744": {
+      "holder": "hasedera",
+      "status": "unverified",
+      "id": "hasedera:kanfugenkyou_744",
+      "note": "未使用。"
+    },
+    "work:muryougikyou_743": {
+      "holder": "hasedera",
+      "status": "unverified",
+      "id": "hasedera:muryougikyou_743",
+      "note": "未使用。"
+    },
+    "work:bonshou_338": {
+      "holder": "byodoin",
+      "status": "unverified",
+      "id": "byodoin:bonshou_338",
+      "note": "未使用。"
+    },
+    "work:hououdouchuudouhekihiga": {
+      "holder": "byodoin",
+      "status": "unverified",
+      "id": "byodoin:hououdouchuudouhekihiga",
+      "note": "未使用。"
+    },
+    "work:kondouhouou": {
+      "holder": "byodoin",
+      "status": "unverified",
+      "id": "byodoin:kondouhouou",
+      "note": "未使用。"
+    },
+    "work:mokuzouamidanyoraizazou_11036": {
+      "holder": "byodoin",
+      "status": "unverified",
+      "id": "byodoin:mokuzouamidanyoraizazou_11036",
+      "note": "未使用。"
+    },
+    "work:mokuzoutengai_263": {
+      "holder": "byodoin",
+      "status": "unverified",
+      "id": "byodoin:mokuzoutengai_263",
+      "note": "未使用。"
+    },
+    "work:mokuzouunchuukuyoubosatsuzou": {
+      "holder": "byodoin",
+      "status": "unverified",
+      "id": "byodoin:mokuzouunchuukuyoubosatsuzou",
+      "note": "奈良博画像DBを検索（木造雲中供養菩薩像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kashiwamimizukuradenkura": {
+      "holder": "eisei",
+      "status": "unverified",
+      "id": "eisei:kashiwamimizukuradenkura",
+      "note": "未使用。"
+    },
+    "work:katana_456": {
+      "holder": "eisei",
+      "status": "unverified",
+      "id": "eisei:katana_456",
+      "note": "未使用。"
+    },
+    "work:radenshigurekura": {
+      "holder": "eisei",
+      "status": "unverified",
+      "id": "eisei:radenshigurekura",
+      "note": "未使用。"
+    },
+    "work:tachi_293": {
+      "holder": "eisei",
+      "status": "unverified",
+      "id": "eisei:tachi_293",
+      "note": "奈良博画像DBを検索（太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:tantou_358": {
+      "holder": "eisei",
+      "status": "unverified",
+      "id": "eisei:tantou_358",
+      "note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:tantou_412": {
+      "holder": "eisei",
+      "status": "unverified",
+      "id": "eisei:tantou_412",
+      "note": "未使用。"
+    },
+    "work:goudainshinki": {
+      "holder": "nijl",
+      "status": "unverified",
+      "id": "nijl:goudainshinki",
+      "note": "未使用。"
+    },
+    "work:kakudenjigarannarabinijourizu": {
+      "holder": "nijl",
+      "status": "unverified",
+      "id": "nijl:kakudenjigarannarabinijourizu",
+      "note": "未使用。"
+    },
+    "work:souhangokanjo": {
+      "holder": "nijl",
+      "status": "unverified",
+      "id": "nijl:souhangokanjo",
+      "note": "奈良博画像DBを検索（宋版後漢書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:souhankanjo": {
+      "holder": "nijl",
+      "status": "unverified",
+      "id": "nijl:souhankanjo",
+      "note": "未使用。"
+    },
+    "work:souhanshiki": {
+      "holder": "nijl",
+      "status": "unverified",
+      "id": "nijl:souhanshiki",
+      "note": "未使用。"
+    },
+    "work:kumanogokouki": {
+      "holder": "mitsui-bunko",
+      "status": "unverified",
+      "id": "mitsui-bunko:kumanogokouki",
+      "note": "未使用。"
+    },
+    "work:sesshouzu": {
+      "holder": "mitsui-bunko",
+      "status": "unverified",
+      "id": "mitsui-bunko:sesshouzu",
+      "note": "未使用。"
+    },
+    "work:shinochawan": {
+      "holder": "mitsui-bunko",
+      "status": "unverified",
+      "id": "mitsui-bunko:shinochawan",
+      "note": "奈良博画像DBを検索（志野茶碗）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:tantou_356": {
+      "holder": "mitsui-bunko",
+      "status": "unverified",
+      "id": "mitsui-bunko:tantou_356",
+      "note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:tantou_357": {
+      "holder": "mitsui-bunko",
+      "status": "unverified",
+      "id": "mitsui-bunko:tantou_357",
+      "note": "未使用。"
+    },
+    "work:bujunshibanbokuseki_762": {
+      "holder": "gotoh-museum",
+      "status": "unverified",
+      "id": "gotoh-museum:bujunshibanbokuseki_762",
+      "note": "未使用。"
+    },
+    "work:hyuuganokunisaitobarukofunshutsudokondoubagurui": {
+      "holder": "gotoh-museum",
+      "status": "unverified",
+      "id": "gotoh-museum:hyuuganokunisaitobarukofunshutsudokondoubagurui",
+      "note": "未使用。"
+    },
+    "work:kurinseimubokuseki_655": {
+      "holder": "gotoh-museum",
+      "status": "unverified",
+      "id": "gotoh-museum:kurinseimubokuseki_655",
+      "note": "未使用。"
+    },
+    "work:shiki_732": {
+      "holder": "gotoh-museum",
+      "status": "unverified",
+      "id": "gotoh-museum:shiki_732",
+      "note": "未使用。"
+    },
+    "work:engishiki": {
+      "holder": "kongoji",
+      "status": "unverified",
+      "id": "kongoji:engishiki",
+      "note": "未使用。"
+    },
+    "work:engishikijinmyouchou": {
+      "holder": "kongoji",
+      "status": "unverified",
+      "id": "kongoji:engishikijinmyouchou",
+      "note": "奈良博画像DBを検索（延喜式神名帳）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:ken_400": {
+      "holder": "kongoji",
+      "status": "unverified",
+      "id": "kongoji:ken_400",
+      "note": "奈良博画像DBを検索（剣）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:mokuzoudainichinyoraizazoumokuzoufudougouzanzemyououzazou": {
+      "holder": "kongoji",
+      "status": "unverified",
+      "id": "kongoji:mokuzoudainichinyoraizazoumokuzoufudougouzanzemyououzazou",
+      "note": "未使用。"
+    },
+    "work:souhanraikiseigi": {
+      "holder": "ashikaga",
+      "status": "unverified",
+      "id": "ashikaga:souhanraikiseigi",
+      "note": "未使用。"
+    },
+    "work:souhanshoushoseigi": {
+      "holder": "ashikaga",
+      "status": "unverified",
+      "id": "ashikaga:souhanshoushoseigi",
+      "note": "未使用。"
+    },
+    "work:souhanshuuekichuuso": {
+      "holder": "ashikaga",
+      "status": "unverified",
+      "id": "ashikaga:souhanshuuekichuuso",
+      "note": "未使用。"
+    },
+    "work:soukanbonmonzen": {
+      "holder": "ashikaga",
+      "status": "unverified",
+      "id": "ashikaga:soukanbonmonzen",
+      "note": "未使用。"
+    },
+    "work:daitoukokushibokuseki_735": {
+      "holder": "masaki",
+      "status": "unverified",
+      "id": "masaki:daitoukokushibokuseki_735",
+      "note": "未使用。"
+    },
+    "work:fujiwaranoyukinarihitsuhakushishikan": {
+      "holder": "masaki",
+      "status": "unverified",
+      "id": "masaki:fujiwaranoyukinarihitsuhakushishikan",
+      "note": "未使用。"
+    },
+    "work:ononomichikazehitsusantaihakushishikan": {
+      "holder": "masaki",
+      "status": "unverified",
+      "id": "masaki:ononomichikazehitsusantaihakushishikan",
+      "note": "未使用。"
+    },
+    "work:juubenzu": {
+      "holder": "kawabata",
+      "status": "unverified",
+      "id": "kawabata:juubenzu",
+      "note": "奈良博画像DBを検索（紙本淡彩十便図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:juugizu": {
+      "holder": "kawabata",
+      "status": "unverified",
+      "id": "kawabata:juugizu",
+      "note": "未使用。"
+    },
+    "work:touunshisetsuzu": {
+      "holder": "kawabata",
+      "status": "unverified",
+      "id": "kawabata:touunshisetsuzu",
+      "note": "未使用。"
+    },
+    "work:setsumonmokubuzankan": {
+      "holder": "takeda-kagaku",
+      "status": "unverified",
+      "id": "takeda-kagaku:setsumonmokubuzankan",
+      "note": "未使用。"
+    },
+    "work:souhanmoushiseigi": {
+      "holder": "takeda-kagaku",
+      "status": "unverified",
+      "id": "takeda-kagaku:souhanmoushiseigi",
+      "note": "未使用。"
+    },
+    "work:soukanbonshikishikkai": {
+      "holder": "takeda-kagaku",
+      "status": "unverified",
+      "id": "takeda-kagaku:soukanbonshikishikkai",
+      "note": "未使用。"
+    },
+    "work:amidasanzonoyobidoujizou": {
+      "holder": "hokkeji",
+      "status": "unverified",
+      "id": "hokkeji:amidasanzonoyobidoujizou",
+      "note": "未使用。"
+    },
+    "work:mokuzoujuuichimenkannonryuuzou_175": {
+      "holder": "hokkeji",
+      "status": "unverified",
+      "id": "hokkeji:mokuzoujuuichimenkannonryuuzou_175",
+      "note": "未使用。"
+    },
+    "work:chikuzennokunimiyajidakejinjakeidaishutsudozoukotsuki": {
+      "holder": "tnm",
+      "status": "unverified",
+      "id": "tnm:chikuzennokunimiyajidakejinjakeidaishutsudozoukotsuki",
+      "note": "未使用。"
+    },
+    "work:jinbutsugazoukyou": {
+      "holder": "tnm",
+      "status": "unverified",
+      "id": "tnm:jinbutsugazoukyou",
+      "note": "未使用。"
+    },
+    "work:denkyoudaishidoenannarabinisougouchou": {
+      "holder": "raigoin",
+      "status": "unverified",
+      "id": "raigoin:denkyoudaishidoenannarabinisougouchou",
+      "note": "奈良博画像DBを検索（伝教大師度縁案並僧綱牒）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:nihonryouiki": {
+      "holder": "raigoin",
+      "status": "unverified",
+      "id": "raigoin:nihonryouiki",
+      "note": "奈良博画像DBを検索（日本霊異記）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:eingakyou_22": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:eingakyou_22",
+      "note": "奈良博画像DBを検索（紙本著色絵因果経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:monjutokaizu": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "id": "daigoji:monjutokaizu",
+      "note": "奈良博画像DBを検索（絹本著色文殊渡海図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:gangoujigokurakubouengiemaki": {
+      "holder": "gangoji",
+      "status": "unverified",
+      "id": "gangoji:gangoujigokurakubouengiemaki",
+      "note": "未使用。"
+    },
+    "work:mokuzouyakushinyorairyuuzou_220": {
+      "holder": "gangoji",
+      "status": "unverified",
+      "id": "gangoji:mokuzouyakushinyorairyuuzou_220",
+      "note": "未使用。"
+    },
+    "work:gyokuhenmakidaikyuuzankan": {
+      "holder": "waseda",
+      "status": "unverified",
+      "id": "waseda:gyokuhenmakidaikyuuzankan",
+      "note": "未使用。"
+    },
+    "work:raikishihonsogimakidaigojuukyuu": {
+      "holder": "waseda",
+      "status": "unverified",
+      "id": "waseda:raikishihonsogimakidaigojuukyuu",
+      "note": "未使用。"
+    },
+    "work:kanzanzu": {
+      "holder": "sanritsu-hattori",
+      "status": "unverified",
+      "id": "sanritsu-hattori:kanzanzu",
+      "note": "未使用。"
+    },
+    "work:rakuyakishirokatamigawarichawan": {
+      "holder": "sanritsu-hattori",
+      "status": "unverified",
+      "id": "sanritsu-hattori:rakuyakishirokatamigawarichawan",
+      "note": "未使用。"
+    },
+    "work:keiinshouchikuzu": {
+      "holder": "konchiin",
+      "status": "unverified",
+      "id": "konchiin:keiinshouchikuzu",
+      "note": "未使用。"
+    },
+    "work:shuukeitoukeisansuizu": {
+      "holder": "konchiin",
+      "status": "unverified",
+      "id": "konchiin:shuukeitoukeisansuizu",
+      "note": "奈良博画像DBを検索（絹本著色秋景冬景山水図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kondourengemonkei": {
+      "holder": "zenrinji",
+      "status": "unverified",
+      "id": "zenrinji:kondourengemonkei",
+      "note": "未使用。"
+    },
+    "work:yamagoshiamidazu": {
+      "holder": "zenrinji",
+      "status": "unverified",
+      "id": "zenrinji:yamagoshiamidazu",
+      "note": "奈良博画像DBを検索（絹本著色山越阿弥陀図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:mokuzoubosatsuhankazou_184": {
+      "holder": "chuguji",
+      "status": "unverified",
+      "id": "chuguji:mokuzoubosatsuhankazou_184",
+      "note": "未使用。"
+    },
+    "work:tenjukokushuuchouzanketsu": {
+      "holder": "chuguji",
+      "status": "unverified",
+      "id": "chuguji:tenjukokushuuchouzanketsu",
+      "note": "未使用。"
+    },
+    "work:rakuchuurakugaizu": {
+      "holder": "yonezawa",
+      "status": "unverified",
+      "id": "yonezawa:rakuchuurakugaizu",
+      "note": "未使用。"
+    },
+    "work:uesugikemonjo": {
+      "holder": "yonezawa",
+      "status": "unverified",
+      "id": "yonezawa:uesugikemonjo",
+      "note": "未使用。"
+    },
+    "work:senkokushakasanzontoukyouzou": {
+      "holder": "senoku",
+      "status": "unverified",
+      "id": "senoku:senkokushakasanzontoukyouzou",
+      "note": "奈良博画像DBを検索（線刻釈迦三尊等鏡像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:shuuyabokugyuuzu": {
+      "holder": "senoku",
+      "status": "unverified",
+      "id": "senoku:shuuyabokugyuuzu",
+      "note": "奈良博画像DBを検索（絹本著色秋野牧牛図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:tachi_470": {
+      "holder": "hayashibara",
+      "status": "unverified",
+      "id": "hayashibara:tachi_470",
+      "note": "未使用。"
+    },
+    "work:tachi_510": {
+      "holder": "hayashibara",
+      "status": "unverified",
+      "id": "hayashibara:tachi_510",
+      "note": "未使用。"
+    },
+    "work:tounomineengiemaki": {
+      "holder": "tanzanjinja",
+      "status": "unverified",
+      "id": "tanzanjinja:tounomineengiemaki",
+      "note": "未使用。"
+    },
+    "work:zougashouningyougoukiemaki": {
+      "holder": "tanzanjinja",
+      "status": "unverified",
+      "id": "tanzanjinja:zougashouningyougoukiemaki",
+      "note": "奈良博画像DBを検索（増賀上人行業記絵巻）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:amidasanzonzou_1363": {
+      "holder": "seijoin",
+      "status": "unverified",
+      "id": "seijoin:amidasanzonzou_1363",
+      "note": "奈良博画像DBを検索（絹本著色阿弥陀三尊像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:bonshou_431": {
+      "holder": "kanzeonji",
+      "status": "verified",
+      "id": "kanzeonji:000569-000-000",
+      "source": "https://imagedb.narahaku.go.jp/000569-000-000.html（奈良国立博物館 画像データベースで確認、題名・所蔵者・指定区分が一致）",
+      "note": "奈良博画像DB 作品ID 000569-000-000（梵鐘、所蔵者 観世音寺、国宝、員数 1口）。"
+    },
+    "work:bunkanshirinzankan_704": {
+      "holder": "hojuin",
+      "status": "unverified",
+      "id": "hojuin:bunkanshirinzankan_704",
+      "note": "未使用。"
+    },
+    "work:daihannyakyou_758": {
+      "holder": "taiheiji",
+      "status": "unverified",
+      "id": "taiheiji:daihannyakyou_758",
+      "note": "奈良博画像DBを検索（大般若経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:daitoukokushibokuseki_726": {
+      "holder": "daisenin",
+      "status": "unverified",
+      "id": "daisenin:daitoukokushibokuseki_726",
+      "note": "未使用。"
+    },
+    "work:doguuaomorikenhachinoheshikazahariichiisekishutsudo": {
+      "holder": "hachinohe",
+      "status": "unverified",
+      "id": "hachinohe:doguuaomorikenhachinoheshikazahariichiisekishutsudo",
+      "note": "未使用。"
+    },
+    "work:douseifunashiougoboshi": {
+      "holder": "mitsui-kinenbijutsukan",
+      "status": "unverified",
+      "id": "mitsui-kinenbijutsukan:douseifunashiougoboshi",
+      "note": "未使用。"
+    },
+    "work:eingakyou_58": {
+      "holder": "jobonrendaiji",
+      "status": "unverified",
+      "id": "jobonrendaiji:eingakyou_58",
+      "note": "奈良博画像DBを検索（紙本著色絵因果経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:fugenenmeizou_158": {
+      "holder": "jikoji",
+      "status": "unverified",
+      "id": "jikoji:fugenenmeizou_158",
+      "note": "奈良博画像DBを検索（絹本著色普賢延命像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:fukuukenjakujinpenshingonkyou": {
+      "holder": "sanboin",
+      "status": "unverified",
+      "id": "sanboin:fukuukenjakujinpenshingonkyou",
+      "note": "未使用。"
+    },
+    "work:gindouhirumakitachikoshirae": {
+      "holder": "niutsuhime",
+      "status": "unverified",
+      "id": "niutsuhime:gindouhirumakitachikoshirae",
+      "note": "未使用。"
+    },
+    "work:gyokuhenmakidainijuuni": {
+      "holder": "jingu",
+      "status": "unverified",
+      "id": "jingu:gyokuhenmakidainijuuni",
+      "note": "未使用。"
+    },
+    "work:hokekyou_662": {
+      "holder": "teishuji",
+      "status": "unverified",
+      "id": "teishuji:hokekyou_662",
+      "note": "奈良博画像DBを検索（法華経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:houjoushouhekiga": {
+      "holder": "jukoin",
+      "status": "unverified",
+      "id": "jukoin:houjoushouhekiga",
+      "note": "未使用。"
+    },
+    "work:ikakejiradenkondousoushinyo": {
+      "holder": "tomobuchi",
+      "status": "unverified",
+      "id": "tomobuchi:ikakejiradenkondousoushinyo",
+      "note": "奈良博画像DBを検索（沃懸地螺鈿金銅装神輿）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:iyonokuninaraharayamakyouzukashutsudohin": {
+      "holder": "tamagawa-kindai",
+      "status": "unverified",
+      "id": "tamagawa-kindai:iyonokuninaraharayamakyouzukashutsudohin",
+      "note": "未使用。"
+    },
+    "work:kaijuubudoukyou": {
+      "holder": "katori",
+      "status": "unverified",
+      "id": "katori:kaijuubudoukyou",
+      "note": "奈良博画像DBを検索（海獣葡萄鏡）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kanshitsusenjukannonzazou": {
+      "holder": "fujiidera",
+      "status": "unverified",
+      "id": "fujiidera:kanshitsusenjukannonzazou",
+      "note": "未使用。"
+    },
+    "work:ken_335": {
+      "holder": "shirayama",
+      "status": "unverified",
+      "id": "shirayama:ken_335",
+      "note": "未使用。"
+    },
+    "work:kinpusenkyouzukashutsudokonshikinjikyou_12020": {
+      "holder": "kinpusenji",
+      "status": "unverified",
+      "id": "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020",
+      "note": "奈良博画像DBを検索（金峯山経塚出土紺紙金字経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kokawaderaengi": {
+      "holder": "kokawadera",
+      "status": "unverified",
+      "id": "kokawadera:kokawaderaengi",
+      "note": "奈良博画像DBを検索（紙本著色粉河寺縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:kondouishikawatoshitariboshi": {
+      "holder": "osaka-rekihaku",
+      "status": "unverified",
+      "id": "osaka-rekihaku:kondouishikawatoshitariboshi",
+      "note": "未使用。"
+    },
+    "work:kujakumonkei_377": {
+      "holder": "jizoin",
+      "status": "unverified",
+      "id": "jizoin:kujakumonkei_377",
+      "note": "未使用。"
+    },
+    "work:kyougyoushinshou": {
+      "holder": "otaniha",
+      "status": "unverified",
+      "id": "otaniha:kyougyoushinshou",
+      "note": "未使用。"
+    },
+    "work:mokushinkanshitsujuuichimenkannonryuuzou_185": {
+      "holder": "shorinji",
+      "status": "unverified",
+      "id": "shorinji:mokushinkanshitsujuuichimenkannonryuuzou_185",
+      "note": "未使用。"
+    },
+    "work:mokuzouamidanyoraizazou_187": {
+      "holder": "hokaiji",
+      "status": "unverified",
+      "id": "hokaiji:mokuzouamidanyoraizazou_187",
+      "note": "未使用。"
+    },
+    "work:mokuzoubosatsuhankazou_267": {
+      "holder": "hobodaiin",
+      "status": "unverified",
+      "id": "hobodaiin:mokuzoubosatsuhankazou_267",
+      "note": "未使用。"
+    },
+    "work:mokuzoujuuichimenkannonryuuzou_3492": {
+      "holder": "rokuharamitsuji",
+      "status": "unverified",
+      "id": "rokuharamitsuji:mokuzoujuuichimenkannonryuuzou_3492",
+      "note": "未使用。"
+    },
+    "work:mokuzoutamayorihimezazou": {
+      "holder": "yoshinomikumari",
+      "status": "unverified",
+      "id": "yoshinomikumari:mokuzoutamayorihimezazou",
+      "note": "未使用。"
+    },
+    "work:mokuzouyuimakojizazou_4005": {
+      "holder": "hokkeji",
+      "status": "unverified",
+      "id": "hokkeji:mokuzouyuimakojizazou_4005",
+      "note": "未使用。"
+    },
+    "work:narakentoudaijiyamakofunshutsudohin": {
+      "holder": "tnm",
+      "status": "unverified",
+      "id": "tnm:narakentoudaijiyamakofunshutsudohin",
+      "note": "未使用。"
+    },
+    "work:rokudoue": {
+      "holder": "shoshurajuji",
+      "status": "unverified",
+      "id": "shoshurajuji:rokudoue",
+      "note": "奈良博画像DBを検索（絹本著色六道絵）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:sansuijinbutsuzu": {
+      "holder": "henshoin",
+      "status": "unverified",
+      "id": "henshoin:sansuijinbutsuzu",
+      "note": "未使用。"
+    },
+    "work:seijishimokaburahanaike": {
+      "holder": "arcenciel",
+      "status": "unverified",
+      "id": "arcenciel:seijishimokaburahanaike",
+      "note": "未使用。"
+    },
+    "work:shinranshouninzou": {
+      "holder": "honganji",
+      "status": "unverified",
+      "id": "honganji:shinranshouninzou",
+      "note": "未使用。"
+    },
+    "work:shoutokutaishioyobitendaikousouzou": {
+      "holder": "ichijoji",
+      "status": "unverified",
+      "id": "ichijoji:shoutokutaishioyobitendaikousouzou",
+      "note": "未使用。"
+    },
+    "work:sugauramonjosugauratooourashimonoshousakaiezu": {
+      "holder": "suga",
+      "status": "unverified",
+      "id": "suga:sugauramonjosugauratooourashimonoshousakaiezu",
+      "note": "未使用。"
+    },
+    "work:tachi_331": {
+      "holder": "osafune",
+      "status": "unverified",
+      "id": "osafune:tachi_331",
+      "note": "未使用。"
+    },
+    "work:taimamandaraengi": {
+      "holder": "komyoji",
+      "status": "unverified",
+      "id": "komyoji:taimamandaraengi",
+      "note": "奈良博画像DBを検索（紙本著色当麻曼荼羅縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:tantou_502": {
+      "holder": "nagasevita",
+      "status": "unverified",
+      "id": "nagasevita:tantou_502",
+      "note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    },
+    "work:toujihyakugoumonjo": {
+      "holder": "kyoto-pref",
+      "status": "unverified",
+      "id": "kyoto-pref:toujihyakugoumonjo",
+      "note": "奈良博画像DBを検索（東寺百合文書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。"
+    }
+  }
+}

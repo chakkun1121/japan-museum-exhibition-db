@@ -184,10 +184,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "tantou_435",
-      "normalized_catalog_id": "tantou_435",
+      "base_catalog_id": "113",
+      "normalized_catalog_id": "113",
       "volume_index": null,
-      "entity_key": "work:tantou_435",
+      "entity_key": "tokugawa:113",
       "designation": "national-treasure",
       "title": "短刀 銘 吉光（名物 後藤藤四郎）",
       "volume_or_part": null,

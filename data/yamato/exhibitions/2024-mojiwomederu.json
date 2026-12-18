@@ -31,10 +31,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "ichijirendaihokekyou_638",
-      "normalized_catalog_id": "ichijirendaihokekyou_638",
+      "base_catalog_id": "ichijirendaihokekyou",
+      "normalized_catalog_id": "ichijirendaihokekyou",
       "volume_index": null,
-      "entity_key": "work:ichijirendaihokekyou_638",
+      "entity_key": "kintetsu:ichijirendaihokekyou",
       "designation": "national-treasure",
       "title": "一字蓮台法華経",
       "volume_or_part": null,

@@ -320,10 +320,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "sansuizu_59",
-      "normalized_catalog_id": "sansuizu_59",
+      "base_catalog_id": "kenponbokugasansuizu",
+      "normalized_catalog_id": "kenponbokugasansuizu",
       "volume_index": null,
-      "entity_key": "work:sansuizu_59",
+      "entity_key": "kotoin:kenponbokugasansuizu",
       "designation": "national-treasure",
       "title": "山水図",
       "volume_or_part": null,

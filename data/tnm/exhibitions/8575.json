@@ -19,13 +19,13 @@
       "holder": "京都・高山寺蔵",
       "raw_catalog_id": null,
       "catalog_id": "kegonshuusoshieden-7",
-      "entity_key": "work:kegonshuusoshieden-7",
+      "entity_key": "kozanji:kegonshuusoshieden-7",
       "start_date": "2026-04-08",
       "end_date": "2026-04-12",
       "date_overridden_by_note": false,
-      "base_catalog_id": "kegonshuusoshieden",
+      "base_catalog_id": "kegonshuusoshieden-7",
       "normalized_catalog_id": "kegonshuusoshieden-7",
-      "volume_index": 7
+      "volume_index": null
     }
   ]
 }

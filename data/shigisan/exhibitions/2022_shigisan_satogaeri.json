@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "shigisanengi",
-      "normalized_catalog_id": "shigisanengi-3",
-      "volume_index": 3,
-      "entity_key": "work:shigisanengi-3",
+      "base_catalog_id": "000439-003-000",
+      "normalized_catalog_id": "000439-003-000",
+      "volume_index": null,
+      "entity_key": "shigisan:000439-003-000",
       "designation": "national-treasure",
       "title": "信貴山縁起絵巻 尼公巻",
       "volume_or_part": "1巻",

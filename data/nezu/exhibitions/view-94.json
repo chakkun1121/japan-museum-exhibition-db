@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": "10394",
-      "base_catalog_id": "uzurazu",
-      "normalized_catalog_id": "uzurazu",
+      "base_catalog_id": "10394",
+      "normalized_catalog_id": "10394",
       "volume_index": null,
-      "entity_key": "work:uzurazu",
+      "entity_key": "nezu:10394",
       "designation": "national-treasure",
       "title": "鶉図",
       "volume_or_part": "1幅",

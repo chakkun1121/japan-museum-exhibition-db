@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "bandainagonekotoba",
+      "base_catalog_id": "bandainagonekotoba-2",
       "normalized_catalog_id": "bandainagonekotoba-2",
-      "volume_index": 2,
-      "entity_key": "work:bandainagonekotoba-2",
+      "volume_index": null,
+      "entity_key": "idemitsu:bandainagonekotoba-2",
       "designation": "national-treasure",
       "title": "伴大納言絵巻",
       "volume_or_part": "中巻",

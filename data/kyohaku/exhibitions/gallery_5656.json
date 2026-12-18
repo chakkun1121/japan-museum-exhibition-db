@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kegonshuusoshieden",
+      "base_catalog_id": "kegonshuusoshieden-3",
       "normalized_catalog_id": "kegonshuusoshieden-3",
-      "volume_index": 3,
-      "entity_key": "work:kegonshuusoshieden-3",
+      "volume_index": null,
+      "entity_key": "kozanji:kegonshuusoshieden-3",
       "designation": "national-treasure",
       "title": "華厳宗祖師絵伝 義湘絵",
       "volume_or_part": "巻三",

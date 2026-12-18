@@ -50,10 +50,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "ryoubudaikyoukantokuzu",
-      "normalized_catalog_id": "ryoubudaikyoukantokuzu",
+      "base_catalog_id": "kenponchakushokuryoubudaikyoukantokuzu",
+      "normalized_catalog_id": "kenponchakushokuryoubudaikyoukantokuzu",
       "volume_index": null,
-      "entity_key": "work:ryoubudaikyoukantokuzu",
+      "entity_key": "fujita-museum:kenponchakushokuryoubudaikyoukantokuzu",
       "designation": "national-treasure",
       "title": "両部大経感得図",
       "volume_or_part": null,

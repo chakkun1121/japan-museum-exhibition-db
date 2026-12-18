@@ -49,10 +49,10 @@
     },
     {
       "raw_catalog_id": "10301",
-      "base_catalog_id": "kakitsubatazu",
-      "normalized_catalog_id": "kakitsubatazu",
+      "base_catalog_id": "10301",
+      "normalized_catalog_id": "10301",
       "volume_index": null,
-      "entity_key": "work:kakitsubatazu",
+      "entity_key": "nezu:10301",
       "designation": "national-treasure",
       "title": "燕子花図屏風",
       "volume_or_part": "6曲1双",

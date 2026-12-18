@@ -751,10 +751,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "tachi_439",
-      "normalized_catalog_id": "tachi_439",
+      "base_catalog_id": "489",
+      "normalized_catalog_id": "489",
       "volume_index": null,
-      "entity_key": "work:tachi_439",
+      "entity_key": "tokugawa:489",
       "designation": "national-treasure",
       "title": "太刀 銘 正恒",
       "volume_or_part": null,

@@ -1,0 +1,1504 @@
+{
+  "note": "国宝の旧 work: ID を {所蔵者の識別子}:{キー} に対応させる表（slice_1, 212件）。status=verified は公開DBの ID を実際に取得し、題名・所蔵者・指定が一致したもの（徳川美術館は作品ページの短縮URL ?p= の番号、根津美術館は detail.php?id= の番号）。unverified は読み（kana）のローマ字 slug（同じ所蔵者内で衝突させない）。所蔵者の識別子は emakimono の src/content/museum/*.md の slug を優先し、無いものは寺社名・館名の romaji。展示で使われる巻番号付きの旧IDは volumes、単巻・一括は id。派生関係は扱わない。",
+  "items": {
+    "work:akaitoodoshiyoroi_363": {
+      "holder": "mitake",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/363（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "mitake:akaitoodoshiyoroi_363",
+      "note": "赤絲威鎧〈兜、大袖付／〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:akinoshikamakietebako": {
+      "holder": "izumotaisha",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/346（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "izumotaisha:akinoshikamakietebako",
+      "note": "秋野鹿蒔絵手箱（1合）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:amabeshikeizu": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/777（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:amabeshikeizu",
+      "note": "海部氏系図（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:amidakyouchuu": {
+      "holder": "hongwanji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/624（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hongwanji:amidakyouchuu",
+      "note": "阿弥陀経註〈親鸞筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:amidashoujuuraigouzu": {
+      "holder": "yushihachiman",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/28（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yushihachiman:kenponchakushokuamidashoujuuraigouzu",
+      "note": "絹本著色阿弥陀聖衆来迎図（3幅）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:asagiayaodoshiyoroi": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/325（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:asagiayaodoshiyoroi",
+      "note": "浅黄綾威鎧〈兜、大袖付／〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:bonshou_416": {
+      "holder": "engakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/416（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "engakuji:bonshou",
+      "note": "梵鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:bonshou_417": {
+      "holder": "kenchoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/417（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kenchoji:bonshou",
+      "note": "梵鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:bonshou_479": {
+      "holder": "tsurugijinja",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/479（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tsurugijinja:bonshou",
+      "note": "梵鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:bujunshibanbokuseki_628": {
+      "holder": "tofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/628（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tofukuji:bujunshibanbokuseki",
+      "note": "無準師範墨蹟〈円爾印可状（絹本）／（丁酉歳十月）〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:bujunshibanzou": {
+      "holder": "tofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/49（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tofukuji:kenponchakushokubujunshibanzou",
+      "note": "絹本著色無準師範像（1幅）。展示で4回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:chishoudaishikankeimonjotensekitsuketarimonjotensekimokuroku": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/795（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:chishoudaishikankeimonjotensekitsuketarimonjotensekimokuroku",
+      "note": "智証大師関係文書典籍（九十三通） 附 文書典籍目録（六通）（五十一巻、二帖、一夾 三巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:chousenshou": {
+      "holder": "tokiwamiya",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/366（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tokiwamiya:chousenshou",
+      "note": "朝鮮鐘（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:chuusonjikonjikidoudounaigu": {
+      "holder": "konjikiin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/515（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "konjikiin:chuusonjikonjikidoudounaigu",
+      "note": "中尊寺金色堂堂内具（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:chuusonjikyouzoudounaigu": {
+      "holder": "daichojuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/514（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "daichojuin:chuusonjikyouzoudounaigu",
+      "note": "中尊寺経蔵堂内具（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:daihatsunehangyoushuuge_737": {
+      "holder": "rinnoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/737（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "rinnoji:daihatsunehangyoushuuge",
+      "note": "大般涅槃経集解（59巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:daikakuzenjibokuseki": {
+      "holder": "kenchoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/613（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kenchoji:daikakuzenjibokuseki",
+      "note": "大覚禅師墨蹟〈法語規則／〉（2幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:denfujiwaranoyukinarihitsukanashousoku": {
+      "holder": "kyukyodo",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/805（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kyukyodo:denfujiwaranoyukinarihitsukanashousoku",
+      "note": "伝藤原行成筆仮名消息（十二通）（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:denkyoudaishinittouchou": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/799（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:denkyoudaishinittouchou",
+      "note": "伝教大師入唐牒（1巻）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:denkyoudaishishouraimokuroku": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/796（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:denkyoudaishishouraimokuroku",
+      "note": "伝教大師将来目録〈貞元二十一年五月十三日／明州剌史鄭審則跋〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:doguuyamagatakennishinomaeisekishutsudo": {
+      "holder": "yamagata",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011534（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yamagata:doguuyamagatakennishinomaeisekishutsudo",
+      "note": "土偶／山形県西ノ前遺跡出土（1箇）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:doutaku": {
+      "holder": "kobe",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/866（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kobe:doutaku",
+      "note": "銅鐸（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:douzoukannonbosatsuryuuzou_177": {
+      "holder": "yakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/177（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yakushiji:douzoukannonbosatsuryuuzou",
+      "note": "銅造観音菩薩立像（東院堂安置）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:douzoushakanyoraiizou": {
+      "holder": "jindaiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/4673（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "jindaiji:douzoushakanyoraiizou",
+      "note": "銅造釈迦如来倚像（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:douzouyakushinyoraioyobiryoukyoujizou": {
+      "holder": "yakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/176（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yakushiji:douzouyakushinyoraioyobiryoukyoujizou",
+      "note": "銅造薬師如来及両脇侍像（金堂安置）（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:enmonradenkagamikura": {
+      "holder": "mitake",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/504（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "mitake:enmonradenkagamikura",
+      "note": "円文螺鈿鏡鞍（1具）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:fudoumyouounidoujizou": {
+      "holder": "shorenin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/41（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shorenin:kenponchakushokufudoumyouounidoujizou",
+      "note": "絹本著色不動明王二童子像（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:fudoumyououzou_103": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/103（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:kenponchakushokufudoumyououzou",
+      "note": "絹本著色不動明王像〈／（黄不動尊）〉（1幅）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:fuhoujou": {
+      "holder": "sennyuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/806（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "sennyuji:fuhoujou",
+      "note": "附法状〈俊〓筆／嘉禄三年三月廿二日〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:fujiwaranosukemasahitsushikaishi": {
+      "holder": "kagawa",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/661（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kagawa:fujiwaranosukemasahitsushikaishi",
+      "note": "藤原佐理筆詩懐紙（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:fuujinraijinzu": {
+      "holder": "kenninji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/48（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kenninji:fuujinraijinzu",
+      "note": "紙本金地著色風神雷神図〈俵屋宗達筆／二曲屏風〉（一双）。展示で4回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:genjimonogatariemaki_35": {
+      "holder": "tokugawa",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/35（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tokugawa:genjimonogatariemaki",
+      "note": "紙本著色源氏物語絵巻（絵十五段、詞十六段）（15巻）。徳川美術館の検索（源氏物語絵巻）では帖ごとの別ページ（第十五帖 蓬生 など）が並び、国宝「源氏物語絵巻（絵十五段、詞十六段）15巻」を1件のIDとして特定できなかった。展示で68回使用（-0 の3件を含む）。issue 参照。"
+    },
+    "work:genjimonogatariokuiri": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/749（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:genjimonogatariokuiri",
+      "note": "源氏物語奥入〈藤原定家筆／〉（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:geshaku": {
+      "holder": "domyojitenmangu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/398（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyojitenmangu:geshaku",
+      "note": "牙笏（1条）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:ginsoukakutai": {
+      "holder": "domyojitenmangu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/399（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyojitenmangu:ginsoukakutai",
+      "note": "銀装革帯（1面）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:gobushinkan_76": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/76（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:gobushinkan",
+      "note": "紙本墨画五部心観（巻初を欠く）（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:gobushinkan_77": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/77（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:gobushinkan-2",
+      "note": "紙本墨画五部心観（完本）（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:godairikibosatsuzou": {
+      "holder": "yushihachiman",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/10236（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yushihachiman:kenponchakushokugodairikibosatsuzou",
+      "note": "絹本著色五大力菩薩像（3幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:godaisonzou_10661": {
+      "holder": "raifuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010661（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "raifuji:kenponchakushokugodaisonzou",
+      "note": "絹本著色五大尊像（5幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:gonijoudonoki": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/817（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:gonijoudonoki",
+      "note": "後二条殿記〈自筆本一巻／古写本二十九巻〉（30巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:gotobatennoushinkanoteinokibumi": {
+      "holder": "minasejingu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/826（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "minasejingu:gotobatennoushinkanoteinokibumi",
+      "note": "後鳥羽天皇宸翰御手印置文〈暦仁二年二月九日／〉（1巻）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:gotobatennouzou": {
+      "holder": "minasejingu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/79（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "minasejingu:gotobatennouzou",
+      "note": "紙本著色後鳥羽天皇像〈伝藤原信実筆／〉（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:gyosonsekishouzu": {
+      "holder": "nezu",
+      "status": "verified",
+      "id": "nezu:10390",
+      "source": "https://www.nezu-muse.or.jp/jp/collection/detail.php?id=10390（確認 2026-12-18）",
+      "note": "「国宝 漁村夕照図 紙本墨画 1幅」と一致。"
+    },
+    "work:hakugadankinkyou": {
+      "holder": "domyojitenmangu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/396（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyojitenmangu:hakugadankinkyou",
+      "note": "伯牙弾琴鏡（1面）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:hanazonotennouzou": {
+      "holder": "chofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/96（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "chofukuji:hanazonotennouzou",
+      "note": "紙本著色花園天皇像〈豪信筆／〉（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:heikenoukyou": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/109（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:heikenoukyou",
+      "note": "平家納経（1具）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:hibariyamaengiemaki": {
+      "holder": "shorenji",
+      "status": "unverified",
+      "source": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y26/hibariyama_engi/limes/hibariyama_engi.html（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shorenji:hibariyamaengiemaki",
+      "note": "日張山縁起絵巻（員数不明）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:hifuryaku": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/609（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:hifuryaku",
+      "note": "秘府略〈巻第八百六十八／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:hirotashanijuukyuubanutaawase": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/610（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:hirotashanijuukyuubanutaawase",
+      "note": "広田社二十九番歌合〈藤原俊成筆／〉（3巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:hizennokunifudoki": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/728（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:hizennokunifudoki",
+      "note": "肥前国風土記（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:hokekyou_715": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/715（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:konshikinjihokekyou",
+      "note": "紺紙金字法華経（7巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:hokekyoujohon": {
+      "holder": "hogonji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/709（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hogonji:hokekyoujohon",
+      "note": "法華経序品〈（竹生島経）／〉（1帖）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:hokuzanshou": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/694（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:hokuzanshou",
+      "note": "北山抄（12巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:houjouakitokizou": {
+      "holder": "shomyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/150（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shomyoji:kenponchakushokuhoujouakitokizou",
+      "note": "絹本著色北条顕時像（1幅）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:houjousanetokizou": {
+      "holder": "shomyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/149（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shomyoji:kenponchakushokuhoujousanetokizou",
+      "note": "絹本著色北条実時像（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:houshakukyouyouhon": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/658（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:houshakukyouyouhon",
+      "note": "宝積経要品〈足利尊氏、同直義／夢窓疎石合筆〉（1帖）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:housougemakiekyoubako": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/506（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:housougemakiekyoubako",
+      "note": "宝相華蒔絵経箱（1合）。展示で5回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:ichijirendaihokekyou_601": {
+      "holder": "ryukoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/601（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "ryukoji:ichijirendaihokekyou",
+      "note": "一字蓮台法華経〈開結共（巻第六欠）／〉（9巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:ippenshounineden": {
+      "holder": "shojokoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/43（文化遺産オンライン。所蔵先のDBではない）",
+      "volumes": {
+        "1": "shojokoji:kenponchakushokuippenshounineden-1",
+        "2": "shojokoji:kenponchakushokuippenshounineden-2",
+        "3": "shojokoji:kenponchakushokuippenshounineden-3",
+        "4": "shojokoji:kenponchakushokuippenshounineden-4",
+        "5": "shojokoji:kenponchakushokuippenshounineden-5",
+        "6": "shojokoji:kenponchakushokuippenshounineden-6",
+        "7": "shojokoji:kenponchakushokuippenshounineden-7",
+        "8": "shojokoji:kenponchakushokuippenshounineden-8",
+        "9": "shojokoji:kenponchakushokuippenshounineden-9",
+        "10": "shojokoji:kenponchakushokuippenshounineden-10",
+        "11": "shojokoji:kenponchakushokuippenshounineden-11",
+        "12": "shojokoji:kenponchakushokuippenshounineden-12"
+      },
+      "note": "絹本著色一遍上人絵伝〈法眼円伊筆／〉（12巻）。展示データで巻番号 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 の付いた旧IDを使用。巻ごとの個別IDは未確認のため、slug に巻番号を付けた仮の値。展示で22回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:issaikyou": {
+      "holder": "daichojuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/600（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "daichojuin:konshikinjiissaikyou",
+      "note": "紺紙金字一切経〈（内十五巻 金銀交書経）／〉（2739巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:itsukushimajinjakoshinpourui": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/448（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:itsukushimajinjakoshinpourui",
+      "note": "厳島神社古神宝類（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:jiondaishizou": {
+      "holder": "yakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/65（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yakushiji:kenponchakushokujiondaishizou",
+      "note": "絹本著色慈恩大師像（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:jitsugetsushikisansuizu": {
+      "holder": "amanoyamakongoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011841（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "amanoyamakongoji:shihonchakushokujitsugetsushikisansuizu",
+      "note": "紙本著色日月四季山水図（1双）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:juugobanutaawase": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/567（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:juugobanutaawase",
+      "note": "十五番歌合（彩牋）（1巻）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:juurokurakanzou": {
+      "holder": "seiryoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/120（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "seiryoji:kenponchakushokujuurokurakanzou",
+      "note": "絹本著色十六羅漢像（16幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kagurawagonhifu": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/636（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:kagurawagonhifu",
+      "note": "神楽和琴秘譜（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kakitsubatazu": {
+      "holder": "nezu",
+      "status": "verified",
+      "id": "nezu:10301",
+      "source": "https://www.nezu-muse.or.jp/jp/collection/detail.php?id=10301（確認 2026-12-18）",
+      "note": "根津美術館の所蔵品詳細（detail.php?id）。「国宝 燕子花図 紙本金地着色 6曲1双」と一致。"
+    },
+    "work:kameyamatennoushinkanzenrinjigokiganmonan": {
+      "holder": "nanzenji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/804（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "nanzenji:kameyamatennoushinkanzenrinjigokiganmonan",
+      "note": "亀山天皇宸翰禅林寺御起願文案〈永仁七年三月五日／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kanaawasadamasazou": {
+      "holder": "shomyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/152（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shomyoji:kenponchakushokukanaawasadamasazou",
+      "note": "絹本著色金沢貞将像（1幅）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kanazawasadaakizou": {
+      "holder": "shomyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/151（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shomyoji:kenponchakushokukanazawasadaakizou",
+      "note": "絹本著色金沢貞顕像（1幅）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kanfugenkyou_652": {
+      "holder": "nezu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/652（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "nezu:kanfugenkyou",
+      "note": "観普賢経〈（裝飾経）／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kanfugenkyou_716": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/716（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:konshikinjikanfugenkyou",
+      "note": "紺紙金字観普賢経（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kanjinhonzonshou": {
+      "holder": "hokkekyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/604（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hokkekyoji:kanjinhonzonshou",
+      "note": "観心本尊抄〈日蓮筆／〉（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kanmuryoujukyouchuu": {
+      "holder": "hongwanji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/623（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hongwanji:kanmuryoujukyouchuu",
+      "note": "観無量寿経註〈親鸞筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kasenutaawase": {
+      "holder": "izumishi",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/614（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "izumishi:kasenutaawase",
+      "note": "歌仙歌合（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:katana_310": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/310（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:katanakinzouganmeimitsutadamitsunorikaou",
+      "note": "刀〈金象嵌銘光忠／光徳花押〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:katana_475": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/475（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:katanamumeiyoshihiromeibutsutomitagou",
+      "note": "刀〈無銘義弘（名物富田江）／〉（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:katana_500": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/500（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:katanamumeimasamunemeibutsutarousakumasamune",
+      "note": "刀〈無銘正宗（名物太郎作正宗）／〉（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:katanashojiinabakanuemonnojou": {
+      "holder": "kashiwara",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/302（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kashiwara:katanakinzouganmeitenshoujuusanjuunigatsuhigouhonamisuriagekaoushojiinabakanuemonnojoumeibutsuinabagou",
+      "note": "刀〈金象嵌銘天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉（名物稲葉江）〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:katsumakongoumokuroku": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/797（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:katsumakongoumokuroku",
+      "note": "羯磨金剛目録〈伝教大師筆／弘仁二年七月十七日〉（1巻）。展示で5回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kengukyouzankan_738": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/738（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:kengukyouzankan",
+      "note": "賢愚経残巻（大聖武）（3巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kingintosukashiborikeko": {
+      "holder": "shinshoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/370（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shinshoji:kingintosukashiborikeko",
+      "note": "金銀鍍透彫華籠（16枚）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kishimonjubosatsuoyobikyoujizou": {
+      "holder": "monjuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/4231（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "monjuin:kishimonjubosatsuoyobikyoujizou",
+      "note": "木造騎獅文殊菩薩及脇侍像（4躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kisshoutenzou": {
+      "holder": "yakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/25（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yakushiji:kisshoutenzou",
+      "note": "麻布著色吉祥天像（1面）。展示で3回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kitorakofunhekiga": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011875（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "bunkacho:kitorakofunhekiga",
+      "note": "キトラ古墳壁画（5面）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kokinshuu": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/657（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:kokinshuu",
+      "note": "古今集〈伝藤原清輔筆／〉（2帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kokinshuumakidaijuukyuuzankan": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/722（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:kokinshuumakidaijuukyuuzankan",
+      "note": "古今集巻第十九残巻（高野切）（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kokinwakashuujo": {
+      "holder": "shukokan",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/557（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shukokan:kokinwakashuujo",
+      "note": "古今和歌集序（彩牋三十三枚）（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kokinwakashuumakidaigo": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/571（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:kokinwakashuumakidaigo",
+      "note": "古今和歌集巻第五（高野切本）（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:konayajikingindeieryougaimandarazu": {
+      "holder": "kojimaji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/82（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kojimaji:konayajikingindeieryougaimandarazu",
+      "note": "紺綾地金銀泥絵両界曼荼羅図〈／（子島曼荼羅）〉（2幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kondoukyoubako": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/336（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:kondoukyoubakoeizanyokokawanyohoudoumainou",
+      "note": "金銅経箱〈叡山横川如法堂埋納／〉（1合）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kondoumikkyouhougu": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/471（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:kondoumikkyouhougu",
+      "note": "金銅密教法具（1具）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kondounousashoutou": {
+      "holder": "chofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/464（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "chofukuji:kondounousashoutou",
+      "note": "金銅能作生塔（1基）。展示で14回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:kondousoukantoutachikoshiraetachinomi": {
+      "holder": "komurajinja",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/519（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "komurajinja:kondousoukantoutachikoshiraetachinomi",
+      "note": "｛金銅荘環頭大刀拵／大刀身｝（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:konitoodoshiyoroi_324": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/324（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:konitoodoshiyoroi_324",
+      "note": "紺絲威鎧〈兜、大袖付／〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:konjikidoudounaishozouoyobitengai": {
+      "holder": "konjikiin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010640（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "konjikiin:konjikidoudounaishozouoyobitengai",
+      "note": "金色堂堂内諸像及天蓋（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:konkoumyousaishououkyoukonjihoutoumandarazu": {
+      "holder": "daichojuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/874（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "daichojuin:konkoumyousaishououkyoukonjihoutoumandarazu",
+      "note": "紺紙著色金光明最勝王経金字宝塔曼荼羅図（10幀）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:konponhyakuichikonma": {
+      "holder": "nezu",
+      "status": "verified",
+      "id": "nezu:00173",
+      "source": "https://www.nezu-muse.or.jp/jp/collection/detail.php?id=00173（確認 2026-12-18）",
+      "note": "「国宝 根本百一羯磨 紙本墨書 1巻」と一致。ID は公開DBの表記どおり先頭0を残した。"
+    },
+    "work:konreichoudorui": {
+      "holder": "tokugawa",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/538（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tokugawa:konreichoudoruitokugawamitsutomofujinchiyohimeshoyou",
+      "note": "婚礼調度類〈（徳川光友夫人千代姫所用）／〉（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:koshinpourui_469": {
+      "holder": "kumanohayatama",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/469（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kumanohayatama:koshinpourui",
+      "note": "古神宝類（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kozakuragawakikaeshiodoshiyoroi": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/323（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:kozakuragawakikaeshiodoshiyoroi",
+      "note": "小桜韋黄返威鎧〈兜、大袖付／〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kujakumonkei_406": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/406（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:kujakumonkeimirokujikondoujougensannenhachigatsuitsukahouchuuhouinsukekiyozaimei",
+      "note": "孔雀文磬（1面）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kumanogaishi_579": {
+      "holder": "hongwanji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/579（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hongwanji:kumanogaishi",
+      "note": "熊野懐紙〈（後鳥羽天皇宸翰以下十一通）／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kurikararyuumakiekyoubako": {
+      "holder": "okuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/446（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "okuin:kurikararyuumakiekyoubako",
+      "note": "倶利伽羅竜蒔絵経箱（1合）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kurinseimubokuseki_685": {
+      "holder": "chofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/685（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "chofukuji:kurinseimubokuseki",
+      "note": "古林清茂墨蹟〈月林道号／泰定四年三月望日〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:kurokawaodoshidoumaru": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/347（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:kurokawaodoshidoumaru",
+      "note": "黒韋威胴丸〈兜、大袖付／〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:manyoushuumakidaisandairokuzankan": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/723（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:manyoushuumakidaisandairokuzankan",
+      "note": "万葉集巻第三、第六残巻〈（金沢万葉）／（彩牋）〉（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:midoukanpakuki": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/816（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:midoukanpakuki",
+      "note": "御堂関白記〈自筆本十四巻／写本十二巻〉（26巻）。展示で3回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:miyajidakekofunshutsudohin": {
+      "holder": "kyuhaku",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/841（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kyuhaku:miyajidakekofunshutsudohin",
+      "note": "宮地嶽古墳出土品（一括）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouamidanyoraioyobiryoukyoujiryuuzou": {
+      "holder": "jodoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/274（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "jodoji:mokuzouamidanyoraioyobiryoukyoujiryuuzou",
+      "note": "木造阿弥陀如来及両脇侍立像（浄土堂安置）（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouamidanyoraioyobiryoukyouzazou_281": {
+      "holder": "seiryoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/281（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "seiryoji:mokuzouamidanyoraioyobiryoukyouzazou",
+      "note": "木造阿弥陀如来及両脇侍坐像（棲霞寺旧本尊）（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouamidanyoraizazoumokuzoufudoumyouounidoujiryuuzoumokuzoubishamontenryuuzou": {
+      "holder": "ganjojuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/3024（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "ganjojuin:mokuzouamidanyoraizazoumokuzoufudoumyouounidoujiryuuzoumokuzoubishamontenryuuzou",
+      "note": "木造阿弥陀如来坐像〈運慶作／〉／木造不動明王及二童子立像〈運慶作／〉／木造毘沙門天立像〈運慶作／〉（1躯／３躯／１躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouchishoudaishizazou_207": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/207（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:mokuzouchishoudaishizazou",
+      "note": "木造智証大師坐像（御廟安置）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouchishoudaishizazou_208": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/208（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:mokuzouchishoudaishizazou-2",
+      "note": "木造智証大師坐像（御骨大師）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzoufugenbosatsukizouzou": {
+      "holder": "shukokan",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/276（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shukokan:mokuzoufugenbosatsukizouzou",
+      "note": "木造普賢菩薩騎象像（1躯）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:mokuzoujuuichimenkannonryuuzou_215": {
+      "holder": "domyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/215（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyoji:mokuzoujuuichimenkannonryuuzou",
+      "note": "木造十一面観音立像〈／（本堂安置）〉（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzoukumanohayatamaookamizazoumokuzoufusuminokamizazoumokuzouketsumikoookamiza": {
+      "holder": "kumanohayatama",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010615（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kumanohayatama:mokuzoukumanohayatamaookamizazoumokuzoufusuminokamizazoumokuzouketsumikoookamizazoumokuzoukunitokotachinomikotozazou",
+      "note": "木造熊野速玉大神坐像／木造夫須美大神坐像／木造家津御子大神坐像／木造国常立命坐像（1躯／1躯／1躯／1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzourokukannonbosatsuzoumokuzoujizoubosatsuryuuzou": {
+      "holder": "daihoonji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/4710（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "daihoonji:mokuzourokukannonbosatsuzoumokuzoujizoubosatsuryuuzou",
+      "note": "木造六観音菩薩像 木造地蔵菩薩立像（7躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzoushakanyorairyuuzou_258": {
+      "holder": "seiryoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/258（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "seiryoji:mokuzoushakanyorairyuuzou",
+      "note": "木造釈迦如来立像〈張延皎并張延襲作／奝然将来（本堂安置）〉（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzoushinramyoujinzazou": {
+      "holder": "onjoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/262（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "onjoji:mokuzoushinramyoujinzazou",
+      "note": "木造新羅明神坐像（新羅善神堂安置）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouyakushinyoraioyobiryoukyoujizou_286": {
+      "holder": "shojoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/286（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shojoji:mokuzouyakushinyoraioyobiryoukyoujizou",
+      "note": "木造薬師如来及両脇侍像（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:mokuzouyakushinyoraizazou_174": {
+      "holder": "shinyakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/174（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shinyakushiji:mokuzouyakushinyoraizazou",
+      "note": "木造薬師如来坐像（本堂安置）（1躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:momohatozu": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/6（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:kenponchakushokumomohatozu",
+      "note": "絹本著色桃鳩図〈徽宗筆／大観元年の年記がある〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:monzenshicchuu_725": {
+      "holder": "shomyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/725（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shomyoji:monzenshitchuu",
+      "note": "文選集注（19巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:moushiteisenzankan": {
+      "holder": "dainenbutsuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/674（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "dainenbutsuji:moushiteisenzankan",
+      "note": "毛詩鄭箋残巻（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:muryougikyou_651": {
+      "holder": "nezu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/651（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "nezu:muryougikyou",
+      "note": "無量義経（裝飾経）（1巻）。根津美術館の「国宝 無量義経・観普賢経 2巻」（detail.php?id=00284）は、本件「無量義経（裝飾経）1巻」と同一とは確認できなかった。issue 参照。"
+    },
+    "work:nachitakizu": {
+      "holder": "nezu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/7（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "nezu:kenponchakushokunachitakizu",
+      "note": "絹本著色那智滝図（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:naginatajuuichigatsuhi": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/407（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:naginatameiichibishuuyoshiokanojuusakonshougenkinosukemitsugenouninenkanoesarujuuichigatsuhi",
+      "note": "薙刀〈銘一備州吉岡住左近将監紀助光／元応二年〈庚申〉十一月日〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:nashijikirimonradenkoshigatana": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/489（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:nashijikirimonradenkoshigatananakaminitomonarisakutomeigaaru",
+      "note": "梨子地桐文螺鈿腰刀〈中身に友成作と銘がある／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:nihonshoki": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/707（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:nihonshoki",
+      "note": "日本書紀〈巻第十一、第十四／第十七、第二十〉（4巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:niigatakensasayamaisekishutsudofukabachigatadoki": {
+      "holder": "tokamachi",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/10315（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tokamachi:niigatakensasayamaisekishutsudofukabachigatadoki",
+      "note": "新潟県笹山遺跡出土深鉢形土器（57点）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:ninnajiomurogomotsujitsuroku": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/787（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:ninnajiomurogomotsujitsuroku",
+      "note": "仁和寺御室御物実録（1巻）。展示で3回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:nyuudouudaijinshuu": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/724（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:nyuudouudaijinshuu",
+      "note": "入道右大臣集〈（彩牋）／〉（1冊）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:ootekagami": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/686（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:ootekagami",
+      "note": "大手鑑〈第一帖百三十九葉／第二帖百六十八葉〉（2帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:radenhakkakushumidan": {
+      "holder": "daichojuin",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/513（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "daichojuin:radenhakkakushumidan",
+      "note": "螺鈿八角須弥壇（1基）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:rankeidouryuuzou": {
+      "holder": "kenchoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/36（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kenchoji:kenpontansairankeidouryuuzou",
+      "note": "絹本淡彩蘭溪道隆像（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:risshouankokuron": {
+      "holder": "hokkekyoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/605（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hokkekyoji:risshouankokuron",
+      "note": "立正安国論〈日蓮筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:rokusoenouden": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/682（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:rokusoenouden",
+      "note": "六祖恵能伝（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:ruijuukokushi": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/693（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:ruijuukokushi",
+      "note": "類聚国史〈巻第百六十五、第百七十一／第百七十七、第百七十九〉（4巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:ruijuuutaawase": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/751（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:ruijuuutaawase",
+      "note": "類聚歌合（19巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:rujuukokushimakidainijuugo": {
+      "holder": "tohoku",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/646（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tohoku:rujuukokushimakidainijuugo",
+      "note": "類聚国史巻第廿五（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:ryoukyoushinkimakidaisan": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/721（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:ryoukyoushinkimakidaisan",
+      "note": "両京新記巻第三（金沢文庫本）（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:ryuukyuukokuoushoukekankeishiryou": {
+      "holder": "naha",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00010718（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "naha:ryuukyuukokuoushoukekankeishiryou",
+      "note": "琉球国王尚家関係資料（1292点）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:ryuusuimondoutaku": {
+      "holder": "kobe",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/867（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kobe:ryuusuimondoutaku",
+      "note": "流水文銅鐸（3口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:sagatennoushinkankoujoukaichou": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/800（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:sagatennoushinkankoujoukaichou",
+      "note": "嵯峨天皇宸翰光定戒牒〈（弘仁十四年四月十四日）／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:saiehiougi": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/375（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:saiehiougi",
+      "note": "彩絵桧扇（1柄）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:saikakuetousu": {
+      "holder": "domyojitenmangu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/394（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyojitenmangu:saikakuetousu",
+      "note": "犀角柄刀子（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:sanchoushinkan": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/789（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:sanchoushinkan",
+      "note": "三朝宸翰（2巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:sanjuurokuninkashuu": {
+      "holder": "hongwanji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/580（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hongwanji:sanjuurokuninkashuu",
+      "note": "三十六人家集（37帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:sawachidoriradenmakieshoukarabitsu": {
+      "holder": "kongobuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/322（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kongobuji:sawachidoriradenmakieshoukarabitsu",
+      "note": "澤千鳥螺鈿蒔絵小唐櫃（1合）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:seihakujienken": {
+      "holder": "domyojitenmangu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/397（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyojitenmangu:seihakujienken",
+      "note": "青白磁円硯（1枚）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:seijihououmimihanaike": {
+      "holder": "izumishi",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/314（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "izumishi:seijihououmimihanaikemeibansei",
+      "note": "青磁鳳凰耳花生〈銘万声／〉（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:sennyuujikanenso": {
+      "holder": "sennyuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/807（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "sennyuji:sennyuujikanenso",
+      "note": "泉涌寺勧縁疏〈俊芿筆（蠟牋）／承久元年十月日〉（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:sesetsushinshomakidairokuzankan_640": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/640（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:sesetsushinshomakidairokuzankan",
+      "note": "世説新書巻第六残巻（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:shichijoushinoukesa": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/548（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:shichijoushinoukesa",
+      "note": "七条刺納袈裟（1領）。展示で3回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:shiki_647": {
+      "holder": "tohoku",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/647（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tohoku:shiki",
+      "note": "史記〈孝文本紀第十／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:shikisansuizu": {
+      "holder": "mouri",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/29（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "mouri:shihonbokugatansaishikisansuizusesshuuhitsu",
+      "note": "紙本墨画淡彩四季山水図〈雪舟筆／〉（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:shinoue": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/549（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:shinouedenkyoudaishishourai",
+      "note": "刺納衣〈／（伝教大師将来）〉（1領）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:shinsousenjimon": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/699（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:shinsousenjimon",
+      "note": "真草千字文（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:shoumutennouchokusho": {
+      "holder": "hirataji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/792（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "hirataji:shoumutennouchokusho",
+      "note": "聖武天皇勅書（天平感宝元年閏五月廿日）（1巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:sougyouhachimanshinjinguukougounakatsuhimenomikotozazou": {
+      "holder": "yakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/178（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yakushiji:sougyouhachimanshinjinguukougounakatsuhimenomikotozazou",
+      "note": "木造〈僧形八幡神／神功皇后／仲津姫命〉坐像（3躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:souhanissaikyou": {
+      "holder": "daigoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011768（文化遺産オンライン。所蔵先のDBではない）",
+      "volumes": {
+        "1": "daigoji:souhanissaikyou-1"
+      },
+      "note": "宋版一切経（6102帖）。展示データで巻番号 1 の付いた旧IDを使用。巻ごとの個別IDは未確認のため、slug に巻番号を付けた仮の値。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:souhantaiheigyoran": {
+      "holder": "tofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/587（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tofukuji:souhantaiheigyoran",
+      "note": "宋版太平御覧（103冊）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:soukanpongisorokujou": {
+      "holder": "tofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/666（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tofukuji:soukanpongisorokujou",
+      "note": "宋刊本義楚六帖（12冊）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:sozoujuunishinshouryuuzou": {
+      "holder": "shinyakushiji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/232（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shinyakushiji:sozoujuunishinshouryuuzou",
+      "note": "塑造十二神将立像〈（宮毘羅大将像を除く）／（所在本堂）〉（11躯）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:suisaki": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/788（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:suisaki",
+      "note": "水左記〈自筆本／〉（2巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_290": {
+      "holder": "toshogu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/290（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "toshogu:tachimeisukezane",
+      "note": "太刀〈銘助真／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_309": {
+      "holder": "kunozantoshogu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/309（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kunozantoshogu:tachimeisanetsune",
+      "note": "太刀〈銘真恒／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_328": {
+      "holder": "toshogu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/328（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "toshogu:tachimeikunimune",
+      "note": "太刀〈銘国宗／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_355": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/355（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeikumanosanshogongennagamitsu",
+      "note": "太刀〈銘熊野三所権現長光／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_359": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/359（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeiraikunitoshi",
+      "note": "太刀〈銘来国俊／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_376": {
+      "holder": "itsukushima",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/376（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "itsukushima:tachimeitomonarisaku",
+      "note": "太刀〈銘友成作／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_386": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/386（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeiyoshifusa",
+      "note": "太刀〈銘吉房／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_414": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/414（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeisadatsugu",
+      "note": "太刀〈銘貞次／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_418": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/418（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeibizennokuniosafunejuuchikakagekaryakuyonen",
+      "note": "太刀〈銘備前国長船住近景／嘉暦二二年□月日〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_424": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/424（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeimasatsune",
+      "note": "太刀〈銘正恒／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_437": {
+      "holder": "tokugawa",
+      "status": "verified",
+      "id": "tokugawa:429",
+      "source": "https://www.tokugawa-art-museum.jp/?p=429（作品ページ「太刀 銘 国宗 - 国宝」、確認 2026-12-18）",
+      "note": "徳川美術館の作品ページ（WordPress）の短縮URL ?p=429 の番号を ID にした。作品ページの題名・国宝の指定が一致。"
+    },
+    "work:tachi_439": {
+      "holder": "tokugawa",
+      "status": "verified",
+      "id": "tokugawa:489",
+      "source": "https://www.tokugawa-art-museum.jp/?p=489（作品ページ「太刀 銘 正恒 - 国宝」、確認 2026-12-18）",
+      "note": "徳川美術館の ?p=489 を ID にした。題名・国宝が一致。"
+    },
+    "work:tachi_440": {
+      "holder": "tokugawa",
+      "status": "verified",
+      "id": "tokugawa:449",
+      "source": "https://www.tokugawa-art-museum.jp/?p=449（作品ページ「太刀 銘 光忠 - 国宝」、確認 2026-12-18）",
+      "note": "同名の「太刀 銘 光忠」が徳川美術館に2件（?p=422 は重要文化財、?p=449 は国宝）あるため、国宝の ?p=449 を採った。"
+    },
+    "work:tachi_441": {
+      "holder": "tokugawa",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/441（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tokugawa:tachimeinagamitsumeibutsutootouminagamitsu",
+      "note": "太刀〈銘長光（名物遠江長光）／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_459": {
+      "holder": "sukyomahikari",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/459（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "sukyomahikari:tachimeiyasutsugu",
+      "note": "太刀〈銘康次／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_501": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/501（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:tachimeimitsuyosakumeibutsuoodenta",
+      "note": "太刀〈銘光世作（名物大典太）／〉（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:tachi_508": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/508（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeisukekane",
+      "note": "太刀〈銘助包／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachi_522": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/522（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeimoritoshi",
+      "note": "太刀〈銘守利／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachigenkouninensangatsuhi": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/393（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tachimeibizennokuniyoshiokanojuusakonshougenkinosukemitsuichinamuhachimandaibosatsunamumyoukendaibosatsugenkouninensangatsuhi",
+      "note": "太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tachishouougotatsuhachigatsujuusanhiikafumei": {
+      "holder": "tokugawa",
+      "status": "verified",
+      "id": "tokugawa:434",
+      "source": "https://www.tokugawa-art-museum.jp/?p=434（作品ページ「太刀 銘 来孫太郎作 (花押)正応五年壬辰八月十三日 - 国宝」、確認 2026-12-18）",
+      "note": "題名（来孫太郎作・正応五年八月十三日）と国宝が一致。"
+    },
+    "work:taimaisougenokushi": {
+      "holder": "domyojitenmangu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/395（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "domyojitenmangu:taimaisougenokushi",
+      "note": "玳瑁装牙櫛（1枚）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:takamatsuzukakofunhekiga": {
+      "holder": "bunkacho",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/157（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "bunkacho:takamatsuzukakofunhekiga",
+      "note": "高松塚古墳壁画（4面）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantou_361": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/361（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tantoumumeimasamunemeibutsuhouchoumasamune",
+      "note": "短刀〈無銘正宗（名物包丁正宗）／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantou_413": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/413（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tantoumeichikushuujuusa",
+      "note": "短刀〈銘筑州住左／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantou_415": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/415（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tantoumeibishuuosafunejuunagashigekoujutsu",
+      "note": "短刀〈銘備州長船住長重／甲戌〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantou_425": {
+      "holder": "kurokawa",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/425（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kurokawa:tantoumeiraikunitoshi",
+      "note": "短刀〈銘来国俊／〉（1口）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:tantou_433": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/433（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tantoumeikunimitsu",
+      "note": "短刀〈銘国光／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantou_435": {
+      "holder": "tokugawa",
+      "status": "verified",
+      "id": "tokugawa:113",
+      "source": "https://www.tokugawa-art-museum.jp/?p=113（作品ページ「短刀 銘 吉光 名物 後藤藤四郎 - 国宝」、確認 2026-12-18）",
+      "note": "題名・国宝が一致。"
+    },
+    "work:tantou_438": {
+      "holder": "tokugawa",
+      "status": "verified",
+      "id": "tokugawa:519",
+      "source": "https://www.tokugawa-art-museum.jp/?p=519（作品ページ「短刀 無銘 正宗 名物 庖丁正宗 - 国宝」、確認 2026-12-18）",
+      "note": "題名・国宝が一致。"
+    },
+    "work:tantou_458": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/458（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tantoumeiraikunitsugu",
+      "note": "短刀〈銘来国次／〉（1口）。個人蔵。公開DBは確認できず。"
+    },
+    "work:tantou_460": {
+      "holder": "token",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/460（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "token:tantoumeiraikunimitsumeibutsuurakuraikunimitsu",
+      "note": "短刀〈銘来国光（名物有楽来国光）／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantou_463": {
+      "holder": "individual",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/463（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "individual:tantoumeitakaichishikakujuukingotousadayoshikouyonenkinoenejuugatsujuuhachihimeibutsukuwayamahoushou",
+      "note": "短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tantouhona": {
+      "holder": "kurokawa",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/445（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "kurokawa:tantoushumeisadamunemeibutsufushimisadamunehonakaou",
+      "note": "短刀〈朱銘貞宗（名物伏見貞宗）／本阿（花押）〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tendaihokkeshuunenbunengi": {
+      "holder": "enryakuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/798（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "enryakuji:tendaihokkeshuunenbunengi",
+      "note": "天台法華宗年分縁起〈伝教大師筆／〉（1巻）。展示で2回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:tetsuhoutou_449": {
+      "holder": "amidaji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/449（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "amidaji:tetsuhoutousuishougorintoutomo",
+      "note": "鉄宝塔〈（水晶五輪塔共）／〉（1基）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:tosanikki_566": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/566（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:tosanikki",
+      "note": "土佐日記〈藤原定家筆／〉（1帖）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:touougishisho": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/568（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:touougishisho",
+      "note": "搨王羲之書（孔侍中帖）（1幅）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:usukimagaibutsu": {
+      "holder": "usuki",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/285（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "usuki:usukimagaibutsu",
+      "note": "臼杵磨崖仏（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:utaawase_611": {
+      "holder": "maeda",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/611（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "maeda:utaawase",
+      "note": "歌合（十巻本）（5巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:utaawase_637": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/637（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:utaawase",
+      "note": "歌合〈巻第六（十巻本）／〉（1巻）。展示で1回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    },
+    "work:uzurazu": {
+      "holder": "nezu",
+      "status": "verified",
+      "id": "nezu:10394",
+      "source": "https://www.nezu-muse.or.jp/jp/collection/detail.php?id=10394（確認 2026-12-18）",
+      "note": "「国宝 鶉図 絹本着色 1幅」と一致。"
+    },
+    "work:wakanshougekan": {
+      "holder": "yomei",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/586（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "yomei:wakanshougekan",
+      "note": "倭漢抄下巻（彩牋）（2巻）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:zeningakujinarabinihaiji": {
+      "holder": "tofukuji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/771（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "tofukuji:zeningakujinarabinihaiji",
+      "note": "禅院額字并牌字（19幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:zenkizudankan_87": {
+      "holder": "nezu",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/87（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "nezu:zenkizudankan",
+      "note": "紙本墨画禅機図断簡〈因陀羅筆／（布袋図）〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:zounainounyuuhinissai": {
+      "holder": "seiryoji",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011037（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "seiryoji:zounainounyuuhinissai",
+      "note": "像内納入品一切（員数不明）。展示データで未使用のため Web 確認なし（slug のまま）。"
+    },
+    "work:zuishinteikiemaki": {
+      "holder": "shukokan",
+      "status": "unverified",
+      "source": "https://kunishitei.bunka.go.jp/heritage/detail/201/74（文化遺産オンライン。所蔵先のDBではない）",
+      "id": "shukokan:zuishinteikiemaki",
+      "note": "紙本淡彩随身庭騎絵巻（1巻）。展示で6回使用。公開DBは未確認（所蔵者の公開DBを確認できず、slug のまま）。"
+    }
+  }
+}

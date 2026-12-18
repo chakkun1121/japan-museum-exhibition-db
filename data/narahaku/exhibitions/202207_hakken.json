@@ -368,10 +368,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "fudoumyououzou_103",
-      "normalized_catalog_id": "fudoumyououzou_103",
+      "base_catalog_id": "kenponchakushokufudoumyououzou",
+      "normalized_catalog_id": "kenponchakushokufudoumyououzou",
       "volume_index": null,
-      "entity_key": "work:fudoumyououzou_103",
+      "entity_key": "onjoji:kenponchakushokufudoumyououzou",
       "designation": "important-cultural-property",
       "title": "不動明王像",
       "volume_or_part": "1軀",

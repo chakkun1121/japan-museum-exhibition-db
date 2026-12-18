@@ -334,10 +334,10 @@
     },
     {
       "raw_catalog_id": "00284",
-      "base_catalog_id": "muryougikyou_651",
-      "normalized_catalog_id": "muryougikyou_651",
+      "base_catalog_id": "muryougikyou",
+      "normalized_catalog_id": "muryougikyou",
       "volume_index": null,
-      "entity_key": "work:muryougikyou_651",
+      "entity_key": "nezu:muryougikyou",
       "designation": "national-treasure",
       "title": "無量義経",
       "volume_or_part": "1巻",

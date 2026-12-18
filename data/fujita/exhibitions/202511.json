@@ -126,10 +126,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "daihannyakyou_768",
-      "normalized_catalog_id": "daihannyakyou_768",
+      "base_catalog_id": "daihannyakyou",
+      "normalized_catalog_id": "daihannyakyou",
       "volume_index": null,
-      "entity_key": "work:daihannyakyou_768",
+      "entity_key": "fujita-museum:daihannyakyou",
       "designation": "national-treasure",
       "title": "大般若経（薬師寺経）",
       "volume_or_part": null,

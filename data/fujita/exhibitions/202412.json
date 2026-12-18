@@ -164,10 +164,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjousanzoue",
+      "base_catalog_id": "genjousanzoue-3",
       "normalized_catalog_id": "genjousanzoue-3",
-      "volume_index": 3,
-      "entity_key": "work:genjousanzoue-3",
+      "volume_index": null,
+      "entity_key": "fujita-museum:genjousanzoue-3",
       "designation": "national-treasure",
       "title": "玄奘三蔵絵",
       "volume_or_part": "第三巻第三段",

@@ -237,7 +237,7 @@
       "holder": "奈良・長福寺蔵",
       "raw_catalog_id": null,
       "catalog_id": "kondounousashoutou",
-      "entity_key": "work:kondounousashoutou",
+      "entity_key": "chofukuji:kondounousashoutou",
       "start_date": "2026-06-23",
       "end_date": "2026-08-30",
       "date_overridden_by_note": false,
