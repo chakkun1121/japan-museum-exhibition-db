@@ -236,7 +236,10 @@ async function fetchExhibitions(normalizedCatalogId) {
 | `kyohaku` | 京都国立博物館 | 名品ギャラリー、特別展・特集展示 | [kyohaku.go.jp](https://www.kyohaku.go.jp/)（展覧会ページ、月別の展示作品一覧、出品目録 PDF） | 名品ギャラリーは週次で自動取得 |
 | `kyuhaku` | 九州国立博物館 | 文化交流展示、特別展 | [kyuhaku.jp](https://www.kyuhaku.jp/)、[collection.kyuhaku.jp](https://collection.kyuhaku.jp/)（収蔵品ギャラリー） | 文化交流展示の一部は [Wayback Machine](https://web.archive.org/) の保存ページから取得（`archived_from_wayback: true`）。週次で自動取得 |
 | `shozokan` | 皇居三の丸尚蔵館 | 展覧会（出品目録） | [shozokan.nich.go.jp](https://shozokan.nich.go.jp/)（出品目録 PDF、これまでの展覧会） | 展示替えごとの前期・中期・後期を区別 |
-| `shigisan` | 朝護孫子寺 霊宝館 | 国宝・信貴山縁起絵巻の特別公開（里帰り）。毎年秋に1巻ずつ | [祈りの回廊](https://inori.nara-kankou.or.jp/)（奈良県）、[Wayback Machine](https://web.archive.org/) の保存ページ | 2019年以降の確認できた年のみ。年ごとに1ファイル。春夏の特別出陳と2018年以前は未収録 |
+| `osakashibi` | 大阪市立美術館 | 特別展・企画展示のうち、公式サイトに出品目録（作品リスト PDF）が公開されていて取り込めたもの | [osaka-art-museum.jp](https://www.osaka-art-museum.jp/)（展覧会ページ、出品目録 PDF） | 取り込めた展覧会のみ（一部）。展示替えの期間は目録の記載による |
+| `moco` | 大阪市立東洋陶磁美術館 | 特別展・企画展・特集展示のうち、出品リスト（PDF）が取り込めたもの | [moco.or.jp](https://www.moco.or.jp/)（過去の展覧会ページ、作品リスト PDF） | 一部。画像だけの作品リストは未取り込み。日本の作品を含む展覧会は目録全体を収録 |
+| `rekihaku` | 国立歴史民俗博物館 | 企画展示のうち、展示資料目録・展示替え一覧（PDF）が取り込めたもの | [archive.rekihaku.ac.jp](https://archive.rekihaku.ac.jp/)（過去の企画展示ページ、展示資料目録 PDF） | 一部。展示替え一覧の展覧会は一覧に載った資料のみ |
+| `shigisan` | 朝護孫子寺 霊宝館 | 国宝・信貴山縁起絵巻の特別公開（里帰り）。毎年秋に1巻ずつ | [祈りの回廊](https://inori.nara-kankou.or.jp/)（奈良県）、[朝護孫子寺](https://www.sigisan.or.jp/)、[Wayback Machine](https://web.archive.org/) の保存ページ | 2019年以降の確認できた年のみ。年ごとに1ファイル |
 | `nezu` | 根津美術館 | 展覧会 | [nezu-muse.or.jp](https://www.nezu-muse.or.jp/) | |
 | `fujita` | 藤田美術館 | 展覧会 | [fujita-museum.or.jp](https://fujita-museum.or.jp/)、旧サイトの Wayback 保存ページ | 週次で自動取得。過去分の多くは Wayback |
 | `gotoh` | 五島美術館 | 展覧会（源氏物語絵巻などの特別展示を含む） | [gotoh-museum.or.jp](https://www.gotoh-museum.or.jp/)（出品目録 PDF）、国立新美術館アートコモンズ | 2000〜2018年は公式に目録がなく、一部のみ収録（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/25)） |
