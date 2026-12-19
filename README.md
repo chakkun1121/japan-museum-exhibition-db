@@ -244,6 +244,7 @@ async function fetchExhibitions(normalizedCatalogId) {
 | `idemitsu` | 出光美術館 | 展覧会 | 国立新美術館アートコモンズ、Wayback 保存ページ | 2025年1月から休館中。一部の回は目録の全件が未収録（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/25)） |
 | `eisei` | 永青文庫 | 展覧会 | [eiseibunko.com](https://www.eiseibunko.com/) | |
 | `seikado` | 静嘉堂文庫美術館 | 展覧会 | [seikado.or.jp](https://www.seikado.or.jp/) | |
+| `hosomi` | 細見美術館 | 展覧会（作品リスト） | [emuseum.or.jp](https://www.emuseum.or.jp/)（作品リスト PDF） | 収録作業中。一部の展覧会のみ |
 | `yamato` | 大和文華館 | 展覧会 | [近鉄グループ（大和文華館のページ）](https://www.kintetsu-g-hd.co.jp/)、国立新美術館アートコモンズ | |
 | `okura` | 大倉集古館 | 展覧会 | [shukokan.org](https://www.shukokan.org/)（作品リスト PDF）、国立新美術館アートコモンズ | 2013年以前は公式に目録がなく、一部のみ収録（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/25)） |
 | `moa` | MOA美術館 | 展覧会 | [moaart.or.jp](https://www.moaart.or.jp/) | 収録は順次拡充中 |
