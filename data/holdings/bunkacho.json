@@ -195,21 +195,6 @@
    "id": "bunkacho:soukousoushokisoubunshuujo",
    "key": "bunkacho:soukousoushokisoubunshuujo"
   },
-  "bunkacho:souranjou": {
-   "title": "喪乱帖〈原跡王羲之／〉",
-   "kana": "そうらんじょう",
-   "kana_source": "kunishitei",
-   "holder": "国（文化庁保管）",
-   "storage": "皇居三の丸尚蔵館",
-   "designation": "national-treasure",
-   "quantity": "1幅",
-   "designation_id": "201/00012012",
-   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012012",
-   "status": "unverified",
-   "id_note": "喪乱帖〈原跡王羲之／〉（1幅）、所蔵者 国（文化庁保管）。展示データ未使用。",
-   "id": "bunkacho:souranjou",
-   "key": "bunkacho:souranjou"
-  },
   "bunkacho:tachi_295": {
    "title": "太刀〈銘久国／〉",
    "kana": "たち〈めいひさくに〉",
@@ -298,21 +283,6 @@
    "id_note": "短刀〈無銘貞宗（名物寺沢貞宗）／〉（1口）、所蔵者 国（文化庁）。展示データ未使用。",
    "id": "bunkacho:tantou_365",
    "key": "bunkacho:tantou_365"
-  },
-  "bunkacho:wakanroueishuu_12062": {
-   "title": "和漢朗詠集（雲紙）",
-   "kana": "わかんろうえいしゅう（くもがみ）",
-   "kana_source": "kunishitei",
-   "holder": "国（文化庁）",
-   "storage": "皇居三の丸尚蔵館",
-   "designation": "national-treasure",
-   "quantity": "2巻",
-   "designation_id": "201/00012062",
-   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012062",
-   "status": "unverified",
-   "id_note": "和漢朗詠集（雲紙）（2巻）、所蔵者 国（文化庁）。展示データ未使用。",
-   "id": "bunkacho:wakanroueishuu_12062",
-   "key": "bunkacho:wakanroueishuu_12062"
   }
  }
 }
