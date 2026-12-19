@@ -113,10 +113,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": "karajishizu",
-   "normalized_catalog_id": "karajishizu",
+   "base_catalog_id": "SZK002944",
+   "normalized_catalog_id": "SZK002944",
    "volume_index": null,
-   "entity_key": "bunkacho:karajishizu",
+   "entity_key": "shozokan:SZK002944",
    "designation": "national-treasure",
    "title": "唐獅子図屏風",
    "volume_or_part": "6曲1双",

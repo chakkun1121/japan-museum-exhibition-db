@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "moukoshuuraiekotoba",
-      "normalized_catalog_id": "moukoshuuraiekotoba-1",
+      "base_catalog_id": "SZK002942",
+      "normalized_catalog_id": "SZK002942-1",
       "volume_index": null,
-      "entity_key": "bunkacho:moukoshuuraiekotoba-1",
+      "entity_key": "shozokan:SZK002942-1",
       "designation": "national-treasure",
       "title": "蒙古襲来絵詞",
       "volume_or_part": "前巻",
