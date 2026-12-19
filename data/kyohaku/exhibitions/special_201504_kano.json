@@ -672,10 +672,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A-11530",
+      "normalized_catalog_id": "A-11530",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:花下遊楽図屏風:狩野長信筆:0",
+      "entity_key": "tnm:A-11530",
       "designation": "national-treasure",
       "title": "花下遊楽図屏風",
       "volume_or_part": "6曲1双",
