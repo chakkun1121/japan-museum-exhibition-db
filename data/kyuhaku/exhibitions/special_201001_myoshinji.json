@@ -8,7 +8,7 @@
   "default_end_date": "2010-02-28",
   "source_url": "https://www.kyuhaku.jp/exhibition/exhibition_s18.html",
   "scraped_at": "2026-12-19T08:44:37+09:00",
-  "status_note": "出品目録（PDFテキスト層の座標解析。指定記号◉は文字として抽出されないため画像で判定）。番号 1〜124 の連番。A〜F の展示期間欄（各作品の前後期・巻替え）は解析対象外のため、全件を展示全期間で記録。全124件。",
+  "status_note": "出品目録（PDFテキスト層の座標解析。指定記号◉は文字として抽出されないため画像で判定）。番号 1〜124 の連番。A〜F の展示期間欄（各作品の前後期・巻替え）は解析対象外のため、全件を展示全期間で記録。全124件。 前後期（A〜F の各期間）は、展示期間欄の塗りつぶしを 150dpi で画素の明るさとして判定し、各行の期間を反映（期間が飛ぶ場合は raw_note に A〜F の列を記録）。",
   "items": [
     {
       "raw_catalog_id": null,
@@ -27,7 +27,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:京都市",
+      "raw_note": "員数:1軀; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "1"
     },
     {
@@ -44,10 +44,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "2"
     },
     {
@@ -63,11 +63,11 @@
       "era": "昭和時代昭和34年（1959）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-01-19",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D,E,F",
       "list_number": "3"
     },
     {
@@ -87,7 +87,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:京都市",
+      "raw_note": "員数:1軀; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "4"
     },
     {
@@ -103,11 +103,11 @@
       "era": "南北朝時代（14世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "5"
     },
     {
@@ -123,11 +123,11 @@
       "era": "室町時代（15世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "6"
     },
     {
@@ -143,11 +143,11 @@
       "era": "南北朝時代貞和3年（1347）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "7"
     },
     {
@@ -164,10 +164,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "8"
     },
     {
@@ -183,11 +183,11 @@
       "era": "鎌倉時代正慶元年（1332）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "9"
     },
     {
@@ -203,11 +203,11 @@
       "era": "鎌倉時代（14世紀）",
       "holder": "退蔵院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-16",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:F",
       "list_number": "10"
     },
     {
@@ -227,7 +227,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1基; 所在:京都市",
+      "raw_note": "員数:1基; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "11"
     },
     {
@@ -247,7 +247,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:4面; 所在:京都市",
+      "raw_note": "員数:4面; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "12"
     },
     {
@@ -267,7 +267,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1具; 所在:京都市",
+      "raw_note": "員数:1具; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "13"
     },
     {
@@ -284,10 +284,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "14"
     },
     {
@@ -303,11 +303,11 @@
       "era": "鎌倉時代徳治2年（1307）賛",
       "holder": "興徳寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-14",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡市",
+      "raw_note": "員数:1幅; 所在:福岡市; 展示期間:B,C,D,E",
       "list_number": "15"
     },
     {
@@ -324,10 +324,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "16"
     },
     {
@@ -343,11 +343,11 @@
       "era": "室町時代（15-16世紀）",
       "holder": "龍安寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "17"
     },
     {
@@ -363,11 +363,11 @@
       "era": "鎌倉時代元徳2年（1330）賛",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "18"
     },
     {
@@ -384,10 +384,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "19"
     },
     {
@@ -407,7 +407,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 所在:京都市",
+      "raw_note": "員数:1口; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "20"
     },
     {
@@ -427,7 +427,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 所在:福岡県太宰府市1/5〜; 所在:福岡県太宰府市",
+      "raw_note": "員数:1口; 所在:福岡県太宰府市1/5〜; 所在:福岡県太宰府市; 展示期間:A,B,C,D,E,F",
       "list_number": "21"
     },
     {
@@ -443,11 +443,11 @@
       "era": "鎌倉時代（13世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-01-19",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6幅; 所在:京都市",
+      "raw_note": "員数:6幅; 所在:京都市; 展示期間:B,C,D,E,F",
       "list_number": "22"
     },
     {
@@ -464,10 +464,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:3幅; 所在:京都市",
+      "raw_note": "員数:3幅; 所在:京都市; 展示期間:A",
       "list_number": "23"
     },
     {
@@ -483,11 +483,11 @@
       "era": "鎌倉時代（13世紀）",
       "holder": "大心院",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "24"
     },
     {
@@ -507,7 +507,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:16幅; 所在:京都市（4幅）; 所在:京都市",
+      "raw_note": "員数:16幅; 所在:京都市（4幅）; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "25"
     },
     {
@@ -524,10 +524,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "26"
     },
     {
@@ -543,11 +543,11 @@
       "era": "韓国・高麗時代（14世紀）",
       "holder": "聖澤院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "27"
     },
     {
@@ -564,10 +564,10 @@
       "holder": "龍安寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "28"
     },
     {
@@ -583,11 +583,11 @@
       "era": "中国・明時代（16世紀）",
       "holder": "隣華院",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "29"
     },
     {
@@ -604,10 +604,10 @@
       "holder": "退蔵院",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "30"
     },
     {
@@ -624,10 +624,10 @@
       "holder": "東海庵",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:4幅4幅; 所在:京都市",
+      "raw_note": "員数:4幅4幅; 所在:京都市; 展示期間:A",
       "list_number": "31"
     },
     {
@@ -643,11 +643,11 @@
       "era": "室町時代天文12年（1543）",
       "holder": "霊雲院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:（12幅のうち）; 所在:京都市",
+      "raw_note": "員数:（12幅のうち）; 所在:京都市; 展示期間:E,F",
       "list_number": "32"
     },
     {
@@ -663,11 +663,11 @@
       "era": "室町時代（16世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:京都市",
+      "raw_note": "員数:6曲1双; 所在:京都市; 展示期間:B,C,D",
       "list_number": "33"
     },
     {
@@ -684,10 +684,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:京都市",
+      "raw_note": "員数:6曲1双; 所在:京都市; 展示期間:A",
       "list_number": "34"
     },
     {
@@ -703,11 +703,11 @@
       "era": "安土桃山-江戸時代（17世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:京都市",
+      "raw_note": "員数:6曲1双; 所在:京都市; 展示期間:B,C,D",
       "list_number": "35"
     },
     {
@@ -723,11 +723,11 @@
       "era": "安土桃山-江戸時代（17世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:京都市",
+      "raw_note": "員数:6曲1双; 所在:京都市; 展示期間:E,F",
       "list_number": "36"
     },
     {
@@ -747,7 +747,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1合; 所在:京都市",
+      "raw_note": "員数:1合; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "37"
     },
     {
@@ -764,10 +764,10 @@
       "holder": "春光院",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1口; 所在:京都市",
+      "raw_note": "員数:1口; 所在:京都市; 展示期間:A,B,C",
       "list_number": "38"
     },
     {
@@ -784,10 +784,10 @@
       "holder": "龍安寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A,B,C",
       "list_number": "39"
     },
     {
@@ -803,11 +803,11 @@
       "era": "江戸時代（17世紀）",
       "holder": "雑華院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "40"
     },
     {
@@ -823,11 +823,11 @@
       "era": "江戸時代万治元年（1658）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅3冊; 所在:京都市",
+      "raw_note": "員数:1幅3冊; 所在:京都市; 展示期間:D,E,F",
       "list_number": "41"
     },
     {
@@ -847,7 +847,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:（21冊のうち）; 所在:京都市",
+      "raw_note": "員数:（21冊のうち）; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "42"
     },
     {
@@ -864,10 +864,10 @@
       "holder": "智勝院",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "43"
     },
     {
@@ -884,10 +884,10 @@
       "holder": "海福院",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:A",
       "list_number": "44"
     },
     {
@@ -903,11 +903,11 @@
       "era": "天正10年（1582）賛安土桃山時代",
       "holder": "龍安寺",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "45"
     },
     {
@@ -923,11 +923,11 @@
       "era": "慶長8年（1603）賛",
       "holder": "雑華院",
       "gallery": null,
-      "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "start_date": "2010-01-19",
+      "end_date": "2010-02-07",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:B,C,D",
       "list_number": "46"
     },
     {
@@ -943,11 +943,11 @@
       "era": "江戸時代（17世紀）",
       "holder": "蟠桃院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "47"
     },
     {
@@ -963,11 +963,11 @@
       "era": "安土桃山時代（16世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "48"
     },
     {
@@ -983,11 +983,11 @@
       "era": "安土桃山時代（16世紀）",
       "holder": "隣華院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-01-26",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:京都市",
+      "raw_note": "員数:1軀; 所在:京都市; 展示期間:C,D,E,F",
       "list_number": "49"
     },
     {
@@ -1004,10 +1004,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-24",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1基; 所在:京都市",
+      "raw_note": "員数:1基; 所在:京都市; 展示期間:A,B",
       "list_number": "50"
     },
     {
@@ -1024,10 +1024,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1領; 所在:京都市〜1/11; 所在:京都市",
+      "raw_note": "員数:1領; 所在:京都市〜1/11; 所在:京都市; 展示期間:A",
       "list_number": "51"
     },
     {
@@ -1044,10 +1044,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1頭; 所在:京都市〜1/11; 所在:京都市",
+      "raw_note": "員数:1頭; 所在:京都市〜1/11; 所在:京都市; 展示期間:A",
       "list_number": "52"
     },
     {
@@ -1064,10 +1064,10 @@
       "holder": "妙心寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-17",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1領; 所在:京都市〜1/11; 所在:京都市",
+      "raw_note": "員数:1領; 所在:京都市〜1/11; 所在:京都市; 展示期間:A",
       "list_number": "53"
     },
     {
@@ -1087,7 +1087,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1具; 所在:京都市1/13〜; 所在:京都市",
+      "raw_note": "員数:1具; 所在:京都市1/13〜; 所在:京都市; 展示期間:A,B,C,D,E,F",
       "list_number": "54"
     },
     {
@@ -1103,11 +1103,11 @@
       "era": "刀身鎌倉時代（13世紀）",
       "holder": "妙心寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-16",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1具; 所在:京都市",
+      "raw_note": "員数:1具; 所在:京都市; 展示期間:F",
       "list_number": "55"
     },
     {
@@ -1123,11 +1123,11 @@
       "era": "江戸時代（17世紀）安土桃山-江戸時代",
       "holder": "麟祥院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-09",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:E,F",
       "list_number": "56"
     },
     {
@@ -1147,7 +1147,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1面（; 所在:福岡市",
+      "raw_note": "員数:1面（; 所在:福岡市; 展示期間:A,B,C,D,E,F",
       "list_number": "57"
     },
     {
@@ -1164,10 +1164,10 @@
       "holder": "徳門寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡市",
+      "raw_note": "員数:1幅; 所在:福岡市; 展示期間:A,B,C",
       "list_number": "58"
     },
     {
@@ -1183,11 +1183,11 @@
       "era": "天正7年（1579）賛江戸時代",
       "holder": "隣華院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:D,E,F",
       "list_number": "59"
     },
     {
@@ -1207,7 +1207,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1口; 所在:福岡県太宰府市1/6〜; 所在:福岡県太宰府市; 指定:□",
+      "raw_note": "員数:1口; 所在:福岡県太宰府市1/6〜; 所在:福岡県太宰府市; 指定:□; 展示期間:A,B,C,D,E,F",
       "list_number": "60"
     },
     {
@@ -1227,7 +1227,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1冊; 所在:大分市",
+      "raw_note": "員数:1冊; 所在:大分市; 展示期間:A,B,C,D,E,F",
       "list_number": "61"
     },
     {
@@ -1247,7 +1247,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1冊; 所在:大分県杵築市",
+      "raw_note": "員数:1冊; 所在:大分県杵築市; 展示期間:A,B,C,D,E,F",
       "list_number": "62"
     },
     {
@@ -1267,7 +1267,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:宮崎市",
+      "raw_note": "員数:1軀; 所在:宮崎市; 展示期間:A,B,C,D,E,F",
       "list_number": "63"
     },
     {
@@ -1284,10 +1284,10 @@
       "holder": "大光寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:2幅; 所在:宮崎市",
+      "raw_note": "員数:2幅; 所在:宮崎市; 展示期間:A,B,C",
       "list_number": "64"
     },
     {
@@ -1303,11 +1303,11 @@
       "era": "南北朝時代（14世紀）",
       "holder": "大光寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1巻; 所在:宮崎市",
+      "raw_note": "員数:1巻; 所在:宮崎市; 展示期間:D,E,F",
       "list_number": "65"
     },
     {
@@ -1327,7 +1327,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:5軀; 所在:宮崎市",
+      "raw_note": "員数:5軀; 所在:宮崎市; 展示期間:A,B,C,D,E,F",
       "list_number": "66"
     },
     {
@@ -1343,11 +1343,11 @@
       "era": "江戸時代（17世紀）",
       "holder": "岳林寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1枚; 所在:大分県日田市",
+      "raw_note": "員数:1枚; 所在:大分県日田市; 展示期間:D,E,F",
       "list_number": "67"
     },
     {
@@ -1364,10 +1364,10 @@
       "holder": "梅林寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡県久留米市",
+      "raw_note": "員数:1幅; 所在:福岡県久留米市; 展示期間:A,B,C",
       "list_number": "68"
     },
     {
@@ -1383,11 +1383,11 @@
       "era": "江戸時代慶安4年（1651）賛",
       "holder": "多福寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県臼杵市",
+      "raw_note": "員数:1幅; 所在:大分県臼杵市; 展示期間:D,E,F",
       "list_number": "69"
     },
     {
@@ -1407,7 +1407,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1冊; 所在:大分県臼杵市",
+      "raw_note": "員数:1冊; 所在:大分県臼杵市; 展示期間:A,B,C,D,E,F",
       "list_number": "70"
     },
     {
@@ -1424,10 +1424,10 @@
       "holder": "多福寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県臼杵市",
+      "raw_note": "員数:1幅; 所在:大分県臼杵市; 展示期間:A,B,C",
       "list_number": "71"
     },
     {
@@ -1447,7 +1447,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1巻; 所在:長崎県平戸市",
+      "raw_note": "員数:1巻; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "72"
     },
     {
@@ -1467,7 +1467,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:長崎県平戸市",
+      "raw_note": "員数:1軀; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "73"
     },
     {
@@ -1483,11 +1483,11 @@
       "era": "江戸時代（17世紀）",
       "holder": "雄香寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:長崎県平戸市",
+      "raw_note": "員数:1幅; 所在:長崎県平戸市; 展示期間:D,E,F",
       "list_number": "74"
     },
     {
@@ -1504,10 +1504,10 @@
       "holder": "普現寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県臼杵市",
+      "raw_note": "員数:1幅; 所在:大分県臼杵市; 展示期間:A,B,C",
       "list_number": "75"
     },
     {
@@ -1524,10 +1524,10 @@
       "holder": "雄香寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1領; 所在:長崎県平戸市",
+      "raw_note": "員数:1領; 所在:長崎県平戸市; 展示期間:A,B,C",
       "list_number": "76"
     },
     {
@@ -1547,7 +1547,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:大分県国東市; 指定:□",
+      "raw_note": "員数:1軀; 所在:大分県国東市; 指定:□; 展示期間:A,B,C,D,E,F",
       "list_number": "77"
     },
     {
@@ -1567,7 +1567,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1基; 所在:長崎県平戸市",
+      "raw_note": "員数:1基; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "78"
     },
     {
@@ -1583,11 +1583,11 @@
       "era": "江戸時代延宝9年（1681）賛",
       "holder": "多福寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県臼杵市",
+      "raw_note": "員数:1幅; 所在:大分県臼杵市; 展示期間:D,E,F",
       "list_number": "79"
     },
     {
@@ -1604,10 +1604,10 @@
       "holder": "自性寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県中津市",
+      "raw_note": "員数:1幅; 所在:大分県中津市; 展示期間:A,B,C",
       "list_number": "80"
     },
     {
@@ -1623,11 +1623,11 @@
       "era": "江戸時代寛文10年（1670）賛",
       "holder": "龍華院",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:京都市",
+      "raw_note": "員数:1幅; 所在:京都市; 展示期間:D,E,F",
       "list_number": "81"
     },
     {
@@ -1647,7 +1647,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1巻; 所在:熊本市",
+      "raw_note": "員数:1巻; 所在:熊本市; 展示期間:A,B,C,D,E,F",
       "list_number": "82"
     },
     {
@@ -1664,10 +1664,10 @@
       "holder": "永青文庫",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:東京都文京区",
+      "raw_note": "員数:1幅; 所在:東京都文京区; 展示期間:A,B,C",
       "list_number": "83"
     },
     {
@@ -1683,11 +1683,11 @@
       "era": "江戸時代明和7年（1770）賛",
       "holder": "福聚寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡県久留米市",
+      "raw_note": "員数:1幅; 所在:福岡県久留米市; 展示期間:D,E,F",
       "list_number": "84"
     },
     {
@@ -1704,10 +1704,10 @@
       "holder": "福聚寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡県久留米市",
+      "raw_note": "員数:1幅; 所在:福岡県久留米市; 展示期間:A,B,C",
       "list_number": "85"
     },
     {
@@ -1723,11 +1723,11 @@
       "era": "江戸時代寛延4年（1751）",
       "holder": "大光寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:宮崎市",
+      "raw_note": "員数:1幅; 所在:宮崎市; 展示期間:D,E,F",
       "list_number": "86"
     },
     {
@@ -1743,11 +1743,11 @@
       "era": "江戸時代（18世紀）",
       "holder": "萬壽寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分市",
+      "raw_note": "員数:1幅; 所在:大分市; 展示期間:D,E,F",
       "list_number": "87"
     },
     {
@@ -1764,10 +1764,10 @@
       "holder": "自性寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県中津市",
+      "raw_note": "員数:1幅; 所在:大分県中津市; 展示期間:A,B,C",
       "list_number": "88"
     },
     {
@@ -1783,11 +1783,11 @@
       "era": "江戸時代（18世紀）",
       "holder": "見性寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:2幅; 所在:熊本市",
+      "raw_note": "員数:2幅; 所在:熊本市; 展示期間:D,E,F",
       "list_number": "89"
     },
     {
@@ -1803,11 +1803,11 @@
       "era": "江戸時代（17-18世紀）",
       "holder": "自性寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1領; 所在:大分県中津市",
+      "raw_note": "員数:1領; 所在:大分県中津市; 展示期間:D,E,F",
       "list_number": "90"
     },
     {
@@ -1823,11 +1823,11 @@
       "era": "江戸時代安永7年（1778）",
       "holder": "自性寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:2幅; 所在:大分県中津市",
+      "raw_note": "員数:2幅; 所在:大分県中津市; 展示期間:D,E,F",
       "list_number": "91"
     },
     {
@@ -1844,10 +1844,10 @@
       "holder": "幻住庵",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:福岡市",
+      "raw_note": "員数:6曲1双; 所在:福岡市; 展示期間:A,B,C",
       "list_number": "92"
     },
     {
@@ -1863,11 +1863,11 @@
       "era": "江戸時代（19世紀）",
       "holder": "聖福寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡市; 指定:□",
+      "raw_note": "員数:1幅; 所在:福岡市; 指定:□; 展示期間:D,E,F",
       "list_number": "93"
     },
     {
@@ -1883,11 +1883,11 @@
       "era": "江戸時代天保8年（1837）",
       "holder": "聖福寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡市; 指定:□",
+      "raw_note": "員数:1幅; 所在:福岡市; 指定:□; 展示期間:D,E,F",
       "list_number": "94"
     },
     {
@@ -1903,11 +1903,11 @@
       "era": "鎌倉時代（14世紀）",
       "holder": "梅林寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡県久留米市",
+      "raw_note": "員数:1幅; 所在:福岡県久留米市; 展示期間:D,E,F",
       "list_number": "95"
     },
     {
@@ -1924,10 +1924,10 @@
       "holder": "雄香寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:長崎県平戸市",
+      "raw_note": "員数:1幅; 所在:長崎県平戸市; 展示期間:A,B,C",
       "list_number": "96"
     },
     {
@@ -1943,11 +1943,11 @@
       "era": "江戸時代（18世紀）",
       "holder": "多福寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県臼杵市",
+      "raw_note": "員数:1幅; 所在:大分県臼杵市; 展示期間:D,E,F",
       "list_number": "97"
     },
     {
@@ -1964,10 +1964,10 @@
       "holder": "萬弘寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅3幅; 所在:大分県国東市",
+      "raw_note": "員数:1幅3幅; 所在:大分県国東市; 展示期間:A,B,C",
       "list_number": "98"
     },
     {
@@ -1983,11 +1983,11 @@
       "era": "江戸時代（17世紀）",
       "holder": "養賢寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:（19幅のうち）; 所在:大分県佐伯市",
+      "raw_note": "員数:（19幅のうち）; 所在:大分県佐伯市; 展示期間:D,E,F",
       "list_number": "99"
     },
     {
@@ -2003,11 +2003,11 @@
       "era": "室町時代天文8年（1539）頃",
       "holder": "見星寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:大分県臼杵市",
+      "raw_note": "員数:1幅; 所在:大分県臼杵市; 展示期間:D,E,F",
       "list_number": "100"
     },
     {
@@ -2024,10 +2024,10 @@
       "holder": "岳林寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅2幅; 所在:大分県日田市",
+      "raw_note": "員数:1幅2幅; 所在:大分県日田市; 展示期間:A,B,C",
       "list_number": "101"
     },
     {
@@ -2047,7 +2047,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:（28幅のうち）; 所在:大分市",
+      "raw_note": "員数:（28幅のうち）; 所在:大分市; 展示期間:A,B,C,D,E,F",
       "list_number": "102"
     },
     {
@@ -2064,10 +2064,10 @@
       "holder": "自性寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:大分県中津市",
+      "raw_note": "員数:6曲1双; 所在:大分県中津市; 展示期間:A,B,C",
       "list_number": "103"
     },
     {
@@ -2083,11 +2083,11 @@
       "era": "江戸時代（18-19世紀）",
       "holder": "自性寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:6曲1双; 所在:大分県中津市",
+      "raw_note": "員数:6曲1双; 所在:大分県中津市; 展示期間:D,E,F",
       "list_number": "104"
     },
     {
@@ -2104,10 +2104,10 @@
       "holder": "見性寺",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:熊本市",
+      "raw_note": "員数:1幅; 所在:熊本市; 展示期間:A,B,C",
       "list_number": "105"
     },
     {
@@ -2127,7 +2127,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:福岡県久山町",
+      "raw_note": "員数:1軀; 所在:福岡県久山町; 展示期間:A,B,C,D,E,F",
       "list_number": "106"
     },
     {
@@ -2143,11 +2143,11 @@
       "era": "世宗9年（1427）",
       "holder": "梅林寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:福岡県久留米市; 指定:△",
+      "raw_note": "員数:1幅; 所在:福岡県久留米市; 指定:△; 展示期間:D,E,F",
       "list_number": "107"
     },
     {
@@ -2167,7 +2167,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:福岡県久留米市",
+      "raw_note": "員数:1軀; 所在:福岡県久留米市; 展示期間:A,B,C,D,E,F",
       "list_number": "108"
     },
     {
@@ -2187,7 +2187,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1面; 所在:長崎県平戸市",
+      "raw_note": "員数:1面; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "109"
     },
     {
@@ -2207,7 +2207,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:長崎県平戸市",
+      "raw_note": "員数:1軀; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "110"
     },
     {
@@ -2227,7 +2227,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1基; 所在:長崎県平戸市",
+      "raw_note": "員数:1基; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "111"
     },
     {
@@ -2247,7 +2247,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀（; 所在:長崎県平戸市",
+      "raw_note": "員数:1軀（; 所在:長崎県平戸市; 展示期間:A,B,C,D,E,F",
       "list_number": "112"
     },
     {
@@ -2267,7 +2267,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:熊本県八代市",
+      "raw_note": "員数:1軀; 所在:熊本県八代市; 展示期間:A,B,C,D,E,F",
       "list_number": "113"
     },
     {
@@ -2287,7 +2287,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:3軀; 所在:福岡県久留米市",
+      "raw_note": "員数:3軀; 所在:福岡県久留米市; 展示期間:A,B,C,D,E,F",
       "list_number": "114"
     },
     {
@@ -2307,7 +2307,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:那覇市; 指定:□",
+      "raw_note": "員数:1軀; 所在:那覇市; 指定:□; 展示期間:A,B,C,D,E,F",
       "list_number": "115"
     },
     {
@@ -2327,7 +2327,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2基; 所在:那覇市",
+      "raw_note": "員数:2基; 所在:那覇市; 展示期間:A,B,C,D,E,F",
       "list_number": "116"
     },
     {
@@ -2344,10 +2344,10 @@
       "holder": "沖縄県立博物館・美術館",
       "gallery": null,
       "start_date": "2010-01-01",
-      "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "end_date": "2010-01-31",
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:那覇市",
+      "raw_note": "員数:1幅; 所在:那覇市; 展示期間:A,B,C",
       "list_number": "117"
     },
     {
@@ -2367,7 +2367,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:3軀; 所在:那覇市",
+      "raw_note": "員数:3軀; 所在:那覇市; 展示期間:A,B,C,D,E,F",
       "list_number": "118"
     },
     {
@@ -2383,11 +2383,11 @@
       "era": "鎌倉-南北朝時代（14世紀）琉球・第二尚氏時代",
       "holder": "安國寺",
       "gallery": null,
-      "start_date": "2010-01-01",
+      "start_date": "2010-02-02",
       "end_date": "2010-02-28",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
-      "raw_note": "員数:1幅; 所在:那覇市",
+      "raw_note": "員数:1幅; 所在:那覇市; 展示期間:D,E,F",
       "list_number": "119"
     },
     {
@@ -2407,7 +2407,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1面; 所在:那覇市",
+      "raw_note": "員数:1面; 所在:那覇市; 展示期間:A,B,C,D,E,F",
       "list_number": "120"
     },
     {
@@ -2427,7 +2427,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀（; 所在:那覇市",
+      "raw_note": "員数:1軀（; 所在:那覇市; 展示期間:A,B,C,D,E,F",
       "list_number": "121"
     },
     {
@@ -2447,7 +2447,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1軀; 所在:沖縄県糸満市; 指定:△",
+      "raw_note": "員数:1軀; 所在:沖縄県糸満市; 指定:△; 展示期間:A,B,C,D,E,F",
       "list_number": "122"
     },
     {
@@ -2467,7 +2467,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1枚; 所在:沖縄県宮古島市",
+      "raw_note": "員数:1枚; 所在:沖縄県宮古島市; 展示期間:A,B,C,D,E,F",
       "list_number": "123"
     },
     {
@@ -2487,7 +2487,7 @@
       "end_date": "2010-02-28",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2軀; 所在:沖縄県石垣市; 指定:□",
+      "raw_note": "員数:2軀; 所在:沖縄県石垣市; 指定:□; 展示期間:A,B,C,D,E,F",
       "list_number": "124"
     }
   ]
