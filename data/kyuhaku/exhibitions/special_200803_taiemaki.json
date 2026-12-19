@@ -8,7 +8,7 @@
   "default_end_date": "2008-06-01",
   "source_url": "https://www.kyuhaku.jp/exhibition/exhibition_s11.html",
   "scraped_at": "2026-12-19T08:30:42+09:00",
-  "status_note": "出品目録は画像のみ。目視で転記（全26件、番号 1〜26 連続）。会期は目録の曜日から 2008 年と判断（年の明記なし）。前期 3/22〜4/28、後期 4/29〜6/1。",
+  "status_note": "出品目録（画像。前期①〜⑤ 3月22日〜4月28日、後期⑥〜⑩ 4月29日〜6月1日）。各行の前後期は、展示期間欄の塗りつぶし（白＝展示、灰色＝非展示）を 400dpi で画素の色として判定。「前半部分/後半部分」など巻単位の表示は、期間を全期間として raw_note に記録。",
   "items": [
     {
       "raw_catalog_id": null,
@@ -27,7 +27,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:前半部分 後期:後半部分",
       "list_number": "1"
     },
     {
@@ -47,7 +47,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:前半部分 後期:後半部分",
       "list_number": "2"
     },
     {
@@ -63,9 +63,9 @@
       "era": "平安時代 12世紀",
       "holder": "京都国立博物館",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:10面のうち4面; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "3"
@@ -84,8 +84,8 @@
       "holder": "京都国立博物館",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "4"
@@ -103,9 +103,9 @@
       "era": "鎌倉時代 建久3年(1192)",
       "holder": "京都国立博物館",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "5"
@@ -127,7 +127,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2巻のうち1巻（上巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:2巻のうち1巻（上巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:前半部分 後期:後半部分（5月13日巻き替え）",
       "list_number": "6"
     },
     {
@@ -147,7 +147,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:4巻のうち2巻（第2巻、第3巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:4巻のうち2巻（第2巻、第3巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:第2巻 後期:第3巻",
       "list_number": "7"
     },
     {
@@ -167,7 +167,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:12巻のうち2巻（第10巻、第12巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:12巻のうち2巻（第10巻、第12巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:第10巻 後期:第12巻",
       "list_number": "8"
     },
     {
@@ -187,7 +187,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:48巻のうち2巻（第1巻、第2巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:48巻のうち2巻（第1巻、第2巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:第1巻 後期:第2巻",
       "list_number": "9"
     },
     {
@@ -203,9 +203,9 @@
       "era": "南北朝時代 康永2年(1343)",
       "holder": "京都・真宗大谷派（東本願寺）",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:4巻のうち1巻（第3巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "10"
@@ -224,8 +224,8 @@
       "holder": "京都・真宗大谷派（東本願寺）",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:4巻のうち1巻（第4巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "11"
@@ -243,9 +243,9 @@
       "era": "室町時代 寛正6年(1465)",
       "holder": "京都・永観堂禅林寺",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:2巻のうち1巻(上巻); 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "12"
@@ -264,8 +264,8 @@
       "holder": "京都・細見美術館",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "13"
@@ -283,9 +283,9 @@
       "era": "鎌倉時代 応長元年(1311)",
       "holder": "山口・防府天満宮",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:6巻のうち1巻（第4巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "14"
@@ -304,8 +304,8 @@
       "holder": "京都・矢田寺",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:2巻のうち1巻（上巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "15"
@@ -323,9 +323,9 @@
       "era": "室町時代 16世紀",
       "holder": "京都・清涼寺",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:6巻のうち1巻（第5巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "16"
@@ -344,8 +344,8 @@
       "holder": "京都・真正極楽寺",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:3巻のうち1巻（下巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "17"
@@ -363,9 +363,9 @@
       "era": "室町時代 天文元年(1532)",
       "holder": "滋賀・桑実寺",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:2巻のうち1巻（下巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "18"
@@ -384,8 +384,8 @@
       "holder": "京都・清浄華院",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "19"
@@ -403,9 +403,9 @@
       "era": "室町時代 16世紀（詞書 江戸時代・18世紀）",
       "holder": "京都・十念寺",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:2巻のうち1巻（下巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "20"
@@ -424,8 +424,8 @@
       "holder": "京都・壬生寺",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:6巻のうち1巻（第1巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "21"
@@ -443,9 +443,9 @@
       "era": "室町時代 15世紀",
       "holder": "京都・春浦院",
       "gallery": null,
-      "start_date": "2008-03-22",
+      "start_date": "2008-04-29",
       "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:2巻のうち1巻（下巻）; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "22"
@@ -464,8 +464,8 @@
       "holder": "個人蔵",
       "gallery": null,
       "start_date": "2008-03-22",
-      "end_date": "2008-06-01",
-      "date_overridden_by_note": false,
+      "end_date": "2008-04-28",
+      "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
       "list_number": "23"
@@ -487,7 +487,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:2巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:2巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:上巻 ①〜②（3月22日〜4月6日）・下巻 ③〜④（4月8日〜4月20日）／後期は展示",
       "list_number": "24"
     },
     {
@@ -507,7 +507,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:前半部分 後期:後半部分",
       "list_number": "25"
     },
     {
@@ -527,7 +527,7 @@
       "end_date": "2008-06-01",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）",
+      "raw_note": "員数:1巻; 展示期間は画像の前期・後期の区分に従う（個別会期は未転記）; 展示:前期:前半部分 後期:後半部分",
       "list_number": "26"
     }
   ]
