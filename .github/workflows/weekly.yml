@@ -26,13 +26,16 @@ jobs:
   fujita:
     uses: ./.github/workflows/update_fujita.yml
 
+  tokugawa:
+    uses: ./.github/workflows/update_tokugawa.yml
+
   # 1館が失敗しても残りは続ける（!cancelled()）。更新後のデータを見て未収録の特別展を判定する。
   check_special:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/check_special.yml
 
   publish:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/publish_pages.yml

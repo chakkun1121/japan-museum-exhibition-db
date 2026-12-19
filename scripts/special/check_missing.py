@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """各館の一覧ページにある特別展のうち、data/ にまだ無いものを検出する。
 
+国立館と三の丸尚蔵館はこのファイル、それ以外の館は listers.py で一覧を読む。
+
 使い方:
   python3 scripts/special/check_missing.py                 # 全館を調べて表示するだけ
   python3 scripts/special/check_missing.py --museum tnm    # 1館だけ
@@ -26,6 +28,9 @@ import time
 import unicodedata
 import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import listers  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
@@ -152,6 +157,11 @@ MUSEUMS = {
 }
 
 
+# 国立館以外の館（listers.py）。こちらは常設・企画展も一覧に混ざるので、収録済みの判定に全展覧会を使う
+NATIONAL = set(MUSEUMS)
+MUSEUMS.update(listers.MUSEUMS)
+
+
 def recorded_periods(code: str) -> list[tuple[str, str]]:
     """data/ にある特別展の会期。"""
     periods = []
@@ -159,7 +169,7 @@ def recorded_periods(code: str) -> list[tuple[str, str]]:
         if path.name == "index.json" or (code == "tnm" and path.parent.name == "exhibitions"):
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        if data.get("is_special"):
+        if data.get("is_special") or code not in NATIONAL:
             periods.append((data.get("default_start_date"), data.get("default_end_date")))
     return periods
 
@@ -191,7 +201,7 @@ def gh(*args: str) -> str:
 
 
 def sync_issues(code: str, missing: dict[str, list[dict]], done: set[str]) -> None:
-    gh("label", "create", LABEL, "--force", "--description", "出品リストが未収録の特別展")
+    gh("label", "create", LABEL, "--force", "--description", "出品リストが未収録の展覧会")
     issues = json.loads(gh("issue", "list", "--label", LABEL, "--state", "all",
                            "--limit", "1000", "--json", "number,state,body"))
     known = {}
@@ -205,7 +215,7 @@ def sync_issues(code: str, missing: dict[str, list[dict]], done: set[str]) -> No
             continue
         first = items[0]
         lines = "\n".join(f"- {e['title']}\n  {e['url']}" for e in items)
-        body = (f"<!-- exhibition: {key} -->\n{venue}の特別展の出品リストが data/ にありません。\n\n"
+        body = (f"<!-- exhibition: {key} -->\n{venue}の展覧会の出品リストが data/ にありません。\n\n"
                 f"会期: {first['start']}〜{first['end']}\n\n{lines}\n\n"
                 f"出品目録が公開されたら AGENT.md 5.1 の形式で data/{code}/ に追加してください。"
                 "同じ会期のデータが入ると、次回の実行でこの issue は閉じます。")

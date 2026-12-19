@@ -1,0 +1,51 @@
+name: Update Tokugawa exhibition data
+
+# 毎週水曜: 徳川美術館の常設（名品コレクション展示室）の出品リストを取り込む。
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: write  # データ更新のコミット＆push に必要
+
+concurrency:
+  group: update_tokugawa
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install poppler-utils (pdftotext)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Update Tokugawa 名品コレクション list
+        run: python3 scripts/tokugawa/scrape_tokugawa_collection.py
+
+      - name: Replace temporary IDs with registered work IDs
+        run: python3 scripts/holdings/apply_ids.py
+
+
+      - name: Commit and push data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data  # 仮IDの置き換えは他館のデータにも及ぶ
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "Update Tokugawa exhibition data (automated)
+
+          Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
+            git pull --rebase origin main  # 他館の更新と重なった場合に備える
+            git push origin HEAD:main
+          fi
