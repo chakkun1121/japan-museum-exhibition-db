@@ -2906,7 +2906,7 @@
       "end_date": "2013-06-09",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "目録No.112-4 / 員数: 1口 / 材質・技法: 磁器 / 出土地・製作地等: シーサッチャナライ窯ビン・トゥアン沈没船",
+      "raw_note": "目録No.112-4 / 員数: 1口 / 材質・技法: 磁器 / 出土地・製作地等: シーサッチャナライ窯ホンザム沈没船タイ",
       "list_number": "112-4"
     },
     {
@@ -3046,7 +3046,7 @@
       "end_date": "2013-06-09",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "目録No.113-7 / 員数: 1合 / 材質・技法: 陶器 / 出土地・製作地等: 中国南部ホンカウ沈没船",
+      "raw_note": "目録No.113-7 / 員数: 1合 / 材質・技法: 陶器 / 出土地・製作地等: 中国南部ビン・トゥアン沈没船",
       "list_number": "113-7"
     },
     {
@@ -3246,7 +3246,7 @@
       "end_date": "2013-06-09",
       "date_overridden_by_note": false,
       "scene_note": null,
-      "raw_note": "目録No.114-10 / 員数: 1枚 / 材質・技法: 磁器 / 出土地・製作地等: 中国景徳鎮窯カーマウ沈没船",
+      "raw_note": "目録No.114-10 / 員数: 1枚 / 材質・技法: 磁器 / 出土地・製作地等: 中国景徳鎮窯ホンカウ沈没船",
       "list_number": "114-10"
     },
     {
@@ -3555,7 +3555,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京･根津美術館:安南染付花唐草文茶碗銘童子:作者不詳:0",
-      "designation": "important-art-object",
+      "designation": "none",
       "title": "安南染付花唐草文茶碗銘童子",
       "volume_or_part": null,
       "artist": null,
@@ -3575,7 +3575,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:東京国立博物館:紅安南花唐草文茶碗:作者不詳:0",
-      "designation": "none",
+      "designation": "important-art-object",
       "title": "紅安南花唐草文茶碗",
       "volume_or_part": null,
       "artist": null,
