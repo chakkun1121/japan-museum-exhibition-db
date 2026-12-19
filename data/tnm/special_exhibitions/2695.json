@@ -11,5 +11,6 @@
   "list_source_url": null,
   "list_status": "not_found",
   "scraped_at": "2026-12-04T06:40:31+09:00",
-  "items": []
+  "items": [],
+  "status_note": "公式ページ（free_page id=2695）に作品リスト・出品目録のリンク、作品展示欄がない（イマーシブ展示の形式）。公式で確認できないため items は空のまま。"
 }

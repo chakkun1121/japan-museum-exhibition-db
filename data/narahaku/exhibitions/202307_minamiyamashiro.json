@@ -1384,7 +1384,7 @@
       "gallery": null,
       "start_date": "2023-07-08",
       "end_date": "2023-09-03",
-      "raw_note": null
+      "raw_note": "頁替えあり（出品目録の注記。会期中に頁を替えるため会期は全体）"
     },
     {
       "raw_catalog_id": null,
@@ -1724,7 +1724,7 @@
       "gallery": null,
       "start_date": "2023-07-08",
       "end_date": "2023-09-03",
-      "raw_note": null
+      "raw_note": "出品目録で12面のうち6面ずつ前期・後期に分けて展示（面ごとの会期は目録から確定できないため会期全体）"
     },
     {
       "raw_catalog_id": null,

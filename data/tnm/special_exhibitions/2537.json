@@ -9,7 +9,7 @@
   "default_end_date": "2022-09-19",
   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2537",
   "list_source_url": null,
-  "list_status": "partial",
+  "list_status": "complete",
   "scraped_at": "2026-12-04T07:23:39+09:00",
   "items": [
     {
@@ -46,5 +46,6 @@
       "end_date": "2022-09-19",
       "raw_note": "作品展示欄に掲載（ページ表記: 東京国立博物館蔵）。列品番号はページに記載なし。ColBase照合（題名・時代・銘「大清乾隆年製」・景徳鎮窯一致、候補は一件のみ）によりtnm:TG-2298を設定"
     }
-  ]
+  ],
+  "status_note": "公式の特別デジタル展ページ（free_page id=2537）の「作品展示」欄に掲載された2件がページ上の全件。展示の映像作品・デジタル展示（VR、3D、千里江山図巻の映像など）は作品リストに含まれないため記録していない。"
 }
