@@ -1,6 +1,6 @@
 name: Check missing special exhibitions
 
-# 毎週水曜 13:00 JST: 各館の一覧にある特別展のうち、data/ に無い会期を GitHub issue にする。
+# 毎週水曜 13:00 JST: 各館の一覧にある展覧会（国立館は特別展）のうち、data/ に無い会期を GitHub issue にする。
 on:
   workflow_call:
   workflow_dispatch:
@@ -19,7 +19,9 @@ jobs:
       fail-fast: false  # 1館の失敗で他館を止めない
       max-parallel: 1   # ラベル作成などの競合を避ける
       matrix:
-        museum: [tnm, narahaku, kyohaku, kyuhaku, shozokan]
+        museum: [tnm, narahaku, kyohaku, kyuhaku, shozokan,
+                 nezu, tokugawa, seikado, eisei, yamato, senoku, moa, okura,
+                 bunpaku, hosomi, ryukoku, osakashibi, ishikawa]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

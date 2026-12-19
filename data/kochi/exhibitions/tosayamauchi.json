@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kochi",
+  "venue": "高知県立高知城歴史博物館",
+  "exhibition_title": "企画展「土佐藩と山内家 ―土佐20万石の260年―」",
+  "is_special": true,
+  "default_start_date": "2026-09-19",
+  "default_end_date": "2026-12-06",
+  "source_url": "https://www.kochi-johaku.jp/exhibition/8916/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-19T15:00:00+09:00",
+  "list_source_url": "https://www.kochi-johaku.jp/wp-content/uploads/2026/07/1928f1b40ba90e26a6ca0ad151f94ae7.pdf",
+  "list_status": "partial",
+  "status_note": "2026年（終了済み）の展覧会。公式ページの「展示資料リストダウンロード」は未取得。フライヤーの主要6点と公式ページ記載の資料のみ。全件未確認",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:高知県立高知城歴史博物館:藤並神社御神幸絵巻:作者不詳:0",
+      "designation": null,
+      "title": "藤並神社御神幸絵巻",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代後期（19世紀）",
+      "holder": "高知県立高知城歴史博物館",
+      "gallery": null,
+      "start_date": "2026-09-19",
+      "end_date": "2026-12-06",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null
+    }
+  ]
+}

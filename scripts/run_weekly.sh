@@ -4,7 +4,7 @@
 #   scripts/run_weekly.sh narahaku tnm    指定した館だけ更新
 #   --commit  更新があれば data/ をコミットする（push はしない）
 #   --issues  最後に特別展チェックを実行し、未収録を GitHub issue にする（gh 認証と issues 権限が必要）
-# 館: tnm narahaku kyohaku kyuhaku fujita
+# 館: tnm narahaku kyohaku kyuhaku fujita tokugawa
 set -u
 cd "$(dirname "$0")/.."
 
@@ -14,8 +14,9 @@ declare -A CMD=(
   [kyohaku]="python3 scripts/kyohaku/scrape_kyohaku_gallery.py"
   [kyuhaku]="python3 scripts/kyuhaku/scrape_kyuhaku_bunka.py"
   [fujita]="python3 scripts/fujita/scrape_fujita.py"
+  [tokugawa]="python3 scripts/tokugawa/scrape_tokugawa_collection.py"
 )
-ALL=(tnm narahaku kyohaku kyuhaku fujita)
+ALL=(tnm narahaku kyohaku kyuhaku fujita tokugawa)
 
 commit=0; issues=0; museums=()
 for a in "$@"; do
@@ -46,7 +47,7 @@ Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
 done
 
 if (( issues )); then
-  for m in tnm narahaku kyohaku kyuhaku shozokan; do
+  for m in tnm narahaku kyohaku kyuhaku shozokan nezu tokugawa seikado eisei yamato senoku moa okura bunpaku hosomi ryukoku osakashibi ishikawa; do
     echo "=== check_special $m ==="
     python3 scripts/special/check_missing.py --museum "$m" --issues || failed+=("check:$m")
   done

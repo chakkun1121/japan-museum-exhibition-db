@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "fukuoka",
+  "venue": "福岡市博物館",
+  "exhibition_title": "特別展「福岡市博物館収蔵 幽霊・妖怪画コレクション」",
+  "is_special": true,
+  "default_start_date": "2026-07-19",
+  "default_end_date": "2026-09-13",
+  "source_url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/20260520_yureiyokaicollectionkaisai.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-19T15:00:00+09:00",
+  "list_source_url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/20260520_yureiyokaicollectionkaisai.pdf",
+  "list_status": "partial",
+  "status_note": "2026年（終了済み）の展覧会。プレスリリースに紹介された作品のみ。出品目録なし、約100点のうち全件未確認",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:福岡市博物館:百鬼夜行図巻:小方守房:0",
+      "designation": null,
+      "title": "百鬼夜行図巻",
+      "volume_or_part": null,
+      "artist": "小方守房",
+      "era": "江戸時代中期",
+      "holder": "福岡市博物館",
+      "gallery": null,
+      "start_date": "2026-07-19",
+      "end_date": "2026-09-13",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "部分（プレスリリース表記）"
+    }
+  ]
+}

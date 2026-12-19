@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8381",
+  "exhibition_id": 8381,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2027-01-01",
+  "default_end_date": "2027-03-14",
+  "items": [
+    {
+      "designation": "none",
+      "title": "龍花文様緞通",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-304",
+      "catalog_id": "TI-304",
+      "entity_key": "tnm:TI-304",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "婦人靴 紅地花文様刺繡",
+      "count": "1足",
+      "artist": "中国",
+      "era": "清時代・19～20世紀",
+      "raw_note": null,
+      "holder": "徳川頼貞氏寄贈",
+      "raw_catalog_id": "TI-140",
+      "catalog_id": "TI-140",
+      "entity_key": "tnm:TI-140",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "婦人靴 紅繻子地蝶文様刺繡",
+      "count": "1足",
+      "artist": "中国",
+      "era": "清時代・19～20世紀",
+      "raw_note": null,
+      "holder": "徳川頼貞氏寄贈",
+      "raw_catalog_id": "TI-144",
+      "catalog_id": "TI-144",
+      "entity_key": "tnm:TI-144",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "五彩石畳宝尽文様錦 大蔵錦",
+      "count": "1枚",
+      "artist": "中国 前田家伝来",
+      "era": "明時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-324",
+      "catalog_id": "TI-324",
+      "entity_key": "tnm:TI-324",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白地雲鶴文錦",
+      "count": "1枚",
+      "artist": "中国 前田家伝来",
+      "era": "明時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-190-28",
+      "catalog_id": "TI-190-28",
+      "entity_key": "tnm:TI-190-28",
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-14",
+      "date_overridden_by_note": false
+    }
+  ]
+}
