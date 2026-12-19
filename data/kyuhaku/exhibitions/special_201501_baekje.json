@@ -2031,10 +2031,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "002269",
+      "normalized_catalog_id": "002269-000-000",
       "volume_index": null,
-      "entity_key": "ext:奈良・長谷寺:銅板法華説相図:作者不詳:0",
+      "entity_key": "hasedera:002269-000-000",
       "designation": "national-treasure",
       "title": "銅板法華説相図",
       "volume_or_part": null,

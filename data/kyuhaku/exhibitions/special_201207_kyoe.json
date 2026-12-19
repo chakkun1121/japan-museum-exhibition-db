@@ -412,10 +412,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A-10430",
+      "normalized_catalog_id": "A-10430",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:楼閣山水図屏風:池大雅:0",
+      "entity_key": "tnm:A-10430",
       "designation": "none",
       "title": "楼閣山水図屏風",
       "volume_or_part": null,

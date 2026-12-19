@@ -93,10 +93,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "tobiseijihanaike",
+   "normalized_catalog_id": "tobiseijihanaike",
    "volume_index": null,
-   "entity_key": "ext:大阪市立東洋陶磁美術館:飛青磁花生:作者不詳:0",
+   "entity_key": "osakashi:tobiseijihanaike",
    "designation": "national-treasure",
    "title": "飛青磁花生",
    "volume_or_part": null,

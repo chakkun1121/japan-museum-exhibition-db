@@ -133,10 +133,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "kenponchakushokufudoumyououzou",
+   "normalized_catalog_id": "kenponchakushokufudoumyououzou",
    "volume_index": null,
-   "entity_key": "ext:滋賀・園城寺:不動明王像:作者不詳:0",
+   "entity_key": "onjoji:kenponchakushokufudoumyououzou",
    "designation": null,
    "title": "不動明王像",
    "volume_or_part": "1幅",
