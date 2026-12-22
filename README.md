@@ -247,18 +247,18 @@ claude mcp add --scope user museum-exhibitions -- python3 "$PWD/mcp_server/serve
 
 ### URL で登録する（HTTP 版）
 
-Cloudflare Workers で動く Streamable HTTP 版が `worker/` にあります。認証は不要で、URL は次のとおりです。
+`worker/` は Cloudflare Workers（無料プランを想定）で動く Streamable HTTP 版です。認証は不要です。
 
-```
-https://japan-museum-exhibition-db.chakkun1121.com/mcp
-```
+- MCP: `https://japan-museum-exhibition-db.chakkun1121.com/mcp`
+- 検索（GET）: `/api/search?q=信貴山縁起&limit=20`
+- 履歴（GET）: `/api/history?work=by_base_id/shigisan/000439.json&limit=30&offset=0`
 
-デプロイは `worker/` で行います（Cloudflare へのログインが必要）。データは公開サイトから読むので、データを更新しても再デプロイは不要です。
+無料プランは CPU 時間が短いので、ビルド時に作る分割索引（`scripts/search_index.py`）を必要な分だけ読みます。データは公開サイトから読むため、データの更新では再デプロイは不要です。該当件数は `total_is_estimate` が付くとき概数です。
 
-```bash
-cd worker && npx wrangler@4 login && npx wrangler@4 deploy
-```
+`worker/` を変更して main に push すると、`.github/workflows/deploy_worker.yml` がデプロイします。最初に一度、リポジトリの Settings → Secrets and variables → Actions に次の2つを登録してください。
 
+- `CLOUDFLARE_API_TOKEN`: Cloudflare の My Profile → API Tokens で「Edit Cloudflare Workers」テンプレートから作る（対象ゾーンは chakkun1121.com）
+- `CLOUDFLARE_ACCOUNT_ID`: Workers & Pages の画面に表示されるアカウント ID
 
 ## データの出典
 

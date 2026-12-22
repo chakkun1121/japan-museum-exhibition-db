@@ -1,0 +1,36 @@
+name: Deploy Worker
+
+# worker/（MCP と検索 API）を Cloudflare Workers にデプロイする。
+# Secrets の CLOUDFLARE_API_TOKEN と CLOUDFLARE_ACCOUNT_ID が無い間は何もしない。
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/deploy_worker.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-worker
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Secrets が未設定なら知らせる
+        if: env.CLOUDFLARE_API_TOKEN == ''
+        run: echo "::warning::CLOUDFLARE_API_TOKEN が未設定のためデプロイしませんでした"
+      - uses: actions/setup-node@v4
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        with:
+          node-version: 22
+      - name: デプロイ
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        working-directory: worker
+        run: npx -y wrangler@4 deploy

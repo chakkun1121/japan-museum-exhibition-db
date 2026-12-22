@@ -3,10 +3,10 @@
   "name": "japan-museum-exhibition-db-mcp",
   "main": "src/index.js",
   "compatibility_date": "2026-10-01",
-  "compatibility_flags": ["nodejs_compat"],
-  // 公開サイトの /mcp だけをこの Worker で処理する（ほかは GitHub Pages のまま）
+  // 公開サイトの /mcp と /api/* だけをこの Worker で処理する（ほかは GitHub Pages のまま）
   "routes": [
-    { "pattern": "japan-museum-exhibition-db.chakkun1121.com/mcp", "zone_name": "chakkun1121.com" }
+    { "pattern": "japan-museum-exhibition-db.chakkun1121.com/mcp", "zone_name": "chakkun1121.com" },
+    { "pattern": "japan-museum-exhibition-db.chakkun1121.com/api/*", "zone_name": "chakkun1121.com" }
   ],
   "workers_dev": true
 }
