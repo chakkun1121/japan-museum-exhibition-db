@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "hosa",
+  "venue": "名古屋市蓬左文庫",
+  "exhibition_title": "企画展 生誕140年 没後50年記念 旅する侯爵 徳川義親",
+  "is_special": false,
+  "default_start_date": "2026-10-08",
+  "default_end_date": "2026-12-13",
+  "source_url": "https://housa.city.nagoya.jp/exhibition/back_r08.html",
+  "list_source_url": "https://housa.city.nagoya.jp/exhibition/pdf/r08/20261008_2.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T07:43:51+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:徳川美術館:唐銅五十目短筒:作者不詳:0",
+      "designation": null,
+      "title": "唐銅五十目短筒",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸 18世紀",
+      "holder": "徳川美術館",
+      "gallery": "蓬左文庫展示室",
+      "start_date": "2026-10-08",
+      "end_date": "2026-12-13",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null,
+      "list_number": "8"
+    }
+  ]
+}

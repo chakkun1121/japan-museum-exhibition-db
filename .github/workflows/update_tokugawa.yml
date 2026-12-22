@@ -31,6 +31,9 @@ jobs:
       - name: Update Tokugawa 名品コレクション list
         run: python3 scripts/tokugawa/scrape_tokugawa_collection.py
 
+      - name: Update Tokugawa exhibition lists
+        run: python3 scripts/tokugawa/scrape_tokugawa_exhibitions.py
+
       - name: Replace temporary IDs with registered work IDs
         run: python3 scripts/holdings/apply_ids.py
 

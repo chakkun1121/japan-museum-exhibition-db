@@ -1,0 +1,55 @@
+name: Update MOA Museum of Art exhibition data
+
+# 毎週水曜: MOA美術館の開催中・開催予定の展覧会の出品目録（PDF）を取り込む。
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: write  # データ更新のコミット＆push に必要
+
+concurrency:
+  group: update_moa
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install poppler-utils (pdftotext)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Update MOA exhibition lists
+        run: python3 scripts/moa/scrape_moa_exhibitions.py
+
+      - name: Replace temporary IDs with registered work IDs
+        run: python3 scripts/holdings/apply_ids.py
+
+      - name: Commit and push data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data  # 仮IDの置き換えは他館のデータにも及ぶ
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "Update MOA (moa) exhibition data (automated)
+
+          Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
+            # 他館のジョブと同時に push することがあるので、取り込み直して再試行する
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              git rebase --abort || true
+              sleep $((i * 10))
+            done
+            exit 1
+          fi

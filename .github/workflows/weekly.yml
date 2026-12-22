@@ -31,13 +31,37 @@ jobs:
   ccma:
     uses: ./.github/workflows/update_ccma.yml
 
+  hosa:
+    uses: ./.github/workflows/update_hosa.yml
+
+  ishikawa:
+    uses: ./.github/workflows/update_ishikawa.yml
+
+  moco:
+    uses: ./.github/workflows/update_moco.yml
+
+  fujibi:
+    uses: ./.github/workflows/update_fujibi.yml
+
+  kanazawabunko:
+    uses: ./.github/workflows/update_kanazawabunko.yml
+
+  moa:
+    uses: ./.github/workflows/update_moa.yml
+
+  nagano:
+    uses: ./.github/workflows/update_nagano.yml
+
+  gotoh:
+    uses: ./.github/workflows/update_gotoh.yml
+
   # 1館が失敗しても残りは続ける（!cancelled()）。更新後のデータを見て未収録の特別展を判定する。
   check_special:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/check_special.yml
 
   publish:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/publish_pages.yml
