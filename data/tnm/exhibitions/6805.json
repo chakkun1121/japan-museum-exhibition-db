@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6805",
+  "exhibition_id": 6805,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2022-04-12",
+  "default_end_date": "2022-05-08",
+  "items": [
+    {
+      "designation": "none",
+      "title": "見返り美人図",
+      "count": "1幅",
+      "artist": "菱川師宣筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "～2022年5月8日",
+      "holder": null,
+      "raw_catalog_id": "A-60",
+      "catalog_id": "A-60",
+      "entity_key": "tnm:A-60",
+      "start_date": "2022-04-12",
+      "end_date": "2022-05-08",
+      "date_overridden_by_note": true
+    }
+  ]
+}

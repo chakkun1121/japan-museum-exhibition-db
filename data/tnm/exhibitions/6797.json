@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6797",
+  "exhibition_id": 6797,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2022-07-20",
+  "default_end_date": "2022-08-21",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "法華経 巻第五",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良～平安時代・8～9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-12-5",
+      "catalog_id": "N-12-5",
+      "entity_key": "tnm:N-12-5",
+      "start_date": "2022-07-20",
+      "end_date": "2022-08-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "法華経 巻第六",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良～平安時代・8～9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-12-6",
+      "catalog_id": "N-12-6",
+      "entity_key": "tnm:N-12-6",
+      "start_date": "2022-07-20",
+      "end_date": "2022-08-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袍残欠",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-325",
+      "catalog_id": "N-325",
+      "entity_key": "tnm:N-325",
+      "start_date": "2022-07-20",
+      "end_date": "2022-08-21",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "伎楽装束 袍（模造）",
+      "count": "1領",
+      "artist": "株式会社染技連",
+      "era": "令和3年(2021)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:所蔵者不明:伎楽装束 袍(模造):株式会社染技連:0",
+      "entity_key_hash": "295388f8ca41",
+      "start_date": "2022-07-20",
+      "end_date": "2022-08-21",
+      "date_overridden_by_note": false
+    }
+  ]
+}

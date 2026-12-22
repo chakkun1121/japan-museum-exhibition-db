@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6586",
+  "exhibition_id": 6586,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2021-09-28",
+  "default_end_date": "2021-11-07",
+  "items": [
+    {
+      "designation": "none",
+      "title": "叭々鳥・鶺鴒図",
+      "count": "2幅",
+      "artist": "如水宗淵筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1394",
+      "catalog_id": "A-1394",
+      "entity_key": "tnm:A-1394",
+      "start_date": "2021-09-28",
+      "end_date": "2021-11-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花籠図",
+      "count": "1幅",
+      "artist": "雲渓永怡筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:花籠図:雲渓永怡筆:0",
+      "entity_key_hash": "df20303b18b8",
+      "start_date": "2021-09-28",
+      "end_date": "2021-11-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "大休正念筆",
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2424",
+      "catalog_id": "B-2424",
+      "entity_key": "tnm:B-2424",
+      "start_date": "2021-09-28",
+      "end_date": "2021-11-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・応仁元年(1467)",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-3213",
+      "catalog_id": "B-3213",
+      "entity_key": "tnm:B-3213",
+      "start_date": "2021-09-28",
+      "end_date": "2021-11-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "伝雪舟等楊筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12335",
+      "catalog_id": "A-12335",
+      "entity_key": "tnm:A-12335",
+      "start_date": "2021-09-28",
+      "end_date": "2021-11-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

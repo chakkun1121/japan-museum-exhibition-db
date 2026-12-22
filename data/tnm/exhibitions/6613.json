@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6613",
+  "exhibition_id": 6613,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2021-06-01",
+  "default_end_date": "2021-07-11",
+  "items": [
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1隻",
+      "artist": "岡本秋暉筆",
+      "era": "江戸時代・嘉永7年(1854)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-991",
+      "catalog_id": "A-991",
+      "entity_key": "tnm:A-991",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "柳橋水車図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10447",
+      "catalog_id": "A-10447",
+      "entity_key": "tnm:A-10447",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "狩野興以筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-754",
+      "catalog_id": "A-754",
+      "entity_key": "tnm:A-754",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}

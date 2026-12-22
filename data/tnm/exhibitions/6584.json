@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6584",
+  "exhibition_id": 6584,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2021-07-06",
+  "default_end_date": "2021-08-15",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "帰郷省親図",
+      "count": "1幅",
+      "artist": "伝周文筆 鄂隠慧奯等十三僧賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "東京・公益財団法人常盤山文庫蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・公益財団法人常盤山文庫蔵:帰郷省親図:伝周文筆 鄂隠慧奯等十三僧賛:0",
+      "entity_key_hash": "a8619936cd6e",
+      "start_date": "2021-07-06",
+      "end_date": "2021-08-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "岳翁蔵丘筆 天隠龍澤賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10573",
+      "catalog_id": "A-10573",
+      "entity_key": "tnm:A-10573",
+      "start_date": "2021-07-06",
+      "end_date": "2021-08-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "霊山道隠筆",
+      "era": "鎌倉時代・正中2年(1325)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2451",
+      "catalog_id": "B-2451",
+      "entity_key": "tnm:B-2451",
+      "start_date": "2021-07-06",
+      "end_date": "2021-08-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門寄贈",
+      "raw_catalog_id": "B-2426",
+      "catalog_id": "B-2426",
+      "entity_key": "tnm:B-2426",
+      "start_date": "2021-07-06",
+      "end_date": "2021-08-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11970",
+      "catalog_id": "A-11970",
+      "entity_key": "tnm:A-11970",
+      "start_date": "2021-07-06",
+      "end_date": "2021-08-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

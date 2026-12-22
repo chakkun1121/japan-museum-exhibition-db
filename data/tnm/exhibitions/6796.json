@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6796",
+  "exhibition_id": 6796,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2022-06-21",
+  "default_end_date": "2022-07-18",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "法華経 巻第五",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良～平安時代・8～9世紀",
+      "raw_note": "(8巻のうち)",
+      "holder": null,
+      "raw_catalog_id": "N-12-5",
+      "catalog_id": "N-12-5",
+      "entity_key": "tnm:N-12-5",
+      "start_date": "2022-06-21",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "法華経 巻第六",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良～平安時代・8～9世紀",
+      "raw_note": "(8巻のうち)",
+      "holder": null,
+      "raw_catalog_id": "N-12-6",
+      "catalog_id": "N-12-6",
+      "entity_key": "tnm:N-12-6",
+      "start_date": "2022-06-21",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "蜀江錦帯",
+      "count": "1条",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-47",
+      "catalog_id": "N-47",
+      "entity_key": "tnm:N-47",
+      "start_date": "2022-06-21",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "蜀江錦褥残欠 表裂",
+      "count": "1枚",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-43",
+      "catalog_id": "N-43",
+      "entity_key": "tnm:N-43",
+      "start_date": "2022-06-21",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "白氈",
+      "count": "1枚",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-54-1",
+      "catalog_id": "N-54-1",
+      "entity_key": "tnm:N-54-1",
+      "start_date": "2022-06-21",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6617",
+  "exhibition_id": 6617,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2021-11-16",
+  "default_end_date": "2021-12-25",
+  "items": [
+    {
+      "designation": "important-art-object",
+      "title": "西園雅集図屏風",
+      "count": "6曲1隻",
+      "artist": "高久靄厓筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:西園雅集図屏風:高久靄厓筆:0",
+      "entity_key_hash": "62ac58a77362",
+      "start_date": "2021-11-16",
+      "end_date": "2021-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "林逋帰亭図屏風",
+      "count": "6曲1双",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "藤森まつ子氏寄贈",
+      "raw_catalog_id": "A-12438",
+      "catalog_id": "A-12438",
+      "entity_key": "tnm:A-12438",
+      "start_date": "2021-11-16",
+      "end_date": "2021-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "呉春筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12371",
+      "catalog_id": "A-12371",
+      "entity_key": "tnm:A-12371",
+      "start_date": "2021-11-16",
+      "end_date": "2021-12-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}
