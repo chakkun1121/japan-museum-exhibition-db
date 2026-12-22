@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6235",
+  "exhibition_id": 6235,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2021-03-09",
+  "default_end_date": "2021-04-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "大原御幸図屏風",
+      "count": "6曲1隻",
+      "artist": "長谷川久蔵筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1273",
+      "catalog_id": "A-1273",
+      "entity_key": "tnm:A-1273",
+      "start_date": "2021-03-09",
+      "end_date": "2021-04-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "草花屏風",
+      "count": "6曲1双",
+      "artist": "喜多川相説筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1122",
+      "catalog_id": "A-1122",
+      "entity_key": "tnm:A-1122",
+      "start_date": "2021-03-09",
+      "end_date": "2021-04-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（絵合・胡蝶）",
+      "count": "6曲1双",
+      "artist": "狩野〈晴川院〉養信筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12373",
+      "catalog_id": "A-12373",
+      "entity_key": "tnm:A-12373",
+      "start_date": "2021-03-09",
+      "end_date": "2021-04-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

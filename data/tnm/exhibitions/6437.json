@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6437",
+  "exhibition_id": 6437,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2021-02-02",
+  "default_end_date": "2021-04-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "袍 紅繻子地花卉文様刺繡",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-393",
+      "catalog_id": "TI-393",
+      "entity_key": "tnm:TI-393",
+      "start_date": "2021-02-02",
+      "end_date": "2021-04-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袍 紺地龍文様緙絲",
+      "count": "1着",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:袍 紺地龍文様緙絲:中国:0",
+      "entity_key_hash": "fc5c6da42f17",
+      "start_date": "2021-02-02",
+      "end_date": "2021-04-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袖口飾 縹繻子地孔雀蜂胡蝶芙蓉石榴文様刺繡",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-79-1",
+      "catalog_id": "TI-79-1",
+      "entity_key": "tnm:TI-79-1",
+      "start_date": "2021-02-02",
+      "end_date": "2021-04-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袖口飾 水浅葱紗綾地花卉果実盆栽文様刺繡",
+      "count": "1組",
+      "artist": "中国",
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-84-1",
+      "catalog_id": "TI-84-1",
+      "entity_key": "tnm:TI-84-1",
+      "start_date": "2021-02-02",
+      "end_date": "2021-04-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袖口飾 紅綾紗綾地楼閣花樹人物文様刺繡",
+      "count": "1組",
+      "artist": "中国",
+      "era": "清時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-85",
+      "catalog_id": "TI-85",
+      "entity_key": "tnm:TI-85",
+      "start_date": "2021-02-02",
+      "end_date": "2021-04-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

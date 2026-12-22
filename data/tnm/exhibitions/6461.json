@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6461",
+  "exhibition_id": 6461,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2021-04-13",
+  "default_end_date": "2021-05-09",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "三宝絵詞",
+      "count": "3冊",
+      "artist": null,
+      "era": "鎌倉時代・文永10年(1273)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3046",
+      "catalog_id": "B-3046",
+      "entity_key": "tnm:B-3046",
+      "start_date": "2021-04-13",
+      "end_date": "2021-05-09",
+      "date_overridden_by_note": false
+    }
+  ]
+}

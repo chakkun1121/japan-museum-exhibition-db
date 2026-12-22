@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6337",
+  "exhibition_id": 6337,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2020-09-29",
+  "default_end_date": "2021-03-21",
+  "items": [
+    {
+      "designation": "none",
+      "title": "納経請取書 大和国・春日社",
+      "count": "1通",
+      "artist": "奈良市中之庄町 中之庄経塚出土",
+      "era": "江戸時代・承応2年(1653)",
+      "raw_note": "～2020年11月23日",
+      "holder": null,
+      "raw_catalog_id": "E-14681-4-1",
+      "catalog_id": "E-14681-4-1",
+      "entity_key": "tnm:E-14681-4-1",
+      "start_date": "2020-09-29",
+      "end_date": "2020-11-23",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "納経請取書 若狭国・霊応山根本神宮寺",
+      "count": "1通",
+      "artist": "奈良市中之庄町 中之庄経塚出土",
+      "era": "江戸時代・承応2年(1653)",
+      "raw_note": "～2020年11月23日",
+      "holder": null,
+      "raw_catalog_id": "E-14681-4-3",
+      "catalog_id": "E-14681-4-3",
+      "entity_key": "tnm:E-14681-4-3",
+      "start_date": "2020-09-29",
+      "end_date": "2020-11-23",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "納経請取書 河内国・磯長山御廟前叡福寺",
+      "count": "1通",
+      "artist": "奈良市中之庄町 中之庄経塚出土",
+      "era": "江戸時代・承応2年(1653)",
+      "raw_note": "2020年11月25日～2021年1月17日",
+      "holder": null,
+      "raw_catalog_id": "E-14681-4-5",
+      "catalog_id": "E-14681-4-5",
+      "entity_key": "tnm:E-14681-4-5",
+      "start_date": "2020-11-25",
+      "end_date": "2021-01-17",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "納経請取書 阿波国・舎心山大滝寺",
+      "count": "1通",
+      "artist": "奈良市中之庄町 中之庄経塚出土",
+      "era": "江戸時代・承応2年(1653)",
+      "raw_note": "2020年11月25日～2021年1月17日",
+      "holder": null,
+      "raw_catalog_id": "E-14681-4-8",
+      "catalog_id": "E-14681-4-8",
+      "entity_key": "tnm:E-14681-4-8",
+      "start_date": "2020-11-25",
+      "end_date": "2021-01-17",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "納経請取書 土佐国・五台山金色院",
+      "count": "1通",
+      "artist": "奈良市中之庄町 中之庄経塚出土",
+      "era": "江戸時代・承応3年(1654)",
+      "raw_note": "2021年1月19日～",
+      "holder": null,
+      "raw_catalog_id": "E-14681-4-9",
+      "catalog_id": "E-14681-4-9",
+      "entity_key": "tnm:E-14681-4-9",
+      "start_date": "2021-01-19",
+      "end_date": "2021-03-21",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "納経請取書 伊予国・菅生山大宝寺",
+      "count": "1通",
+      "artist": "奈良市中之庄町 中之庄経塚出土",
+      "era": "江戸時代・承応3年(1654)",
+      "raw_note": "2021年1月19日～",
+      "holder": null,
+      "raw_catalog_id": "E-14681-4-10",
+      "catalog_id": "E-14681-4-10",
+      "entity_key": "tnm:E-14681-4-10",
+      "start_date": "2021-01-19",
+      "end_date": "2021-03-21",
+      "date_overridden_by_note": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6230",
+  "exhibition_id": 6230,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2020-08-12",
+  "default_end_date": "2020-09-22",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "車争図屏風",
+      "count": "4曲1隻",
+      "artist": "狩野山楽筆",
+      "era": "江戸時代・慶長9年(1604)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10129",
+      "catalog_id": "A-10129",
+      "entity_key": "tnm:A-10129",
+      "start_date": "2020-08-12",
+      "end_date": "2020-09-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "栄花物語図屏風",
+      "count": "6曲1双",
+      "artist": "土佐光祐筆",
+      "era": "江戸時代・17～18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12182",
+      "catalog_id": "A-12182",
+      "entity_key": "tnm:A-12182",
+      "start_date": "2020-08-12",
+      "end_date": "2020-09-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（初音・若菜上）",
+      "count": "6曲1双",
+      "artist": "土佐光起筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-211",
+      "catalog_id": "A-211",
+      "entity_key": "tnm:A-211",
+      "start_date": "2020-08-12",
+      "end_date": "2020-09-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

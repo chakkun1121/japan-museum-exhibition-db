@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6345",
+  "exhibition_id": 6345,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2021-03-23",
+  "default_end_date": "2021-09-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "銅板",
+      "count": "1枚",
+      "artist": "京都市左京区修学院牛ヶ額出土",
+      "era": "平安時代・保安2年(1121)",
+      "raw_note": null,
+      "holder": "修学院寄贈",
+      "raw_catalog_id": "E-14595",
+      "catalog_id": "E-14595",
+      "entity_key": "tnm:E-14595",
+      "start_date": "2021-03-23",
+      "end_date": "2021-09-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅板",
+      "count": "1枚",
+      "artist": "京都市左京区修学院牛ヶ額出土",
+      "era": "平安時代・保安2年(1121)",
+      "raw_note": null,
+      "holder": "修学院寄贈",
+      "raw_catalog_id": "E-14596",
+      "catalog_id": "E-14596",
+      "entity_key": "tnm:E-14596",
+      "start_date": "2021-03-23",
+      "end_date": "2021-09-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅板",
+      "count": "1枚",
+      "artist": "京都市左京区修学院牛ヶ額出土",
+      "era": "平安時代・保安2年(1121)",
+      "raw_note": null,
+      "holder": "修学院寄贈",
+      "raw_catalog_id": "E-14597",
+      "catalog_id": "E-14597",
+      "entity_key": "tnm:E-14597",
+      "start_date": "2021-03-23",
+      "end_date": "2021-09-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅板",
+      "count": "1枚",
+      "artist": "京都市左京区修学院牛ヶ額出土",
+      "era": "平安時代・保安2年(1121)",
+      "raw_note": null,
+      "holder": "修学院寄贈",
+      "raw_catalog_id": "E-14598",
+      "catalog_id": "E-14598",
+      "entity_key": "tnm:E-14598",
+      "start_date": "2021-03-23",
+      "end_date": "2021-09-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "銅板",
+      "count": "1枚",
+      "artist": "京都市左京区修学院牛ヶ額出土",
+      "era": "平安時代・保安2年(1121)",
+      "raw_note": null,
+      "holder": "修学院寄贈",
+      "raw_catalog_id": "E-14599",
+      "catalog_id": "E-14599",
+      "entity_key": "tnm:E-14599",
+      "start_date": "2021-03-23",
+      "end_date": "2021-09-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

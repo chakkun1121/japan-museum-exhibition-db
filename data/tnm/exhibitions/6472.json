@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6472",
+  "exhibition_id": 6472,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2022-02-15",
+  "default_end_date": "2022-03-13",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "十二天像（水天）",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・9世紀",
+      "raw_note": null,
+      "holder": "奈良・西大寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:奈良・西大寺蔵:十二天像(水天):作者不詳:0",
+      "entity_key_hash": "3dc3dc977104",
+      "start_date": "2022-02-15",
+      "end_date": "2022-03-13",
+      "date_overridden_by_note": false
+    }
+  ]
+}

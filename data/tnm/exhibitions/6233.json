@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6233",
+  "exhibition_id": 6233,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2020-12-15",
+  "default_end_date": "2021-01-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "松図屏風",
+      "count": "8曲1隻",
+      "artist": "対青軒印",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:松図屏風:対青軒印:0",
+      "entity_key_hash": "4b26aeff2c66",
+      "start_date": "2020-12-15",
+      "end_date": "2021-01-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "富士山図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "室町時代～安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:富士山図屏風:筆者不詳:0",
+      "entity_key_hash": "100134767011",
+      "start_date": "2020-12-15",
+      "end_date": "2021-01-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "松梅群鶏図屏風",
+      "count": "6曲1双",
+      "artist": "伊藤若冲筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12320",
+      "catalog_id": "A-12320",
+      "entity_key": "tnm:A-12320",
+      "start_date": "2020-12-15",
+      "end_date": "2021-01-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}
