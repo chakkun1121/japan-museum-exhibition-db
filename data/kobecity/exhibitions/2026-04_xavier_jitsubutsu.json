@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kobecity",
+  "venue": "神戸市立博物館",
+  "exhibition_title": "聖フランシスコ・ザビエル（コレクション展示室・実物展示）",
+  "is_special": false,
+  "default_start_date": "2026-04-25",
+  "default_end_date": "2026-06-14",
+  "source_url": "https://www.kobecitymuseum.jp/gallery/collection?theme=2",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T15:00:00+09:00",
+  "list_source_url": "https://www.kobecitymuseum.jp/gallery/collection?theme=2",
+  "list_status": "展示作品リストを取得（公式ページ本文）",
+  "status_note": "取得範囲は 2026-12-22 時点で確認できたテーマ別ページのみ。同ページの「2025年9月20日～11月24日 伴天連人形」は時代・作品情報が確認できないため未収録",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:神戸市立博物館:聖フランシスコ・ザビエル像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "聖フランシスコ・ザビエル像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "神戸市立博物館",
+      "gallery": "コレクション展示室（聖フランシスコ・ザビエル）",
+      "start_date": "2026-04-25",
+      "end_date": "2026-06-14",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式ページの記載：「2026年4月25日（土曜）～6月14日（日曜）まで実物展示」（それ以外の期間はレプリカ展示）。当館蔵（池長孟コレクション）。時代の記載は無く、本文に「1622年に聖人に列せられた後、描かれたと推測」とあるため era は空欄",
+      "list_number": null
+    }
+  ]
+}

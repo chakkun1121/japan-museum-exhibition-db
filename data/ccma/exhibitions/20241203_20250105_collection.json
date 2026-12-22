@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ccma",
+  "venue": "千葉市美術館",
+  "exhibition_title": "千葉市美術館コレクション選 特集　房総の書／書／おもちゃ絵の世界／日本版画協会の成立／ポートレート",
+  "is_special": false,
+  "default_start_date": "2024-12-03",
+  "default_end_date": "2025-01-05",
+  "source_url": "https://www.ccma-net.jp/exhibitions/permanent/2024-12-3-1-5/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:54:16+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:千葉市美術館:新版浮人形水遊:渓斎英泉:0",
+      "designation": null,
+      "title": "新版浮人形水遊",
+      "volume_or_part": null,
+      "artist": "渓斎英泉",
+      "era": "天保期(1830-44)",
+      "holder": "千葉市美術館",
+      "gallery": "5階常設展示室",
+      "start_date": "2024-12-03",
+      "end_date": "2025-01-05",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "今中コレクション"
+    }
+  ]
+}

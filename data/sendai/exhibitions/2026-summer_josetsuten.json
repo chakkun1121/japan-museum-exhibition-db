@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "sendai",
+  "venue": "仙台市博物館",
+  "exhibition_title": "2026年 夏の常設展",
+  "is_special": false,
+  "default_start_date": "2026-06-30",
+  "default_end_date": "2026-09-27",
+  "source_url": "https://www.city.sendai.jp/museum/tenji/tokubetsuten/nendo/nendobetsu-r08.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:40:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:仙台市博物館:太刀　無銘（鎺国行）　伊達政宗所用:作者不詳:0",
+      "designation": null,
+      "title": "太刀　無銘（鎺国行）　伊達政宗所用",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "仙台市博物館",
+      "gallery": null,
+      "start_date": "2026-07-07",
+      "end_date": "2026-09-06",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "太刀　無銘（鎺国行）　伊達政宗所用／展示期間：令和8年7月7日（火曜日）～9月6日（日曜日）。時代の記載なし（伊達政宗所用。政宗の没年は1636年）。"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:仙台市博物館:銀伊予札白糸威胴丸具足　豊臣秀吉所用　伊達政宗拝領:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "銀伊予札白糸威胴丸具足　豊臣秀吉所用　伊達政宗拝領",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "仙台市博物館",
+      "gallery": null,
+      "start_date": "2026-07-07",
+      "end_date": "2026-08-02",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "重要文化財　銀伊予札白糸威胴丸具足　豊臣秀吉所用　伊達政宗拝領／展示期間：令和8年7月7日（火曜日）～8月2日（日曜日）。時代の記載なし（豊臣秀吉所用。秀吉の没年は1598年）。"
+    }
+  ],
+  "status_note": "夏の常設展の資料一覧は公式サイトになく、年間スケジュールの「主な収蔵資料の展示予定」に展示期間つきで掲載された資料のみ収録。"
+}
