@@ -16,60 +16,60 @@
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:左京職符（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:左京職符(複製):作者不詳:0",
    "designation": null,
-   "title": "左京職符（複製）",
+   "title": "左京職符(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "天平7年（735）",
+   "era": "天平7年(735)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.1／（原品宮内庁正倉院事務所）",
-   "list_number": 1
+   "raw_note": "目録No.1／原品所蔵：宮内庁正倉院事務所",
+   "list_number": "1"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:大蔵省移（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:大蔵省移(複製):作者不詳:0",
    "designation": null,
-   "title": "大蔵省移（複製）",
+   "title": "大蔵省移(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "天平17年（745）",
+   "era": "天平17年(745)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.2／（原品宮内庁正倉院事務所）",
-   "list_number": 2
+   "raw_note": "目録No.2／原品所蔵：宮内庁正倉院事務所",
+   "list_number": "2"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:掃部司解（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:掃部司解(複製):作者不詳:0",
    "designation": null,
-   "title": "掃部司解（複製）",
+   "title": "掃部司解(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "天平17年（745）",
+   "era": "天平17年(745)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.3／（原品宮内庁正倉院事務所）",
-   "list_number": 3
+   "raw_note": "目録No.3／原品所蔵：宮内庁正倉院事務所",
+   "list_number": "3"
   },
   {
    "raw_catalog_id": null,
@@ -81,7 +81,7 @@
    "title": "宣旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "正応5年（1292）",
+   "era": "正応5年(1292)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -89,7 +89,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.4",
-   "list_number": 4
+   "list_number": "4"
   },
   {
    "raw_catalog_id": null,
@@ -97,7 +97,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:官宣旨:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "官宣旨",
    "volume_or_part": null,
    "artist": null,
@@ -109,7 +109,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.5",
-   "list_number": 5
+   "list_number": "5"
   },
   {
    "raw_catalog_id": null,
@@ -121,7 +121,7 @@
    "title": "小槻秀氏下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "文永11年（1274）",
+   "era": "文永11年(1274)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -129,7 +129,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.6",
-   "list_number": 6
+   "list_number": "6"
   },
   {
    "raw_catalog_id": null,
@@ -149,7 +149,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.7",
-   "list_number": 7
+   "list_number": "7"
   },
   {
    "raw_catalog_id": null,
@@ -161,7 +161,7 @@
    "title": "後醍醐天皇綸旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "正中3年（1326）",
+   "era": "正中3年(1326)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -169,7 +169,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.8",
-   "list_number": 8
+   "list_number": "8"
   },
   {
    "raw_catalog_id": null,
@@ -181,7 +181,7 @@
    "title": "後光厳天皇綸旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "延文元年(1356）",
+   "era": "延文元年(1356)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -189,7 +189,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.9",
-   "list_number": 9
+   "list_number": "9"
   },
   {
    "raw_catalog_id": null,
@@ -201,7 +201,7 @@
    "title": "後光厳上皇院宣",
    "volume_or_part": null,
    "artist": null,
-   "era": "応安5年（1372）",
+   "era": "応安5年(1372)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -209,7 +209,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.10",
-   "list_number": 10
+   "list_number": "10"
   },
   {
    "raw_catalog_id": null,
@@ -229,7 +229,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.11",
-   "list_number": 11
+   "list_number": "11"
   },
   {
    "raw_catalog_id": null,
@@ -249,19 +249,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.12",
-   "list_number": 12
+   "list_number": "12"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:後醍醐天皇中宮（珣子内親王）令旨:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:後醍醐天皇中宮(珣子内親王)令旨:作者不詳:0",
    "designation": null,
-   "title": "後醍醐天皇中宮（珣子内親王）令旨",
+   "title": "後醍醐天皇中宮(珣子内親王)令旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武2年（1335）",
+   "era": "建武2年(1335)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -269,7 +269,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.13",
-   "list_number": 13
+   "list_number": "13"
   },
   {
    "raw_catalog_id": null,
@@ -277,39 +277,39 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:神奈川県立歴史博物館:源頼朝下文:作者不詳:0",
-   "designation": null,
+   "designation": "none",
    "title": "源頼朝下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "建久3年（1192）",
+   "era": "建久3年(1192)",
    "holder": "神奈川県立歴史博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.14",
-   "list_number": 14
+   "raw_note": "目録No.14／展示期間：~11/4",
+   "list_number": "14"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:神奈川県立歴史博物館:将軍家（源頼朝）政所下文（複製）:作者不詳:0",
+   "entity_key": "ext:神奈川県立歴史博物館:将軍家(源頼朝)政所下文(複製):作者不詳:0",
    "designation": null,
-   "title": "将軍家（源頼朝）政所下文（複製）",
+   "title": "将軍家(源頼朝)政所下文(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "建久3年（1192）",
+   "era": "建久3年(1192)",
    "holder": "神奈川県立歴史博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.15／（原品個人蔵）",
-   "list_number": 15
+   "raw_note": "目録No.15／原品所蔵：個人蔵",
+   "list_number": "15"
   },
   {
    "raw_catalog_id": null,
@@ -321,7 +321,7 @@
    "title": "藤原頼経下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "寛喜3年（1231）",
+   "era": "寛喜3年(1231)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -329,7 +329,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.16",
-   "list_number": 16
+   "list_number": "16"
   },
   {
    "raw_catalog_id": null,
@@ -341,7 +341,7 @@
    "title": "関東下知状",
    "volume_or_part": null,
    "artist": null,
-   "era": "乾元元年（1302）",
+   "era": "乾元元年(1302)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -349,7 +349,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.17",
-   "list_number": 17
+   "list_number": "17"
   },
   {
    "raw_catalog_id": null,
@@ -361,7 +361,7 @@
    "title": "足利尊氏御判御教書",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武3年（1336）",
+   "era": "建武3年(1336)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -369,19 +369,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.18",
-   "list_number": 18
+   "list_number": "18"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:沙弥義慶（石塔義房）軍忠挙状:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:沙弥義慶(石塔義房)軍忠挙状:作者不詳:0",
    "designation": null,
-   "title": "沙弥義慶（石塔義房）軍忠挙状",
+   "title": "沙弥義慶(石塔義房)軍忠挙状",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武4年（1337）",
+   "era": "建武4年(1337)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -389,7 +389,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.19",
-   "list_number": 19
+   "list_number": "19"
   },
   {
    "raw_catalog_id": null,
@@ -401,7 +401,7 @@
    "title": "足利直義軍勢催促状",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武4年（1337）",
+   "era": "建武4年(1337)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -409,7 +409,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.20",
-   "list_number": 20
+   "list_number": "20"
   },
   {
    "raw_catalog_id": null,
@@ -421,7 +421,7 @@
    "title": "細川顕氏軍忠挙状",
    "volume_or_part": null,
    "artist": null,
-   "era": "康永元年（1342）",
+   "era": "康永元年(1342)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -429,7 +429,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.21",
-   "list_number": 21
+   "list_number": "21"
   },
   {
    "raw_catalog_id": null,
@@ -441,7 +441,7 @@
    "title": "室町幕府御教書",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞和3年（1347）",
+   "era": "貞和3年(1347)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -449,7 +449,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.22",
-   "list_number": 22
+   "list_number": "22"
   },
   {
    "raw_catalog_id": null,
@@ -461,7 +461,7 @@
    "title": "足利直義下知状",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞和2年（1346）",
+   "era": "貞和2年(1346)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -469,27 +469,27 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.23",
-   "list_number": 23
+   "list_number": "23"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:源義経書状（24～58「高山寺文書」）:作者不詳:0",
-   "designation": null,
-   "title": "源義経書状（24～58「高山寺文書」）",
+   "entity_key": "ext:国立歴史民俗博物館:源義経書状:作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "源義経書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文治元年（1185）",
+   "era": "文治元年(1185)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.24",
-   "list_number": 24
+   "raw_note": "目録No.24／24～58「高山寺文書」",
+   "list_number": "24"
   },
   {
    "raw_catalog_id": null,
@@ -497,7 +497,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:平親宗書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "平親宗書状",
    "volume_or_part": null,
    "artist": null,
@@ -509,7 +509,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.25",
-   "list_number": 25
+   "list_number": "25"
   },
   {
    "raw_catalog_id": null,
@@ -517,7 +517,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原光範書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原光範書状",
    "volume_or_part": null,
    "artist": null,
@@ -529,7 +529,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.26",
-   "list_number": 26
+   "list_number": "26"
   },
   {
    "raw_catalog_id": null,
@@ -537,7 +537,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:某消息:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "某消息",
    "volume_or_part": null,
    "artist": null,
@@ -549,16 +549,16 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.27",
-   "list_number": 27
+   "list_number": "27"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:沙弥重蓮（平頼盛）書状:作者不詳:0",
-   "designation": null,
-   "title": "沙弥重蓮（平頼盛）書状",
+   "entity_key": "ext:国立歴史民俗博物館:沙弥重蓮(平頼盛)書状:作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "沙弥重蓮(平頼盛)書状",
    "volume_or_part": null,
    "artist": null,
    "era": "文治年間",
@@ -569,7 +569,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.28",
-   "list_number": 28
+   "list_number": "28"
   },
   {
    "raw_catalog_id": null,
@@ -577,7 +577,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原実長書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原実長書状",
    "volume_or_part": null,
    "artist": null,
@@ -589,7 +589,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.29",
-   "list_number": 29
+   "list_number": "29"
   },
   {
    "raw_catalog_id": null,
@@ -597,7 +597,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:平光盛請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "平光盛請文",
    "volume_or_part": null,
    "artist": null,
@@ -609,7 +609,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.30",
-   "list_number": 30
+   "list_number": "30"
   },
   {
    "raw_catalog_id": null,
@@ -617,7 +617,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:平清房請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "平清房請文",
    "volume_or_part": null,
    "artist": null,
@@ -629,7 +629,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.31",
-   "list_number": 31
+   "list_number": "31"
   },
   {
    "raw_catalog_id": null,
@@ -637,7 +637,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原長経書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原長経書状",
    "volume_or_part": null,
    "artist": null,
@@ -649,7 +649,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.32",
-   "list_number": 32
+   "list_number": "32"
   },
   {
    "raw_catalog_id": null,
@@ -657,11 +657,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:法橋長暹書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "法橋長暹書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "寿永元年～元暦元年",
+   "era": "寿永元年~元暦元年",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -669,7 +669,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.33",
-   "list_number": 33
+   "list_number": "33"
   },
   {
    "raw_catalog_id": null,
@@ -677,7 +677,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:大蔵卿某奉書:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "大蔵卿某奉書",
    "volume_or_part": null,
    "artist": null,
@@ -689,7 +689,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.34",
-   "list_number": 34
+   "list_number": "34"
   },
   {
    "raw_catalog_id": null,
@@ -697,7 +697,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:源兼保請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "源兼保請文",
    "volume_or_part": null,
    "artist": null,
@@ -709,7 +709,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.35",
-   "list_number": 35
+   "list_number": "35"
   },
   {
    "raw_catalog_id": null,
@@ -717,7 +717,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:頼行書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "頼行書状",
    "volume_or_part": null,
    "artist": null,
@@ -729,7 +729,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.36",
-   "list_number": 36
+   "list_number": "36"
   },
   {
    "raw_catalog_id": null,
@@ -737,7 +737,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原長経請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原長経請文",
    "volume_or_part": null,
    "artist": null,
@@ -749,7 +749,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.37",
-   "list_number": 37
+   "list_number": "37"
   },
   {
    "raw_catalog_id": null,
@@ -757,11 +757,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:越前国司庁宣案:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "越前国司庁宣案",
    "volume_or_part": null,
    "artist": null,
-   "era": "承安3年（1173）",
+   "era": "承安3年(1173)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -769,7 +769,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.38",
-   "list_number": 38
+   "list_number": "38"
   },
   {
    "raw_catalog_id": null,
@@ -777,7 +777,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:為成書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "為成書状",
    "volume_or_part": null,
    "artist": null,
@@ -789,7 +789,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.39",
-   "list_number": 39
+   "list_number": "39"
   },
   {
    "raw_catalog_id": null,
@@ -797,7 +797,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:朝通請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "朝通請文",
    "volume_or_part": null,
    "artist": null,
@@ -809,7 +809,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.40",
-   "list_number": 40
+   "list_number": "40"
   },
   {
    "raw_catalog_id": null,
@@ -817,7 +817,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:宗成書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "宗成書状",
    "volume_or_part": null,
    "artist": null,
@@ -829,7 +829,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.41",
-   "list_number": 41
+   "list_number": "41"
   },
   {
    "raw_catalog_id": null,
@@ -837,7 +837,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原成家請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原成家請文",
    "volume_or_part": null,
    "artist": null,
@@ -849,7 +849,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.42",
-   "list_number": 42
+   "list_number": "42"
   },
   {
    "raw_catalog_id": null,
@@ -857,7 +857,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:左馬允信定請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "左馬允信定請文",
    "volume_or_part": null,
    "artist": null,
@@ -869,7 +869,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.43",
-   "list_number": 43
+   "list_number": "43"
   },
   {
    "raw_catalog_id": null,
@@ -877,11 +877,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:丹後国司下文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "丹後国司下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "元暦2年（1185）",
+   "era": "元暦2年(1185)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -889,7 +889,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.44",
-   "list_number": 44
+   "list_number": "44"
   },
   {
    "raw_catalog_id": null,
@@ -897,7 +897,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:散位宗亮請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "散位宗亮請文",
    "volume_or_part": null,
    "artist": null,
@@ -909,7 +909,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.45",
-   "list_number": 45
+   "list_number": "45"
   },
   {
    "raw_catalog_id": null,
@@ -917,7 +917,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:僧隆慶書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "僧隆慶書状",
    "volume_or_part": null,
    "artist": null,
@@ -929,7 +929,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.46",
-   "list_number": 46
+   "list_number": "46"
   },
   {
    "raw_catalog_id": null,
@@ -937,7 +937,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原有家書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原有家書状",
    "volume_or_part": null,
    "artist": null,
@@ -949,7 +949,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.47",
-   "list_number": 47
+   "list_number": "47"
   },
   {
    "raw_catalog_id": null,
@@ -957,11 +957,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:紀俊守申状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "紀俊守申状",
    "volume_or_part": null,
    "artist": null,
-   "era": "養和元年（1181）",
+   "era": "養和元年(1181)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -969,7 +969,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.48",
-   "list_number": 48
+   "list_number": "48"
   },
   {
    "raw_catalog_id": null,
@@ -977,7 +977,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:中原盛家請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "中原盛家請文",
    "volume_or_part": null,
    "artist": null,
@@ -989,7 +989,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.49",
-   "list_number": 49
+   "list_number": "49"
   },
   {
    "raw_catalog_id": null,
@@ -997,11 +997,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:中原家憲解:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "中原家憲解",
    "volume_or_part": null,
    "artist": null,
-   "era": "養和元年（1181）",
+   "era": "養和元年(1181)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1009,7 +1009,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.50",
-   "list_number": 50
+   "list_number": "50"
   },
   {
    "raw_catalog_id": null,
@@ -1017,7 +1017,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:隆政書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "隆政書状",
    "volume_or_part": null,
    "artist": null,
@@ -1029,7 +1029,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.51",
-   "list_number": 51
+   "list_number": "51"
   },
   {
    "raw_catalog_id": null,
@@ -1037,7 +1037,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:信経請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "信経請文",
    "volume_or_part": null,
    "artist": null,
@@ -1049,7 +1049,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.52",
-   "list_number": 52
+   "list_number": "52"
   },
   {
    "raw_catalog_id": null,
@@ -1057,7 +1057,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:僧興連書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "僧興連書状",
    "volume_or_part": null,
    "artist": null,
@@ -1069,7 +1069,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.53",
-   "list_number": 53
+   "list_number": "53"
   },
   {
    "raw_catalog_id": null,
@@ -1077,11 +1077,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:某注進状案:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "某注進状案",
    "volume_or_part": null,
    "artist": null,
-   "era": "元暦2年（1185）",
+   "era": "元暦2年(1185)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1089,7 +1089,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.54",
-   "list_number": 54
+   "list_number": "54"
   },
   {
    "raw_catalog_id": null,
@@ -1097,11 +1097,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:侍所見参注進状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "侍所見参注進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "養和元年（1181）",
+   "era": "養和元年(1181)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1109,7 +1109,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.55",
-   "list_number": 55
+   "list_number": "55"
   },
   {
    "raw_catalog_id": null,
@@ -1117,7 +1117,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:参議某書状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "参議某書状",
    "volume_or_part": null,
    "artist": null,
@@ -1129,7 +1129,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.56",
-   "list_number": 56
+   "list_number": "56"
   },
   {
    "raw_catalog_id": null,
@@ -1137,7 +1137,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:藤原惟基請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "藤原惟基請文",
    "volume_or_part": null,
    "artist": null,
@@ -1149,7 +1149,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.57",
-   "list_number": 57
+   "list_number": "57"
   },
   {
    "raw_catalog_id": null,
@@ -1157,7 +1157,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:三善盛季請文:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "三善盛季請文",
    "volume_or_part": null,
    "artist": null,
@@ -1169,7 +1169,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.58",
-   "list_number": 58
+   "list_number": "58"
   },
   {
    "raw_catalog_id": null,
@@ -1181,7 +1181,7 @@
    "title": "美福門院庁下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "永暦元年（1160）",
+   "era": "永暦元年(1160)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1189,7 +1189,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.59",
-   "list_number": 59
+   "list_number": "59"
   },
   {
    "raw_catalog_id": null,
@@ -1201,7 +1201,7 @@
    "title": "後白河院庁下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "仁安3年（1168）",
+   "era": "仁安3年(1168)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1209,7 +1209,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.60",
-   "list_number": 60
+   "list_number": "60"
   },
   {
    "raw_catalog_id": null,
@@ -1221,7 +1221,7 @@
    "title": "官宣旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "建久3年（1192）",
+   "era": "建久3年(1192)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1229,7 +1229,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.61",
-   "list_number": 61
+   "list_number": "61"
   },
   {
    "raw_catalog_id": null,
@@ -1241,7 +1241,7 @@
    "title": "藤原頼経下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禄2年（1226）",
+   "era": "嘉禄2年(1226)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1249,7 +1249,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.62",
-   "list_number": 62
+   "list_number": "62"
   },
   {
    "raw_catalog_id": null,
@@ -1261,7 +1261,7 @@
    "title": "北条時房書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禄2年（1226）",
+   "era": "嘉禄2年(1226)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1269,7 +1269,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.63",
-   "list_number": 63
+   "list_number": "63"
   },
   {
    "raw_catalog_id": null,
@@ -1281,7 +1281,7 @@
    "title": "北条時盛書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禄2年（1226）",
+   "era": "嘉禄2年(1226)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1289,7 +1289,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.64",
-   "list_number": 64
+   "list_number": "64"
   },
   {
    "raw_catalog_id": null,
@@ -1301,7 +1301,7 @@
    "title": "九条道家御教書",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禎2年（1236）",
+   "era": "嘉禎2年(1236)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1309,7 +1309,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.65",
-   "list_number": 65
+   "list_number": "65"
   },
   {
    "raw_catalog_id": null,
@@ -1321,7 +1321,7 @@
    "title": "関東下知状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禎元年（1235）",
+   "era": "嘉禎元年(1235)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1329,7 +1329,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.66",
-   "list_number": 66
+   "list_number": "66"
   },
   {
    "raw_catalog_id": null,
@@ -1341,7 +1341,7 @@
    "title": "関東請文",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禎元年（1235）",
+   "era": "嘉禎元年(1235)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1349,7 +1349,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.67",
-   "list_number": 67
+   "list_number": "67"
   },
   {
    "raw_catalog_id": null,
@@ -1361,7 +1361,7 @@
    "title": "六波羅施行状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禎2年（1236）",
+   "era": "嘉禎2年(1236)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1369,7 +1369,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.68",
-   "list_number": 68
+   "list_number": "68"
   },
   {
    "raw_catalog_id": null,
@@ -1381,7 +1381,7 @@
    "title": "関東下知状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禎2年（1236）",
+   "era": "嘉禎2年(1236)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1389,7 +1389,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.69",
-   "list_number": 69
+   "list_number": "69"
   },
   {
    "raw_catalog_id": null,
@@ -1401,7 +1401,7 @@
    "title": "六波羅施行状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉禎2年（1236）",
+   "era": "嘉禎2年(1236)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1409,7 +1409,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.70",
-   "list_number": 70
+   "list_number": "70"
   },
   {
    "raw_catalog_id": null,
@@ -1417,19 +1417,19 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:後醍醐天皇綸旨:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "後醍醐天皇綸旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "元弘3年（1333）",
+   "era": "元弘3年(1333)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.71",
-   "list_number": 71
+   "raw_note": "目録No.71／71～81、83～86は「越前島津家文書」",
+   "list_number": "71"
   },
   {
    "raw_catalog_id": null,
@@ -1437,11 +1437,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:後光厳天皇綸旨:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "後光厳天皇綸旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "延文2年（1357）カ",
+   "era": "延文2年(1357)カ",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1449,19 +1449,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.72",
-   "list_number": 72
+   "list_number": "72"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:口宣案（足利義持袖判）:作者不詳:0",
-   "designation": null,
-   "title": "口宣案（足利義持袖判）",
+   "entity_key": "ext:国立歴史民俗博物館:口宣案(足利義持袖判):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "口宣案(足利義持袖判)",
    "volume_or_part": null,
    "artist": null,
-   "era": "応永19年（1412）",
+   "era": "応永19年(1412)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1469,7 +1469,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.73",
-   "list_number": 73
+   "list_number": "73"
   },
   {
    "raw_catalog_id": null,
@@ -1477,11 +1477,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:島津忠兼軍忠状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "島津忠兼軍忠状",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武5年（1338）",
+   "era": "建武5年(1338)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1489,19 +1489,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.74",
-   "list_number": 74
+   "list_number": "74"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:惟宗（島津）忠兼軍忠状:作者不詳:0",
-   "designation": null,
-   "title": "惟宗（島津）忠兼軍忠状",
+   "entity_key": "ext:国立歴史民俗博物館:惟宗(島津)忠兼軍忠状:作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "惟宗(島津)忠兼軍忠状",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武5年（1338）",
+   "era": "建武5年(1338)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1509,19 +1509,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.75",
-   "list_number": 75
+   "list_number": "75"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:沙弥円心（赤松則村）挙状:作者不詳:0",
-   "designation": null,
-   "title": "沙弥円心（赤松則村）挙状",
+   "entity_key": "ext:国立歴史民俗博物館:沙弥円心(赤松則村)挙状:作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "沙弥円心(赤松則村)挙状",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武5年（1338）",
+   "era": "建武5年(1338)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1529,19 +1529,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.76",
-   "list_number": 76
+   "list_number": "76"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:足利尊氏下文（島津忠兼宛）:作者不詳:0",
-   "designation": null,
-   "title": "足利尊氏下文（島津忠兼宛）",
+   "entity_key": "ext:国立歴史民俗博物館:足利尊氏下文(島津忠兼宛):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "足利尊氏下文(島津忠兼宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "観応2年（1351）",
+   "era": "観応2年(1351)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1549,19 +1549,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.77",
-   "list_number": 77
+   "list_number": "77"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:足利尊氏下文（島津忠親宛）:作者不詳:0",
-   "designation": null,
-   "title": "足利尊氏下文（島津忠親宛）",
+   "entity_key": "ext:国立歴史民俗博物館:足利尊氏下文(島津忠親宛):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "足利尊氏下文(島津忠親宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "観応2年（1351）",
+   "era": "観応2年(1351)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1569,19 +1569,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.78",
-   "list_number": 78
+   "list_number": "78"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:足利尊氏御判御教書（小切紙）:作者不詳:0",
-   "designation": null,
-   "title": "足利尊氏御判御教書（小切紙）",
+   "entity_key": "ext:国立歴史民俗博物館:足利尊氏御判御教書(小切紙):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "足利尊氏御判御教書(小切紙)",
    "volume_or_part": null,
    "artist": null,
-   "era": "観応2年（1351）",
+   "era": "観応2年(1351)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1589,19 +1589,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.79",
-   "list_number": 79
+   "list_number": "79"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:足利尊氏御判御教書（島津忠兼宛）:作者不詳:0",
-   "designation": null,
-   "title": "足利尊氏御判御教書（島津忠兼宛）",
+   "entity_key": "ext:国立歴史民俗博物館:足利尊氏御判御教書(島津忠兼宛):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "足利尊氏御判御教書(島津忠兼宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "観応3年（1352）",
+   "era": "観応3年(1352)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1609,19 +1609,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.80",
-   "list_number": 80
+   "list_number": "80"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:足利尊氏御判御教書（島津忠親宛）:作者不詳:0",
-   "designation": null,
-   "title": "足利尊氏御判御教書（島津忠親宛）",
+   "entity_key": "ext:国立歴史民俗博物館:足利尊氏御判御教書(島津忠親宛):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "足利尊氏御判御教書(島津忠親宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "観応3年（1352）",
+   "era": "観応3年(1352)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1629,7 +1629,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.81",
-   "list_number": 81
+   "list_number": "81"
   },
   {
    "raw_catalog_id": null,
@@ -1641,7 +1641,7 @@
    "title": "足利直義挙状",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞和3年（1347）",
+   "era": "貞和3年(1347)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1649,19 +1649,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.82",
-   "list_number": 82
+   "list_number": "82"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:室町幕府御教書（細川頼之）:作者不詳:0",
-   "designation": null,
-   "title": "室町幕府御教書（細川頼之）",
+   "entity_key": "ext:国立歴史民俗博物館:室町幕府御教書(細川頼之):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "室町幕府御教書(細川頼之)",
    "volume_or_part": null,
    "artist": null,
-   "era": "永和元年（1375）",
+   "era": "永和元年(1375)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1669,19 +1669,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.83",
-   "list_number": 83
+   "list_number": "83"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:室町幕府奉行人連署奉書（折紙）:作者不詳:0",
-   "designation": null,
-   "title": "室町幕府奉行人連署奉書（折紙）",
+   "entity_key": "ext:国立歴史民俗博物館:室町幕府奉行人連署奉書(折紙):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "室町幕府奉行人連署奉書(折紙)",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明3年（1471）",
+   "era": "文明3年(1471)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1689,19 +1689,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.84",
-   "list_number": 84
+   "list_number": "84"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:室町幕府奉行人連署奉書案（竪紙）:作者不詳:0",
-   "designation": null,
-   "title": "室町幕府奉行人連署奉書案（竪紙）",
+   "entity_key": "ext:国立歴史民俗博物館:室町幕府奉行人連署奉書案(竪紙):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "室町幕府奉行人連署奉書案(竪紙)",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明3年（1471）",
+   "era": "文明3年(1471)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1709,19 +1709,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.85",
-   "list_number": 85
+   "list_number": "85"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:室町幕府奉行人連署奉書（竪紙）:作者不詳:0",
-   "designation": null,
-   "title": "室町幕府奉行人連署奉書（竪紙）",
+   "entity_key": "ext:国立歴史民俗博物館:室町幕府奉行人連署奉書(竪紙):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "室町幕府奉行人連署奉書(竪紙)",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明4年（1472）",
+   "era": "文明4年(1472)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1729,7 +1729,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.86",
-   "list_number": 86
+   "list_number": "86"
   },
   {
    "raw_catalog_id": null,
@@ -1737,11 +1737,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:栄山寺牒:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "栄山寺牒",
    "volume_or_part": null,
    "artist": null,
-   "era": "寛弘3年（1006）",
+   "era": "寛弘3年(1006)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1749,7 +1749,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.87",
-   "list_number": 87
+   "list_number": "87"
   },
   {
    "raw_catalog_id": null,
@@ -1761,7 +1761,7 @@
    "title": "伊予国弓削島庄住人等解",
    "volume_or_part": null,
    "artist": null,
-   "era": "永万元年（1165）",
+   "era": "永万元年(1165)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1769,7 +1769,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.88",
-   "list_number": 88
+   "list_number": "88"
   },
   {
    "raw_catalog_id": null,
@@ -1781,7 +1781,7 @@
    "title": "狛山城守軍忠状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明4年（1472）",
+   "era": "文明4年(1472)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1789,7 +1789,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.89",
-   "list_number": 89
+   "list_number": "89"
   },
   {
    "raw_catalog_id": null,
@@ -1801,7 +1801,7 @@
    "title": "東寺雑掌頼憲申状",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞治3年（1364）",
+   "era": "貞治3年(1364)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1809,7 +1809,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.90",
-   "list_number": 90
+   "list_number": "90"
   },
   {
    "raw_catalog_id": null,
@@ -1821,7 +1821,7 @@
    "title": "後花園院三十三回忌奏事目録",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1829,7 +1829,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.91",
-   "list_number": 91
+   "list_number": "91"
   },
   {
    "raw_catalog_id": null,
@@ -1841,7 +1841,7 @@
    "title": "後花園院三十三回忌奏事目録案",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1849,7 +1849,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.92",
-   "list_number": 92
+   "list_number": "92"
   },
   {
    "raw_catalog_id": null,
@@ -1861,7 +1861,7 @@
    "title": "伝奏中山宣親書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1869,7 +1869,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.93",
-   "list_number": 93
+   "list_number": "93"
   },
   {
    "raw_catalog_id": null,
@@ -1881,7 +1881,7 @@
    "title": "広橋守光書状写",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1889,7 +1889,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.94",
-   "list_number": 94
+   "list_number": "94"
   },
   {
    "raw_catalog_id": null,
@@ -1901,7 +1901,7 @@
    "title": "広橋守光催促状写",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1909,7 +1909,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.95",
-   "list_number": 95
+   "list_number": "95"
   },
   {
    "raw_catalog_id": null,
@@ -1921,7 +1921,7 @@
    "title": "中山中納言宣親送状写",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1929,7 +1929,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.96",
-   "list_number": 96
+   "list_number": "96"
   },
   {
    "raw_catalog_id": null,
@@ -1941,7 +1941,7 @@
    "title": "広橋守光返書写",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1949,7 +1949,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.97",
-   "list_number": 97
+   "list_number": "97"
   },
   {
    "raw_catalog_id": null,
@@ -1961,7 +1961,7 @@
    "title": "伝奏御教書写",
    "volume_or_part": null,
    "artist": null,
-   "era": "文亀2年（1502）",
+   "era": "文亀2年(1502)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -1969,47 +1969,47 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.98",
-   "list_number": 98
+   "list_number": "98"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:実隆公記（巻三十六）:作者不詳:0",
-   "designation": null,
-   "title": "実隆公記（巻三十六）",
+   "entity_key": "ext:東京大学史料編纂所:実隆公記(巻三十六):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "実隆公記(巻三十六)",
    "volume_or_part": null,
    "artist": null,
    "era": "延徳3年(1491)",
-   "holder": "国立歴史民俗博物館",
+   "holder": "東京大学史料編纂所",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.99",
-   "list_number": 99
+   "raw_note": "目録No.99／展示期間：~11/4",
+   "list_number": "99"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:実隆公記（巻三十三）:作者不詳:0",
-   "designation": null,
-   "title": "実隆公記（巻三十三）",
+   "entity_key": "ext:東京大学史料編纂所:実隆公記(巻三十三):作者不詳:0",
+   "designation": "important-cultural-property",
+   "title": "実隆公記(巻三十三)",
    "volume_or_part": null,
    "artist": null,
-   "era": "延徳2年（1490）",
-   "holder": "国立歴史民俗博物館",
+   "era": "延徳2年(1490)",
+   "holder": "東京大学史料編纂所",
    "gallery": null,
-   "start_date": "2013-10-08",
+   "start_date": "2013-11-06",
    "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.100",
-   "list_number": 100
+   "raw_note": "目録No.100／展示期間：11/6~",
+   "list_number": "100"
   },
   {
    "raw_catalog_id": null,
@@ -2021,7 +2021,7 @@
    "title": "仙洞和歌御会記",
    "volume_or_part": null,
    "artist": null,
-   "era": "応永26年（1419）",
+   "era": "応永26年(1419)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2029,7 +2029,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.101",
-   "list_number": 101
+   "list_number": "101"
   },
   {
    "raw_catalog_id": null,
@@ -2041,7 +2041,7 @@
    "title": "後小松上皇院宣",
    "volume_or_part": null,
    "artist": null,
-   "era": "応永26年（1419）",
+   "era": "応永26年(1419)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2049,16 +2049,16 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.102",
-   "list_number": 102
+   "list_number": "102"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:北野縁起絵（岩松宮本）上巻:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:北野縁起絵(岩松宮本)上巻:作者不詳:0",
    "designation": null,
-   "title": "北野縁起絵（岩松宮本）上巻",
+   "title": "北野縁起絵(岩松宮本)上巻",
    "volume_or_part": null,
    "artist": null,
    "era": "14世紀",
@@ -2069,36 +2069,36 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.217",
-   "list_number": 217
+   "list_number": "217"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:北野縁起絵（岩松宮本）中巻:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:北野縁起絵(岩松宮本)中巻:作者不詳:0",
    "designation": null,
-   "title": "北野縁起絵（岩松宮本）中巻",
+   "title": "北野縁起絵(岩松宮本)中巻",
    "volume_or_part": null,
    "artist": null,
    "era": "14世紀",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.217／（原品三の丸尚蔵館）",
-   "list_number": 217
+   "raw_note": "目録No.217／展示期間：~11/4",
+   "list_number": "217"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:蒙古襲来絵詞下巻（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:蒙古襲来絵詞 下巻(複製):作者不詳:0",
    "designation": null,
-   "title": "蒙古襲来絵詞下巻（複製）",
+   "title": "蒙古襲来絵詞 下巻(複製)",
    "volume_or_part": null,
    "artist": null,
    "era": "13世紀",
@@ -2108,20 +2108,20 @@
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.217／（原品三の丸尚蔵館）",
-   "list_number": 217
+   "raw_note": "目録No.参考／原品所蔵：三の丸尚蔵館",
+   "list_number": "参考"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:―当事者間の文書:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:民首田次麻呂解:作者不詳:0",
    "designation": null,
-   "title": "―当事者間の文書",
+   "title": "民首田次麻呂解",
    "volume_or_part": null,
    "artist": null,
-   "era": "延暦15年（796）",
+   "era": "延暦15年(796)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2129,7 +2129,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.103",
-   "list_number": 103
+   "list_number": "103"
   },
   {
    "raw_catalog_id": null,
@@ -2149,7 +2149,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.104",
-   "list_number": 104
+   "list_number": "104"
   },
   {
    "raw_catalog_id": null,
@@ -2161,7 +2161,7 @@
    "title": "明阿弥陀仏屋地寄進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞治5年（1366）",
+   "era": "貞治5年(1366)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2169,7 +2169,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.105",
-   "list_number": 105
+   "list_number": "105"
   },
   {
    "raw_catalog_id": null,
@@ -2181,7 +2181,7 @@
    "title": "武元・氏女屋地売券",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉元3年（1305）",
+   "era": "嘉元3年(1305)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2189,7 +2189,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.106",
-   "list_number": 106
+   "list_number": "106"
   },
   {
    "raw_catalog_id": null,
@@ -2201,7 +2201,7 @@
    "title": "中原重頼屋地売券",
    "volume_or_part": null,
    "artist": null,
-   "era": "弘安6年（1283）",
+   "era": "弘安6年(1283)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2209,7 +2209,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.107",
-   "list_number": 107
+   "list_number": "107"
   },
   {
    "raw_catalog_id": null,
@@ -2221,7 +2221,7 @@
    "title": "高階氏女屋地売券",
    "volume_or_part": null,
    "artist": null,
-   "era": "文永11年（1274）",
+   "era": "文永11年(1274)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2229,7 +2229,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.108",
-   "list_number": 108
+   "list_number": "108"
   },
   {
    "raw_catalog_id": null,
@@ -2241,7 +2241,7 @@
    "title": "秦重延屋地売券",
    "volume_or_part": null,
    "artist": null,
-   "era": "承安2年（1172）",
+   "era": "承安2年(1172)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2249,7 +2249,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.109",
-   "list_number": 109
+   "list_number": "109"
   },
   {
    "raw_catalog_id": null,
@@ -2261,7 +2261,7 @@
    "title": "藤原氏子同次子屋地売券",
    "volume_or_part": null,
    "artist": null,
-   "era": "仁平元年（1151）",
+   "era": "仁平元年(1151)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2269,7 +2269,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.110",
-   "list_number": 110
+   "list_number": "110"
   },
   {
    "raw_catalog_id": null,
@@ -2281,7 +2281,7 @@
    "title": "藤原氏女紛失状",
    "volume_or_part": null,
    "artist": null,
-   "era": "正中2年（1325）",
+   "era": "正中2年(1325)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2289,7 +2289,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.111",
-   "list_number": 111
+   "list_number": "111"
   },
   {
    "raw_catalog_id": null,
@@ -2301,7 +2301,7 @@
    "title": "地主重吉紛失状",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武元年（1334）",
+   "era": "建武元年(1334)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2309,7 +2309,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.112",
-   "list_number": 112
+   "list_number": "112"
   },
   {
    "raw_catalog_id": null,
@@ -2317,19 +2317,19 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:足利尊氏近習馬廻衆一揆契状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "足利尊氏近習馬廻衆一揆契状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文和4年（1355）",
+   "era": "文和4年(1355)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.114",
-   "list_number": 114
+   "raw_note": "目録No.114／「越前島津家文書」",
+   "list_number": "114"
   },
   {
    "raw_catalog_id": null,
@@ -2341,7 +2341,7 @@
    "title": "菊秀丸等連署天罸起請文",
    "volume_or_part": null,
    "artist": null,
-   "era": "康永2年（1343）",
+   "era": "康永2年(1343)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2349,7 +2349,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.115",
-   "list_number": 115
+   "list_number": "115"
   },
   {
    "raw_catalog_id": null,
@@ -2361,7 +2361,7 @@
    "title": "法印以下五十九人連署起請文",
    "volume_or_part": null,
    "artist": null,
-   "era": "正安2年（1300）",
+   "era": "正安2年(1300)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2369,19 +2369,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.116",
-   "list_number": 116
+   "list_number": "116"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:東大寺二月堂牛玉宝印（頼氏起請文）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:東大寺二月堂牛玉宝印(頼氏起請文):作者不詳:0",
    "designation": null,
-   "title": "東大寺二月堂牛玉宝印（頼氏起請文）",
+   "title": "東大寺二月堂牛玉宝印(頼氏起請文)",
    "volume_or_part": null,
    "artist": null,
-   "era": "応長2年（1312）",
+   "era": "応長2年(1312)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2389,19 +2389,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.117",
-   "list_number": 117
+   "list_number": "117"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:法隆寺吉祥御願牛玉宝印（重算起請文）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:法隆寺吉祥御願牛玉宝印(重算起請文):作者不詳:0",
    "designation": null,
-   "title": "法隆寺吉祥御願牛玉宝印（重算起請文）",
+   "title": "法隆寺吉祥御願牛玉宝印(重算起請文)",
    "volume_or_part": null,
    "artist": null,
-   "era": "永和3年（1377）",
+   "era": "永和3年(1377)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2409,16 +2409,16 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.118",
-   "list_number": 118
+   "list_number": "118"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:那智瀧宝印（又次郎・弥四郎他連署起請文）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:那智瀧宝印(又次郎・弥四郎他連署起請文):作者不詳:0",
    "designation": null,
-   "title": "那智瀧宝印（又次郎・弥四郎他連署起請文）",
+   "title": "那智瀧宝印(又次郎・弥四郎他連署起請文)",
    "volume_or_part": null,
    "artist": null,
    "era": "16世紀頃",
@@ -2429,7 +2429,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.119",
-   "list_number": 119
+   "list_number": "119"
   },
   {
    "raw_catalog_id": null,
@@ -2441,7 +2441,7 @@
    "title": "茜部庄百姓等連署起請文",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武4年（1337）",
+   "era": "建武4年(1337)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2449,7 +2449,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.120",
-   "list_number": 120
+   "list_number": "120"
   },
   {
    "raw_catalog_id": null,
@@ -2461,7 +2461,7 @@
    "title": "近江南郡村々住民等起請文",
    "volume_or_part": null,
    "artist": null,
-   "era": "元亀3年（1572）",
+   "era": "元亀3年(1572)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2469,7 +2469,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.121",
-   "list_number": 121
+   "list_number": "121"
   },
   {
    "raw_catalog_id": null,
@@ -2481,7 +2481,7 @@
    "title": "延暦寺政所下文",
    "volume_or_part": null,
    "artist": null,
-   "era": "仁安2年（1167）",
+   "era": "仁安2年(1167)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2489,7 +2489,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.122",
-   "list_number": 122
+   "list_number": "122"
   },
   {
    "raw_catalog_id": null,
@@ -2501,7 +2501,7 @@
    "title": "東大寺別当聖珍仰詞",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武2年（1335）",
+   "era": "建武2年(1335)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2509,7 +2509,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.123",
-   "list_number": 123
+   "list_number": "123"
   },
   {
    "raw_catalog_id": null,
@@ -2521,7 +2521,7 @@
    "title": "東大寺燈油納所返抄",
    "volume_or_part": null,
    "artist": null,
-   "era": "長保2年（1000）",
+   "era": "長保2年(1000)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2529,7 +2529,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.124",
-   "list_number": 124
+   "list_number": "124"
   },
   {
    "raw_catalog_id": null,
@@ -2541,7 +2541,7 @@
    "title": "大山庄領家年貢注文",
    "volume_or_part": null,
    "artist": null,
-   "era": "文永3年（1266）",
+   "era": "文永3年(1266)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2549,27 +2549,27 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.125",
-   "list_number": 125
+   "list_number": "125"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:丹波国大山庄用水指図（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:丹波国大山庄用水指図(複製):作者不詳:0",
    "designation": null,
-   "title": "丹波国大山庄用水指図（複製）",
+   "title": "丹波国大山庄用水指図(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "徳治3年（1308）",
+   "era": "徳治3年(1308)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.126／（原品京都府立総合資料館）",
-   "list_number": 126
+   "raw_note": "目録No.126／原品所蔵：京都府立総合資料館",
+   "list_number": "126"
   },
   {
    "raw_catalog_id": null,
@@ -2581,7 +2581,7 @@
    "title": "東寺領備中国新見庄年貢算用状",
    "volume_or_part": null,
    "artist": null,
-   "era": "寛正7年（1466）",
+   "era": "寛正7年(1466)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2589,7 +2589,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.127",
-   "list_number": 127
+   "list_number": "127"
   },
   {
    "raw_catalog_id": null,
@@ -2601,7 +2601,7 @@
    "title": "永禄六年北国下り遣足帳",
    "volume_or_part": null,
    "artist": null,
-   "era": "永禄6年（1563）",
+   "era": "永禄6年(1563)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2609,7 +2609,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.128",
-   "list_number": 128
+   "list_number": "128"
   },
   {
    "raw_catalog_id": null,
@@ -2617,19 +2617,19 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:京都大学総合博物館:秦守高多烏浦立始次第注進状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "秦守高多烏浦立始次第注進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文永7年（1270）",
+   "era": "文永7年(1270)",
    "holder": "京都大学総合博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.129",
-   "list_number": 129
+   "raw_note": "目録No.129／展示期間：~11/4",
+   "list_number": "129"
   },
   {
    "raw_catalog_id": null,
@@ -2637,19 +2637,19 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:京都大学総合博物館:秦守高多烏浦作畠注進状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "秦守高多烏浦作畠注進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文永7年（1270）",
+   "era": "文永7年(1270)",
    "holder": "京都大学総合博物館",
    "gallery": null,
-   "start_date": "2013-10-08",
+   "start_date": "2013-11-06",
    "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.130",
-   "list_number": 130
+   "raw_note": "目録No.130／展示期間：11/6~",
+   "list_number": "130"
   },
   {
    "raw_catalog_id": null,
@@ -2657,19 +2657,19 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:京都大学総合博物館:大戸網中祠堂銭借用状:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "大戸網中祠堂銭借用状",
    "volume_or_part": null,
    "artist": null,
-   "era": "明応8年（1499）",
+   "era": "明応8年(1499)",
    "holder": "京都大学総合博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.131",
-   "list_number": 131
+   "raw_note": "目録No.131／展示期間：~11/4",
+   "list_number": "131"
   },
   {
    "raw_catalog_id": null,
@@ -2681,7 +2681,7 @@
    "title": "広橋兼綱譲状草案",
    "volume_or_part": null,
    "artist": null,
-   "era": "応安4年（1371）",
+   "era": "応安4年(1371)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2689,7 +2689,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.132",
-   "list_number": 132
+   "list_number": "132"
   },
   {
    "raw_catalog_id": null,
@@ -2701,7 +2701,7 @@
    "title": "後花園天皇綸旨",
    "volume_or_part": null,
    "artist": null,
-   "era": "寛正3年（1462）",
+   "era": "寛正3年(1462)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2709,7 +2709,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.133",
-   "list_number": 133
+   "list_number": "133"
   },
   {
    "raw_catalog_id": null,
@@ -2721,7 +2721,7 @@
    "title": "室町幕府下知状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文安元年（1444）",
+   "era": "文安元年(1444)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2729,7 +2729,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.134",
-   "list_number": 134
+   "list_number": "134"
   },
   {
    "raw_catalog_id": null,
@@ -2741,7 +2741,7 @@
    "title": "乗元等請取状",
    "volume_or_part": null,
    "artist": null,
-   "era": "永正18年（1521）",
+   "era": "永正18年(1521)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2749,7 +2749,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.135",
-   "list_number": 135
+   "list_number": "135"
   },
   {
    "raw_catalog_id": null,
@@ -2761,7 +2761,7 @@
    "title": "宗長請取状",
    "volume_or_part": null,
    "artist": null,
-   "era": "永正18年（1521）",
+   "era": "永正18年(1521)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2769,7 +2769,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.136",
-   "list_number": 136
+   "list_number": "136"
   },
   {
    "raw_catalog_id": null,
@@ -2781,7 +2781,7 @@
    "title": "大外記中原師象請取状",
    "volume_or_part": null,
    "artist": null,
-   "era": "永正18年（1521）",
+   "era": "永正18年(1521)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2789,7 +2789,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.137",
-   "list_number": 137
+   "list_number": "137"
   },
   {
    "raw_catalog_id": null,
@@ -2801,7 +2801,7 @@
    "title": "御台所あちや請取状",
    "volume_or_part": null,
    "artist": null,
-   "era": "永正18年（1521）",
+   "era": "永正18年(1521)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2809,7 +2809,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.138",
-   "list_number": 138
+   "list_number": "138"
   },
   {
    "raw_catalog_id": null,
@@ -2821,7 +2821,7 @@
    "title": "某奉書写",
    "volume_or_part": null,
    "artist": null,
-   "era": "15～16世紀",
+   "era": "15~16世紀",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2829,7 +2829,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.139",
-   "list_number": 139
+   "list_number": "139"
   },
   {
    "raw_catalog_id": null,
@@ -2841,7 +2841,7 @@
    "title": "後花園上皇院宣写",
    "volume_or_part": null,
    "artist": null,
-   "era": "15～16世紀",
+   "era": "15~16世紀",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2849,7 +2849,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.140",
-   "list_number": 140
+   "list_number": "140"
   },
   {
    "raw_catalog_id": null,
@@ -2861,7 +2861,7 @@
    "title": "甘露寺親長奉書写",
    "volume_or_part": null,
    "artist": null,
-   "era": "15～16世紀",
+   "era": "15~16世紀",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2869,7 +2869,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.141",
-   "list_number": 141
+   "list_number": "141"
   },
   {
    "raw_catalog_id": null,
@@ -2881,7 +2881,7 @@
    "title": "甘露寺親長奉書写",
    "volume_or_part": null,
    "artist": null,
-   "era": "15～16世紀",
+   "era": "15~16世紀",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2889,7 +2889,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.142",
-   "list_number": 142
+   "list_number": "142"
   },
   {
    "raw_catalog_id": null,
@@ -2901,7 +2901,7 @@
    "title": "後花園上皇院宣写",
    "volume_or_part": null,
    "artist": null,
-   "era": "15～16世紀",
+   "era": "15~16世紀",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2909,7 +2909,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.143",
-   "list_number": 143
+   "list_number": "143"
   },
   {
    "raw_catalog_id": null,
@@ -2921,7 +2921,7 @@
    "title": "山科家年貢請取帳",
    "volume_or_part": null,
    "artist": null,
-   "era": "延徳元年（1489）",
+   "era": "延徳元年(1489)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2929,7 +2929,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.144",
-   "list_number": 144
+   "list_number": "144"
   },
   {
    "raw_catalog_id": null,
@@ -2941,7 +2941,7 @@
    "title": "県召除目大間書案",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文14年（1545）",
+   "era": "天文14年(1545)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2949,19 +2949,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.145",
-   "list_number": 145
+   "list_number": "145"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:県召除目成文（大蔵積宝）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:県召除目成文(大蔵積宝):作者不詳:0",
    "designation": null,
-   "title": "県召除目成文（大蔵積宝）",
+   "title": "県召除目成文(大蔵積宝)",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文20年（1551）",
+   "era": "天文20年(1551)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2969,7 +2969,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.146",
-   "list_number": 146
+   "list_number": "146"
   },
   {
    "raw_catalog_id": null,
@@ -2981,7 +2981,7 @@
    "title": "県召除目聞書",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文20年（1551）",
+   "era": "天文20年(1551)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -2989,27 +2989,27 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.147",
-   "list_number": 147
+   "list_number": "147"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:文杖:作者不詳:0",
+   "entity_key": "ext:宮内庁京都事務所(京都御所):文杖:作者不詳:0",
    "designation": null,
    "title": "文杖",
    "volume_or_part": null,
    "artist": null,
    "era": "江戸後期",
-   "holder": "国立歴史民俗博物館",
+   "holder": "宮内庁京都事務所(京都御所)",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.148",
-   "list_number": 148
+   "list_number": "148"
   },
   {
    "raw_catalog_id": null,
@@ -3021,7 +3021,7 @@
    "title": "大友義統名字状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正6年（1578）",
+   "era": "天正6年(1578)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3029,7 +3029,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.149",
-   "list_number": 149
+   "list_number": "149"
   },
   {
    "raw_catalog_id": null,
@@ -3041,7 +3041,7 @@
    "title": "大友義統名字書出",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正6年（1578）",
+   "era": "天正6年(1578)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3049,7 +3049,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.150",
-   "list_number": 150
+   "list_number": "150"
   },
   {
    "raw_catalog_id": null,
@@ -3061,7 +3061,7 @@
    "title": "六条八幡宮造営注文",
    "volume_or_part": null,
    "artist": null,
-   "era": "永和元年（1375）",
+   "era": "永和元年(1375)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3069,16 +3069,16 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.151",
-   "list_number": 151
+   "list_number": "151"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:北野縁起絵（岩松宮本）下巻:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:北野縁起絵(岩松宮本)下巻:作者不詳:0",
    "designation": null,
-   "title": "北野縁起絵（岩松宮本）下巻",
+   "title": "北野縁起絵(岩松宮本)下巻",
    "volume_or_part": null,
    "artist": null,
    "era": "14世紀",
@@ -3089,7 +3089,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.217",
-   "list_number": 217
+   "list_number": "217"
   },
   {
    "raw_catalog_id": null,
@@ -3097,11 +3097,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:後醍醐天皇宸翰消息:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "後醍醐天皇宸翰消息",
    "volume_or_part": null,
    "artist": null,
-   "era": "元弘3年（1333）",
+   "era": "元弘3年(1333)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3109,7 +3109,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.152",
-   "list_number": 152
+   "list_number": "152"
   },
   {
    "raw_catalog_id": null,
@@ -3121,7 +3121,7 @@
    "title": "頼誉仏名院聖教堂舎坊領譲状",
    "volume_or_part": null,
    "artist": null,
-   "era": "弘安3年（1280）",
+   "era": "弘安3年(1280)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3129,7 +3129,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.153",
-   "list_number": 153
+   "list_number": "153"
   },
   {
    "raw_catalog_id": null,
@@ -3141,7 +3141,7 @@
    "title": "守誉仏名院聖教堂舎坊領譲状",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉元2年（1304）",
+   "era": "嘉元2年(1304)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3149,7 +3149,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.154",
-   "list_number": 154
+   "list_number": "154"
   },
   {
    "raw_catalog_id": null,
@@ -3161,7 +3161,7 @@
    "title": "東寺勾当定増目代浄聡連署請文",
    "volume_or_part": null,
    "artist": null,
-   "era": "長禄3年（1459）",
+   "era": "長禄3年(1459)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3169,7 +3169,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.155",
-   "list_number": 155
+   "list_number": "155"
   },
   {
    "raw_catalog_id": null,
@@ -3181,7 +3181,7 @@
    "title": "豊臣秀吉朱印状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正17年（1589）",
+   "era": "天正17年(1589)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3189,7 +3189,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.156",
-   "list_number": 156
+   "list_number": "156"
   },
   {
    "raw_catalog_id": null,
@@ -3201,7 +3201,7 @@
    "title": "藤堂高久内書",
    "volume_or_part": null,
    "artist": null,
-   "era": "元禄9年（1696）",
+   "era": "元禄9年(1696)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3209,7 +3209,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.157",
-   "list_number": 157
+   "list_number": "157"
   },
   {
    "raw_catalog_id": null,
@@ -3229,7 +3229,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.158",
-   "list_number": 158
+   "list_number": "158"
   },
   {
    "raw_catalog_id": null,
@@ -3249,7 +3249,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.159",
-   "list_number": 159
+   "list_number": "159"
   },
   {
    "raw_catalog_id": null,
@@ -3261,7 +3261,7 @@
    "title": "大友宗麟軍忠披見状",
    "volume_or_part": null,
    "artist": null,
-   "era": "元亀3年（1572）",
+   "era": "元亀3年(1572)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3269,7 +3269,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.160",
-   "list_number": 160
+   "list_number": "160"
   },
   {
    "raw_catalog_id": null,
@@ -3281,7 +3281,7 @@
    "title": "市川利兵衛宛算用覚",
    "volume_or_part": null,
    "artist": null,
-   "era": "寛政11年（1799）",
+   "era": "寛政11年(1799)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3289,19 +3289,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.161",
-   "list_number": 161
+   "list_number": "161"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:元版大般若経（巻二八九）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:元版大般若経(巻二八九):作者不詳:0",
    "designation": null,
-   "title": "元版大般若経（巻二八九）",
+   "title": "元版大般若経(巻二八九)",
    "volume_or_part": null,
    "artist": null,
-   "era": "至元16年（1279）",
+   "era": "至元16年(1279)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3309,16 +3309,16 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.162",
-   "list_number": 162
+   "list_number": "162"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:大般若経（七寺一切経）（巻四七一）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:大般若経(七寺一切経)(巻四七一):作者不詳:0",
    "designation": null,
-   "title": "大般若経（七寺一切経）（巻四七一）",
+   "title": "大般若経(七寺一切経)(巻四七一)",
    "volume_or_part": null,
    "artist": null,
    "era": "平安時代後期",
@@ -3329,7 +3329,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.163",
-   "list_number": 163
+   "list_number": "163"
   },
   {
    "raw_catalog_id": null,
@@ -3341,7 +3341,7 @@
    "title": "藤原基連叙従四位下位記",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文5年（1536）",
+   "era": "天文5年(1536)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3349,7 +3349,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.164",
-   "list_number": 164
+   "list_number": "164"
   },
   {
    "raw_catalog_id": null,
@@ -3361,15 +3361,15 @@
    "title": "後桃園天皇即位奉幣宣命簡",
    "volume_or_part": null,
    "artist": null,
-   "era": "明和8年（1771）",
+   "era": "明和8年(1771)",
    "holder": "京都大学総合博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.165",
-   "list_number": 165
+   "raw_note": "目録No.165／展示期間：~11/4",
+   "list_number": "165"
   },
   {
    "raw_catalog_id": null,
@@ -3381,15 +3381,15 @@
    "title": "後桃園天皇即位奉幣宣命",
    "volume_or_part": null,
    "artist": null,
-   "era": "明和8年（1771）",
+   "era": "明和8年(1771)",
    "holder": "京都大学総合博物館",
    "gallery": null,
-   "start_date": "2013-10-08",
+   "start_date": "2013-11-06",
    "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.166",
-   "list_number": 166
+   "raw_note": "目録No.166／展示期間：11/6~",
+   "list_number": "166"
   },
   {
    "raw_catalog_id": null,
@@ -3401,15 +3401,15 @@
    "title": "石清水臨時祭宣命簡",
    "volume_or_part": null,
    "artist": null,
-   "era": "文化10年（1813）",
+   "era": "文化10年(1813)",
    "holder": "京都大学総合博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.167",
-   "list_number": 167
+   "raw_note": "目録No.167／展示期間：~11/4",
+   "list_number": "167"
   },
   {
    "raw_catalog_id": null,
@@ -3421,15 +3421,15 @@
    "title": "貴布祢遷宮奉幣宣命簡",
    "volume_or_part": null,
    "artist": null,
-   "era": "安永6年（1777）",
+   "era": "安永6年(1777)",
    "holder": "京都大学総合博物館",
    "gallery": null,
-   "start_date": "2013-10-08",
+   "start_date": "2013-11-06",
    "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.168",
-   "list_number": 168
+   "raw_note": "目録No.168／展示期間：11/6~",
+   "list_number": "168"
   },
   {
    "raw_catalog_id": null,
@@ -3441,15 +3441,15 @@
    "title": "賀茂祭宣命",
    "volume_or_part": null,
    "artist": null,
-   "era": "明和9年（1772）",
+   "era": "明和9年(1772)",
    "holder": "京都大学総合博物館",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.169",
-   "list_number": 169
+   "raw_note": "目録No.169／展示期間：~11/4",
+   "list_number": "169"
   },
   {
    "raw_catalog_id": null,
@@ -3461,15 +3461,15 @@
    "title": "鴨御祖社遷宮奉幣宣命",
    "volume_or_part": null,
    "artist": null,
-   "era": "安永6年（1777）",
+   "era": "安永6年(1777)",
    "holder": "京都大学総合博物館",
    "gallery": null,
-   "start_date": "2013-10-08",
+   "start_date": "2013-11-06",
    "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.170",
-   "list_number": 170
+   "raw_note": "目録No.170／展示期間：11/6~",
+   "list_number": "170"
   },
   {
    "raw_catalog_id": null,
@@ -3481,7 +3481,7 @@
    "title": "藤原宣季叙正二位位記",
    "volume_or_part": null,
    "artist": null,
-   "era": "寛永5年（1628）",
+   "era": "寛永5年(1628)",
    "holder": "京都文化博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3489,19 +3489,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.171",
-   "list_number": 171
+   "list_number": "171"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:紺紙金字法華経（巻八）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:紺紙金字法華経(巻八):作者不詳:0",
    "designation": null,
-   "title": "紺紙金字法華経（巻八）",
+   "title": "紺紙金字法華経(巻八)",
    "volume_or_part": null,
    "artist": null,
-   "era": "嘉元4年（1306）",
+   "era": "嘉元4年(1306)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3509,19 +3509,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.172",
-   "list_number": 172
+   "list_number": "172"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:版本法華経（巻八）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:版本法華経(巻八):作者不詳:0",
    "designation": null,
-   "title": "版本法華経（巻八）",
+   "title": "版本法華経(巻八)",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞和元年（1345）",
+   "era": "貞和元年(1345)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3529,7 +3529,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.173",
-   "list_number": 173
+   "list_number": "173"
   },
   {
    "raw_catalog_id": null,
@@ -3541,7 +3541,7 @@
    "title": "室町幕府奉行人連署奉書",
    "volume_or_part": null,
    "artist": null,
-   "era": "大永2年（1522）",
+   "era": "大永2年(1522)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3549,7 +3549,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.174",
-   "list_number": 174
+   "list_number": "174"
   },
   {
    "raw_catalog_id": null,
@@ -3569,7 +3569,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.175",
-   "list_number": 175
+   "list_number": "175"
   },
   {
    "raw_catalog_id": null,
@@ -3581,7 +3581,7 @@
    "title": "大友宗麟義鎮感状",
    "volume_or_part": null,
    "artist": null,
-   "era": "永禄12年（1569）",
+   "era": "永禄12年(1569)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3589,247 +3589,307 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.176",
-   "list_number": 176
+   "list_number": "176"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:藤原代沙弥願光寄進札:作者不詳:0",
+   "entity_key": "ext:東京大学史料編纂所:藤原代沙弥願光寄進札:作者不詳:0",
    "designation": null,
    "title": "藤原代沙弥願光寄進札",
    "volume_or_part": null,
    "artist": null,
-   "era": "建武3年（1336）",
-   "holder": "国立歴史民俗博物館",
+   "era": "建武3年(1336)",
+   "holder": "東京大学史料編纂所",
    "gallery": null,
    "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.177",
-   "list_number": 177
+   "raw_note": "目録No.177／展示期間：~11/4",
+   "list_number": "177"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:芳室光英如法経米寄進札:作者不詳:0",
+   "entity_key": "ext:東京大学史料編纂所:芳室光英如法経米寄進札:作者不詳:0",
    "designation": null,
    "title": "芳室光英如法経米寄進札",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明3年（1471）",
-   "holder": "国立歴史民俗博物館",
+   "era": "文明3年(1471)",
+   "holder": "東京大学史料編纂所",
    "gallery": null,
-   "start_date": "2013-10-08",
+   "start_date": "2013-11-06",
    "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.178",
-   "list_number": 178
+   "raw_note": "目録No.178／展示期間：11/6~",
+   "list_number": "178"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:元興寺極楽坊本堂柱刻銘（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:元興寺極楽坊本堂柱刻銘(複製):作者不詳:0",
    "designation": null,
-   "title": "元興寺極楽坊本堂柱刻銘（複製）",
+   "title": "元興寺極楽坊本堂柱刻銘(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "承元3年（1209）",
+   "era": "承元3年(1209)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.179／（原品元興寺）",
-   "list_number": 179
+   "raw_note": "目録No.179／原品所蔵：元興寺",
+   "list_number": "179"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:元興寺極楽坊本堂柱刻銘（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:承元三年寄進状・建暦元年寄進状:作者不詳:0",
    "designation": null,
-   "title": "元興寺極楽坊本堂柱刻銘（複製）",
+   "title": "承元三年寄進状・建暦元年寄進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文永2年（1265）",
+   "era": "建暦元年(1211)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.180／（原品元興寺）",
-   "list_number": 180
+   "raw_note": "目録No.179／原品所蔵：元興寺",
+   "list_number": "179"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:善福寺跡宝篋印塔（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:元興寺極楽坊本堂柱刻銘(複製):作者不詳:0",
    "designation": null,
-   "title": "善福寺跡宝篋印塔（複製）",
+   "title": "元興寺極楽坊本堂柱刻銘(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "貞治4年（1365）",
+   "era": "文永2年(1265)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.181／（原品長野県青木村教育委員会）",
-   "list_number": 181
+   "raw_note": "目録No.180／原品所蔵：元興寺",
+   "list_number": "180"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:六波羅探題制札（金山観音寺宛）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:文永二年売寄進状:作者不詳:0",
    "designation": null,
-   "title": "六波羅探題制札（金山観音寺宛）",
+   "title": "文永二年売寄進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "元亨3年（1323）",
+   "era": "文永2年(1265)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.182",
-   "list_number": 182
+   "raw_note": "目録No.180／原品所蔵：元興寺",
+   "list_number": "180"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:山名宗全制札（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:善福寺跡宝篋印塔(複製):作者不詳:0",
    "designation": null,
-   "title": "山名宗全制札（複製）",
+   "title": "善福寺跡宝篋印塔(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "応仁元年（1467）",
+   "era": "貞治4年(1365)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.183／（原品高山寺）",
-   "list_number": 183
+   "raw_note": "目録No.181／原品所蔵：長野県青木村教育委員会",
+   "list_number": "181"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:細川政元制札（和田寺宛）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:刻銘沙弥朝阿寄進状:作者不詳:0",
    "designation": null,
-   "title": "細川政元制札（和田寺宛）",
+   "title": "刻銘沙弥朝阿寄進状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明14年（1482）",
+   "era": "貞治4年(1365)",
    "holder": "国立歴史民俗博物館",
+   "gallery": null,
+   "start_date": "2013-10-08",
+   "end_date": "2013-12-01",
+   "date_overridden_by_note": false,
+   "scene_note": null,
+   "raw_note": "目録No.181／原品所蔵：長野県青木村教育委員会",
+   "list_number": "181"
+  },
+  {
+   "raw_catalog_id": null,
+   "base_catalog_id": null,
+   "normalized_catalog_id": null,
+   "volume_index": null,
+   "entity_key": "ext:東京大学史料編纂所:六波羅探題制札(金山観音寺宛):作者不詳:0",
+   "designation": null,
+   "title": "六波羅探題制札(金山観音寺宛)",
+   "volume_or_part": null,
+   "artist": null,
+   "era": "元亨3年(1323)",
+   "holder": "東京大学史料編纂所",
+   "gallery": null,
+   "start_date": "2013-10-08",
+   "end_date": "2013-11-04",
+   "date_overridden_by_note": true,
+   "scene_note": null,
+   "raw_note": "目録No.182／展示期間：~11/4",
+   "list_number": "182"
+  },
+  {
+   "raw_catalog_id": null,
+   "base_catalog_id": null,
+   "normalized_catalog_id": null,
+   "volume_index": null,
+   "entity_key": "ext:国立歴史民俗博物館:山名宗全制札(複製):作者不詳:0",
+   "designation": null,
+   "title": "山名宗全制札(複製)",
+   "volume_or_part": null,
+   "artist": null,
+   "era": "応仁元年(1467)",
+   "holder": "国立歴史民俗博物館",
+   "gallery": null,
+   "start_date": "2013-10-08",
+   "end_date": "2013-12-01",
+   "date_overridden_by_note": false,
+   "scene_note": null,
+   "raw_note": "目録No.183／原品所蔵：高山寺",
+   "list_number": "183"
+  },
+  {
+   "raw_catalog_id": null,
+   "base_catalog_id": null,
+   "normalized_catalog_id": null,
+   "volume_index": null,
+   "entity_key": "ext:兵庫県 和田寺:細川政元制札(和田寺宛):作者不詳:0",
+   "designation": "none",
+   "title": "細川政元制札(和田寺宛)",
+   "volume_or_part": null,
+   "artist": null,
+   "era": "文明14年(1482)",
+   "holder": "兵庫県 和田寺",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.184",
-   "list_number": 184
+   "list_number": "184"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:細川政元制札案（和田寺宛）:作者不詳:0",
-   "designation": null,
-   "title": "細川政元制札案（和田寺宛）",
+   "entity_key": "ext:兵庫県 和田寺:細川政元制札案(和田寺宛):作者不詳:0",
+   "designation": "none",
+   "title": "細川政元制札案(和田寺宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明14年（1482）",
-   "holder": "国立歴史民俗博物館",
+   "era": "文明14年(1482)",
+   "holder": "兵庫県 和田寺",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.185",
-   "list_number": 185
+   "list_number": "185"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:織田信長制札（複製）（楽市場宛）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:織田信長制札(複製)(楽市場宛):作者不詳:0",
    "designation": null,
-   "title": "織田信長制札（複製）（楽市場宛）",
+   "title": "織田信長制札(複製)(楽市場宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "永禄10年（1567）",
+   "era": "永禄10年(1567)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.186／（原品岐阜市円徳寺）",
-   "list_number": 186
+   "raw_note": "目録No.186／原品所蔵：岐阜市 円徳寺",
+   "list_number": "186"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:織田信長制札（複製）（加納宛）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:織田信長制札(複製)(加納宛):作者不詳:0",
    "designation": null,
-   "title": "織田信長制札（複製）（加納宛）",
+   "title": "織田信長制札(複製)(加納宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "永禄11年（1568）",
+   "era": "永禄11年(1568)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.187／（原品岐阜市円徳寺）",
-   "list_number": 187
+   "raw_note": "目録No.187／原品所蔵：岐阜市 円徳寺",
+   "list_number": "187"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:北条家制札（荻野新宿宛）:作者不詳:0",
-   "designation": null,
-   "title": "北条家制札（荻野新宿宛）",
+   "entity_key": "ext:個人蔵:北条家制札(荻野新宿宛):作者不詳:0",
+   "designation": "none",
+   "title": "北条家制札(荻野新宿宛)",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正13年（1585）",
-   "holder": "国立歴史民俗博物館",
+   "era": "天正13年(1585)",
+   "holder": "個人蔵",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.188",
-   "list_number": 188
+   "raw_note": "目録No.188／厚木市指定文化財",
+   "list_number": "188"
   },
   {
    "raw_catalog_id": null,
@@ -3841,7 +3901,7 @@
    "title": "室町幕府奉行人連署禁制",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文6年（1537）",
+   "era": "天文6年(1537)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3849,59 +3909,39 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.189",
-   "list_number": 189
+   "list_number": "189"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:日本軍旅団司令部青島民家宛禁制類掛軸:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:畠山義就制札(複製):作者不詳:0",
    "designation": null,
-   "title": "日本軍旅団司令部青島民家宛禁制類掛軸",
+   "title": "畠山義就制札(複製)",
    "volume_or_part": null,
    "artist": null,
-   "era": "大正3年（1914）",
+   "era": "文明5年(1473)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.190",
-   "list_number": 190
+   "raw_note": "目録No.191／原品所蔵：高山寺",
+   "list_number": "191"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:畠山義就制札（複製）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:大友円斎(義鎮、宗麟)書状:作者不詳:0",
    "designation": null,
-   "title": "畠山義就制札（複製）",
+   "title": "大友円斎(義鎮、宗麟)書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明5年（1473）",
-   "holder": "国立歴史民俗博物館",
-   "gallery": null,
-   "start_date": "2013-10-08",
-   "end_date": "2013-12-01",
-   "date_overridden_by_note": false,
-   "scene_note": null,
-   "raw_note": "目録No.191／（原品高山寺）",
-   "list_number": 191
-  },
-  {
-   "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
-   "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:大友円斎（義鎮、宗麟）書状:作者不詳:0",
-   "designation": null,
-   "title": "大友円斎（義鎮、宗麟）書状",
-   "volume_or_part": null,
-   "artist": null,
-   "era": "天正8年（1580）カ",
+   "era": "天正8年(1580)カ",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3909,7 +3949,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.192",
-   "list_number": 192
+   "list_number": "192"
   },
   {
    "raw_catalog_id": null,
@@ -3921,7 +3961,7 @@
    "title": "織田信長朱印状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正9年（1581）",
+   "era": "天正9年(1581)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3929,7 +3969,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.193",
-   "list_number": 193
+   "list_number": "193"
   },
   {
    "raw_catalog_id": null,
@@ -3941,7 +3981,7 @@
    "title": "羽柴秀吉書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正7年（1579）カ",
+   "era": "天正7年(1579)カ",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3949,7 +3989,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.194",
-   "list_number": 194
+   "list_number": "194"
   },
   {
    "raw_catalog_id": null,
@@ -3961,7 +4001,7 @@
    "title": "羽柴秀吉朱印状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正12年（1584）",
+   "era": "天正12年(1584)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3969,7 +4009,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.195",
-   "list_number": 195
+   "list_number": "195"
   },
   {
    "raw_catalog_id": null,
@@ -3981,7 +4021,7 @@
    "title": "豊臣秀吉朱印状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文禄元年（1592）",
+   "era": "文禄元年(1592)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -3989,7 +4029,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.196",
-   "list_number": 196
+   "list_number": "196"
   },
   {
    "raw_catalog_id": null,
@@ -4001,7 +4041,7 @@
    "title": "豊臣秀次朱印状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文禄2年（1593）",
+   "era": "文禄2年(1593)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4009,7 +4049,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.197",
-   "list_number": 197
+   "list_number": "197"
   },
   {
    "raw_catalog_id": null,
@@ -4029,7 +4069,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.198",
-   "list_number": 198
+   "list_number": "198"
   },
   {
    "raw_catalog_id": null,
@@ -4041,7 +4081,7 @@
    "title": "北条家伝馬手形",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正15年（1587）",
+   "era": "天正15年(1587)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4049,7 +4089,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.199",
-   "list_number": 199
+   "list_number": "199"
   },
   {
    "raw_catalog_id": null,
@@ -4061,7 +4101,7 @@
    "title": "里見氏奉行人連署状",
    "volume_or_part": null,
    "artist": null,
-   "era": "慶長3年（1598）",
+   "era": "慶長3年(1598)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4069,16 +4109,16 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.200",
-   "list_number": 200
+   "list_number": "200"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:大友吉統（義統）書状写:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:大友吉統(義統)書状写:作者不詳:0",
    "designation": null,
-   "title": "大友吉統（義統）書状写",
+   "title": "大友吉統(義統)書状写",
    "volume_or_part": null,
    "artist": null,
    "era": "16世紀",
@@ -4089,56 +4129,56 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.201",
-   "list_number": 201
+   "list_number": "201"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:北条家印判状:作者不詳:0",
+   "entity_key": "ext:個人蔵:北条家印判状:作者不詳:0",
    "designation": null,
    "title": "北条家印判状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天正12年（1584）",
-   "holder": "国立歴史民俗博物館",
+   "era": "天正12年(1584)",
+   "holder": "個人蔵",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.202",
-   "list_number": 202
+   "raw_note": "目録No.202／佐倉市寄託",
+   "list_number": "202"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:北条氏直書状写:作者不詳:0",
+   "entity_key": "ext:個人蔵:北条氏直書状写:作者不詳:0",
    "designation": null,
    "title": "北条氏直書状写",
    "volume_or_part": null,
    "artist": null,
    "era": "16世紀",
-   "holder": "国立歴史民俗博物館",
+   "holder": "個人蔵",
    "gallery": null,
    "start_date": "2013-10-08",
    "end_date": "2013-12-01",
    "date_overridden_by_note": false,
    "scene_note": null,
-   "raw_note": "目録No.203",
-   "list_number": 203
+   "raw_note": "目録No.203／佐倉市寄託",
+   "list_number": "203"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:加夫良能比々起（花押鑑）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:加夫良能比々起(花押鑑):作者不詳:0",
    "designation": null,
-   "title": "加夫良能比々起（花押鑑）",
+   "title": "加夫良能比々起(花押鑑)",
    "volume_or_part": null,
    "artist": null,
    "era": "17世紀頃",
@@ -4149,7 +4189,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.204",
-   "list_number": 204
+   "list_number": "204"
   },
   {
    "raw_catalog_id": null,
@@ -4157,11 +4197,11 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:平宗盛筆消息:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "平宗盛筆消息",
    "volume_or_part": null,
    "artist": null,
-   "era": "仁安2年（1167）",
+   "era": "仁安2年(1167)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4169,7 +4209,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.205",
-   "list_number": 205
+   "list_number": "205"
   },
   {
    "raw_catalog_id": null,
@@ -4177,7 +4217,7 @@
    "normalized_catalog_id": null,
    "volume_index": null,
    "entity_key": "ext:国立歴史民俗博物館:後光厳天皇宸翰消息:作者不詳:0",
-   "designation": null,
+   "designation": "important-cultural-property",
    "title": "後光厳天皇宸翰消息",
    "volume_or_part": null,
    "artist": null,
@@ -4189,19 +4229,19 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.206",
-   "list_number": 206
+   "list_number": "206"
   },
   {
    "raw_catalog_id": null,
    "base_catalog_id": null,
    "normalized_catalog_id": null,
    "volume_index": null,
-   "entity_key": "ext:国立歴史民俗博物館:後土御門天皇宸翰消息（女房奉書）:作者不詳:0",
+   "entity_key": "ext:国立歴史民俗博物館:後土御門天皇宸翰消息(女房奉書):作者不詳:0",
    "designation": null,
-   "title": "後土御門天皇宸翰消息（女房奉書）",
+   "title": "後土御門天皇宸翰消息(女房奉書)",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明12年（1480）",
+   "era": "文明12年(1480)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4209,7 +4249,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.207",
-   "list_number": 207
+   "list_number": "207"
   },
   {
    "raw_catalog_id": null,
@@ -4221,7 +4261,7 @@
    "title": "一条兼良自筆書状",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明5～8年",
+   "era": "文明5~8年",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4229,7 +4269,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.208",
-   "list_number": 208
+   "list_number": "208"
   },
   {
    "raw_catalog_id": null,
@@ -4241,7 +4281,7 @@
    "title": "室町幕府奉行人連署奉書",
    "volume_or_part": null,
    "artist": null,
-   "era": "文明6年（1474）",
+   "era": "文明6年(1474)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4249,7 +4289,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.209",
-   "list_number": 209
+   "list_number": "209"
   },
   {
    "raw_catalog_id": null,
@@ -4261,7 +4301,7 @@
    "title": "毛利元就・隆元連署感状",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文23年（1554）",
+   "era": "天文23年(1554)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4269,7 +4309,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.210",
-   "list_number": 210
+   "list_number": "210"
   },
   {
    "raw_catalog_id": null,
@@ -4281,7 +4321,7 @@
    "title": "太政官牒",
    "volume_or_part": null,
    "artist": null,
-   "era": "承暦3年（1079）",
+   "era": "承暦3年(1079)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4289,7 +4329,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.211",
-   "list_number": 211
+   "list_number": "211"
   },
   {
    "raw_catalog_id": null,
@@ -4301,7 +4341,7 @@
    "title": "法印権大僧都某書下",
    "volume_or_part": null,
    "artist": null,
-   "era": "康暦2年（1380）",
+   "era": "康暦2年(1380)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4309,7 +4349,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.212",
-   "list_number": 212
+   "list_number": "212"
   },
   {
    "raw_catalog_id": null,
@@ -4321,7 +4361,7 @@
    "title": "東寺返抄",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文3年（1534）",
+   "era": "天文3年(1534)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4329,7 +4369,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.213",
-   "list_number": 213
+   "list_number": "213"
   },
   {
    "raw_catalog_id": null,
@@ -4341,7 +4381,7 @@
    "title": "東寺返抄",
    "volume_or_part": null,
    "artist": null,
-   "era": "天文13年（1544）",
+   "era": "天文13年(1544)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4349,7 +4389,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.214",
-   "list_number": 214
+   "list_number": "214"
   },
   {
    "raw_catalog_id": null,
@@ -4361,7 +4401,7 @@
    "title": "北野宮寺政所補任状",
    "volume_or_part": null,
    "artist": null,
-   "era": "大永3年（1523）",
+   "era": "大永3年(1523)",
    "holder": "国立歴史民俗博物館",
    "gallery": null,
    "start_date": "2013-10-08",
@@ -4369,7 +4409,7 @@
    "date_overridden_by_note": false,
    "scene_note": null,
    "raw_note": "目録No.215",
-   "list_number": 215
+   "list_number": "215"
   }
  ]
 }
