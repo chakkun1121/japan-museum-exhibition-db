@@ -199,6 +199,25 @@
       "date_overridden_by_note": false,
       "scene_note": null,
       "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:里見八犬傳の内 義僕額蔵 大谷友右エ門:月岡芳年:0",
+      "designation": null,
+      "title": "里見八犬傳の内 義僕額蔵 大谷友右エ門",
+      "volume_or_part": null,
+      "artist": "月岡芳年",
+      "era": "慶応4年(1868)閏4月",
+      "holder": null,
+      "gallery": "5階常設展示室",
+      "start_date": "2025-10-08",
+      "end_date": "2025-11-03",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "青木コレクション（寄託）"
     }
   ]
 }

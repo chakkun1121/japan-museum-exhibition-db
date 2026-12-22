@@ -541,6 +541,25 @@
       "date_overridden_by_note": false,
       "scene_note": null,
       "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:許由巣父図:「伊年」印（俵屋宗達）:0",
+      "designation": null,
+      "title": "許由巣父図",
+      "volume_or_part": null,
+      "artist": "「伊年」印（俵屋宗達）",
+      "era": "元和～寛永期(1615～44)",
+      "holder": null,
+      "gallery": "5階常設展示室",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-01",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null
     }
   ]
 }
