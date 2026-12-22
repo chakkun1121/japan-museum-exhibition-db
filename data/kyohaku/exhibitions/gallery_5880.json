@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kyohaku",
+  "venue": "京都国立博物館",
+  "exhibition_title": "名品ギャラリー「日本の羅漢図」",
+  "is_special": false,
+  "default_start_date": "2024-06-18",
+  "default_end_date": "2024-07-28",
+  "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2024/06/",
+  "scraped_at": "2026-12-23T00:06:50+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:滋賀・大練寺:十六羅漢像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "十六羅漢像",
+      "volume_or_part": "12幅",
+      "artist": null,
+      "era": null,
+      "holder": "滋賀・大練寺",
+      "gallery": "2F-2展示室",
+      "start_date": "2024-06-18",
+      "end_date": "2024-07-28",
+      "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:十六羅漢図屏風:作者不詳:0",
+      "designation": "none",
+      "title": "十六羅漢図屏風",
+      "volume_or_part": "8曲1双",
+      "artist": null,
+      "era": null,
+      "holder": null,
+      "gallery": "2F-2展示室",
+      "start_date": "2024-06-18",
+      "end_date": "2024-07-28",
+      "raw_note": null
+    }
+  ]
+}
