@@ -259,6 +259,11 @@ async function fetchExhibitions(normalizedCatalogId) {
 | `fukuyama` | ふくやま美術館 | 展覧会 | [福山市のサイト](https://www.city.fukuyama.hiroshima.jp/) | 収録は順次拡充中 |
 | `ishikawa` | 石川県立美術館 | 展覧会 | [ishibi.pref.ishikawa.jp](https://www.ishibi.pref.ishikawa.jp/) | |
 | `geidai` | 東京藝術大学大学美術館 | 展覧会（巡回・共催展を含む） | [museum.geidai.ac.jp](https://museum.geidai.ac.jp/) | 収録は順次拡充中 |
+| `ccma` | 千葉市美術館 | コレクション選（常設展示室） | [ccma-net.jp](https://www.ccma-net.jp/)（会期ページ、出品リスト PDF） | 2020年7月以降。明治以前と確認できた作品のみ。週次で自動取得 |
+| `hosa` | 名古屋市蓬左文庫 | 展覧会（出品リスト） | [housa.city.nagoya.jp](https://housa.city.nagoya.jp/)（出品リスト PDF） | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/108)）。徳川美術館の会期と重なる展示は除く |
+| `fujibi` | 東京富士美術館 | 館蔵品展 | [fujibi.or.jp](https://www.fujibi.or.jp/)（出品リスト PDF） | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/112)） |
+| `kobecity` | 神戸市立博物館 | コレクション展示 | [kobecitymuseum.jp](https://www.kobecitymuseum.jp/) | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/107)） |
+| `sendai` | 仙台市博物館 | 常設展 | [city.sendai.jp/museum](https://www.city.sendai.jp/museum/) | 2026年度の夏・冬のみ（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/106)） |
 | `mitsui` `shokokuji` `hayashibara` `edotokyo` `fukuoka` `kochi` | 三井記念美術館、相国寺承天閣美術館、林原美術館、江戸東京博物館、福岡市博物館、高知城歴史博物館 | 展覧会（2026年度の一部） | 各館の公式サイト（`source_url`） | `mitsui` 以外は一部の作品のみ |
 | `hokkaido` `izura` `yamanashi` `nagasaki` | 北海道立近代美術館、茨城県天心記念五浦美術館、山梨県立美術館、長崎県美術館 | 他館の所蔵品が巡回した展覧会 | 国立新美術館アートコモンズ、皇居三の丸尚蔵館の「これまでの展覧会」 | 他館の所蔵品が巡回した展覧会。確認できた出品を収録（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/25)） |
 
@@ -309,6 +314,7 @@ python3 scripts/validate_schemas.py
 | `update_kyohaku.yml` | 京博 名品ギャラリーの展示作品一覧を取得 |
 | `update_fujita.yml` | 藤田美術館の展示一覧を取得 |
 | `update_tokugawa.yml` | 徳川美術館 名品コレクション展示室（常設）の出品リストを取得 |
+| `update_ccma.yml` | 千葉市美術館 コレクション選（常設）の出品リストを取得 |
 | `check_special.yml` | 未収録の展覧会を GitHub issue（`missing-exhibition`）にする |
 | `publish_pages.yml` | `dist/` を再生成して GitHub Pages にデプロイ（`weekly.yml` の最後と `main` への `data/` push 時） |
 

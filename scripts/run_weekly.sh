@@ -4,7 +4,7 @@
 #   scripts/run_weekly.sh narahaku tnm    指定した館だけ更新
 #   --commit  更新があれば data/ をコミットする（push はしない）
 #   --issues  最後に特別展チェックを実行し、未収録を GitHub issue にする（gh 認証と issues 権限が必要）
-# 館: tnm narahaku kyohaku kyuhaku fujita tokugawa
+# 館: tnm narahaku kyohaku kyuhaku fujita tokugawa ccma
 set -u
 cd "$(dirname "$0")/.."
 
@@ -15,8 +15,9 @@ declare -A CMD=(
   [kyuhaku]="python3 scripts/kyuhaku/scrape_kyuhaku_bunka.py"
   [fujita]="python3 scripts/fujita/scrape_fujita.py"
   [tokugawa]="python3 scripts/tokugawa/scrape_tokugawa_collection.py"
+  [ccma]="python3 scripts/ccma/scrape_ccma_collection.py"
 )
-ALL=(tnm narahaku kyohaku kyuhaku fujita tokugawa)
+ALL=(tnm narahaku kyohaku kyuhaku fujita tokugawa ccma)
 
 commit=0; issues=0; museums=()
 for a in "$@"; do
