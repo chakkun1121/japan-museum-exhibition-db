@@ -1,12 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "japan-museum-exhibition-db-mcp",
+  "name": "japan-museum-exhibition-db",
   "main": "src/index.js",
   "compatibility_date": "2026-10-01",
-  // 公開サイトの /mcp と /api/* だけをこの Worker で処理する（ほかは GitHub Pages のまま）
-  "routes": [
-    { "pattern": "japan-museum-exhibition-db.chakkun1121.com/mcp", "zone_name": "chakkun1121.com" },
-    { "pattern": "japan-museum-exhibition-db.chakkun1121.com/api/*", "zone_name": "chakkun1121.com" }
-  ],
+  // ルートやカスタムドメインは管理画面で設定する（デプロイ用トークンにゾーンの権限を渡さないため）
   "workers_dev": true
 }
