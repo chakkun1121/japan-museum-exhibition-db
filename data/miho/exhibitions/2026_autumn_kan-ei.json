@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "miho",
+  "venue": "MIHO MUSEUM",
+  "exhibition_title": "秋季企画展 MIHO MUSEUMコレクション 花ひらく寛永の美",
+  "is_special": true,
+  "default_start_date": "2026-09-26",
+  "default_end_date": "2026-12-06",
+  "source_url": "https://www.miho.jp/exhibition/autumn2026-2/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "list_source_url": "https://www.miho.jp/wp-content/uploads/2026/09/ee121a29486b223126bfae809bf91902.pdf",
+  "list_status": "部分収録（リストの〇のみ。PDFの文字層で読めた指定品はこの1件。所蔵者は未確認）",
+  "status_note": "企画展。PDF文字層で確認できた指定品のみ",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:井戸茶碗 銘 金森:作者不詳:0",
+      "designation": "important-art-object",
+      "title": "井戸茶碗 銘 金森",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "朝鮮王朝時代 16世紀",
+      "holder": null,
+      "gallery": null,
+      "start_date": "2026-09-26",
+      "end_date": "2026-12-06",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "リスト No.7 〇。所蔵者欄は未読"
+    }
+  ]
+}
