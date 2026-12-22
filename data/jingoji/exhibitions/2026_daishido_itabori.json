@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "jingoji",
+  "venue": "神護寺 大師堂",
+  "exhibition_title": "大師堂特別公開",
+  "is_special": true,
+  "default_start_date": "2026-11-01",
+  "default_end_date": "2026-11-07",
+  "source_url": "https://ja.kyoto.travel/event/single.php?event_id=2128",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T21:50:43+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:神護寺:板彫弘法大師像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "板彫弘法大師像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "神護寺",
+      "gallery": "大師堂",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-07",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "京都観光Navi の告知（大師堂の厨子に安置される板彫弘法大師像・重文）。所蔵先データに対応する作品なし。",
+      "list_number": null
+    }
+  ],
+  "status_note": "大師堂の特別公開。京都観光Navi の告知に基づく。神護寺公式サイトは TLS エラーのため未確認。"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "jingoji",
+  "venue": "神護寺",
+  "exhibition_title": "五大虚空蔵菩薩像御開帳",
+  "is_special": true,
+  "default_start_date": "2026-10-10",
+  "default_end_date": "2026-10-12",
+  "source_url": "https://ja.kyoto.travel/event/single.php?event_id=1895",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T21:50:43+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "jingoji:mokuzougodaikokuuzoubosatsuzazou",
+      "designation": "national-treasure",
+      "title": "木造五大虚空蔵菩薩坐像（多宝塔安置）",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代",
+      "holder": "神護寺",
+      "gallery": "多宝塔",
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-12",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "京都観光Navi（五大虚空蔵菩薩像御開帳）の告知「五大虚空蔵菩薩像」の記載。所蔵先データの同名作品と一致。",
+      "list_number": null
+    }
+  ],
+  "status_note": "御開帳（10時〜15時、拝観料500円）。京都観光Navi の告知に基づく。神護寺公式サイトは TLS エラーのため未確認。"
+}
