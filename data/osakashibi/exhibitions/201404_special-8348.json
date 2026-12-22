@@ -2873,10 +2873,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "fudoumyououryuuzou",
+   "normalized_catalog_id": "fudoumyououryuuzou",
    "volume_index": null,
-   "entity_key": "ext:金剛峯寺:不動明王立像（合体不動）:作者不詳:0",
+   "entity_key": "kongobuji:fudoumyououryuuzou",
    "designation": "important-cultural-property",
    "title": "不動明王立像（合体不動）",
    "volume_or_part": null,

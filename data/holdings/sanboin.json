@@ -14,6 +14,18 @@
    "id_note": "未使用。",
    "id": "sanboin:fukuukenjakujinpenshingonkyou",
    "key": "sanboin:fukuukenjakujinpenshingonkyou"
+  },
+  "sanboin:nyoirinkannonbosatsuzou": {
+   "title": "如意輪観音菩薩像",
+   "kana": "にょいりんかんのんぼさつぞう",
+   "kana_source": "inferred",
+   "holder": "三宝院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sanboin:nyoirinkannonbosatsuzou",
+   "key": "sanboin:nyoirinkannonbosatsuzou"
   }
  }
 }

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "onjoji",
+  "venue": "園城寺 文化財収蔵庫",
+  "exhibition_title": "智証大師円珍関係文書典籍 世界の記憶登録記念 特別展",
+  "is_special": true,
+  "default_start_date": "2023-05-25",
+  "default_end_date": "2023-07-02",
+  "source_url": "https://kyodonewsprwire.jp/release/202305235832",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "chishoudaishikankeimonjotensekitsuketarimonjotensekimokuroku",
+      "normalized_catalog_id": "chishoudaishikankeimonjotensekitsuketarimonjotensekimokuroku",
+      "volume_index": null,
+      "entity_key": "onjoji:chishoudaishikankeimonjotensekitsuketarimonjotensekimokuroku",
+      "designation": "national-treasure",
+      "title": "智証大師関係文書典籍",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代",
+      "holder": "園城寺",
+      "gallery": "園城寺文化財収蔵庫",
+      "start_date": "2023-05-25",
+      "end_date": "2023-07-02",
+      "raw_note": "滋賀県プレスリリース: 園城寺文化財収蔵庫（2023年5月25日〜7月2日）で「登録される文化財の一部の特別公開展示」。国宝「智証大師関係文書典籍」（46件・園城寺所有）が登録対象。展示された個別の件は未確認。"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:園城寺:五部心観:作者不詳:0",
+      "designation": "national-treasure",
+      "title": "五部心観",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代",
+      "holder": "園城寺",
+      "gallery": "園城寺文化財収蔵庫",
+      "start_date": "2023-05-25",
+      "end_date": "2023-07-02",
+      "raw_note": "滋賀県プレスリリース: 園城寺文化財収蔵庫（2023年5月25日〜7月2日）で「登録される文化財の一部の特別公開展示」。国宝「五部心観」（1件・園城寺所有）が登録対象。展示された個別の件は未確認。"
+    }
+  ]
+}

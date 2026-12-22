@@ -127,6 +127,11 @@ def fetch_text(url: str) -> str:
     return fetch_bytes(url).decode("utf-8", errors="replace")
 
 
+def _header(headers: dict[str, str], name: str) -> str:
+    """ヘッダ名の大文字・小文字を区別せずに値を引く（サーバーが小文字で返すことがある）。"""
+    return next((v for k, v in headers.items() if k.lower() == name.lower()), "")
+
+
 class Response:
     """requests.Response の主要な属性（status_code, headers, content, text, url, raise_for_status）だけを持つ。"""
 
@@ -143,7 +148,7 @@ class Response:
     @property
     def text(self) -> str:
         charset = "utf-8"
-        ctype = self.headers.get("Content-Type", "")
+        ctype = _header(self.headers, "Content-Type")
         if "charset=" in ctype.lower():
             charset = ctype.lower().split("charset=", 1)[1].split(";")[0].strip().strip('"')
         try:
@@ -188,5 +193,5 @@ def get(url: str, *, referer: str | None = None) -> Response:
             status, resp_headers, raw = res.status, dict(res.headers.items()), res.read()
     except urllib.error.HTTPError as e:
         status, resp_headers, raw = e.code, dict(e.headers.items()), e.read()
-    encoding = resp_headers.get("Content-Encoding", "").lower()
+    encoding = _header(resp_headers, "Content-Encoding").lower()
     return Response(url, status, resp_headers, _decode_body(raw, encoding))

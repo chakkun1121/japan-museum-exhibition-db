@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "chusonji",
+  "venue": "中尊寺讃衡蔵",
+  "exhibition_title": "中尊寺落慶九〇〇年 秘佛御開帳（一字金輪佛頂尊）",
+  "is_special": true,
+  "default_start_date": "2026-07-17",
+  "default_end_date": "2026-11-15",
+  "source_url": "https://www.chusonji.or.jp/event/900th_open/images/900th_open_dl.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T13:51:27+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:中尊寺:一字金輪佛頂尊:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "一字金輪佛頂尊",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代（十二世紀）",
+      "holder": "中尊寺",
+      "gallery": "讃衡蔵秘仏室（宝物館別棟）",
+      "start_date": "2026-07-17",
+      "end_date": "2026-11-15",
+      "raw_note": "公式チラシ（令和8年度 中尊寺落慶900年・秘仏御開帳）の記載: 会場 讃衡蔵秘仏室（宝物館別棟）、会期 令和8年7月17日～11月15日。作品の指定は「重要文化財」、材質はカツラ材寄木造、像高76cm、中尊寺秘佛（奥州藤原氏三代秀衡公の念持仏と伝えられる）。"
+    }
+  ]
+}

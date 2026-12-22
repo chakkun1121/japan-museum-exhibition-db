@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ishiyamadera",
+  "venue": "石山寺 本堂内陣",
+  "exhibition_title": "西国三十三所札所草創1300記念 第2弾 維摩居士像（重要文化財）特別公開",
+  "is_special": true,
+  "default_start_date": "2018-02-18",
+  "default_end_date": "2018-04-18",
+  "source_url": "https://www.ishiyamadera.or.jp/guide/event/yuimakojizou",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "yuimakojizou",
+      "normalized_catalog_id": "yuimakojizou",
+      "volume_index": null,
+      "entity_key": "ishiyamadera:yuimakojizou",
+      "designation": "important-cultural-property",
+      "title": "維摩居士像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代",
+      "holder": "石山寺",
+      "gallery": null,
+      "start_date": "2018-02-18",
+      "end_date": "2018-04-18",
+      "raw_note": "公式告知の記載: 2018年2月18日（日）〜4月18日（水）の維摩居士像（重要文化財）特別公開。展示場所は告知本文に明記なし。"
+    }
+  ]
+}

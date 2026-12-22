@@ -14,6 +14,78 @@
    "id_note": "文館詞林残巻（12巻）、所蔵者 正智院。展示データ未使用。",
    "id": "shochiin:bunkanshirinzankan_703",
    "key": "shochiin:bunkanshirinzankan_703"
+  },
+  "shochiin:guhariamidazou": {
+   "title": "紅玻璃阿弥陀像",
+   "kana": "ぐはりあみだぞう",
+   "kana_source": "inferred",
+   "holder": "正智院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shochiin:guhariamidazou",
+   "key": "shochiin:guhariamidazou"
+  },
+  "shochiin:fugenenmeibosatsuzou": {
+   "title": "普賢延命菩薩像",
+   "kana": "ふげんえんめいぼさつぞう",
+   "kana_source": "inferred",
+   "holder": "正智院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shochiin:fugenenmeibosatsuzou",
+   "key": "shochiin:fugenenmeibosatsuzou"
+  },
+  "shochiin:hachijimonjumandarazu": {
+   "title": "八字文殊曼荼羅図",
+   "kana": "はちじもんじゅまんだらず",
+   "kana_source": "inferred",
+   "holder": "正智院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/59/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shochiin:hachijimonjumandarazu",
+   "key": "shochiin:hachijimonjumandarazu"
+  },
+  "shochiin:kachouzu": {
+   "title": "花鳥図",
+   "kana": "かちょうず",
+   "kana_source": "inferred",
+   "holder": "正智院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shochiin:kachouzu",
+   "key": "shochiin:kachouzu"
+  },
+  "shochiin:shakanehanzu": {
+   "title": "釈迦涅槃図",
+   "kana": "しゃかねはんず",
+   "kana_source": "inferred",
+   "holder": "正智院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shochiin:shakanehanzu",
+   "key": "shochiin:shakanehanzu"
+  },
+  "shochiin:dougokorei": {
+   "title": "銅五鈷鈴",
+   "kana": "どうごこれい",
+   "kana_source": "inferred",
+   "holder": "正智院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/72/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shochiin:dougokorei",
+   "key": "shochiin:dougokorei"
   }
  }
 }

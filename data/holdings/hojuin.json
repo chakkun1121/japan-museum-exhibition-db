@@ -15,6 +15,66 @@
    "id_note": "未使用。",
    "id": "hojuin:bunkanshirinzankan_704",
    "key": "hojuin:bunkanshirinzankan_704"
+  },
+  "hojuin:shikisansuizu": {
+   "title": "四季山水図",
+   "kana": "しきさんすいず",
+   "kana_source": "inferred",
+   "holder": "宝寿院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "hojuin:shikisansuizu",
+   "key": "hojuin:shikisansuizu"
+  },
+  "hojuin:monjubosatsuzou": {
+   "title": "文殊菩薩像",
+   "kana": "もんじゅぼさつぞう",
+   "kana_source": "inferred",
+   "holder": "宝寿院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "hojuin:monjubosatsuzou",
+   "key": "hojuin:monjubosatsuzou"
+  },
+  "hojuin:hikikouyasansankonomatsu": {
+   "title": "秘記高野山 三鈷松",
+   "kana": "ひきこうやさんさんこのまつ",
+   "kana_source": "inferred",
+   "holder": "宝寿院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "hojuin:hikikouyasansankonomatsu",
+   "key": "hojuin:hikikouyasansankonomatsu"
+  },
+  "hojuin:jizoubosatsubunshinmandara": {
+   "title": "地蔵菩薩分身曼荼羅",
+   "kana": "じぞうぼさつぶんしんまんだら",
+   "kana_source": "inferred",
+   "holder": "宝寿院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "hojuin:jizoubosatsubunshinmandara",
+   "key": "hojuin:jizoubosatsubunshinmandara"
+  },
+  "hojuin:rokujimyougou": {
+   "title": "六字名号",
+   "kana": "ろくじみょうごう",
+   "kana_source": "inferred",
+   "holder": "宝寿院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "hojuin:rokujimyougou",
+   "key": "hojuin:rokujimyougou"
   }
  }
 }

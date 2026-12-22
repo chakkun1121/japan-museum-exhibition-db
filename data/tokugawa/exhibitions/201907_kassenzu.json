@@ -531,10 +531,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ishiyamaderaengiemaki",
+      "normalized_catalog_id": "ishiyamaderaengiemaki",
       "volume_index": null,
-      "entity_key": "ext:石山寺:石山寺縁起絵巻:詞 飛鳥井雅章筆 絵 谷文晁筆:0",
+      "entity_key": "ishiyamadera:ishiyamaderaengiemaki",
       "designation": "important-cultural-property",
       "title": "石山寺縁起絵巻",
       "volume_or_part": "七巻のうち巻六",

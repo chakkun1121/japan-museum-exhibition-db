@@ -161,7 +161,7 @@
   },
   "enryakuji": {
    "name": "延暦寺",
-   "works": 10
+   "works": 62
   },
   "fujii-seikakai": {
    "name": "財団法人藤井斉成会",
@@ -190,7 +190,7 @@
   },
   "fumonin": {
    "name": "普門院",
-   "works": 1
+   "works": 3
   },
   "futarasan": {
    "name": "二荒山神社",
@@ -249,7 +249,7 @@
   },
   "henshoin": {
    "name": "遍照光院",
-   "works": 1
+   "works": 2
   },
   "hie-jinja": {
    "name": "日枝神社",
@@ -285,7 +285,7 @@
   },
   "hojuin": {
    "name": "宝寿院",
-   "works": 1
+   "works": 6
   },
   "hokaiji": {
    "name": "法界寺",
@@ -368,7 +368,7 @@
   },
   "ishiyamadera": {
    "name": "石山寺",
-   "works": 10
+   "works": 14
   },
   "itsukushima": {
    "name": "厳島神社",
@@ -414,7 +414,7 @@
   },
   "jizoin": {
    "name": "地蔵院",
-   "works": 1
+   "works": 3
   },
   "jobonrendaiji": {
    "name": "上品蓮台寺",
@@ -532,7 +532,7 @@
    "name": "北野天満宮",
    "emakimono_holder_id": "kitanotenmangu",
    "url": "https://www.kitanotenmangu.or.jp/",
-   "works": 1
+   "works": 5
   },
   "kobe": {
    "name": "神戸市立博物館",
@@ -590,7 +590,7 @@
    "aliases": [
     "金剛峯寺"
    ],
-   "works": 11
+   "works": 78
   },
   "kongoji": {
    "name": "天野山金剛寺",
@@ -882,7 +882,7 @@
   },
   "ryukoin": {
    "name": "竜光院",
-   "works": 8
+   "works": 14
   },
   "ryukoji": {
    "name": "竜興寺",
@@ -910,7 +910,7 @@
   },
   "sanboin": {
    "name": "三宝院",
-   "works": 1
+   "works": 2
   },
   "sano": {
    "name": "公益財団法人佐野美術館",
@@ -1011,7 +1011,7 @@
   },
   "shochiin": {
    "name": "正智院",
-   "works": 1
+   "works": 7
   },
   "shojoji": {
    "name": "勝常寺",
@@ -1021,7 +1021,7 @@
    "name": "清浄光寺",
    "emakimono_holder_id": "shojokoji",
    "url": "https://www.yugyoji.or.jp/",
-   "works": 1
+   "works": 26
   },
   "shokokuji": {
    "name": "相国寺",
@@ -1156,7 +1156,7 @@
   },
   "toji": {
    "name": "宗教法人教王護国寺",
-   "works": 23
+   "works": 42
   },
   "tokamachi": {
    "name": "十日町市博物館新館",

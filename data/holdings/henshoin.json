@@ -14,6 +14,18 @@
    "id_note": "未使用。",
    "id": "henshoin:sansuijinbutsuzu",
    "key": "henshoin:sansuijinbutsuzu"
+  },
+  "henshoin:ichijikinrinmandarazu": {
+   "title": "一字金輪曼荼羅図",
+   "kana": "いちじきんりんまんだらず",
+   "kana_source": "inferred",
+   "holder": "遍照光院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/59/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "henshoin:ichijikinrinmandarazu",
+   "key": "henshoin:ichijikinrinmandarazu"
   }
  }
 }

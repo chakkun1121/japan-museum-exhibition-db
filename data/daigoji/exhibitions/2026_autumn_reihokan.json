@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "daigoji",
+  "venue": "醍醐寺 霊宝館",
+  "exhibition_title": "霊宝館秋期特別展「醍醐寺文書聖教国宝指定完了記念 国宝十万点の祈り –寛永文化と醍醐寺–」",
+  "is_special": true,
+  "default_start_date": "2026-10-17",
+  "default_end_date": "2026-12-06",
+  "source_url": "https://ja.kyoto.travel/event/single.php?event_id=2137",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "daigojimonjoshougyou",
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "daigoji:daigojimonjoshougyou",
+      "designation": "national-treasure",
+      "title": "醍醐寺文書聖教",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "醍醐寺",
+      "gallery": null,
+      "start_date": "2026-10-17",
+      "end_date": "2026-12-06",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "京都市観光Navi の記載「国宝『醍醐寺文書聖教』の一部を公開」。所蔵先データの同名項目と一致。出品の範囲・点数は未確認。",
+      "list_number": null
+    }
+  ],
+  "status_note": "京都市観光Navi の告知による。公式サイトの告知は未発見。他の出品は未確認。"
+}

@@ -112,6 +112,78 @@
    "id_note": "未使用。",
    "id": "ryukoin:youhentenmokujawan",
    "key": "ryukoin:youhentenmokujawan"
+  },
+  "ryukoin:ryoukaimandarazu": {
+   "title": "両界曼荼羅図",
+   "kana": "りょうかいまんだらず",
+   "kana_source": "inferred",
+   "holder": "竜光院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ryukoin:ryoukaimandarazu",
+   "key": "ryukoin:ryoukaimandarazu"
+  },
+  "ryukoin:houkouhannyaharamitsukyoumakidaikyuu": {
+   "title": "放光般若波羅蜜経巻第九（光明皇后願経）",
+   "kana": "ほうこうはんにゃはらみつきょうまきだいきゅう",
+   "kana_source": "inferred",
+   "holder": "竜光院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/58/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ryukoin:houkouhannyaharamitsukyoumakidaikyuu",
+   "key": "ryukoin:houkouhannyaharamitsukyoumakidaikyuu"
+  },
+  "ryukoin:butsunehanzu": {
+   "title": "仏涅槃図",
+   "kana": "ぶつねはんず",
+   "kana_source": "inferred",
+   "holder": "龍光院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ryukoin:butsunehanzu",
+   "key": "ryukoin:butsunehanzu"
+  },
+  "ryukoin:rengegataegouro": {
+   "title": "蓮華形柄香炉",
+   "kana": "れんげがたえごうろ",
+   "kana_source": "inferred",
+   "holder": "龍光院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ryukoin:rengegataegouro",
+   "key": "ryukoin:rengegataegouro"
+  },
+  "ryukoin:tobatsubishamontenryuuzou": {
+   "title": "兜跋見沙門天立像",
+   "kana": "とばつびしゃもんてんりゅうぞう",
+   "kana_source": "inferred",
+   "holder": "龍光院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ryukoin:tobatsubishamontenryuuzou",
+   "key": "ryukoin:tobatsubishamontenryuuzou"
+  },
+  "ryukoin:chuuninnouhannyakyoumakidaiichi": {
+   "title": "註仁王般若経巻第一",
+   "kana": "ちゅうにんのうはんにゃきょうまきだいいち",
+   "kana_source": "inferred",
+   "holder": "竜光院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/56/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ryukoin:chuuninnouhannyakyoumakidaiichi",
+   "key": "ryukoin:chuuninnouhannyakyoumakidaiichi"
   }
  }
 }

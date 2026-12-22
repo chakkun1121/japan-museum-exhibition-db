@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "reihokan",
+  "venue": "高野山霊宝館",
+  "exhibition_title": "秋期企画展「徳川家と高野山」",
+  "is_special": true,
+  "default_start_date": "2013-09-28",
+  "default_end_date": "2013-12-15",
+  "source_url": "https://reihokan.or.jp/pages/77/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T13:50:53+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "kinginjiissaikyou",
+      "normalized_catalog_id": "kinginjiissaikyou",
+      "volume_index": null,
+      "entity_key": "kongobuji:kinginjiissaikyou",
+      "designation": "national-treasure",
+      "title": "金銀字一切経",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "金剛峯寺",
+      "gallery": "",
+      "start_date": "2013-09-28",
+      "end_date": "2013-12-15",
+      "raw_note": "公式ページ「主な出陳品」（一部）；時代欄なし（国宝・重要文化財。制作年は公式表で未確認）；展示時期 前後期とも（公式ページ上で個別の期間表記なし）"
+    }
+  ]
+}

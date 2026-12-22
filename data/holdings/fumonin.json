@@ -14,6 +14,30 @@
    "id_note": "絹本著色勤操僧正像（1幅）、所蔵者 普門院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
    "id": "fumonin:gonsousoujouzou",
    "key": "fumonin:gonsousoujouzou"
+  },
+  "fumonin:shakanyoraioyobishosonzou": {
+   "title": "釈迦如来及び諸尊像",
+   "kana": "しゃかにょらいおよびしょそんぞう",
+   "kana_source": "inferred",
+   "holder": "普門院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "fumonin:shakanyoraioyobishosonzou",
+   "key": "fumonin:shakanyoraioyobishosonzou"
+  },
+  "fumonin:shakanyoraioyobishosonzou_2": {
+   "title": "釈迦如来及諸尊像（枕本尊）",
+   "kana": "しゃかにょらいおよびしょそんぞう",
+   "kana_source": "inferred",
+   "holder": "普門院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "fumonin:shakanyoraioyobishosonzou_2",
+   "key": "fumonin:shakanyoraioyobishosonzou_2"
   }
  }
 }

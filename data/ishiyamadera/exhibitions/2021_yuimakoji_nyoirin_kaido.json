@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ishiyamadera",
+  "venue": "石山寺 本堂内陣",
+  "exhibition_title": "初夏の特別拝観 重要文化財 維摩居士像・如意輪観音半跏像 公開",
+  "is_special": true,
+  "default_start_date": "2021-04-29",
+  "default_end_date": "2021-06-30",
+  "source_url": "https://www.ishiyamadera.or.jp/guide/event/yuimakojizou-2021",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "yuimakojizou",
+      "normalized_catalog_id": "yuimakojizou",
+      "volume_index": null,
+      "entity_key": "ishiyamadera:yuimakojizou",
+      "designation": "important-cultural-property",
+      "title": "維摩居士像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代",
+      "holder": "石山寺",
+      "gallery": "本堂内陣",
+      "start_date": "2021-04-29",
+      "end_date": "2021-06-30",
+      "raw_note": "開催期間 2021年4月29日（木・祝）～6月30日（水）。会場 本堂内陣。告知の主な展示品に「維摩居士像 ＜重要文化財・平安時代＞」。"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "nyoirinkannonhankazou",
+      "normalized_catalog_id": "nyoirinkannonhankazou",
+      "volume_index": null,
+      "entity_key": "ishiyamadera:nyoirinkannonhankazou",
+      "designation": "important-cultural-property",
+      "title": "如意輪観音半跏像（旧御前立）",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "平安時代",
+      "holder": "石山寺",
+      "gallery": "本堂内陣",
+      "start_date": "2021-04-29",
+      "end_date": "2021-06-30",
+      "raw_note": "開催期間 2021年4月29日（木・祝）～6月30日（水）。会場 本堂内陣。告知の主な展示品に「如意輪観音半跏像（旧御前立）＜重要文化財・平安時代＞」。"
+    }
+  ]
+}

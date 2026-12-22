@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ishiyamadera",
+  "venue": "石山寺 豊浄殿",
+  "exhibition_title": "春季 石山寺と紫式部展「石山寺の祈りのかたち今昔」",
+  "is_special": true,
+  "default_start_date": "2026-03-18",
+  "default_end_date": "2026-06-30",
+  "source_url": "https://www.ishiyamadera.or.jp/guide/event/aomomiji",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "ishiyamaderaengiemaki",
+      "normalized_catalog_id": "ishiyamaderaengiemaki",
+      "volume_index": null,
+      "entity_key": "ishiyamadera:ishiyamaderaengiemaki",
+      "designation": "important-cultural-property",
+      "title": "石山寺縁起絵巻",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉時代・江戸時代",
+      "holder": "石山寺",
+      "gallery": "豊浄殿",
+      "start_date": "2026-03-18",
+      "end_date": "2026-06-30",
+      "raw_note": "拝観期間 3月18日（水）〜6月30日（火）、開催場所 豊浄殿。告知本文に「石山寺に伝わる『石山寺縁起絵巻』や『源氏絵』などを通してご紹介」。寺宝ページで「石山寺縁起絵巻 全七巻 ＜重要文化財＞」。展示された巻の範囲は未確認。"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "daigoji",
+  "venue": "醍醐寺 霊宝館",
+  "exhibition_title": "霊宝館春期特別展「黄金に宿る 祈りと秀吉の夢」",
+  "is_special": true,
+  "default_start_date": "2026-03-20",
+  "default_end_date": "2026-05-06",
+  "source_url": "https://ja.kyoto.travel/event/single.php?event_id=4125",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "mokuzouyakushinyoraioyobiryoukyoujizou_239",
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "daigoji:mokuzouyakushinyoraioyobiryoukyoujizou_239",
+      "designation": "national-treasure",
+      "title": "薬師三尊像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "醍醐寺",
+      "gallery": null,
+      "start_date": "2026-03-20",
+      "end_date": "2026-05-06",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "京都市観光Navi の記載「国宝 薬師三尊像（上醍醐薬師堂の薬師如来坐像）」を所蔵先データの「木造薬師如来及両脇侍像（薬師堂安置）」と同一と判断。時代は記載なし。仏像棟は 2026-03-20〜05-06 のうち閉館日あり（4/6・4/7 は仏像棟のみ開館）。",
+      "list_number": null
+    }
+  ],
+  "status_note": "京都市観光Navi の告知に載った国宝1件のみ。他の出品（始皇狩之図（右隻）など）は指定・時代が未確認のため未収録。醍醐寺公式の展示目録は仏像棟の14件のみで会期の記載がない。"
+}

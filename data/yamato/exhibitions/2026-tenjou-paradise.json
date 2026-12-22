@@ -677,10 +677,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kondouhoukyouintou",
+      "normalized_catalog_id": "kondouhoukyouintou",
       "volume_index": null,
-      "entity_key": "ext:和歌山・金剛峯寺:金銅宝篋印塔:作者不詳:0",
+      "entity_key": "kongobuji:kondouhoukyouintou",
       "designation": "important-cultural-property",
       "title": "金銅宝篋印塔",
       "volume_or_part": null,

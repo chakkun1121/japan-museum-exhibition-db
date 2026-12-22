@@ -140,6 +140,54 @@
    "id_note": "周防国玖珂郡玖珂郷延喜八年戸籍残巻（1巻）、所蔵者 石山寺。展示データ未使用。",
    "id": "ishiyamadera:suounokunikugagungugagouengihachinenkosekizankan",
    "key": "ishiyamadera:suounokunikugagungugagouengihachinenkosekizankan"
+  },
+  "ishiyamadera:ishiyamaderaengiemaki": {
+   "title": "石山寺縁起絵巻",
+   "kana": "いしやまでらえんぎえまき",
+   "kana_source": "inferred",
+   "holder": "石山寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.ishiyamadera.or.jp/guide/event/aomomiji",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ishiyamadera:ishiyamaderaengiemaki",
+   "key": "ishiyamadera:ishiyamaderaengiemaki"
+  },
+  "ishiyamadera:dainichinyoraizazou": {
+   "title": "大日如来坐像",
+   "kana": "だいにちにょらいざぞう",
+   "kana_source": "inferred",
+   "holder": "石山寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.ishiyamadera.or.jp/guide/event/aomomiji",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ishiyamadera:dainichinyoraizazou",
+   "key": "ishiyamadera:dainichinyoraizazou"
+  },
+  "ishiyamadera:yuimakojizou": {
+   "title": "維摩居士像",
+   "kana": "ゆいまこじぞう",
+   "kana_source": "inferred",
+   "holder": "石山寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.ishiyamadera.or.jp/guide/event/yuimakojizou-2021",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ishiyamadera:yuimakojizou",
+   "key": "ishiyamadera:yuimakojizou"
+  },
+  "ishiyamadera:nyoirinkannonhankazou": {
+   "title": "如意輪観音半跏像（旧御前立）",
+   "kana": "にょいりんかんのんはんかぞう",
+   "kana_source": "inferred",
+   "holder": "石山寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.ishiyamadera.or.jp/guide/event/yuimakojizou-2021",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "ishiyamadera:nyoirinkannonhankazou",
+   "key": "ishiyamadera:nyoirinkannonhankazou"
   }
  }
 }

@@ -24,6 +24,54 @@
     "9": "kitanotenmangu:kitanotenjinengi-9"
    },
    "key": "kitanotenmangu:kitanotenjinengi-1"
+  },
+  "kitanotenmangu:tachimeisukemori": {
+   "title": "太刀 銘 助守",
+   "kana": "たちめいすけもり",
+   "kana_source": "inferred",
+   "holder": "北野天満宮",
+   "designation": "important-cultural-property",
+   "source_url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "kitanotenmangu:tachimeisukemori",
+   "key": "kitanotenmangu:tachimeisukemori"
+  },
+  "kitanotenmangu:tachikunihiro": {
+   "title": "太刀 國広",
+   "kana": "たちくにひろ",
+   "kana_source": "inferred",
+   "holder": "北野天満宮",
+   "designation": "important-cultural-property",
+   "source_url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "kitanotenmangu:tachikunihiro",
+   "key": "kitanotenmangu:tachikunihiro"
+  },
+  "kitanotenmangu:tachionikirimaru": {
+   "title": "太刀 鬼切丸（髭切）",
+   "kana": "たちおにきりまる",
+   "kana_source": "inferred",
+   "holder": "北野天満宮",
+   "designation": "important-cultural-property",
+   "source_url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "kitanotenmangu:tachionikirimaru",
+   "key": "kitanotenmangu:tachionikirimaru"
+  },
+  "kitanotenmangu:kitanooochanoyuzu": {
+   "title": "北野大茶湯図",
+   "kana": "きたのおおちゃのゆず",
+   "kana_source": "inferred",
+   "holder": "北野天満宮",
+   "designation": "none",
+   "source_url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "kitanotenmangu:kitanooochanoyuzu",
+   "key": "kitanotenmangu:kitanooochanoyuzu"
   }
  }
 }

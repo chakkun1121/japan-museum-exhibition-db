@@ -695,10 +695,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "dengyoudaishizou",
+      "normalized_catalog_id": "dengyoudaishizou",
       "volume_index": null,
-      "entity_key": "ext:滋賀・延暦寺:伝教大師（最澄）像:作者不詳:0",
+      "entity_key": "enryakuji:dengyoudaishizou",
       "designation": "none",
       "title": "伝教大師（最澄）像",
       "volume_or_part": null,

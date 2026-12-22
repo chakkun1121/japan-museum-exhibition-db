@@ -198,10 +198,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "jiedaishizazou",
+      "normalized_catalog_id": "jiedaishizazou",
       "volume_index": null,
-      "entity_key": "ext:滋賀・延暦寺:慈恵大師坐像:作者不詳:0",
+      "entity_key": "enryakuji:jiedaishizazou",
       "designation": "important-cultural-property",
       "title": "慈恵大師坐像",
       "volume_or_part": "1軀",

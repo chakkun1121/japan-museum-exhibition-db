@@ -3070,10 +3070,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kitanooochanoyuzu",
+      "normalized_catalog_id": "kitanooochanoyuzu",
       "volume_index": null,
-      "entity_key": "ext:京都・北野天満宮:北野大茶湯図:浮田一蕙筆:0",
+      "entity_key": "kitanotenmangu:kitanooochanoyuzu",
       "designation": "none",
       "title": "北野大茶湯図",
       "volume_or_part": "1幅",
