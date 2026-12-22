@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3180",
+  "exhibition_id": 3180,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2012-02-07",
+  "default_end_date": "2012-03-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "観音讃",
+      "count": "1幅",
+      "artist": "愚極礼才筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2393",
+      "catalog_id": "B-2393",
+      "entity_key": "tnm:B-2393",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "天隠龍沢筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2978",
+      "catalog_id": "B-2978",
+      "entity_key": "tnm:B-2978",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "岳翁蔵丘筆 天隠龍沢賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10573",
+      "catalog_id": "A-10573",
+      "entity_key": "tnm:A-10573",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "月梅図",
+      "count": "1幅",
+      "artist": "柴庵筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1150",
+      "catalog_id": "A-1150",
+      "entity_key": "tnm:A-1150",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "「輞隠」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12095",
+      "catalog_id": "A-12095",
+      "entity_key": "tnm:A-12095",
+      "start_date": "2012-02-07",
+      "end_date": "2012-03-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

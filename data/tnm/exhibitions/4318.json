@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4318",
+  "exhibition_id": 4318,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2015-06-16",
+  "default_end_date": "2015-08-02",
+  "items": [
+    {
+      "designation": "none",
+      "title": "犬追物図屏風",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1391-2",
+      "catalog_id": "A-1391-2",
+      "entity_key": "tnm:A-1391-2",
+      "start_date": "2015-06-16",
+      "end_date": "2015-08-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "洛中洛外図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:洛中洛外図屏風:筆者不詳:0",
+      "entity_key_hash": "b19ec20f43d1",
+      "start_date": "2015-06-16",
+      "end_date": "2015-08-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "厳島遊楽図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12210",
+      "catalog_id": "A-12210",
+      "entity_key": "tnm:A-12210",
+      "start_date": "2015-06-16",
+      "end_date": "2015-08-02",
+      "date_overridden_by_note": false
+    }
+  ]
+}

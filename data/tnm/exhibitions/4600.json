@@ -1,0 +1,45 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4600",
+  "exhibition_id": 4600,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 特別4室"
+  },
+  "default_start_date": "2016-03-23",
+  "default_end_date": "2016-04-17",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "土偶 縄文の女神",
+      "count": "1個",
+      "artist": "山形県舟形町 西ノ前遺跡",
+      "era": "縄文時代（中期）・前3000～前2000年",
+      "raw_note": null,
+      "holder": "山形県(山形県立博物館保管)",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:山形県(山形県立博物館保管):土偶 縄文の女神:山形県舟形町 西ノ前遺跡:0",
+      "entity_key_hash": "75ac10b9a434",
+      "start_date": "2016-03-23",
+      "end_date": "2016-04-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "土偶残欠",
+      "count": "一括(41個)",
+      "artist": "山形県舟形町 西ノ前遺跡",
+      "era": "縄文時代（中期）・前3000～前2000年",
+      "raw_note": null,
+      "holder": "山形県(山形県立博物館保管)",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:山形県(山形県立博物館保管):土偶残欠:山形県舟形町 西ノ前遺跡:0",
+      "entity_key_hash": "9d03779f42e4",
+      "start_date": "2016-03-23",
+      "end_date": "2016-04-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

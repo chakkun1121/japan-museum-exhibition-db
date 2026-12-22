@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3562",
+  "exhibition_id": 3562,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2013-08-20",
+  "default_end_date": "2013-09-29",
+  "items": [
+    {
+      "designation": "none",
+      "title": "扇面散屏風",
+      "count": "2曲1隻",
+      "artist": "酒井鴬浦筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1052",
+      "catalog_id": "A-1052",
+      "entity_key": "tnm:A-1052",
+      "start_date": "2013-08-20",
+      "end_date": "2013-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "扇面散屏風",
+      "count": "6曲1双",
+      "artist": "宗達派",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "山本達郎氏寄贈",
+      "raw_catalog_id": "A-12329",
+      "catalog_id": "A-12329",
+      "entity_key": "tnm:A-12329",
+      "start_date": "2013-08-20",
+      "end_date": "2013-09-29",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "扇面散屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "～2013年9月16日",
+      "holder": null,
+      "raw_catalog_id": "A-1302",
+      "catalog_id": "A-1302",
+      "entity_key": "tnm:A-1302",
+      "start_date": "2013-08-20",
+      "end_date": "2013-09-16",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "夏秋草図屏風",
+      "count": "2曲1双",
+      "artist": "酒井抱一筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": "秋の特別公開 2013年9月18日～",
+      "holder": null,
+      "raw_catalog_id": "A-11189-3",
+      "catalog_id": "A-11189-3",
+      "entity_key": "tnm:A-11189-3",
+      "start_date": "2013-09-18",
+      "end_date": "2013-09-29",
+      "date_overridden_by_note": true
+    }
+  ]
+}

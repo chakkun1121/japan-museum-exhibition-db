@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4865",
+  "exhibition_id": 4865,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2016-12-06",
+  "default_end_date": "2017-07-02",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "瓦経",
+      "count": "1枚",
+      "artist": "三重県伊勢市浦口町旦過 小町塚経塚出土",
+      "era": "平安時代・承安4年(1174)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36661",
+      "catalog_id": "J-36661",
+      "entity_key": "tnm:J-36661",
+      "start_date": "2016-12-06",
+      "end_date": "2017-07-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瓦経",
+      "count": "1枚",
+      "artist": "兵庫県朝来市山東町 楽音寺出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36660",
+      "catalog_id": "J-36660",
+      "entity_key": "tnm:J-36660",
+      "start_date": "2016-12-06",
+      "end_date": "2017-07-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "銅板経",
+      "count": "1枚",
+      "artist": "原品＝大分県豊後高田市 加礼川 長安寺出土",
+      "era": "平安時代・保延7年(1141)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-19821",
+      "catalog_id": "E-19821",
+      "entity_key": "tnm:E-19821",
+      "start_date": "2016-12-06",
+      "end_date": "2017-07-02",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "滑石経",
+      "count": "1個",
+      "artist": "福岡県筑後市 若菜八幡宮出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "岩手・願教寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:岩手・願教寺蔵:滑石経:福岡県筑後市 若菜八幡宮出土:0",
+      "entity_key_hash": "809161437557",
+      "start_date": "2016-12-06",
+      "end_date": "2017-07-02",
+      "date_overridden_by_note": false
+    }
+  ]
+}

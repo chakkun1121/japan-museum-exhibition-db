@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5010",
+  "exhibition_id": 5010,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2018-01-02",
+  "default_end_date": "2018-02-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "渡唐天神図",
+      "count": "1幅",
+      "artist": "天隠龍澤賛",
+      "era": "室町時代・明応5年(1496)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11902",
+      "catalog_id": "A-11902",
+      "entity_key": "tnm:A-11902",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鍾馗図",
+      "count": "1幅",
+      "artist": "山田道安筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-897",
+      "catalog_id": "A-897",
+      "entity_key": "tnm:A-897",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "七言絶句「峯松」",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3354",
+      "catalog_id": "B-3354",
+      "entity_key": "tnm:B-3354",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "虎関師錬筆",
+      "era": "鎌倉時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2445",
+      "catalog_id": "B-2445",
+      "entity_key": "tnm:B-2445",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "楼閣山水図屏風",
+      "count": "6曲1隻",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11969",
+      "catalog_id": "A-11969",
+      "entity_key": "tnm:A-11969",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "梅樹禽鳥図屏風",
+      "count": "2曲1隻",
+      "artist": "筆者不詳",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12292",
+      "catalog_id": "A-12292",
+      "entity_key": "tnm:A-12292",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

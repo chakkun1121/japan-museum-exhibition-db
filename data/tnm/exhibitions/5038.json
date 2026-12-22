@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5038",
+  "exhibition_id": 5038,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 8室"
+  },
+  "default_start_date": "2018-01-02",
+  "default_end_date": "2018-03-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "文房具飾棚",
+      "count": "1括",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "TH-355",
+      "catalog_id": "TH-355",
+      "entity_key": "tnm:TH-355",
+      "start_date": "2018-01-02",
+      "end_date": "2018-03-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "長卓・書箪笥",
+      "count": "1個",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TK-119",
+      "catalog_id": "TK-119",
+      "entity_key": "tnm:TK-119",
+      "start_date": "2018-01-02",
+      "end_date": "2018-03-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "椅子",
+      "count": "1基",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TK-109-1",
+      "catalog_id": "TK-109-1",
+      "entity_key": "tnm:TK-109-1",
+      "start_date": "2018-01-02",
+      "end_date": "2018-03-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "椅子",
+      "count": "1基",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TK-109-2",
+      "catalog_id": "TK-109-2",
+      "entity_key": "tnm:TK-109-2",
+      "start_date": "2018-01-02",
+      "end_date": "2018-03-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭石図額",
+      "count": "1面",
+      "artist": "呉昌碩筆 中国",
+      "era": "中華民国5年(1916)",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:蘭石図額:呉昌碩筆 中国:0",
+      "entity_key_hash": "0c4aee328cc3",
+      "start_date": "2018-01-02",
+      "end_date": "2018-03-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5012",
+  "exhibition_id": 5012,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2018-03-20",
+  "default_end_date": "2018-04-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "墨蘭図",
+      "count": "1幅",
+      "artist": "玉畹梵芳筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:墨蘭図:玉畹梵芳筆:0",
+      "entity_key_hash": "c168c3f23193",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭石図",
+      "count": "1幅",
+      "artist": "玉畹梵芳筆",
+      "era": "南北朝～室町時代・14～15世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:蘭石図:玉畹梵芳筆:0",
+      "entity_key_hash": "baab330fad19",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "永明智覚寿禅師垂誡",
+      "count": "2幅",
+      "artist": "性海霊見筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "京都・退耕庵蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・退耕庵蔵:永明智覚寿禅師垂誡:性海霊見筆:0",
+      "entity_key_hash": "9da1f024b60f",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・貞治2年(1363)",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2425",
+      "catalog_id": "B-2425",
+      "entity_key": "tnm:B-2425",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11970",
+      "catalog_id": "A-11970",
+      "entity_key": "tnm:A-11970",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

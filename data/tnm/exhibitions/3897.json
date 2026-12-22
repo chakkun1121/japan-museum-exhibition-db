@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3897",
+  "exhibition_id": 3897,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2014-04-22",
+  "default_end_date": "2014-05-25",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "延喜式 巻十二",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": "～2014年5月25日",
+      "holder": null,
+      "raw_catalog_id": "B-2370-11",
+      "catalog_id": "B-2370-11",
+      "entity_key": "tnm:B-2370-11",
+      "start_date": "2014-04-22",
+      "end_date": "2014-05-25",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "national-treasure",
+      "title": "延喜式 巻十六",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": "～2014年5月25日",
+      "holder": null,
+      "raw_catalog_id": "B-2370-14",
+      "catalog_id": "B-2370-14",
+      "entity_key": "tnm:B-2370-14",
+      "start_date": "2014-04-22",
+      "end_date": "2014-05-25",
+      "date_overridden_by_note": true
+    }
+  ]
+}

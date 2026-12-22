@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3252",
+  "exhibition_id": 3252,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2012-11-27",
+  "default_end_date": "2013-01-14",
+  "items": [
+    {
+      "designation": "none",
+      "title": "紅白梅図屏風",
+      "count": "2曲1隻",
+      "artist": "山田抱玉筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "長谷川巳之吉氏寄贈",
+      "raw_catalog_id": "A-11181",
+      "catalog_id": "A-11181",
+      "entity_key": "tnm:A-11181",
+      "start_date": "2012-11-27",
+      "end_date": "2013-01-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "呉春筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": "～2012年12月24日",
+      "holder": null,
+      "raw_catalog_id": "A-12371",
+      "catalog_id": "A-12371",
+      "entity_key": "tnm:A-12371",
+      "start_date": "2012-11-27",
+      "end_date": "2012-12-24",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "風神雷神図屏風",
+      "count": "2曲1双",
+      "artist": "尾形光琳筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": "新春特別公開 2013年1月2日～",
+      "holder": null,
+      "raw_catalog_id": "A-11189-1",
+      "catalog_id": "A-11189-1",
+      "entity_key": "tnm:A-11189-1",
+      "start_date": "2013-01-02",
+      "end_date": "2013-01-14",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "海北友松筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11188",
+      "catalog_id": "A-11188",
+      "entity_key": "tnm:A-11188",
+      "start_date": "2012-11-27",
+      "end_date": "2013-01-14",
+      "date_overridden_by_note": false
+    }
+  ]
+}

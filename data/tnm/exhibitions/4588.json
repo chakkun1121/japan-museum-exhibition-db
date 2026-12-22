@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4588",
+  "exhibition_id": 4588,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2016-05-17",
+  "default_end_date": "2016-07-10",
+  "items": [
+    {
+      "designation": "none",
+      "title": "伊東マンショの肖像",
+      "count": "1面",
+      "artist": "ドメニコ・ティントレット筆",
+      "era": "イタリア・1585年",
+      "raw_note": null,
+      "holder": "ミラノ、トリヴルツィオ財団蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:ミラノ、トリヴルツィオ財団蔵:伊東マンショの肖像:ドメニコ・ティントレット筆:0",
+      "entity_key_hash": "9ba01abf1504",
+      "start_date": "2016-05-17",
+      "end_date": "2016-07-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "天正遣欧使節記",
+      "count": "1冊",
+      "artist": "イタリア・レッジオ刊行",
+      "era": "1585年",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "P-12645",
+      "catalog_id": "P-12645",
+      "entity_key": "tnm:P-12645",
+      "start_date": "2016-05-17",
+      "end_date": "2016-07-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "三聖人像",
+      "count": "1面",
+      "artist": "長崎奉行所旧蔵",
+      "era": "ヨーロッパ・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-691",
+      "catalog_id": "C-691",
+      "entity_key": "tnm:C-691",
+      "start_date": "2016-05-17",
+      "end_date": "2016-07-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "三聖人像（模写）",
+      "count": "1面",
+      "artist": "長崎奉行所旧蔵",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-692",
+      "catalog_id": "C-692",
+      "entity_key": "tnm:C-692",
+      "start_date": "2016-05-17",
+      "end_date": "2016-07-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "聖母像（親指のマリア）",
+      "count": "1面",
+      "artist": "長崎奉行所旧蔵",
+      "era": "イタリア・17世紀後期",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-698",
+      "catalog_id": "C-698",
+      "entity_key": "tnm:C-698",
+      "start_date": "2016-05-17",
+      "end_date": "2016-07-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4586",
+  "exhibition_id": 4586,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2017-02-07",
+  "default_end_date": "2017-03-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "白衣観音図",
+      "count": "1幅",
+      "artist": "伝一之筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "斎藤利助氏寄贈",
+      "raw_catalog_id": "A-10502",
+      "catalog_id": "A-10502",
+      "entity_key": "tnm:A-10502",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "文殊図",
+      "count": "1幅",
+      "artist": "愚極礼才賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "和歌山・高山寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:和歌山・高山寺蔵:文殊図:愚極礼才賛:0",
+      "entity_key_hash": "9a9e2942c82d",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "三大字「旧劫庵」",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・至徳3年（1386）",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-1019",
+      "catalog_id": "B-1019",
+      "entity_key": "tnm:B-1019",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "観音讃",
+      "count": "1幅",
+      "artist": "愚極礼才筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2393",
+      "catalog_id": "B-2393",
+      "entity_key": "tnm:B-2393",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "囲棋観瀑図屏風",
+      "count": "6曲1双",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "増岡ツマ氏寄贈",
+      "raw_catalog_id": "A-11689",
+      "catalog_id": "A-11689",
+      "entity_key": "tnm:A-11689",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

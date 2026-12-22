@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4324",
+  "exhibition_id": 4324,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2016-03-08",
+  "default_end_date": "2016-04-17",
+  "items": [
+    {
+      "designation": "none",
+      "title": "観桜図屏風",
+      "count": "6曲1隻",
+      "artist": "住吉具慶筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "西脇健治氏寄贈",
+      "raw_catalog_id": "A-11157",
+      "catalog_id": "A-11157",
+      "entity_key": "tnm:A-11157",
+      "start_date": "2016-03-08",
+      "end_date": "2016-04-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "歌舞伎遊楽図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "文化庁蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:文化庁蔵:歌舞伎遊楽図屏風:筆者不詳:0",
+      "entity_key_hash": "591c9a564b3c",
+      "start_date": "2016-03-08",
+      "end_date": "2016-04-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（絵合・胡蝶）",
+      "count": "6曲1双",
+      "artist": "狩野晴川院（養信）筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12373",
+      "catalog_id": "A-12373",
+      "entity_key": "tnm:A-12373",
+      "start_date": "2016-03-08",
+      "end_date": "2016-04-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

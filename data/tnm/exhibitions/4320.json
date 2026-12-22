@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4320",
+  "exhibition_id": 4320,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2015-09-15",
+  "default_end_date": "2015-10-25",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "浅間山図屏風",
+      "count": "6曲1隻",
+      "artist": "亜欧堂田善筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-79",
+      "catalog_id": "A-79",
+      "entity_key": "tnm:A-79",
+      "start_date": "2015-09-15",
+      "end_date": "2015-10-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "網代に葡萄図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:網代に葡萄図屏風:筆者不詳:0",
+      "entity_key_hash": "96fdcbd47563",
+      "start_date": "2015-09-15",
+      "end_date": "2015-10-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "蘭竹図屏風",
+      "count": "6曲1双",
+      "artist": "椿椿山筆",
+      "era": "江戸時代・嘉永5年(1852)",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:蘭竹図屏風:椿椿山筆:0",
+      "entity_key_hash": "83e924923834",
+      "start_date": "2015-09-15",
+      "end_date": "2015-10-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

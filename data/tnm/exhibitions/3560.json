@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3560",
+  "exhibition_id": 3560,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2013-05-21",
+  "default_end_date": "2013-07-07",
+  "items": [
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1隻",
+      "artist": "岡本秋暉筆",
+      "era": "江戸時代・嘉永7年(1854)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-991",
+      "catalog_id": "A-991",
+      "entity_key": "tnm:A-991",
+      "start_date": "2013-05-21",
+      "end_date": "2013-07-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "佚山黙隠筆",
+      "era": "江戸時代･宝暦14年(1764)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-880",
+      "catalog_id": "A-880",
+      "entity_key": "tnm:A-880",
+      "start_date": "2013-05-21",
+      "end_date": "2013-07-07",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "曽我二直庵筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-756",
+      "catalog_id": "A-756",
+      "entity_key": "tnm:A-756",
+      "start_date": "2013-05-21",
+      "end_date": "2013-07-07",
+      "date_overridden_by_note": false
+    }
+  ]
+}

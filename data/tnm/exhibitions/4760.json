@@ -1,0 +1,76 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4760",
+  "exhibition_id": 4760,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 11室"
+  },
+  "default_start_date": "2016-04-19",
+  "default_end_date": "2016-05-08",
+  "items": [
+    {
+      "designation": "none",
+      "title": "吉祥天立像",
+      "count": "1躯",
+      "artist": "京都府亀岡市・大宮神社伝来",
+      "era": "平安時代・10世紀",
+      "raw_note": "2016年4月26日～",
+      "holder": null,
+      "raw_catalog_id": "C-1833",
+      "catalog_id": "C-1833",
+      "entity_key": "tnm:C-1833",
+      "start_date": "2016-04-26",
+      "end_date": "2016-05-08",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "千手観音菩薩立像（493号）",
+      "count": "1躯",
+      "artist": "院承作",
+      "era": "鎌倉時代・建長3～正元元年(1251～59)",
+      "raw_note": null,
+      "holder": "京都・妙法院(蓮華王院本堂安置)蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・妙法院(蓮華王院本堂安置)蔵:千手観音菩薩立像(493号):院承作:0",
+      "entity_key_hash": "22394c72fdb2",
+      "start_date": "2016-04-19",
+      "end_date": "2016-05-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "千手観音菩薩立像（504号）",
+      "count": "1躯",
+      "artist": "隆円作",
+      "era": "鎌倉時代・建長3～文永3年(1251～66)",
+      "raw_note": null,
+      "holder": "京都・妙法院(蓮華王院本堂安置)蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・妙法院(蓮華王院本堂安置)蔵:千手観音菩薩立像(504号):隆円作:0",
+      "entity_key_hash": "fcca51f742c4",
+      "start_date": "2016-04-19",
+      "end_date": "2016-05-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "千手観音菩薩立像（40号）",
+      "count": "1躯",
+      "artist": "湛慶作",
+      "era": "鎌倉時代・建長3～8年(1251～56)",
+      "raw_note": null,
+      "holder": "京都・妙法院(蓮華王院本堂安置)蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・妙法院(蓮華王院本堂安置)蔵:千手観音菩薩立像(40号):湛慶作:0",
+      "entity_key_hash": "c9a71d71d339",
+      "start_date": "2016-04-19",
+      "end_date": "2016-05-08",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4870",
+  "exhibition_id": 4870,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2016-06-07",
+  "default_end_date": "2016-12-04",
+  "items": [
+    {
+      "designation": "none",
+      "title": "大島出土金貨 慶長小判",
+      "count": "10枚（15枚のうち）",
+      "artist": "東京都大島町岡田 勝崎沖出土",
+      "era": "江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37245-1",
+      "catalog_id": "J-37245-1",
+      "entity_key": "tnm:J-37245-1",
+      "start_date": "2016-06-07",
+      "end_date": "2016-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "大島出土金貨 元禄小判",
+      "count": "10枚（15枚のうち）",
+      "artist": "東京都大島町岡田 勝崎沖出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37245-2",
+      "catalog_id": "J-37245-2",
+      "entity_key": "tnm:J-37245-2",
+      "start_date": "2016-06-07",
+      "end_date": "2016-12-04",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "大島出土金貨 慶長一分金",
+      "count": "63枚",
+      "artist": "東京都大島町岡田勝崎沖出土",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-37246",
+      "catalog_id": "J-37246",
+      "entity_key": "tnm:J-37246",
+      "start_date": "2016-06-07",
+      "end_date": "2016-12-04",
+      "date_overridden_by_note": false
+    }
+  ]
+}

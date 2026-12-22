@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3256",
+  "exhibition_id": 3256,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2012-06-12",
+  "default_end_date": "2012-07-22",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "孔雀立葵図屏風",
+      "count": "2曲1双",
+      "artist": "尾形光琳筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:孔雀立葵図屏風:尾形光琳筆:0",
+      "entity_key_hash": "1a0d129934a1",
+      "start_date": "2012-06-12",
+      "end_date": "2012-07-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "宮島祭礼図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1421",
+      "catalog_id": "A-1421",
+      "entity_key": "tnm:A-1421",
+      "start_date": "2012-06-12",
+      "end_date": "2012-07-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蝦蟇鉄拐図屏風",
+      "count": "6曲1双",
+      "artist": "曽我蕭白筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1295",
+      "catalog_id": "A-1295",
+      "entity_key": "tnm:A-1295",
+      "start_date": "2012-06-12",
+      "end_date": "2012-07-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

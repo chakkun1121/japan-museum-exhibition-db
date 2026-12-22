@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4266",
+  "exhibition_id": 4266,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2015-08-04",
+  "default_end_date": "2015-09-06",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "源頼朝書状（宝簡集 巻第二のうち）",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・文治2年(1186)",
+      "raw_note": null,
+      "holder": "和歌山・金剛峯寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:和歌山・金剛峯寺蔵:源頼朝書状(宝簡集 巻第二のうち):作者不詳:0",
+      "entity_key_hash": "2d002add70ba",
+      "start_date": "2015-08-04",
+      "end_date": "2015-09-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

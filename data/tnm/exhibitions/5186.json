@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5186",
+  "exhibition_id": 5186,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2018-01-02",
+  "default_end_date": "2018-04-08",
+  "items": [
+    {
+      "designation": "none",
+      "title": "錦 紅地山茶花唐草文様",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "元～明時代・13～14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-512",
+      "catalog_id": "TI-512",
+      "entity_key": "tnm:TI-512",
+      "start_date": "2018-01-02",
+      "end_date": "2018-04-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "錦 淡縹地大唐花文様",
+      "count": "1枚",
+      "artist": "中国あるいは日本 正倉院伝来",
+      "era": "唐あるいは奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "I-337-243",
+      "catalog_id": "I-337-243",
+      "entity_key": "tnm:I-337-243",
+      "start_date": "2018-01-02",
+      "end_date": "2018-04-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "錦 赤地双鳥連珠円文様",
+      "count": "1枚",
+      "artist": "中国あるいは日本 正倉院伝来",
+      "era": "唐あるいは奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "I-337-151",
+      "catalog_id": "I-337-151",
+      "entity_key": "tnm:I-337-151",
+      "start_date": "2018-01-02",
+      "end_date": "2018-04-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "錦 薄茶地唐花向鳥文様",
+      "count": "4片",
+      "artist": "中国",
+      "era": "遼時代・10世紀",
+      "raw_note": null,
+      "holder": "田島房枝氏寄贈",
+      "raw_catalog_id": "TI-592",
+      "catalog_id": "TI-592",
+      "entity_key": "tnm:TI-592",
+      "start_date": "2018-01-02",
+      "end_date": "2018-04-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "錦 萌黄地蜀江文様",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "明時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-61",
+      "catalog_id": "TI-61",
+      "entity_key": "tnm:TI-61",
+      "start_date": "2018-01-02",
+      "end_date": "2018-04-08",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "錦 紫地雲龍丸文様",
+      "count": "1枚",
+      "artist": "中国 前田家伝来",
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-453-49",
+      "catalog_id": "TI-453-49",
+      "entity_key": "tnm:TI-453-49",
+      "start_date": "2018-01-02",
+      "end_date": "2018-04-08",
+      "date_overridden_by_note": false
+    }
+  ]
+}

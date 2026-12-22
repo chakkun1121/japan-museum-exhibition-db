@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3257",
+  "exhibition_id": 3257,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2012-05-08",
+  "default_end_date": "2012-06-10",
+  "items": [
+    {
+      "designation": "none",
+      "title": "大原御幸図屏風",
+      "count": "6曲1隻",
+      "artist": "長谷川久蔵筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1273",
+      "catalog_id": "A-1273",
+      "entity_key": "tnm:A-1273",
+      "start_date": "2012-05-08",
+      "end_date": "2012-06-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "牧馬図屏風",
+      "count": "6曲1双",
+      "artist": "長谷川等伯筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-56",
+      "catalog_id": "A-56",
+      "entity_key": "tnm:A-56",
+      "start_date": "2012-05-08",
+      "end_date": "2012-06-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "犬追物図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-9867",
+      "catalog_id": "A-9867",
+      "entity_key": "tnm:A-9867",
+      "start_date": "2012-05-08",
+      "end_date": "2012-06-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

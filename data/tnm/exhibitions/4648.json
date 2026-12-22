@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4648",
+  "exhibition_id": 4648,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2017-03-22",
+  "default_end_date": "2017-04-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（若菜上）",
+      "count": "6曲1隻",
+      "artist": "伝土佐光則筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:源氏物語図屏風(若菜上):伝土佐光則筆:0",
+      "entity_key_hash": "12b5778534b8",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "桜山吹図屏風",
+      "count": "6曲1双",
+      "artist": "俵屋宗達筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "田沢房太郎氏寄贈",
+      "raw_catalog_id": "A-301",
+      "catalog_id": "A-301",
+      "entity_key": "tnm:A-301",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "吉野山図屏風",
+      "count": "6曲1双",
+      "artist": "渡辺始興筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:吉野山図屏風:渡辺始興筆:0",
+      "entity_key_hash": "9186418054d9",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

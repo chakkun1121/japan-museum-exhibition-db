@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3251",
+  "exhibition_id": 3251,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2013-01-16",
+  "default_end_date": "2013-02-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "老松図屏風",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10039",
+      "catalog_id": "A-10039",
+      "entity_key": "tnm:A-10039",
+      "start_date": "2013-01-16",
+      "end_date": "2013-02-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "蘭亭曲水図屏風",
+      "count": "6曲1双",
+      "artist": "松村景文筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11975",
+      "catalog_id": "A-11975",
+      "entity_key": "tnm:A-11975",
+      "start_date": "2013-01-16",
+      "end_date": "2013-02-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "彭城百川筆",
+      "era": "江戸時代・延享4年(1747)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11142",
+      "catalog_id": "A-11142",
+      "entity_key": "tnm:A-11142",
+      "start_date": "2013-01-16",
+      "end_date": "2013-02-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

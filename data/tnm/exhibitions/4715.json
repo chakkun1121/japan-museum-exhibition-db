@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4715",
+  "exhibition_id": 4715,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2017-01-17",
+  "default_end_date": "2017-02-12",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "楼閣山水図屏風",
+      "count": "6曲1双",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "團伊能氏寄贈",
+      "raw_catalog_id": "A-10430",
+      "catalog_id": "A-10430",
+      "entity_key": "tnm:A-10430",
+      "start_date": "2017-01-17",
+      "end_date": "2017-02-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3253",
+  "exhibition_id": 3253,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2012-10-16",
+  "default_end_date": "2012-11-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "4曲1隻",
+      "artist": "十時梅厓筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1211",
+      "catalog_id": "A-1211",
+      "entity_key": "tnm:A-1211",
+      "start_date": "2012-10-16",
+      "end_date": "2012-11-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "歌舞伎図屏風",
+      "count": "6曲1双",
+      "artist": "菱川師宣筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11084",
+      "catalog_id": "A-11084",
+      "entity_key": "tnm:A-11084",
+      "start_date": "2012-10-16",
+      "end_date": "2012-11-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "芦雁図襖",
+      "count": "4面",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・天明4年(1784)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12123",
+      "catalog_id": "A-12123",
+      "entity_key": "tnm:A-12123",
+      "start_date": "2012-10-16",
+      "end_date": "2012-11-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

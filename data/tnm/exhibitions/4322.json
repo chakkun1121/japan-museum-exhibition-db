@@ -1,0 +1,74 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4322",
+  "exhibition_id": 4322,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2015-12-08",
+  "default_end_date": "2016-01-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "松竹梅図屏風",
+      "count": "2曲1隻",
+      "artist": "立林何帠筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11154",
+      "catalog_id": "A-11154",
+      "entity_key": "tnm:A-11154",
+      "start_date": "2015-12-08",
+      "end_date": "2016-01-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "女房三十六歌仙図屏風",
+      "count": "6曲1双",
+      "artist": "土佐光起筆・（書）寄合書き",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:女房三十六歌仙図屏風:土佐光起筆・(書)寄合書き:0",
+      "entity_key_hash": "d1aaeb3285ab",
+      "start_date": "2015-12-08",
+      "end_date": "2016-01-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風（初音・若菜上）",
+      "count": "6曲1双",
+      "artist": "土佐光起筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "～2015年12月23日",
+      "holder": null,
+      "raw_catalog_id": "A-211",
+      "catalog_id": "A-211",
+      "entity_key": "tnm:A-211",
+      "start_date": "2015-12-08",
+      "end_date": "2015-12-23",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "national-treasure",
+      "title": "楼閣山水図屏風",
+      "count": "6曲1双",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": "2016年1月2日～",
+      "holder": "團伊能氏寄贈",
+      "raw_catalog_id": "A-10430",
+      "catalog_id": "A-10430",
+      "entity_key": "tnm:A-10430",
+      "start_date": "2016-01-02",
+      "end_date": "2016-01-24",
+      "date_overridden_by_note": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4296",
+  "exhibition_id": 4296,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2015-07-07",
+  "default_end_date": "2015-10-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "1帖",
+      "artist": "中国",
+      "era": "元～明時代・13～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-483",
+      "catalog_id": "TI-483",
+      "entity_key": "tnm:TI-483",
+      "start_date": "2015-07-07",
+      "end_date": "2015-10-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "萌黄地大牡丹文様縫紗",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "明時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-453-14",
+      "catalog_id": "TI-453-14",
+      "entity_key": "tnm:TI-453-14",
+      "start_date": "2015-07-07",
+      "end_date": "2015-10-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "紺地蔓唐草文様金紗",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "明時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-453-17",
+      "catalog_id": "TI-453-17",
+      "entity_key": "tnm:TI-453-17",
+      "start_date": "2015-07-07",
+      "end_date": "2015-10-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

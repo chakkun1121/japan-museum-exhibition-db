@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3192",
+  "exhibition_id": 3192,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2012-01-02",
+  "default_end_date": "2012-02-12",
+  "items": [
+    {
+      "designation": "none",
+      "title": "長恨歌図屏風",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12355",
+      "catalog_id": "A-12355",
+      "entity_key": "tnm:A-12355",
+      "start_date": "2012-01-02",
+      "end_date": "2012-02-12",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "風神雷神図屏風",
+      "count": "2曲1双",
+      "artist": "尾形光琳筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": "～2012年1月15日",
+      "holder": null,
+      "raw_catalog_id": "A-11189",
+      "catalog_id": "A-11189",
+      "entity_key": "tnm:A-11189",
+      "start_date": "2012-01-02",
+      "end_date": "2012-01-15",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "四季草花小禽図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "室町～安土桃山時代・16世紀",
+      "raw_note": "2012年1月17日～",
+      "holder": null,
+      "raw_catalog_id": "A-12188",
+      "catalog_id": "A-12188",
+      "entity_key": "tnm:A-12188",
+      "start_date": "2012-01-17",
+      "end_date": "2012-02-12",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "national-treasure",
+      "title": "楼閣山水図屏風",
+      "count": "6曲1双",
+      "artist": "池大雅筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "團伊能氏寄贈",
+      "raw_catalog_id": "A-10430",
+      "catalog_id": "A-10430",
+      "entity_key": "tnm:A-10430",
+      "start_date": "2012-01-02",
+      "end_date": "2012-02-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

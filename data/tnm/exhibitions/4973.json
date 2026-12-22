@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4973",
+  "exhibition_id": 4973,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2017-06-06",
+  "default_end_date": "2017-07-02",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "充内供奉治部省牒（円珍関係文書の内）",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・嘉祥3年(850)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2405-2",
+      "catalog_id": "B-2405-2",
+      "entity_key": "tnm:B-2405-2",
+      "start_date": "2017-06-06",
+      "end_date": "2017-07-02",
+      "date_overridden_by_note": false
+    }
+  ]
+}

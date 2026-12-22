@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4976",
+  "exhibition_id": 4976,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2017-11-21",
+  "default_end_date": "2017-12-25",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "元暦校本万葉集 巻七（古河本）",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2530-11",
+      "catalog_id": "B-2530-11",
+      "entity_key": "tnm:B-2530-11",
+      "start_date": "2017-11-21",
+      "end_date": "2017-12-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "元暦校本万葉集 巻十九（古河本）",
+      "count": "1帖",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2530-19",
+      "catalog_id": "B-2530-19",
+      "entity_key": "tnm:B-2530-19",
+      "start_date": "2017-11-21",
+      "end_date": "2017-12-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

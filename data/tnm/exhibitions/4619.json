@@ -1,0 +1,76 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4619",
+  "exhibition_id": 4619,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2016-04-12",
+  "default_end_date": "2016-05-15",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "浜松図屏風",
+      "count": "6曲1双",
+      "artist": null,
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:浜松図屏風:作者不詳:0",
+      "entity_key_hash": "6d250164ec42",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "古筆手鑑「浜千鳥」",
+      "count": "1帖",
+      "artist": null,
+      "era": "奈良～江戸時代・8～17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:古筆手鑑「浜千鳥」:作者不詳:0",
+      "entity_key_hash": "b29505711ebb",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "松喰鶴長方鏡（線刻観音鏡像）",
+      "count": "1面",
+      "artist": null,
+      "era": "平安～鎌倉時代・12～13世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-20060",
+      "catalog_id": "E-20060",
+      "entity_key": "tnm:E-20060",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "松藤双鶴鏡",
+      "count": "1面",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "静岡・伊那下神社蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・伊那下神社蔵:松藤双鶴鏡:作者不詳:0",
+      "entity_key_hash": "8b9ecc335104",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

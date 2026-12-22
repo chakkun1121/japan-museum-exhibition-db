@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4072",
+  "exhibition_id": 4072,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2015-04-07",
+  "default_end_date": "2015-05-17",
+  "items": [
+    {
+      "designation": "none",
+      "title": "縄衣文殊像",
+      "count": "1幅",
+      "artist": "石室善玖賛",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10577",
+      "catalog_id": "A-10577",
+      "entity_key": "tnm:A-10577",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鶺鴒図",
+      "count": "1幅",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12389",
+      "catalog_id": "A-12389",
+      "entity_key": "tnm:A-12389",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "石室善玖筆",
+      "era": "南北朝時代・貞治2年(1363)",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2425",
+      "catalog_id": "B-2425",
+      "entity_key": "tnm:B-2425",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一行書",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "山本富子氏・山本賢二氏寄贈",
+      "raw_catalog_id": "B-3073",
+      "catalog_id": "B-3073",
+      "entity_key": "tnm:B-3073",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11970",
+      "catalog_id": "A-11970",
+      "entity_key": "tnm:A-11970",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

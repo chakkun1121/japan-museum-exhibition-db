@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5048",
+  "exhibition_id": 5048,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2018-03-20",
+  "default_end_date": "2018-04-22",
+  "items": [
+    {
+      "designation": "none",
+      "title": "観桜図屏風",
+      "count": "6曲1隻",
+      "artist": "住吉具慶筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "西脇健治氏寄贈",
+      "raw_catalog_id": "A-11157",
+      "catalog_id": "A-11157",
+      "entity_key": "tnm:A-11157",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "歌舞伎遊楽図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "文化庁蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:文化庁蔵:歌舞伎遊楽図屏風:筆者不詳:0",
+      "entity_key_hash": "591c9a564b3c",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "桜に杉図屏風",
+      "count": "6曲1双",
+      "artist": "伝藤原光信筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:桜に杉図屏風:伝藤原光信筆:0",
+      "entity_key_hash": "57f0c63fd5a8",
+      "start_date": "2018-03-20",
+      "end_date": "2018-04-22",
+      "date_overridden_by_note": false
+    }
+  ]
+}

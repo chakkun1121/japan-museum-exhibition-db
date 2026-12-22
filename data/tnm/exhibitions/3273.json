@@ -1,0 +1,75 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3273",
+  "exhibition_id": 3273,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 18室"
+  },
+  "default_start_date": "2013-01-29",
+  "default_end_date": "2013-03-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "執金剛神立像",
+      "count": "1躯",
+      "artist": "竹内久一作",
+      "era": "明治26年(1893)",
+      "raw_note": null,
+      "holder": "コロンブス世界博覧会臨時博覧会事務局寄贈",
+      "raw_catalog_id": "C-235",
+      "catalog_id": "C-235",
+      "entity_key": "tnm:C-235",
+      "start_date": "2013-01-29",
+      "end_date": "2013-03-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "釣人",
+      "count": "1躯",
+      "artist": "石川光明作",
+      "era": "明治～大正時代・19～20世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:釣人:石川光明作:0",
+      "entity_key_hash": "ef797f6bd5f0",
+      "start_date": "2013-01-29",
+      "end_date": "2013-03-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "放鷹",
+      "count": "1躯",
+      "artist": "山本瑞雲作",
+      "era": "明治～大正時代・19～20世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:放鷹:山本瑞雲作:0",
+      "entity_key_hash": "23ab795c2eae",
+      "start_date": "2013-01-29",
+      "end_date": "2013-03-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "日本の婦人像",
+      "count": "1個",
+      "artist": "ヴィンチェンツォ・ラグーザ作",
+      "era": "明治14年(1881)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "C-1633",
+      "catalog_id": "C-1633",
+      "entity_key": "tnm:C-1633",
+      "start_date": "2013-01-29",
+      "end_date": "2013-03-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

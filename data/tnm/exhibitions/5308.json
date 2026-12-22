@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5308",
+  "exhibition_id": 5308,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2017-06-27",
+  "default_end_date": "2017-12-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "銀製帯金具",
+      "count": "1式",
+      "artist": "石川県加賀市 狐山古墳出土",
+      "era": "古墳時代・5～6世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-21458",
+      "catalog_id": "J-21458",
+      "entity_key": "tnm:J-21458",
+      "start_date": "2017-06-27",
+      "end_date": "2017-12-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "小鈴付獅噛文帯金具",
+      "count": "1式",
+      "artist": "岡山県瀬戸内市 牛文茶臼山古墳出土",
+      "era": "古墳時代・5～6世紀",
+      "raw_note": null,
+      "holder": "小野田小四郎氏・高原宇多治氏寄贈",
+      "raw_catalog_id": "J-8270",
+      "catalog_id": "J-8270",
+      "entity_key": "tnm:J-8270",
+      "start_date": "2017-06-27",
+      "end_date": "2017-12-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "金銅製帯金具",
+      "count": "1式",
+      "artist": "福岡県飯塚市 櫨山古墳出土",
+      "era": "古墳時代・5～6世紀",
+      "raw_note": null,
+      "holder": "安部榮造氏寄贈",
+      "raw_catalog_id": "J-9554",
+      "catalog_id": "J-9554",
+      "entity_key": "tnm:J-9554",
+      "start_date": "2017-06-27",
+      "end_date": "2017-12-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "模造 金銅製帯金具",
+      "count": "1式",
+      "artist": "遠藤諄二模造 原品＝福岡県飯塚市 櫨山古墳出土",
+      "era": "昭和時代・20世紀、原品＝古墳時代・5世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-20715",
+      "catalog_id": "J-20715",
+      "entity_key": "tnm:J-20715",
+      "start_date": "2017-06-27",
+      "end_date": "2017-12-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

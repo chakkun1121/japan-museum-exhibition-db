@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5043",
+  "exhibition_id": 5043,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2017-08-08",
+  "default_end_date": "2017-09-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "4曲1隻",
+      "artist": "十時梅厓筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1211",
+      "catalog_id": "A-1211",
+      "entity_key": "tnm:A-1211",
+      "start_date": "2017-08-08",
+      "end_date": "2017-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "彭城百川筆",
+      "era": "江戸時代・延享4年(1747)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11142",
+      "catalog_id": "A-11142",
+      "entity_key": "tnm:A-11142",
+      "start_date": "2017-08-08",
+      "end_date": "2017-09-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "士農工商図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:士農工商図屏風:狩野探幽筆:0",
+      "entity_key_hash": "8062b6f9d36e",
+      "start_date": "2017-08-08",
+      "end_date": "2017-09-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

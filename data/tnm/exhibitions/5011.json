@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5011",
+  "exhibition_id": 5011,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2018-02-06",
+  "default_end_date": "2018-03-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "月梅図",
+      "count": "1幅",
+      "artist": "柴庵筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1150",
+      "catalog_id": "A-1150",
+      "entity_key": "tnm:A-1150",
+      "start_date": "2018-02-06",
+      "end_date": "2018-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "山本義章氏寄贈",
+      "raw_catalog_id": "A-11159",
+      "catalog_id": "A-11159",
+      "entity_key": "tnm:A-11159",
+      "start_date": "2018-02-06",
+      "end_date": "2018-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "色紙",
+      "count": "1幅",
+      "artist": "策彦周良筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3166",
+      "catalog_id": "B-3166",
+      "entity_key": "tnm:B-3166",
+      "start_date": "2018-02-06",
+      "end_date": "2018-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一行書「不労心力」",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "山本富子氏・山本賢二氏寄贈",
+      "raw_catalog_id": "B-3073",
+      "catalog_id": "B-3073",
+      "entity_key": "tnm:B-3073",
+      "start_date": "2018-02-06",
+      "end_date": "2018-03-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "楊月筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11968",
+      "catalog_id": "A-11968",
+      "entity_key": "tnm:A-11968",
+      "start_date": "2018-02-06",
+      "end_date": "2018-03-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

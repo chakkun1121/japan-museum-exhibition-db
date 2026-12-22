@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4264",
+  "exhibition_id": 4264,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2015-06-09",
+  "default_end_date": "2015-07-05",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "古今和歌集序（巻子本）",
+      "count": "1巻",
+      "artist": "藤原定実筆",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:古今和歌集序(巻子本):藤原定実筆:0",
+      "entity_key_hash": "c9dabb9c6792",
+      "start_date": "2015-06-09",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

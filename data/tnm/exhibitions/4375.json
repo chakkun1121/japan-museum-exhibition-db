@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4375",
+  "exhibition_id": 4375,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2015-12-08",
+  "default_end_date": "2016-01-17",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鍾馗図",
+      "count": "1幅",
+      "artist": "山田道安筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-897",
+      "catalog_id": "A-897",
+      "entity_key": "tnm:A-897",
+      "start_date": "2015-12-08",
+      "end_date": "2016-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "富嶽図",
+      "count": "1幅",
+      "artist": "伝賢江祥啓筆 子純得幺賛",
+      "era": "室町時代・延徳2年(1490)",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10140",
+      "catalog_id": "A-10140",
+      "entity_key": "tnm:A-10140",
+      "start_date": "2015-12-08",
+      "end_date": "2016-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "杜甫騎驢図賛",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": "～2015年12月23日",
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2900",
+      "catalog_id": "B-2900",
+      "entity_key": "tnm:B-2900",
+      "start_date": "2015-12-08",
+      "end_date": "2015-12-23",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "七言絶句「峯松」",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": "2016年1月2日～",
+      "holder": null,
+      "raw_catalog_id": "B-3354",
+      "catalog_id": "B-3354",
+      "entity_key": "tnm:B-3354",
+      "start_date": "2016-01-02",
+      "end_date": "2016-01-17",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "南浦語録跋",
+      "count": "1幅",
+      "artist": "明極楚俊筆",
+      "era": "鎌倉時代・元徳2年(1330)",
+      "raw_note": null,
+      "holder": "市河三鼎氏寄贈",
+      "raw_catalog_id": "B-8",
+      "catalog_id": "B-8",
+      "entity_key": "tnm:B-8",
+      "start_date": "2015-12-08",
+      "end_date": "2016-01-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-art-object",
+      "title": "鷹山水図屏風",
+      "count": "6曲1双",
+      "artist": "雪村周継筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "A-10572",
+      "catalog_id": "A-10572",
+      "entity_key": "tnm:A-10572",
+      "start_date": "2015-12-08",
+      "end_date": "2016-01-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

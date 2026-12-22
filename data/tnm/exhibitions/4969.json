@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4969",
+  "exhibition_id": 4969,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2017-10-24",
+  "default_end_date": "2017-11-19",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "十六羅漢像（第八尊者）",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10946-8",
+      "catalog_id": "A-10946-8",
+      "entity_key": "tnm:A-10946-8",
+      "start_date": "2017-10-24",
+      "end_date": "2017-11-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "十六羅漢像（第十二尊者）",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11085-4",
+      "catalog_id": "A-11085-4",
+      "entity_key": "tnm:A-11085-4",
+      "start_date": "2017-10-24",
+      "end_date": "2017-11-19",
+      "date_overridden_by_note": false
+    }
+  ]
+}

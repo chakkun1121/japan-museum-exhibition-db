@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3272",
+  "exhibition_id": 3272,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 18室"
+  },
+  "default_start_date": "2012-12-11",
+  "default_end_date": "2013-01-27",
+  "items": [
+    {
+      "designation": "none",
+      "title": "少女と犬",
+      "count": "1面",
+      "artist": "浅井忠筆",
+      "era": "明治26年(1893)頃",
+      "raw_note": null,
+      "holder": "高野時次氏寄贈",
+      "raw_catalog_id": "A-12040",
+      "catalog_id": "A-12040",
+      "entity_key": "tnm:A-12040",
+      "start_date": "2012-12-11",
+      "end_date": "2013-01-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "房総御宿海岸",
+      "count": "1面",
+      "artist": "浅井忠筆",
+      "era": "明治32年(1899)",
+      "raw_note": null,
+      "holder": "高野時次氏寄贈",
+      "raw_catalog_id": "A-12033",
+      "catalog_id": "A-12033",
+      "entity_key": "tnm:A-12033",
+      "start_date": "2012-12-11",
+      "end_date": "2013-01-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "グレー風景",
+      "count": "1面",
+      "artist": "浅井忠筆",
+      "era": "明治34年(1901)",
+      "raw_note": null,
+      "holder": "高野時次氏寄贈",
+      "raw_catalog_id": "A-12041",
+      "catalog_id": "A-12041",
+      "entity_key": "tnm:A-12041",
+      "start_date": "2012-12-11",
+      "end_date": "2013-01-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "グレー雪景",
+      "count": "1面",
+      "artist": "浅井忠筆",
+      "era": "明治35年(1902)頃",
+      "raw_note": null,
+      "holder": "高野時次氏寄贈",
+      "raw_catalog_id": "A-12035",
+      "catalog_id": "A-12035",
+      "entity_key": "tnm:A-12035",
+      "start_date": "2012-12-11",
+      "end_date": "2013-01-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "婦人像",
+      "count": "1面",
+      "artist": "浅井忠筆",
+      "era": "明治34年(1901)頃",
+      "raw_note": null,
+      "holder": "高野時次氏寄贈",
+      "raw_catalog_id": "A-12038",
+      "catalog_id": "A-12038",
+      "entity_key": "tnm:A-12038",
+      "start_date": "2012-12-11",
+      "end_date": "2013-01-27",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "読書",
+      "count": "1面",
+      "artist": "浅井忠筆",
+      "era": "明治35年(1902)",
+      "raw_note": null,
+      "holder": "高野時次氏寄贈",
+      "raw_catalog_id": "A-12037",
+      "catalog_id": "A-12037",
+      "entity_key": "tnm:A-12037",
+      "start_date": "2012-12-11",
+      "end_date": "2013-01-27",
+      "date_overridden_by_note": false
+    }
+  ]
+}

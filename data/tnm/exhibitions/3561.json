@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3561",
+  "exhibition_id": 3561,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2013-07-09",
+  "default_end_date": "2013-08-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風",
+      "count": "6曲1隻",
+      "artist": "伝土佐光則筆・（書）寄合書き",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1166-1",
+      "catalog_id": "A-1166-1",
+      "entity_key": "tnm:A-1166-1",
+      "start_date": "2013-07-09",
+      "end_date": "2013-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "女房三十六歌仙図屏風",
+      "count": "6曲1双",
+      "artist": "土佐光起筆・（書）寄合書き",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:女房三十六歌仙図屏風:土佐光起筆・(書)寄合書き:0",
+      "entity_key_hash": "d1aaeb3285ab",
+      "start_date": "2013-07-09",
+      "end_date": "2013-08-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "源氏物語図屏風",
+      "count": "6曲1双",
+      "artist": "土佐一得筆",
+      "era": "安土桃山時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1443",
+      "catalog_id": "A-1443",
+      "entity_key": "tnm:A-1443",
+      "start_date": "2013-07-09",
+      "end_date": "2013-08-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

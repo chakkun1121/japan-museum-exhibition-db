@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3254",
+  "exhibition_id": 3254,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2012-09-04",
+  "default_end_date": "2012-10-14",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "関屋図屏風",
+      "count": "6曲1隻",
+      "artist": "伝俵屋宗達筆、烏丸光広賛",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12190",
+      "catalog_id": "A-12190",
+      "entity_key": "tnm:A-12190",
+      "start_date": "2012-09-04",
+      "end_date": "2012-10-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "武蔵野図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1423",
+      "catalog_id": "A-1423",
+      "entity_key": "tnm:A-1423",
+      "start_date": "2012-09-04",
+      "end_date": "2012-10-14",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "秋草図屏風",
+      "count": "6曲1双",
+      "artist": "俵屋宗雪筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11190",
+      "catalog_id": "A-11190",
+      "entity_key": "tnm:A-11190",
+      "start_date": "2012-09-04",
+      "end_date": "2012-10-14",
+      "date_overridden_by_note": false
+    }
+  ]
+}

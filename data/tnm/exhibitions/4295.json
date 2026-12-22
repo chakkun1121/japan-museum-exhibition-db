@@ -1,0 +1,103 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4295",
+  "exhibition_id": 4295,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2015-04-14",
+  "default_end_date": "2015-07-05",
+  "items": [
+    {
+      "designation": "none",
+      "title": "刺繍古銅図",
+      "count": "10枚",
+      "artist": "中国",
+      "era": "清時代・18～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-2",
+      "catalog_id": "TI-2",
+      "entity_key": "tnm:TI-2",
+      "start_date": "2015-04-14",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "編繍裂 緋色繻子地牡丹鳳凰文様",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "明時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-556",
+      "catalog_id": "TI-556",
+      "entity_key": "tnm:TI-556",
+      "start_date": "2015-04-14",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袖口飾り 白繻子地花蝶花器文様刺繍",
+      "count": "2枚1組",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-78",
+      "catalog_id": "TI-78",
+      "entity_key": "tnm:TI-78",
+      "start_date": "2015-04-14",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "袖口飾り 白紋縮緬地花卉果実盆栽文様刺繍",
+      "count": "2枚1組",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-84",
+      "catalog_id": "TI-84",
+      "entity_key": "tnm:TI-84",
+      "start_date": "2015-04-14",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "纏足用靴 黒地花蝙蝠文様刺繍",
+      "count": "1足",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-139",
+      "catalog_id": "TI-139",
+      "entity_key": "tnm:TI-139",
+      "start_date": "2015-04-14",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "纏足用靴 紅地花文様刺繍",
+      "count": "1足",
+      "artist": "中国",
+      "era": "清時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-140",
+      "catalog_id": "TI-140",
+      "entity_key": "tnm:TI-140",
+      "start_date": "2015-04-14",
+      "end_date": "2015-07-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

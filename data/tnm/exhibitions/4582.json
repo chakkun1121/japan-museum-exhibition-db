@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4582",
+  "exhibition_id": 4582,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2016-08-09",
+  "default_end_date": "2016-09-19",
+  "items": [
+    {
+      "designation": "none",
+      "title": "一行書「不労心力」",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "山本富子氏・山本賢二氏寄贈",
+      "raw_catalog_id": "B-3073",
+      "catalog_id": "B-3073",
+      "entity_key": "tnm:B-3073",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "二行書",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:二行書:夢窓疎石筆:0",
+      "entity_key_hash": "06b1731c3bf9",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "仏応禅師（太平妙準）像",
+      "count": "1幅",
+      "artist": "大喜法忻賛",
+      "era": "南北朝時代・貞治2年(1363)",
+      "raw_note": null,
+      "holder": "栃木・雲巌寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:栃木・雲巌寺蔵:仏応禅師(太平妙準)像:大喜法忻賛:0",
+      "entity_key_hash": "44668d73cb72",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "伝周文筆 竺雲等連賛",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-37",
+      "catalog_id": "A-37",
+      "entity_key": "tnm:A-37",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-19",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "商山四皓竹林七賢図屏風",
+      "count": "6曲1双",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-998",
+      "catalog_id": "A-998",
+      "entity_key": "tnm:A-998",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-19",
+      "date_overridden_by_note": false
+    }
+  ]
+}

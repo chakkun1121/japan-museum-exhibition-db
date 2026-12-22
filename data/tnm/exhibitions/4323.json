@@ -1,0 +1,59 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4323",
+  "exhibition_id": 4323,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2016-01-26",
+  "default_end_date": "2016-03-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "4曲1隻",
+      "artist": "十時梅厓筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1211",
+      "catalog_id": "A-1211",
+      "entity_key": "tnm:A-1211",
+      "start_date": "2016-01-26",
+      "end_date": "2016-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "宮女琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "海北友松筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11188",
+      "catalog_id": "A-11188",
+      "entity_key": "tnm:A-11188",
+      "start_date": "2016-01-26",
+      "end_date": "2016-03-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "柳に野鳥図屏風",
+      "count": "6曲1双",
+      "artist": "狩野安信筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:柳に野鳥図屏風:狩野安信筆:0",
+      "entity_key_hash": "fb6f38d2a2f3",
+      "start_date": "2016-01-26",
+      "end_date": "2016-03-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3949",
+  "exhibition_id": 3949,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2014-07-01",
+  "default_end_date": "2014-08-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "雨山水図屏風",
+      "count": "6曲1隻",
+      "artist": "呉春筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1009-1",
+      "catalog_id": "A-1009-1",
+      "entity_key": "tnm:A-1009-1",
+      "start_date": "2014-07-01",
+      "end_date": "2014-08-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "周茂叔林和靖図屏風",
+      "count": "6曲1双",
+      "artist": "狩野探幽筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1161",
+      "catalog_id": "A-1161",
+      "entity_key": "tnm:A-1161",
+      "start_date": "2014-07-01",
+      "end_date": "2014-08-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "柳橋水車図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "安土桃山～江戸時代・16世紀末～17世紀初",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10447",
+      "catalog_id": "A-10447",
+      "entity_key": "tnm:A-10447",
+      "start_date": "2014-07-01",
+      "end_date": "2014-08-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5185",
+  "exhibition_id": 5185,
+  "location": {
+    "hall": "東洋館（アジアギャラリー）",
+    "hall_id": 13,
+    "room": "東洋館 5室"
+  },
+  "default_start_date": "2017-09-26",
+  "default_end_date": "2017-12-10",
+  "items": [
+    {
+      "designation": "none",
+      "title": "古代裂手鑑",
+      "count": "2冊",
+      "artist": "中国、インド",
+      "era": "明～清時代・14～19世紀/ムガル朝・17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-482",
+      "catalog_id": "TI-482",
+      "entity_key": "tnm:TI-482",
+      "start_date": "2017-09-26",
+      "end_date": "2017-12-10",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古裂帖",
+      "count": "2帖",
+      "artist": "中国、インド",
+      "era": "明～清時代・14～19世紀/ムガル朝・17～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "TI-486",
+      "catalog_id": "TI-486",
+      "entity_key": "tnm:TI-486",
+      "start_date": "2017-09-26",
+      "end_date": "2017-12-10",
+      "date_overridden_by_note": false
+    }
+  ]
+}

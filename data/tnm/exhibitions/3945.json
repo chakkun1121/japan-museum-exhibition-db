@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3945",
+  "exhibition_id": 3945,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2015-04-07",
+  "default_end_date": "2015-05-17",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "浜松図屏風",
+      "count": "6曲1双",
+      "artist": null,
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11533",
+      "catalog_id": "A-11533",
+      "entity_key": "tnm:A-11533",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古筆手鑑 毫戦",
+      "count": "1帖",
+      "artist": null,
+      "era": "奈良～江戸時代・8～19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3327",
+      "catalog_id": "B-3327",
+      "entity_key": "tnm:B-3327",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "桜花双雀鏡",
+      "count": "1面",
+      "artist": "岐阜県瑞浪市土岐町桜堂 桜堂経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "宮地三次氏寄贈",
+      "raw_catalog_id": "E-14748",
+      "catalog_id": "E-14748",
+      "entity_key": "tnm:E-14748",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "桜花双鳥鏡",
+      "count": "1面",
+      "artist": "和歌山県田辺市龍神村東丹生平 丹生神社経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-16547",
+      "catalog_id": "E-16547",
+      "entity_key": "tnm:E-16547",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山吹双鳥鏡",
+      "count": "1面",
+      "artist": "山形県鶴岡市羽黒山御手洗池出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "E-15404",
+      "catalog_id": "E-15404",
+      "entity_key": "tnm:E-15404",
+      "start_date": "2015-04-07",
+      "end_date": "2015-05-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}

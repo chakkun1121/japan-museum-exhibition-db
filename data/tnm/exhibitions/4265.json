@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4265",
+  "exhibition_id": 4265,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2015-07-07",
+  "default_end_date": "2015-08-02",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "随身庭騎絵巻",
+      "count": "1巻",
+      "artist": null,
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:随身庭騎絵巻:作者不詳:0",
+      "entity_key_hash": "af203616046a",
+      "start_date": "2015-07-07",
+      "end_date": "2015-08-02",
+      "date_overridden_by_note": false
+    }
+  ]
+}

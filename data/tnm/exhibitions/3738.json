@@ -1,0 +1,73 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3738",
+  "exhibition_id": 3738,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2014-03-11",
+  "default_end_date": "2014-04-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "聖徳太子絵伝下貼文書",
+      "count": "12枚",
+      "artist": null,
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-1-付属-2",
+      "catalog_id": "N-1-付属-2",
+      "entity_key": "tnm:N-1-付属-2",
+      "start_date": "2014-03-11",
+      "end_date": "2014-04-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "古文書 足利義政御判御教書",
+      "count": "1巻",
+      "artist": "足利義政等筆",
+      "era": "室町時代・長禄2年(1458)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-17",
+      "catalog_id": "N-17",
+      "entity_key": "tnm:N-17",
+      "start_date": "2014-03-11",
+      "end_date": "2014-04-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "糞掃衣",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-33",
+      "catalog_id": "N-33",
+      "entity_key": "tnm:N-33",
+      "start_date": "2014-03-11",
+      "end_date": "2014-04-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "糞掃衣",
+      "count": "1領",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-34",
+      "catalog_id": "N-34",
+      "entity_key": "tnm:N-34",
+      "start_date": "2014-03-11",
+      "end_date": "2014-04-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

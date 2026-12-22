@@ -1,0 +1,60 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4647",
+  "exhibition_id": 4647,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2017-02-07",
+  "default_end_date": "2017-03-20",
+  "items": [
+    {
+      "designation": "none",
+      "title": "山水人物図襖",
+      "count": "4面",
+      "artist": "呉春筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "植松嘉代子氏寄贈",
+      "raw_catalog_id": "A-11826",
+      "catalog_id": "A-11826",
+      "entity_key": "tnm:A-11826",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "許由巣父・蝦蟇鉄拐図屏風",
+      "count": "6曲1双",
+      "artist": "中村芳中筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:許由巣父・蝦蟇鉄拐図屏風:中村芳中筆:0",
+      "entity_key_hash": "61e510df0cfa",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "紅白梅図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・高林寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・高林寺蔵:紅白梅図屏風:筆者不詳:0",
+      "entity_key_hash": "dd2bdb49404f",
+      "start_date": "2017-02-07",
+      "end_date": "2017-03-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}

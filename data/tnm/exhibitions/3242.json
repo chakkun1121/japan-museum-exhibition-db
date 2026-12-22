@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3242",
+  "exhibition_id": 3242,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2012-07-10",
+  "default_end_date": "2012-08-19",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "医心方 巻三十 証類部",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3178-31",
+      "catalog_id": "B-3178-31",
+      "entity_key": "tnm:B-3178-31",
+      "start_date": "2012-07-10",
+      "end_date": "2012-08-19",
+      "date_overridden_by_note": false
+    }
+  ]
+}

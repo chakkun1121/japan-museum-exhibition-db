@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4587",
+  "exhibition_id": 4587,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2017-03-22",
+  "default_end_date": "2017-04-23",
+  "items": [
+    {
+      "designation": "none",
+      "title": "寒山拾得図",
+      "count": "2幅",
+      "artist": "可翁仁賀筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:寒山拾得図:可翁仁賀筆:0",
+      "entity_key_hash": "1ab832513141",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図",
+      "count": "1幅",
+      "artist": "岳翁蔵丘筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "岡崎正也氏寄贈",
+      "raw_catalog_id": "A-10151",
+      "catalog_id": "A-10151",
+      "entity_key": "tnm:A-10151",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "霊山道隠筆",
+      "era": "鎌倉時代・正中2年(1325)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2451",
+      "catalog_id": "B-2451",
+      "entity_key": "tnm:B-2451",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一行書「諸悪莫作衆善奉行」",
+      "count": "1幅",
+      "artist": "大林宗套筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2901",
+      "catalog_id": "B-2901",
+      "entity_key": "tnm:B-2901",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "四季花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:四季花鳥図屏風:狩野元信筆:0",
+      "entity_key_hash": "11cfc45729ac",
+      "start_date": "2017-03-22",
+      "end_date": "2017-04-23",
+      "date_overridden_by_note": false
+    }
+  ]
+}

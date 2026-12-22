@@ -1,0 +1,89 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4579",
+  "exhibition_id": 4579,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2016-04-12",
+  "default_end_date": "2016-05-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "墨蘭図",
+      "count": "1幅",
+      "artist": "玉畹梵芳筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "東京・大倉集古館蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・大倉集古館蔵:墨蘭図:玉畹梵芳筆:0",
+      "entity_key_hash": "9938dace91ba",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "白衣観音図",
+      "count": "1幅",
+      "artist": null,
+      "era": "鎌倉～南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12361",
+      "catalog_id": "A-12361",
+      "entity_key": "tnm:A-12361",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "大休正念筆",
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2424",
+      "catalog_id": "B-2424",
+      "entity_key": "tnm:B-2424",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "虎関師錬筆",
+      "era": "鎌倉時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2445",
+      "catalog_id": "B-2445",
+      "entity_key": "tnm:B-2445",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11099",
+      "catalog_id": "A-11099",
+      "entity_key": "tnm:A-11099",
+      "start_date": "2016-04-12",
+      "end_date": "2016-05-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

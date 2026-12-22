@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=3365",
+  "exhibition_id": 3365,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2013-01-02",
+  "default_end_date": "2013-02-11",
+  "items": [
+    {
+      "designation": "none",
+      "title": "鷹図",
+      "count": "1幅",
+      "artist": "土岐富景筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10379",
+      "catalog_id": "A-10379",
+      "entity_key": "tnm:A-10379",
+      "start_date": "2013-01-02",
+      "end_date": "2013-02-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鍾馗図",
+      "count": "1幅",
+      "artist": "山田道安筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-891",
+      "catalog_id": "A-891",
+      "entity_key": "tnm:A-891",
+      "start_date": "2013-01-02",
+      "end_date": "2013-02-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "杜甫騎驢図賛",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代･15世紀",
+      "raw_note": null,
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2900",
+      "catalog_id": "B-2900",
+      "entity_key": "tnm:B-2900",
+      "start_date": "2013-01-02",
+      "end_date": "2013-02-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "大燈国師上堂語",
+      "count": "1幅",
+      "artist": "一休宗純筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": "中島洋一氏寄贈",
+      "raw_catalog_id": "B-2548",
+      "catalog_id": "B-2548",
+      "entity_key": "tnm:B-2548",
+      "start_date": "2013-01-02",
+      "end_date": "2013-02-11",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "四季山水図屏風",
+      "count": "6曲1双",
+      "artist": "伝周文筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11099",
+      "catalog_id": "A-11099",
+      "entity_key": "tnm:A-11099",
+      "start_date": "2013-01-02",
+      "end_date": "2013-02-11",
+      "date_overridden_by_note": false
+    }
+  ]
+}
