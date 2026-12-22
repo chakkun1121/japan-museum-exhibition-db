@@ -245,6 +245,21 @@ claude mcp add --scope user museum-exhibitions -- python3 "$PWD/mcp_server/serve
 
 手元で生成した `dist/` を読ませる場合は、環境変数 `MUSEUM_DB_DIR` にそのパスを指定します。検索は `dist/search.json`（`build_index.py` が生成）を使います。
 
+### URL で登録する（HTTP 版）
+
+Cloudflare Workers で動く Streamable HTTP 版が `worker/` にあります。認証は不要で、URL は次のとおりです。
+
+```
+https://japan-museum-exhibition-db.chakkun1121.com/mcp
+```
+
+デプロイは `worker/` で行います（Cloudflare へのログインが必要）。データは公開サイトから読むので、データを更新しても再デプロイは不要です。
+
+```bash
+cd worker && npx wrangler@4 login && npx wrangler@4 deploy
+```
+
+
 ## データの出典
 
 `data/` の各ファイルの `source_url` に、その展覧会の出典ページを記録しています。館ごとの取得元は次のとおりです。取り込むのは作品名・員数・所蔵者・会期などの事実情報だけで、作品解説文・画像は含みません。各サイトの利用条件は、取得元のサイトでご確認ください。

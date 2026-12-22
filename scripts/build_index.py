@@ -27,6 +27,7 @@ import json
 import re
 import shutil
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -240,6 +241,26 @@ def write_search(rows: list[list]) -> None:
     (DIST / "search.json").write_text(json.dumps(
         {"columns": ["path", "title", "holder", "artist", "kana", "exhibitions"], "works": rows},
         ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    write_search_lines(rows)
+
+
+def fold(s: str | None) -> str:
+    """表記の揺れをそろえる。mcp_server/server.py と worker/src/index.js の fold と同じ規則にする。"""
+    s = unicodedata.normalize("NFKC", s or "").lower()
+    s = re.sub(r"[\s・･,、。「」『』()\[\]〈〉【】\-]", "", s)
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
+
+
+def write_search_lines(rows: list[list]) -> None:
+    """dist/search.tsv: HTTP 版 MCP サーバー（worker/）用。1行 = 照合用の題名・照合用の全項目・行の JSON。
+
+    Worker は CPU 時間が短いので、全体を解析せずバイト列のまま探す。展示の多い順に並べておく。
+    """
+    with (DIST / "search.tsv").open("w", encoding="utf-8", newline="\n") as f:
+        f.write("\n")
+        for r in sorted(rows, key=lambda r: -r[5]):  # 同数は元の順（stdio 版と同じ）
+            f.write("\t".join([fold(r[1]), fold("".join(x or "" for x in r[1:5])),
+                               json.dumps(r, ensure_ascii=False, separators=(",", ":"))]) + "\n")
 
 
 def main() -> int:
