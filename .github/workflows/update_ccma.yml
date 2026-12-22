@@ -45,6 +45,11 @@ jobs:
             git commit -m "Update Chiba (ccma) exhibition data (automated)
 
           Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
-            git pull --rebase origin main  # 他館の更新と重なった場合に備える
-            git push origin HEAD:main
+            # 他館のジョブと同時に push することがあるので、取り込み直して再試行する
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              git rebase --abort || true
+              sleep $((i * 10))
+            done
+            exit 1
           fi

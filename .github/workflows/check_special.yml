@@ -17,7 +17,7 @@ jobs:
   check:
     strategy:
       fail-fast: false  # 1館の失敗で他館を止めない
-      max-parallel: 1   # ラベル作成などの競合を避ける
+      max-parallel: 6   # 館（サイト）が違うので並列でよい
       matrix:
         museum: [tnm, narahaku, kyohaku, kyuhaku, shozokan,
                  nezu, tokugawa, seikado, eisei, yamato, senoku, moa, okura,
