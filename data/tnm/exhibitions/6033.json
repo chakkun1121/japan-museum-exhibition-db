@@ -579,11 +579,13 @@
       "holder": "京都・安祥寺",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:京都・安祥寺:木造 五智如来坐像:作者不詳:0",
-      "entity_key_hash": "a602e01e43e7",
+      "entity_key": "anshoji:gochinyoraizazou",
       "start_date": "2019-04-16",
       "end_date": "2019-05-06",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "gochinyoraizazou",
+      "normalized_catalog_id": "gochinyoraizazou",
+      "volume_index": null
     },
     {
       "designation": "national-treasure",

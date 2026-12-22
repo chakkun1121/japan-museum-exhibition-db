@@ -642,10 +642,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲261",
+      "normalized_catalog_id": "A甲261",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:蓮池水禽図:俵屋宗達:0",
+      "entity_key": "kyohaku:A甲261",
       "designation": "national-treasure",
       "title": "蓮池水禽図",
       "volume_or_part": null,

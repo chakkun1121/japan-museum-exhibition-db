@@ -1073,10 +1073,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "449",
+      "normalized_catalog_id": "449",
       "volume_index": null,
-      "entity_key": "ext:徳川美術館:太刀 銘 光忠:作者不詳:0",
+      "entity_key": "tokugawa:449",
       "designation": "national-treasure",
       "title": "太刀 銘 光忠",
       "volume_or_part": null,

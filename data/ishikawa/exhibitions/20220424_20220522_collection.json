@@ -14,10 +14,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ken_335",
+      "normalized_catalog_id": "ken_335",
       "volume_index": null,
-      "entity_key": "ext:白山比咩神社:剣 銘吉光:吉光:0",
+      "entity_key": "shirayama:ken_335",
       "designation": "national-treasure",
       "title": "剣 銘吉光",
       "volume_or_part": null,

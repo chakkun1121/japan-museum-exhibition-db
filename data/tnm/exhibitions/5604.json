@@ -19,11 +19,13 @@
       "holder": "滋賀・神照寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:滋賀・神照寺蔵:金銀鍍透彫華籠:作者不詳:0",
-      "entity_key_hash": "a4d1b51a1c0a",
+      "entity_key": "shinshoji:kingintosukashiborikeko",
       "start_date": "2018-04-10",
       "end_date": "2018-06-24",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "kingintosukashiborikeko",
+      "normalized_catalog_id": "kingintosukashiborikeko",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

@@ -19,11 +19,13 @@
       "holder": "京都・禅林寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:京都・禅林寺蔵:山越阿弥陀図:作者不詳:0",
-      "entity_key_hash": "66c82440459b",
+      "entity_key": "zenrinji:yamagoshiamidazu",
       "start_date": "2021-02-16",
       "end_date": "2021-03-14",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "yamagoshiamidazu",
+      "normalized_catalog_id": "yamagoshiamidazu",
+      "volume_index": null
     }
   ]
 }

@@ -1492,10 +1492,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "mirokugeshouhensouzu",
+      "normalized_catalog_id": "mirokugeshouhensouzu",
       "volume_index": null,
-      "entity_key": "ext:和歌山・五坊寂静院:弥勒下生変相図:作者不詳:0",
+      "entity_key": "gobou-jakujouin:mirokugeshouhensouzu",
       "designation": null,
       "title": "弥勒下生変相図",
       "volume_or_part": null,

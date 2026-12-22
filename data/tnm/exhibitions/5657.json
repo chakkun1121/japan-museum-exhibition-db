@@ -19,11 +19,13 @@
       "holder": "大阪・天野山金剛寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:大阪・天野山金剛寺蔵:紙本著色日月四季山水図:作者不詳:0",
-      "entity_key_hash": "1091b64bf925",
+      "entity_key": "amanoyamakongoji:shihonchakushokujitsugetsushikisansuizu",
       "start_date": "2018-04-17",
       "end_date": "2018-05-06",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "shihonchakushokujitsugetsushikisansuizu",
+      "normalized_catalog_id": "shihonchakushokujitsugetsushikisansuizu",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",
@@ -739,11 +741,13 @@
       "holder": "京都・妙法院蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:京都・妙法院蔵:木造千手観音立像(蓮華王院本堂安置):作者不詳:0",
-      "entity_key_hash": "daeb087e031e",
+      "entity_key": "myohoin:mokuzousenjukannonryuuzou",
       "start_date": "2018-04-17",
       "end_date": "2018-05-06",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "mokuzousenjukannonryuuzou",
+      "normalized_catalog_id": "mokuzousenjukannonryuuzou",
+      "volume_index": null
     },
     {
       "designation": "national-treasure",
@@ -851,11 +855,13 @@
       "holder": "京都・教王護国寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:京都・教王護国寺蔵:木造四天王立像(焼損)(所在食堂):作者不詳:0",
-      "entity_key_hash": "4e899f6c634e",
+      "entity_key": "toji:mokuzoushitennouryuuzou",
       "start_date": "2018-04-17",
       "end_date": "2018-05-06",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "mokuzoushitennouryuuzou",
+      "normalized_catalog_id": "mokuzoushitennouryuuzou",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

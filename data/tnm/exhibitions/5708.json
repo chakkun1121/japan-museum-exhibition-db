@@ -19,11 +19,13 @@
       "holder": "滋賀・延暦寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:滋賀・延暦寺蔵:羯磨金剛目録:最澄筆:0",
-      "entity_key_hash": "cee27b37c91c",
+      "entity_key": "enryakuji:katsumakongoumokuroku",
       "start_date": "2019-04-09",
       "end_date": "2019-05-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "katsumakongoumokuroku",
+      "normalized_catalog_id": "katsumakongoumokuroku",
+      "volume_index": null
     }
   ]
 }

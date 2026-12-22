@@ -653,10 +653,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "yutekitenmokuchawan",
+   "normalized_catalog_id": "yutekitenmokuchawan",
    "volume_index": null,
-   "entity_key": "ext:大阪市立東洋陶磁美術館（住友グループ寄贈／安宅コレクション）:油滴天目 茶碗:作者不詳:0",
+   "entity_key": "osakashi:yutekitenmokuchawan",
    "designation": "national-treasure",
    "title": "油滴天目 茶碗",
    "volume_or_part": null,

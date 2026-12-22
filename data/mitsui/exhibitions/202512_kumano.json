@@ -474,10 +474,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "kumanogokouki",
+      "normalized_catalog_id": "kumanogokouki",
       "volume_index": null,
-      "entity_key": "ext:三井記念美術館:熊野御幸記:藤原定家:0",
+      "entity_key": "mitsui-bunko:kumanogokouki",
       "designation": "national-treasure",
       "title": "熊野御幸記",
       "volume_or_part": null,

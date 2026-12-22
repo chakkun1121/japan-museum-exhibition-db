@@ -294,10 +294,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "shinochawan",
+      "normalized_catalog_id": "shinochawan",
       "volume_index": null,
-      "entity_key": "ext:三井記念美術館:志野茶碗 銘卯花墻:作者不詳:0",
+      "entity_key": "mitsui-bunko:shinochawan",
       "designation": "national-treasure",
       "title": "志野茶碗 銘卯花墻",
       "volume_or_part": null,

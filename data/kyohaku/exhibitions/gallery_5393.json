@@ -147,10 +147,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "B甲678",
+      "normalized_catalog_id": "B甲678-49",
       "volume_index": 49,
-      "entity_key": "ext:京都国立博物館:大宝積経:作者不詳:49",
+      "entity_key": "kyohaku:B甲678-49",
       "designation": "none",
       "title": "大宝積経",
       "volume_or_part": "巻第四十九",

@@ -19,11 +19,13 @@
       "holder": "京都・高山寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:京都・高山寺蔵:華厳宗祖師絵伝 元暁絵 巻下:作者不詳:0",
-      "entity_key_hash": "fd8da8f5fbb8",
+      "entity_key": "kozanji:kegonshuusoshieden-7",
       "start_date": "2026-04-08",
       "end_date": "2026-04-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "kegonshuusoshieden",
+      "normalized_catalog_id": "kegonshuusoshieden-7",
+      "volume_index": null
     }
   ]
 }
