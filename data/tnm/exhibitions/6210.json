@@ -1,0 +1,91 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6210",
+  "exhibition_id": 6210,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2020-11-10",
+  "default_end_date": "2020-12-20",
+  "items": [
+    {
+      "designation": "important-cultural-property",
+      "title": "仏国国師（高峰顕日）像",
+      "count": "1幅",
+      "artist": "自賛",
+      "era": "鎌倉時代・14世紀",
+      "raw_note": null,
+      "holder": "栃木・雲巌寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:栃木・雲巌寺蔵:仏国国師(高峰顕日)像:自賛:0",
+      "entity_key_hash": "5c2c25df4930",
+      "start_date": "2020-11-10",
+      "end_date": "2020-12-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "仏応禅師（太平妙準）像",
+      "count": "1幅",
+      "artist": "大喜法忻賛",
+      "era": "南北朝時代・貞治2年(1363)",
+      "raw_note": null,
+      "holder": "栃木・雲巌寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:栃木・雲巌寺蔵:仏応禅師(太平妙準)像:大喜法忻賛:0",
+      "entity_key_hash": "44668d73cb72",
+      "start_date": "2020-11-10",
+      "end_date": "2020-12-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "書状",
+      "count": "1幅",
+      "artist": "大休正念筆",
+      "era": "鎌倉時代・13世紀",
+      "raw_note": null,
+      "holder": "松永安左エ門氏寄贈",
+      "raw_catalog_id": "B-2424",
+      "catalog_id": "B-2424",
+      "entity_key": "tnm:B-2424",
+      "start_date": "2020-11-10",
+      "end_date": "2020-12-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "法語",
+      "count": "1幅",
+      "artist": "夢窓疎石筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:法語:夢窓疎石筆:0",
+      "entity_key_hash": "c298ff76a782",
+      "start_date": "2020-11-10",
+      "end_date": "2020-12-20",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "商山四皓竹林七賢図屏風",
+      "count": "6曲1双",
+      "artist": "伝狩野元信筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-998",
+      "catalog_id": "A-998",
+      "entity_key": "tnm:A-998",
+      "start_date": "2020-11-10",
+      "end_date": "2020-12-20",
+      "date_overridden_by_note": false
+    }
+  ]
+}
