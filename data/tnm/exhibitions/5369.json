@@ -1,0 +1,43 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5369",
+  "exhibition_id": 5369,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2018-09-04",
+  "default_end_date": "2018-09-30",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "十六羅漢像（第一尊者）",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10946-1",
+      "catalog_id": "A-10946-1",
+      "entity_key": "tnm:A-10946-1",
+      "start_date": "2018-09-04",
+      "end_date": "2018-09-30",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "national-treasure",
+      "title": "十六羅漢像（第五尊者）",
+      "count": "1幅",
+      "artist": null,
+      "era": "平安時代・11世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10946-5",
+      "catalog_id": "A-10946-5",
+      "entity_key": "tnm:A-10946-5",
+      "start_date": "2018-09-04",
+      "end_date": "2018-09-30",
+      "date_overridden_by_note": false
+    }
+  ]
+}

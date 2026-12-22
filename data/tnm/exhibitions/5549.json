@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5549",
+  "exhibition_id": 5549,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2018-07-03",
+  "default_end_date": "2018-08-05",
+  "items": [
+    {
+      "designation": "none",
+      "title": "長恨歌図屏風",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12355",
+      "catalog_id": "A-12355",
+      "entity_key": "tnm:A-12355",
+      "start_date": "2018-07-03",
+      "end_date": "2018-08-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "狩野（伊川院）栄信筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": "植松嘉代子氏寄贈",
+      "raw_catalog_id": "A-11842",
+      "catalog_id": "A-11842",
+      "entity_key": "tnm:A-11842",
+      "start_date": "2018-07-03",
+      "end_date": "2018-08-05",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "宮女琴棋書画図屏風",
+      "count": "6曲1双",
+      "artist": "海北友松筆",
+      "era": "安土桃山～江戸時代・16～17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11188",
+      "catalog_id": "A-11188",
+      "entity_key": "tnm:A-11188",
+      "start_date": "2018-07-03",
+      "end_date": "2018-08-05",
+      "date_overridden_by_note": false
+    }
+  ]
+}

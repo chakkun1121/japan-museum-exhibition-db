@@ -1,0 +1,61 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5591",
+  "exhibition_id": 5591,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2019-01-02",
+  "default_end_date": "2019-02-03",
+  "items": [
+    {
+      "designation": "none",
+      "title": "富士山図屏風（左隻）",
+      "count": "6曲1隻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:富士山図屏風(左隻):筆者不詳:0",
+      "entity_key_hash": "76ec640b7947",
+      "start_date": "2019-01-02",
+      "end_date": "2019-02-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "紅白梅図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "東京・高林寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・高林寺蔵:紅白梅図屏風:筆者不詳:0",
+      "entity_key_hash": "dd2bdb49404f",
+      "start_date": "2019-01-02",
+      "end_date": "2019-02-03",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "松竹梅図屏風",
+      "count": "6曲1双",
+      "artist": "狩野常信筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": "京都・知恩院蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:京都・知恩院蔵:松竹梅図屏風:狩野常信筆:0",
+      "entity_key_hash": "f9c0699b20d6",
+      "start_date": "2019-01-02",
+      "end_date": "2019-02-03",
+      "date_overridden_by_note": false
+    }
+  ]
+}

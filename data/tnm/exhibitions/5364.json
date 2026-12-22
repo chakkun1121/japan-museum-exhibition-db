@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5364",
+  "exhibition_id": 5364,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2018-04-10",
+  "default_end_date": "2018-05-13",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "法華経（久能寺経） 方便品",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "静岡・鉄舟寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:静岡・鉄舟寺蔵:法華経(久能寺経) 方便品:作者不詳:0",
+      "entity_key_hash": "0ac0e9972d3e",
+      "start_date": "2018-04-10",
+      "end_date": "2018-05-13",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5745",
+  "exhibition_id": 5745,
+  "location": {
+    "hall": "法隆寺宝物館(法隆寺献納宝物)",
+    "hall_id": 16,
+    "room": "法隆寺宝物館 第6室"
+  },
+  "default_start_date": "2020-01-21",
+  "default_end_date": "2020-02-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "称讃浄土仏摂受経",
+      "count": "1巻",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-10",
+      "catalog_id": "N-10",
+      "entity_key": "tnm:N-10",
+      "start_date": "2020-01-21",
+      "end_date": "2020-02-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "梵網経 下巻",
+      "count": "1巻",
+      "artist": null,
+      "era": "平安時代・9世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-13-2",
+      "catalog_id": "N-13-2",
+      "entity_key": "tnm:N-13-2",
+      "start_date": "2020-01-21",
+      "end_date": "2020-02-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "双鳥円文木綿裂",
+      "count": "一括",
+      "artist": null,
+      "era": "飛鳥～奈良時代・7～8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-323",
+      "catalog_id": "N-323",
+      "entity_key": "tnm:N-323",
+      "start_date": "2020-01-21",
+      "end_date": "2020-02-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "双鳥円文木綿裂",
+      "count": "1枚",
+      "artist": "中央アジア 法隆寺伝来、柏木貨一郎旧蔵",
+      "era": "7～8世紀",
+      "raw_note": null,
+      "holder": "柴田芳明氏寄贈",
+      "raw_catalog_id": "TI-619",
+      "catalog_id": "TI-619",
+      "entity_key": "tnm:TI-619",
+      "start_date": "2020-01-21",
+      "end_date": "2020-02-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "緋氈",
+      "count": "1枚",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "N-54-5",
+      "catalog_id": "N-54-5",
+      "entity_key": "tnm:N-54-5",
+      "start_date": "2020-01-21",
+      "end_date": "2020-02-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}

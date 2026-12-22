@@ -1,0 +1,90 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5527",
+  "exhibition_id": 5527,
+  "location": {
+    "hall": "平成館（日本の考古・特別展）",
+    "hall_id": 10,
+    "room": "平成館 考古展示室"
+  },
+  "default_start_date": "2018-05-15",
+  "default_end_date": "2019-05-26",
+  "items": [
+    {
+      "designation": "none",
+      "title": "瓦経",
+      "count": "3枚",
+      "artist": "鳥取県倉吉市桜 大日寺経塚出土",
+      "era": "平安時代・延久3年(1071)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "J-36659",
+      "catalog_id": "J-36659",
+      "entity_key": "tnm:J-36659",
+      "start_date": "2018-05-15",
+      "end_date": "2019-05-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "瓦経",
+      "count": "1枚",
+      "artist": "岡山県倉敷市浅原 安養寺経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "岡山・安養寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:岡山・安養寺蔵:瓦経:岡山県倉敷市浅原 安養寺経塚出土:0",
+      "entity_key_hash": "c125b03ffd3c",
+      "start_date": "2018-05-15",
+      "end_date": "2019-05-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "如意輪観音像絵瓦",
+      "count": "1枚",
+      "artist": "岡山県倉敷市浅原 安養寺経塚出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": "岡山・安養寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:岡山・安養寺蔵:如意輪観音像絵瓦:岡山県倉敷市浅原 安養寺経塚出土:0",
+      "entity_key_hash": "c4a4fc5546fa",
+      "start_date": "2018-05-15",
+      "end_date": "2019-05-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "瓦経",
+      "count": "1枚",
+      "artist": "出土地不詳",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2096",
+      "catalog_id": "B-2096",
+      "entity_key": "tnm:B-2096",
+      "start_date": "2018-05-15",
+      "end_date": "2019-05-26",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "滑石経",
+      "count": "1個",
+      "artist": "伝福岡県筑後市若菜 若菜八幡宮出土",
+      "era": "平安時代・12世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2168",
+      "catalog_id": "B-2168",
+      "entity_key": "tnm:B-2168",
+      "start_date": "2018-05-15",
+      "end_date": "2019-05-26",
+      "date_overridden_by_note": false
+    }
+  ]
+}

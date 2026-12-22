@@ -1,0 +1,29 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5708",
+  "exhibition_id": 5708,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2019-04-09",
+  "default_end_date": "2019-05-12",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "羯磨金剛目録",
+      "count": "1巻",
+      "artist": "最澄筆",
+      "era": "平安時代・弘仁2年(811)",
+      "raw_note": null,
+      "holder": "滋賀・延暦寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:滋賀・延暦寺蔵:羯磨金剛目録:最澄筆:0",
+      "entity_key_hash": "cee27b37c91c",
+      "start_date": "2019-04-09",
+      "end_date": "2019-05-12",
+      "date_overridden_by_note": false
+    }
+  ]
+}

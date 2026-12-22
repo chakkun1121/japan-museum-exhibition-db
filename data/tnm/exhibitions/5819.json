@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5819",
+  "exhibition_id": 5819,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2020-02-04",
+  "default_end_date": "2020-03-15",
+  "items": [
+    {
+      "designation": "none",
+      "title": "月梅図",
+      "count": "1幅",
+      "artist": "柴庵筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1150",
+      "catalog_id": "A-1150",
+      "entity_key": "tnm:A-1150",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "渡唐天神図",
+      "count": "1幅",
+      "artist": "天隠龍澤賛",
+      "era": "室町時代・明応5年(1496)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11902",
+      "catalog_id": "A-11902",
+      "entity_key": "tnm:A-11902",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一行書「諸悪莫作衆善奉行」",
+      "count": "1幅",
+      "artist": "大林宗套筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2901",
+      "catalog_id": "B-2901",
+      "entity_key": "tnm:B-2901",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "七言絶句",
+      "count": "1幅",
+      "artist": "策彦周良筆",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-3208",
+      "catalog_id": "B-3208",
+      "entity_key": "tnm:B-3208",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-15",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "「秀峰」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-209",
+      "catalog_id": "A-209",
+      "entity_key": "tnm:A-209",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-15",
+      "date_overridden_by_note": false
+    }
+  ]
+}

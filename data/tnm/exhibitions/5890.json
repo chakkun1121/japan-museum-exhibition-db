@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5890",
+  "exhibition_id": 5890,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2019-09-03",
+  "default_end_date": "2019-10-06",
+  "items": [
+    {
+      "designation": "none",
+      "title": "扇面散屏風（左隻）",
+      "count": "6曲1隻",
+      "artist": "伝俵屋宗達筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "（6曲1双の内）",
+      "holder": "山本達郎氏寄贈",
+      "raw_catalog_id": "A-12329-2",
+      "catalog_id": "A-12329-2",
+      "entity_key": "tnm:A-12329-2",
+      "start_date": "2019-09-03",
+      "end_date": "2019-10-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "網干図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1420",
+      "catalog_id": "A-1420",
+      "entity_key": "tnm:A-1420",
+      "start_date": "2019-09-03",
+      "end_date": "2019-10-06",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "武蔵野図屏風",
+      "count": "6曲1双",
+      "artist": "筆者不詳",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1423",
+      "catalog_id": "A-1423",
+      "entity_key": "tnm:A-1423",
+      "start_date": "2019-09-03",
+      "end_date": "2019-10-06",
+      "date_overridden_by_note": false
+    }
+  ]
+}

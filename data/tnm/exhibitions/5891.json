@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=5891",
+  "exhibition_id": 5891,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2019-10-08",
+  "default_end_date": "2019-11-24",
+  "items": [
+    {
+      "designation": "none",
+      "title": "桃源仙境図屏風（左隻）",
+      "count": "6曲1隻",
+      "artist": "福田半香筆",
+      "era": "江戸時代・安政2年(1855)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12448-2",
+      "catalog_id": "A-12448-2",
+      "entity_key": "tnm:A-12448-2",
+      "start_date": "2019-10-08",
+      "end_date": "2019-11-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "山野行楽図屏風",
+      "count": "6曲1双",
+      "artist": "与謝蕪村筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11114",
+      "catalog_id": "A-11114",
+      "entity_key": "tnm:A-11114",
+      "start_date": "2019-10-08",
+      "end_date": "2019-11-24",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "呉春筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12371",
+      "catalog_id": "A-12371",
+      "entity_key": "tnm:A-12371",
+      "start_date": "2019-10-08",
+      "end_date": "2019-11-24",
+      "date_overridden_by_note": false
+    }
+  ]
+}
