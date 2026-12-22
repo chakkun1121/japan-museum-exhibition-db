@@ -1,0 +1,88 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=6996",
+  "exhibition_id": 6996,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 3室"
+  },
+  "default_start_date": "2022-06-07",
+  "default_end_date": "2022-07-18",
+  "items": [
+    {
+      "designation": "none",
+      "title": "雨中山水図",
+      "count": "1幅",
+      "artist": "愚谿右慧筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11145",
+      "catalog_id": "A-11145",
+      "entity_key": "tnm:A-11145",
+      "start_date": "2022-06-07",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "芭蕉夜雨図",
+      "count": "1幅",
+      "artist": "太白真玄等十四名賛",
+      "era": "室町時代・応永17年(1410)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12094",
+      "catalog_id": "A-12094",
+      "entity_key": "tnm:A-12094",
+      "start_date": "2022-06-07",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "偈頌",
+      "count": "1幅",
+      "artist": "天隠龍沢筆",
+      "era": "室町時代・15世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "B-2978",
+      "catalog_id": "B-2978",
+      "entity_key": "tnm:B-2978",
+      "start_date": "2022-06-07",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "一行書「東閣涼如水」",
+      "count": "1幅",
+      "artist": "雪村友梅筆",
+      "era": "南北朝時代・14世紀",
+      "raw_note": null,
+      "holder": "小泉勇太郎氏寄贈",
+      "raw_catalog_id": "B-1235",
+      "catalog_id": "B-1235",
+      "entity_key": "tnm:B-1235",
+      "start_date": "2022-06-07",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "山水図屏風",
+      "count": "6曲1双",
+      "artist": "「秀峰」印",
+      "era": "室町時代・16世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-209",
+      "catalog_id": "A-209",
+      "entity_key": "tnm:A-209",
+      "start_date": "2022-06-07",
+      "end_date": "2022-07-18",
+      "date_overridden_by_note": false
+    }
+  ]
+}

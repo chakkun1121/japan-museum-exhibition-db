@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8128",
+  "exhibition_id": 8128,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2025-04-08",
+  "default_end_date": "2025-05-25",
+  "items": [
+    {
+      "designation": "none",
+      "title": "朝顔狗子図杉戸",
+      "count": "2枚",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・天明4年(1784)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-12124",
+      "catalog_id": "A-12124",
+      "entity_key": "tnm:A-12124",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図屏風",
+      "count": "6曲1双",
+      "artist": "佚山黙隠筆",
+      "era": "江戸時代・宝暦14年(1764)",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-880",
+      "catalog_id": "A-880",
+      "entity_key": "tnm:A-880",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "龍虎図屏風",
+      "count": "6曲1双",
+      "artist": "狩野〈栄川院〉典信筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1011",
+      "catalog_id": "A-1011",
+      "entity_key": "tnm:A-1011",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-25",
+      "date_overridden_by_note": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8131",
+  "exhibition_id": 8131,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 7室"
+  },
+  "default_start_date": "2025-08-26",
+  "default_end_date": "2025-10-13",
+  "items": [
+    {
+      "designation": "none",
+      "title": "富士山草花図扇面散屏風",
+      "count": "2曲1隻",
+      "artist": "酒井鶯蒲筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1052",
+      "catalog_id": "A-1052",
+      "entity_key": "tnm:A-1052",
+      "start_date": "2025-08-26",
+      "end_date": "2025-10-13",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "秋冬山水図屏風",
+      "count": "6曲1双",
+      "artist": "円山応挙筆",
+      "era": "江戸時代・18世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-1035",
+      "catalog_id": "A-1035",
+      "entity_key": "tnm:A-1035",
+      "start_date": "2025-08-26",
+      "end_date": "2025-10-13",
+      "date_overridden_by_note": false
+    },
+    {
+      "designation": "none",
+      "title": "鹿図屏風",
+      "count": "6曲1双",
+      "artist": "柴田義董筆",
+      "era": "江戸時代・19世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-10406",
+      "catalog_id": "A-10406",
+      "entity_key": "tnm:A-10406",
+      "start_date": "2025-08-26",
+      "end_date": "2025-10-13",
+      "date_overridden_by_note": false
+    }
+  ]
+}

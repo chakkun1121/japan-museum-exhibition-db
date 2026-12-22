@@ -1,0 +1,28 @@
+{
+  "source": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8208",
+  "exhibition_id": 8208,
+  "location": {
+    "hall": "本館（日本ギャラリー）",
+    "hall_id": 12,
+    "room": "本館 2室"
+  },
+  "default_start_date": "2025-07-23",
+  "default_end_date": "2025-08-17",
+  "items": [
+    {
+      "designation": "national-treasure",
+      "title": "納涼図屏風",
+      "count": "2曲1隻",
+      "artist": "久隅守景筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": null,
+      "holder": null,
+      "raw_catalog_id": "A-11878",
+      "catalog_id": "A-11878",
+      "entity_key": "tnm:A-11878",
+      "start_date": "2025-07-23",
+      "end_date": "2025-08-17",
+      "date_overridden_by_note": false
+    }
+  ]
+}
