@@ -18,14 +18,12 @@
       "raw_note": null,
       "holder": "京都・教王護国寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": "kaifumakiekesabako",
-      "entity_key": "toji:kaifumakiekesabako",
+      "catalog_id": null,
+      "entity_key": "ext:京都・教王護国寺蔵:海賦蒔絵袈裟箱:作者不詳:0",
+      "entity_key_hash": "b633d3553ae6",
       "start_date": "2026-04-08",
       "end_date": "2026-05-24",
-      "date_overridden_by_note": false,
-      "base_catalog_id": "kaifumakiekesabako",
-      "normalized_catalog_id": "kaifumakiekesabako",
-      "volume_index": null
+      "date_overridden_by_note": false
     },
     {
       "designation": "important-cultural-property",
