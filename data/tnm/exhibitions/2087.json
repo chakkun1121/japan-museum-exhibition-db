@@ -129,7 +129,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:中国真景図巻:伝雪舟等楊筆:0",
       "entity_key_hash": "b512832209b7",
-      "start_date": "2008-07-08",
+      "start_date": "2008-07-15",
       "end_date": "2008-08-17",
       "date_overridden_by_note": true
     },
@@ -144,7 +144,7 @@
       "raw_catalog_id": "A-52-72",
       "catalog_id": "A-52-72",
       "entity_key": "tnm:A-52-72",
-      "start_date": "2008-07-08",
+      "start_date": "2008-07-15",
       "end_date": "2008-08-17",
       "date_overridden_by_note": true
     },
@@ -159,7 +159,7 @@
       "raw_catalog_id": "A-52-52",
       "catalog_id": "A-52-52",
       "entity_key": "tnm:A-52-52",
-      "start_date": "2008-07-08",
+      "start_date": "2008-07-15",
       "end_date": "2008-08-17",
       "date_overridden_by_note": true
     },

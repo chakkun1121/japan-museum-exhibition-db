@@ -260,7 +260,7 @@
       "raw_catalog_id": "N-50-1",
       "catalog_id": "N-50-1",
       "entity_key": "tnm:N-50-1",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -275,7 +275,7 @@
       "raw_catalog_id": "N-51-1",
       "catalog_id": "N-51-1",
       "entity_key": "tnm:N-51-1",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -290,7 +290,7 @@
       "raw_catalog_id": "N-51-2",
       "catalog_id": "N-51-2",
       "entity_key": "tnm:N-51-2",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -305,7 +305,7 @@
       "raw_catalog_id": "N-49-1",
       "catalog_id": "N-49-1",
       "entity_key": "tnm:N-49-1",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -320,7 +320,7 @@
       "raw_catalog_id": "N-32",
       "catalog_id": "N-32",
       "entity_key": "tnm:N-32",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -335,7 +335,7 @@
       "raw_catalog_id": "N-32-付属-3",
       "catalog_id": "N-32-付属-3",
       "entity_key": "tnm:N-32-付属-3",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -350,7 +350,7 @@
       "raw_catalog_id": "N-45-2",
       "catalog_id": "N-45-2",
       "entity_key": "tnm:N-45-2",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -365,7 +365,7 @@
       "raw_catalog_id": "N-46-2",
       "catalog_id": "N-46-2",
       "entity_key": "tnm:N-46-2",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -380,7 +380,7 @@
       "raw_catalog_id": "N-46-3",
       "catalog_id": "N-46-3",
       "entity_key": "tnm:N-46-3",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     },
@@ -395,7 +395,7 @@
       "raw_catalog_id": "N-46-5",
       "catalog_id": "N-46-5",
       "entity_key": "tnm:N-46-5",
-      "start_date": "2004-08-03",
+      "start_date": "2004-08-31",
       "end_date": "2004-09-26",
       "date_overridden_by_note": true
     }

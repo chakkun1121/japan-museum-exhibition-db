@@ -246,11 +246,12 @@ def parse_default_period(info_text: str) -> tuple[dt.date | None, dt.date | None
     return None, None
 
 
-# 備考内の日付。年は省略可能（省略時は基準日に最も近い年を採用する）。
-_D = r"(?:(\d{4})年)?\s*(\d{1,2})(?:月|/)\s*(\d{1,2})日?"
-_RANGE_RE = re.compile(_D + r"\s*[～〜~]\s*" + _D)
-_START_ONLY_RE = re.compile(_D + r"\s*[～〜~]")
-_END_ONLY_RE = re.compile(r"[～〜~]\s*" + _D)
+# 備考内の日付。年は省略可能（省略時は基準日に最も近い年を採用する）。曜日の括弧は読み飛ばす。
+_D = r"(?:(?<!\d)(\d{4})[年/]\s*)?(?<!\d)(\d{1,2})(?:月|/)\s*(\d{1,2})日?(?:\s*\([月火水木金土日祝・]+\))?"
+_INTERVAL_RE = re.compile(rf"(?:{_D})?\s*[～〜~]\s*(?:{_D})?")
+# 直後にこれが続く期間は、展示していない期間（貸与・取り下げ・パネル展示への差し替え）
+_NOT_SHOWN_RE = re.compile(
+    r"\s*(?:まで|の間|は)?[、\s]*(?:一時)?(?:貸与|取り下げ|展示(?:しておりません|していません|されません)|パネル)")
 
 
 def _resolve(year: str | None, month: str, day: str, ref: dt.date) -> dt.date | None:
@@ -265,47 +266,73 @@ def _resolve(year: str | None, month: str, day: str, ref: dt.date) -> dt.date | 
         return None
 
 
-def apply_note_dates(
+def note_periods(
     raw_note: str | None,
     default_start: dt.date | None,
     default_end: dt.date | None,
-) -> dict:
-    """備考欄の日付で個別会期を上書きする。
+) -> list[dict]:
+    """備考欄の日付から個別の展示期間を作る。展示期間が分かれていれば複数件を返す。
 
     - 「A～B」: 開始・終了の両方を上書き
     - 「A～」: 開始のみ上書き（終了は既定値のまま）
     - 「～B」: 終了のみ上書き（開始は既定値のまま）
+    - 「～B、C～」のように複数あれば、それぞれを1件にする（重なる・連続するものはまとめる）
+    開始が終了より後になる期間は使わない。使える期間が無ければ既定の会期。
+    「展示しておりません」「取り下げ」などの期間は除く（全期間が除かれれば空のリスト）。
+    ただし、除く期間の中に収まる展示期間が明記されていれば、それは残す（別の展示室で展示など）。
     上書きした場合は date_overridden_by_note=True。
     """
-    start, end = default_start, default_end
-    overridden = False
     note = normalize_text(raw_note or "")
     ref_start = default_start or dt.date.today()
     ref_end = default_end or ref_start
+    found: list[tuple[dt.date, dt.date]] = []
+    hidden: list[tuple[dt.date, dt.date]] = []
+    for m in _INTERVAL_RE.finditer(note):
+        if not (m.group(2) or m.group(5)):
+            continue
+        start = _resolve(m.group(1), m.group(2), m.group(3), ref_start) if m.group(2) else default_start
+        end = _resolve(m.group(4), m.group(5), m.group(6), ref_end) if m.group(5) else default_end
+        if not start or not end:
+            continue
+        if end < start and m.group(2) and m.group(5):
+            # 年またぎ、または出典の年の誤記（「2008年12月～2008年3月」）。開始より後の最初の月日にする
+            later = [_resolve(str(start.year + k), m.group(5), m.group(6), ref_end) for k in (0, 1)]
+            end = next((d for d in later if d and d >= start), end)
+            if m.group(4) and default_end and start <= default_end < end:
+                end = default_end
+        if start <= end:
+            (hidden if _NOT_SHOWN_RE.match(note, m.end()) else found).append((start, end))
 
-    m = _RANGE_RE.search(note)
-    if m:
-        s = _resolve(m.group(1), m.group(2), m.group(3), ref_start)
-        e = _resolve(m.group(4), m.group(5), m.group(6), ref_end)
-        if s and e:
-            start, end, overridden = s, e, True
-    else:
-        m = _START_ONLY_RE.search(note)
-        if m:
-            s = _resolve(m.group(1), m.group(2), m.group(3), ref_start)
-            if s:
-                start, overridden = s, True
-        m = _END_ONLY_RE.search(note)
-        if m:
-            e = _resolve(m.group(1), m.group(2), m.group(3), ref_end)
-            if e:
-                end, overridden = e, True
+    merged: list[tuple[dt.date, dt.date]] = []
+    for start, end in sorted(found):
+        if merged and start <= merged[-1][1] + dt.timedelta(days=1):
+            merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+        else:
+            merged.append((start, end))
 
-    return {
-        "start_date": start.isoformat() if start else None,
-        "end_date": end.isoformat() if end else None,
-        "date_overridden_by_note": overridden,
-    }
+    overridden = bool(merged or hidden)
+    periods = merged or [(default_start, default_end)]
+    for off_start, off_end in hidden:
+        rest = []
+        for start, end in periods:
+            if not start or not end or end < off_start or start > off_end or (
+                    merged and off_start <= start and end <= off_end):
+                rest.append((start, end))
+                continue
+            if start < off_start:
+                rest.append((start, off_start - dt.timedelta(days=1)))
+            if end > off_end:
+                rest.append((off_end + dt.timedelta(days=1), end))
+        periods = rest
+
+    return [
+        {
+            "start_date": start.isoformat() if start else None,
+            "end_date": end.isoformat() if end else None,
+            "date_overridden_by_note": overridden,
+        }
+        for start, end in periods
+    ]
 
 
 # ---------------------------------------------------------------------------
@@ -471,10 +498,12 @@ def scrape_item(item_id: int) -> dict:
 
 def build_exhibition(item_id: int, page: str) -> dict:
     default_start, default_end = parse_default_period(parse_period_text(page))
-    works = parse_items(page)
-    for w in works:
-        w.update(apply_note_dates(w.get("raw_note"), default_start, default_end))
-        # 備考欄は再パース検証用に無加工で残す（raw_note）
+    # 備考欄は再パース検証用に無加工で残す（raw_note）。展示期間が分かれる作品は期間ごとに1件。
+    works = [
+        {**w, **period}
+        for w in parse_items(page)
+        for period in note_periods(w.get("raw_note"), default_start, default_end)
+    ]
     return {
         "source": item_url(item_id),
         "exhibition_id": item_id,

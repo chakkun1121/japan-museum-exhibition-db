@@ -158,6 +158,21 @@
       "start_date": "2006-04-25",
       "end_date": "2006-05-28",
       "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "能狂言絵巻（下巻） 《葵上》",
+      "count": "1巻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "狂言絵巻(下巻)のうち、「葵上」上の面を2006/4/25～5/28、「葵上」下の面を2006/5/30～6/25まで展示",
+      "holder": null,
+      "raw_catalog_id": "A-10185",
+      "catalog_id": "A-10185",
+      "entity_key": "tnm:A-10185",
+      "start_date": "2006-05-30",
+      "end_date": "2006-06-25",
+      "date_overridden_by_note": true
     }
   ]
 }

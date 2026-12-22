@@ -36,8 +36,8 @@
       "catalog_id": "A-12353-1",
       "entity_key": "tnm:A-12353-1",
       "start_date": "2024-01-02",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -51,8 +51,8 @@
       "catalog_id": "B-3554",
       "entity_key": "tnm:B-3554",
       "start_date": "2024-01-02",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -97,8 +97,8 @@
       "entity_key": "ext:和歌山・丹生都比売(にうつひめ)神社蔵蔵:銀銅蛭巻太刀:作者不詳:0",
       "entity_key_hash": "0ad746ec4cf9",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -112,8 +112,8 @@
       "catalog_id": "F-19878-1",
       "entity_key": "tnm:F-19878-1",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -157,8 +157,8 @@
       "catalog_id": "F-20016-1",
       "entity_key": "tnm:F-20016-1",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -172,8 +172,8 @@
       "catalog_id": "F-20016-2",
       "entity_key": "tnm:F-20016-2",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -217,8 +217,8 @@
       "catalog_id": "F-17220-2",
       "entity_key": "tnm:F-17220-2",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -232,8 +232,8 @@
       "catalog_id": "F-19786",
       "entity_key": "tnm:F-19786",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -278,8 +278,8 @@
       "entity_key": "ext:鳥取・大神山神社蔵:短刀:長船兼光:0",
       "entity_key_hash": "4eabdd4d21a7",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "important-cultural-property",
@@ -294,8 +294,8 @@
       "entity_key": "ext:鳥取・大神山神社蔵:金熨斗付合口(重要文化財 短刀 長船兼光の拵):作者不詳:0",
       "entity_key_hash": "b139730edbca",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "important-art-object",
@@ -339,8 +339,8 @@
       "catalog_id": "F-19797-505",
       "entity_key": "tnm:F-19797-505",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -354,8 +354,8 @@
       "catalog_id": "F-15921",
       "entity_key": "tnm:F-15921",
       "start_date": "2024-01-02",
-      "end_date": "2023-10-29",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "important-cultural-property",
@@ -507,8 +507,8 @@
       "catalog_id": "I-4070",
       "entity_key": "tnm:I-4070",
       "start_date": "2024-01-02",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -552,8 +552,8 @@
       "catalog_id": "H-3763-2",
       "entity_key": "tnm:H-3763-2",
       "start_date": "2024-01-02",
-      "end_date": "2023-11-26",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",

@@ -207,6 +207,21 @@
     },
     {
       "designation": "none",
+      "title": "一行書「松色千年老」",
+      "count": "1幅",
+      "artist": "清巌宗渭筆･松花堂昭乗画",
+      "era": "江戸時代・17世紀",
+      "raw_note": "2014年12月9日～12月23日、2015年1月14日～",
+      "holder": "広田松繁氏寄贈",
+      "raw_catalog_id": "B-2903",
+      "catalog_id": "B-2903",
+      "entity_key": "tnm:B-2903",
+      "start_date": "2015-01-14",
+      "end_date": "2015-01-25",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
       "title": "七言絶句「峯松」",
       "count": "1幅",
       "artist": "一休宗純筆",

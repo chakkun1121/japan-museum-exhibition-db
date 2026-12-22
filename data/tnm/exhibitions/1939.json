@@ -186,7 +186,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:打掛 白綸子地桃樹曲水の宴模様:作者不詳:0",
       "entity_key_hash": "229e378a352a",
-      "start_date": "2008-01-16",
+      "start_date": "2008-02-19",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -201,7 +201,7 @@
       "raw_catalog_id": "I-1390,1394",
       "catalog_id": "I-1390",
       "entity_key": "tnm:I-1390",
-      "start_date": "2008-01-16",
+      "start_date": "2008-02-19",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -216,7 +216,7 @@
       "raw_catalog_id": "I-1390,1394",
       "catalog_id": "I-1394",
       "entity_key": "tnm:I-1394",
-      "start_date": "2008-01-16",
+      "start_date": "2008-02-19",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -231,7 +231,7 @@
       "raw_catalog_id": "I-1516,1914,1919",
       "catalog_id": "I-1516",
       "entity_key": "tnm:I-1516",
-      "start_date": "2008-01-16",
+      "start_date": "2008-02-19",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -246,7 +246,7 @@
       "raw_catalog_id": "I-1516,1914,1919",
       "catalog_id": "I-1914",
       "entity_key": "tnm:I-1914",
-      "start_date": "2008-01-16",
+      "start_date": "2008-02-19",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -261,7 +261,7 @@
       "raw_catalog_id": "I-1516,1914,1919",
       "catalog_id": "I-1919",
       "entity_key": "tnm:I-1919",
-      "start_date": "2008-01-16",
+      "start_date": "2008-02-19",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -351,7 +351,7 @@
       "raw_catalog_id": "E-13005",
       "catalog_id": "E-13005",
       "entity_key": "tnm:E-13005",
-      "start_date": "2008-01-16",
+      "start_date": "2008-01-29",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -741,7 +741,7 @@
       "raw_catalog_id": "E-18418",
       "catalog_id": "E-18418",
       "entity_key": "tnm:E-18418",
-      "start_date": "2008-01-16",
+      "start_date": "2008-03-18",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -756,7 +756,7 @@
       "raw_catalog_id": "E-18075",
       "catalog_id": "E-18075",
       "entity_key": "tnm:E-18075",
-      "start_date": "2008-01-16",
+      "start_date": "2008-03-18",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     },
@@ -771,7 +771,7 @@
       "raw_catalog_id": "E-18140",
       "catalog_id": "E-18140",
       "entity_key": "tnm:E-18140",
-      "start_date": "2008-01-16",
+      "start_date": "2008-03-18",
       "end_date": "2008-04-20",
       "date_overridden_by_note": true
     }

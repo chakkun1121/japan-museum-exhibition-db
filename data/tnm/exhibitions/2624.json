@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-9708",
       "catalog_id": "A-9708",
       "entity_key": "tnm:A-9708",
-      "start_date": "2010-08-31",
+      "start_date": "2010-10-05",
       "end_date": "2010-11-14",
       "date_overridden_by_note": true
     },
@@ -82,7 +82,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:古田織部筆:0",
       "entity_key_hash": "d35eda3e649a",
-      "start_date": "2010-08-31",
+      "start_date": "2010-10-05",
       "end_date": "2010-11-14",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "raw_catalog_id": "A-9425",
       "catalog_id": "A-9425",
       "entity_key": "tnm:A-9425",
-      "start_date": "2010-08-31",
+      "start_date": "2010-11-16",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -113,7 +113,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:島津家久筆:0",
       "entity_key_hash": "9093ece55097",
-      "start_date": "2010-08-31",
+      "start_date": "2010-11-16",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -402,7 +402,7 @@
       "raw_catalog_id": "I-4130",
       "catalog_id": "I-4130",
       "entity_key": "tnm:I-4130",
-      "start_date": "2010-08-31",
+      "start_date": "2010-10-26",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -417,7 +417,7 @@
       "raw_catalog_id": "F-16113",
       "catalog_id": "F-16113",
       "entity_key": "tnm:F-16113",
-      "start_date": "2010-08-31",
+      "start_date": "2010-10-26",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },

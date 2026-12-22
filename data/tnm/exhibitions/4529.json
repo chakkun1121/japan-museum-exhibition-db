@@ -1118,8 +1118,23 @@
       "raw_catalog_id": "J-39135",
       "catalog_id": "J-39135",
       "entity_key": "tnm:J-39135",
-      "start_date": "2016-03-15",
+      "start_date": "2015-10-14",
       "end_date": "2015-11-23",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "花形環頭飾金象嵌銘大刀",
+      "count": "1本",
+      "artist": "奈良県天理市檪本町東大寺山北高塚 東大寺山古墳出土",
+      "era": "古墳時代・4世紀（刀身＝中国製・2世紀）",
+      "raw_note": "～2015年11月23日、2016年3月15日～",
+      "holder": null,
+      "raw_catalog_id": "J-39135",
+      "catalog_id": "J-39135",
+      "entity_key": "tnm:J-39135",
+      "start_date": "2016-03-15",
+      "end_date": "2016-06-12",
       "date_overridden_by_note": true
     }
   ]

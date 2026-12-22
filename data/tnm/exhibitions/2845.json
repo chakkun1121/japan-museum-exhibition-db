@@ -37,7 +37,7 @@
       "catalog_id": null,
       "entity_key": "ext:東京・三井記念美術館蔵:孟法師碑:ちょ遂良筆:0",
       "entity_key_hash": "1ac22e45eaf1",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -423,7 +423,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:定武蘭亭序(犬養本):王羲之筆:0",
       "entity_key_hash": "636314678f80",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -439,7 +439,7 @@
       "catalog_id": null,
       "entity_key": "ext:台東区立書道博物館蔵:定武蘭亭序(韓珠船本):王羲之筆:0",
       "entity_key_hash": "1a141e008815",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -454,7 +454,7 @@
       "raw_catalog_id": "TB-1350",
       "catalog_id": "TB-1350",
       "entity_key": "tnm:TB-1350",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -469,7 +469,7 @@
       "raw_catalog_id": "TB-1422",
       "catalog_id": "TB-1422",
       "entity_key": "tnm:TB-1422",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -485,7 +485,7 @@
       "catalog_id": null,
       "entity_key": "ext:京都国立博物館蔵:定武蘭亭序(游丞相蔵玉泉本):王羲之筆:0",
       "entity_key_hash": "78d9a53a7071",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -500,7 +500,7 @@
       "raw_catalog_id": "TB-1632",
       "catalog_id": "TB-1632",
       "entity_key": "tnm:TB-1632",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -516,7 +516,7 @@
       "catalog_id": null,
       "entity_key": "ext:台東区立書道博物館蔵:十七帖(王穉登本):王羲之筆:0",
       "entity_key_hash": "772a5b610bfa",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -532,7 +532,7 @@
       "catalog_id": null,
       "entity_key": "ext:台東区立書道博物館蔵:十七帖(欠十七行本):王羲之筆:0",
       "entity_key_hash": "3951d9b87cd3",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -548,7 +548,7 @@
       "catalog_id": null,
       "entity_key": "ext:京都国立博物館蔵:十七帖(上野本):王羲之筆:0",
       "entity_key_hash": "6c14b2b697c1",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -563,7 +563,7 @@
       "raw_catalog_id": "TB-1379",
       "catalog_id": "TB-1379",
       "entity_key": "tnm:TB-1379",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -579,7 +579,7 @@
       "catalog_id": null,
       "entity_key": "ext:台東区立書道博物館蔵:真賞斎帖(火前本):華夏編:0",
       "entity_key_hash": "16f2e2d35961",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -595,7 +595,7 @@
       "catalog_id": null,
       "entity_key": "ext:台東区立書道博物館蔵:真賞斎帖(火後本):華夏編:0",
       "entity_key_hash": "ff65a4a19b62",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -610,7 +610,7 @@
       "raw_catalog_id": "TB-1382",
       "catalog_id": "TB-1382",
       "entity_key": "tnm:TB-1382",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -625,7 +625,7 @@
       "raw_catalog_id": "TB-1383",
       "catalog_id": "TB-1383",
       "entity_key": "tnm:TB-1383",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     },
@@ -640,7 +640,7 @@
       "raw_catalog_id": "TB-1380",
       "catalog_id": "TB-1380",
       "entity_key": "tnm:TB-1380",
-      "start_date": "2011-03-15",
+      "start_date": "2011-04-19",
       "end_date": "2011-05-15",
       "date_overridden_by_note": true
     }

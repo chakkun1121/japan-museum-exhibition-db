@@ -43,6 +43,22 @@
     },
     {
       "designation": "none",
+      "title": "木胎漆器（複製）",
+      "count": "1個",
+      "artist": "原品＝高知県土佐市 居徳遺跡出土",
+      "era": "原品＝縄文時代(晩期)・前1000～前400年",
+      "raw_note": "2015年12月1日～12月23日、2016年2月2日～3月6日",
+      "holder": "高知県立埋蔵文化財センター蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:高知県立埋蔵文化財センター蔵:木胎漆器(複製):原品=高知県土佐市 居徳遺跡出土:0",
+      "entity_key_hash": "183a400af708",
+      "start_date": "2016-02-02",
+      "end_date": "2016-03-06",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
       "title": "土偶",
       "count": "1個",
       "artist": "高知県土佐市 居徳遺跡出土",

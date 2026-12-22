@@ -20,8 +20,23 @@
       "raw_catalog_id": "N-280",
       "catalog_id": "N-280",
       "entity_key": "tnm:N-280",
-      "start_date": "2026-01-01",
+      "start_date": "2025-04-22",
       "end_date": "2025-09-15",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "national-treasure",
+      "title": "鵲尾形柄香炉",
+      "count": "1柄",
+      "artist": "朝鮮半島または日本",
+      "era": "三国時代または飛鳥時代・6～7世紀",
+      "raw_note": "[展示期間：～2025年9月15日、2026年1月1日～]",
+      "holder": null,
+      "raw_catalog_id": "N-280",
+      "catalog_id": "N-280",
+      "entity_key": "tnm:N-280",
+      "start_date": "2026-01-01",
+      "end_date": "2026-04-19",
       "date_overridden_by_note": true
     },
     {
@@ -410,8 +425,23 @@
       "raw_catalog_id": "N-291",
       "catalog_id": "N-291",
       "entity_key": "tnm:N-291",
-      "start_date": "2026-01-01",
+      "start_date": "2025-04-22",
       "end_date": "2025-09-07",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "金山寺香炉",
+      "count": "1基",
+      "artist": "朝鮮半島",
+      "era": "高麗時代・大定18年(1178)",
+      "raw_note": "[展示期間：～2025年9月7日、2026年1月1日～]",
+      "holder": null,
+      "raw_catalog_id": "N-291",
+      "catalog_id": "N-291",
+      "entity_key": "tnm:N-291",
+      "start_date": "2026-01-01",
+      "end_date": "2026-04-19",
       "date_overridden_by_note": true
     },
     {
@@ -680,8 +710,23 @@
       "raw_catalog_id": "N-255",
       "catalog_id": "N-255",
       "entity_key": "tnm:N-255",
-      "start_date": "2026-01-01",
+      "start_date": "2025-04-22",
       "end_date": "2025-09-07",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "脚付鋺",
+      "count": "1合",
+      "artist": "朝鮮半島または日本",
+      "era": "三国時代または飛鳥時代・6～7世紀",
+      "raw_note": "[展示期間：～2025年9月7日、2026年1月1日～]",
+      "holder": null,
+      "raw_catalog_id": "N-255",
+      "catalog_id": "N-255",
+      "entity_key": "tnm:N-255",
+      "start_date": "2026-01-01",
+      "end_date": "2026-04-19",
       "date_overridden_by_note": true
     },
     {

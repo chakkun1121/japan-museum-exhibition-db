@@ -215,7 +215,7 @@
       "raw_catalog_id": "I-1170",
       "catalog_id": "I-1170",
       "entity_key": "tnm:I-1170",
-      "start_date": "2006-07-04",
+      "start_date": "2006-08-29",
       "end_date": "2006-10-09",
       "date_overridden_by_note": true
     },
@@ -230,7 +230,7 @@
       "raw_catalog_id": "I-3615",
       "catalog_id": "I-3615",
       "entity_key": "tnm:I-3615",
-      "start_date": "2006-07-04",
+      "start_date": "2006-08-29",
       "end_date": "2006-10-09",
       "date_overridden_by_note": true
     },
@@ -246,7 +246,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:掛下帯 鬱金繻子地二引輪違に蝶藤牡丹菊模様:作者不詳:0",
       "entity_key_hash": "3fb9256c6580",
-      "start_date": "2006-07-04",
+      "start_date": "2006-08-29",
       "end_date": "2006-10-09",
       "date_overridden_by_note": true
     },

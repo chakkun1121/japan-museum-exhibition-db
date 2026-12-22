@@ -125,7 +125,7 @@
       "raw_catalog_id": "I-2901",
       "catalog_id": "I-2901",
       "entity_key": "tnm:I-2901",
-      "start_date": "2010-02-09",
+      "start_date": "2010-03-09",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -140,7 +140,7 @@
       "raw_catalog_id": "I-1278",
       "catalog_id": "I-1278",
       "entity_key": "tnm:I-1278",
-      "start_date": "2010-02-09",
+      "start_date": "2010-03-09",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -156,7 +156,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:打掛 紅縮緬地松桜八橋模様:作者不詳:0",
       "entity_key_hash": "e0f498f01945",
-      "start_date": "2010-02-09",
+      "start_date": "2010-03-09",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -172,7 +172,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:掛下帯 鬱金繻子地二引輪違蝶藤牡丹菊模様:作者不詳:0",
       "entity_key_hash": "ba661efe0dc0",
-      "start_date": "2010-02-09",
+      "start_date": "2010-03-09",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -262,7 +262,7 @@
       "raw_catalog_id": "G-899",
       "catalog_id": "G-899",
       "entity_key": "tnm:G-899",
-      "start_date": "2010-02-09",
+      "start_date": "2010-03-30",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -413,7 +413,7 @@
       "raw_catalog_id": "G-913",
       "catalog_id": "G-913",
       "entity_key": "tnm:G-913",
-      "start_date": "2010-02-09",
+      "start_date": "2010-03-16",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },

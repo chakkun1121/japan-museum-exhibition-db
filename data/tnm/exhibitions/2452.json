@@ -53,7 +53,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:紫薇瓜子図:趙之謙筆:0",
       "entity_key_hash": "32fdac606843",
-      "start_date": "2009-08-04",
+      "start_date": "2009-09-01",
       "end_date": "2009-09-27",
       "date_overridden_by_note": true
     },
@@ -117,7 +117,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:桂花栗子図:趙之謙筆:0",
       "entity_key_hash": "db8eb4358544",
-      "start_date": "2009-08-04",
+      "start_date": "2009-09-01",
       "end_date": "2009-09-27",
       "date_overridden_by_note": true
     },
@@ -209,7 +209,7 @@
       "raw_catalog_id": "TA-627",
       "catalog_id": "TA-627",
       "entity_key": "tnm:TA-627",
-      "start_date": "2009-08-04",
+      "start_date": "2009-09-01",
       "end_date": "2009-09-27",
       "date_overridden_by_note": true
     },
@@ -254,7 +254,7 @@
       "raw_catalog_id": "TB-1418",
       "catalog_id": "TB-1418",
       "entity_key": "tnm:TB-1418",
-      "start_date": "2009-08-04",
+      "start_date": "2009-09-01",
       "end_date": "2009-09-27",
       "date_overridden_by_note": true
     },
@@ -269,7 +269,7 @@
       "raw_catalog_id": "P-12422",
       "catalog_id": "P-12422",
       "entity_key": "tnm:P-12422",
-      "start_date": "2009-08-04",
+      "start_date": "2009-09-01",
       "end_date": "2009-09-27",
       "date_overridden_by_note": true
     },

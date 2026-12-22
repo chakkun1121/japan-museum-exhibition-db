@@ -158,7 +158,7 @@
       "raw_catalog_id": "I-2957",
       "catalog_id": "I-2957",
       "entity_key": "tnm:I-2957",
-      "start_date": "2005-09-13",
+      "start_date": "2005-09-06",
       "end_date": "2005-10-30",
       "date_overridden_by_note": true
     },
@@ -173,7 +173,7 @@
       "raw_catalog_id": "I-3618",
       "catalog_id": "I-3618",
       "entity_key": "tnm:I-3618",
-      "start_date": "2005-09-13",
+      "start_date": "2005-09-06",
       "end_date": "2005-10-30",
       "date_overridden_by_note": true
     },
@@ -188,7 +188,7 @@
       "raw_catalog_id": "I-2927",
       "catalog_id": "I-2927",
       "entity_key": "tnm:I-2927",
-      "start_date": "2005-09-13",
+      "start_date": "2005-09-06",
       "end_date": "2005-10-30",
       "date_overridden_by_note": true
     },
@@ -203,7 +203,7 @@
       "raw_catalog_id": "I-3689",
       "catalog_id": "I-3689",
       "entity_key": "tnm:I-3689",
-      "start_date": "2005-09-13",
+      "start_date": "2005-11-01",
       "end_date": "2005-12-25",
       "date_overridden_by_note": true
     },
@@ -218,7 +218,7 @@
       "raw_catalog_id": "I-3684",
       "catalog_id": "I-3684",
       "entity_key": "tnm:I-3684",
-      "start_date": "2005-09-13",
+      "start_date": "2005-11-01",
       "end_date": "2005-12-25",
       "date_overridden_by_note": true
     },
@@ -233,7 +233,7 @@
       "raw_catalog_id": "I-3688",
       "catalog_id": "I-3688",
       "entity_key": "tnm:I-3688",
-      "start_date": "2005-09-13",
+      "start_date": "2005-11-01",
       "end_date": "2005-12-25",
       "date_overridden_by_note": true
     },
@@ -249,7 +249,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:火事頭巾:作者不詳:0",
       "entity_key_hash": "12c5226ebef9",
-      "start_date": "2005-09-13",
+      "start_date": "2005-11-01",
       "end_date": "2005-12-25",
       "date_overridden_by_note": true
     },

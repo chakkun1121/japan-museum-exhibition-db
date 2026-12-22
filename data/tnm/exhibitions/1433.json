@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-9769",
       "catalog_id": "A-9769",
       "entity_key": "tnm:A-9769",
-      "start_date": "2006-09-05",
+      "start_date": "2006-10-11",
       "end_date": "2006-11-19",
       "date_overridden_by_note": true
     },
@@ -82,7 +82,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:小早川秀秋筆:0",
       "entity_key_hash": "308c4a5d24a2",
-      "start_date": "2006-09-05",
+      "start_date": "2006-10-11",
       "end_date": "2006-11-19",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "raw_catalog_id": "A-9780",
       "catalog_id": "A-9780",
       "entity_key": "tnm:A-9780",
-      "start_date": "2006-09-05",
+      "start_date": "2006-11-21",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },
@@ -113,7 +113,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:織田信長筆:0",
       "entity_key_hash": "98babd9d696e",
-      "start_date": "2006-09-05",
+      "start_date": "2006-11-21",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },
@@ -417,7 +417,7 @@
       "raw_catalog_id": "I-4131",
       "catalog_id": "I-4131",
       "entity_key": "tnm:I-4131",
-      "start_date": "2006-09-05",
+      "start_date": "2006-10-31",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },
@@ -432,7 +432,7 @@
       "raw_catalog_id": "I-3685",
       "catalog_id": "I-3685",
       "entity_key": "tnm:I-3685",
-      "start_date": "2006-09-05",
+      "start_date": "2006-10-31",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },

@@ -81,8 +81,23 @@
       "catalog_id": "TH-400",
       "entity_key": "tnm:TH-400",
       "start_date": "2017-04-18",
+      "end_date": "2017-05-07",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "楼閣人物堆黒盆",
+      "count": "1枚",
+      "artist": "中国",
+      "era": "南宋時代・12～13世紀",
+      "raw_note": "～2017/5/7（日）、2017/6/6（火）～",
+      "holder": null,
+      "raw_catalog_id": "TH-400",
+      "catalog_id": "TH-400",
+      "entity_key": "tnm:TH-400",
+      "start_date": "2017-06-06",
       "end_date": "2017-07-23",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": true
     },
     {
       "designation": "none",
@@ -95,9 +110,9 @@
       "raw_catalog_id": "TH-506",
       "catalog_id": "TH-506",
       "entity_key": "tnm:TH-506",
-      "start_date": "2017-04-18",
-      "end_date": "2017-07-23",
-      "date_overridden_by_note": false
+      "start_date": "2017-05-09",
+      "end_date": "2017-06-04",
+      "date_overridden_by_note": true
     },
     {
       "designation": "none",

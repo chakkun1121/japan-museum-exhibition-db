@@ -82,7 +82,7 @@
       "raw_catalog_id": "J-8008",
       "catalog_id": "J-8008",
       "entity_key": "tnm:J-8008",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-29",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -570,7 +570,7 @@
       "catalog_id": null,
       "entity_key": "ext:横浜市教育委員会蔵:丸底深鉢形土器:神奈川県横浜市港北区 花見山遺跡出土:0",
       "entity_key_hash": "fc900111e9fe",
-      "start_date": "2005-01-02",
+      "start_date": "2005-05-25",
       "end_date": "2005-05-25",
       "date_overridden_by_note": true
     },
@@ -586,7 +586,7 @@
       "catalog_id": null,
       "entity_key": "ext:横浜市教育委員会蔵:丸底深鉢形土器:神奈川県横浜市港北区 花見山遺跡出土:0",
       "entity_key_hash": "fc900111e9fe",
-      "start_date": "2005-01-02",
+      "start_date": "2005-05-26",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -602,7 +602,7 @@
       "catalog_id": null,
       "entity_key": "ext:明治大学博物館蔵:尖底深鉢形土器:神奈川県横須賀市 夏島貝塚出土:0",
       "entity_key_hash": "4d47265849c4",
-      "start_date": "2005-01-02",
+      "start_date": "2005-05-25",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -834,7 +834,7 @@
       "raw_catalog_id": "J-23137",
       "catalog_id": "J-23137",
       "entity_key": "tnm:J-23137",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -955,7 +955,7 @@
       "raw_catalog_id": "J-34545",
       "catalog_id": "J-34545",
       "entity_key": "tnm:J-34545",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },

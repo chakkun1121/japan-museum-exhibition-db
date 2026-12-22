@@ -67,7 +67,7 @@
       "raw_catalog_id": "A-10472",
       "catalog_id": "A-10472",
       "entity_key": "tnm:A-10472",
-      "start_date": "2005-03-15",
+      "start_date": "2005-04-19",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -83,7 +83,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:細川幽齋筆:0",
       "entity_key_hash": "daaf0c87aa13",
-      "start_date": "2005-03-15",
+      "start_date": "2005-04-19",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -98,7 +98,7 @@
       "raw_catalog_id": "A-9738",
       "catalog_id": "A-9738",
       "entity_key": "tnm:A-9738",
-      "start_date": "2005-03-15",
+      "start_date": "2005-05-31",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -144,7 +144,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:織田信長筆:0",
       "entity_key_hash": "98babd9d696e",
-      "start_date": "2005-03-15",
+      "start_date": "2005-05-31",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -422,7 +422,7 @@
       "raw_catalog_id": "I-405",
       "catalog_id": "I-405",
       "entity_key": "tnm:I-405",
-      "start_date": "2005-03-15",
+      "start_date": "2005-05-10",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -437,7 +437,7 @@
       "raw_catalog_id": "F-16003",
       "catalog_id": "F-16003",
       "entity_key": "tnm:F-16003",
-      "start_date": "2005-03-15",
+      "start_date": "2005-05-10",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -453,7 +453,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:熨斗目 鼠地格子模様(竹に雀紋付童子用):作者不詳:0",
       "entity_key_hash": "ac3ccb9c6cab",
-      "start_date": "2005-03-15",
+      "start_date": "2005-05-10",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },

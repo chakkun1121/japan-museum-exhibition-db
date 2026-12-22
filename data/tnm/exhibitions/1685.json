@@ -21,7 +21,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:洛中洛外図屏風 右隻:筆者不詳:0",
       "entity_key_hash": "624e1d048cfb",
-      "start_date": "2005-01-25",
+      "start_date": "2005-01-02",
       "end_date": "2005-02-13",
       "date_overridden_by_note": true
     },
@@ -36,8 +36,8 @@
       "raw_catalog_id": "A-1303",
       "catalog_id": "A-1303",
       "entity_key": "tnm:A-1303",
-      "start_date": "2005-01-25",
-      "end_date": "2004-03-21",
+      "start_date": "2005-02-15",
+      "end_date": "2005-02-20",
       "date_overridden_by_note": true
     },
     {
@@ -456,7 +456,7 @@
       "raw_catalog_id": "A-790",
       "catalog_id": "A-790",
       "entity_key": "tnm:A-790",
-      "start_date": "2005-01-25",
+      "start_date": "2005-01-02",
       "end_date": "2005-02-13",
       "date_overridden_by_note": true
     },
@@ -472,7 +472,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:立姿美人図:喜多川歌麿筆:0",
       "entity_key_hash": "270059bfc437",
-      "start_date": "2005-01-25",
+      "start_date": "2005-01-02",
       "end_date": "2005-02-13",
       "date_overridden_by_note": true
     },
@@ -488,7 +488,7 @@
       "catalog_id": null,
       "entity_key": "ext:東京・成就院(目黒蛸薬師)蔵:矢の根五郎図額:鳥居清長筆:0",
       "entity_key_hash": "20ba9d616f96",
-      "start_date": "2005-01-25",
+      "start_date": "2005-01-02",
       "end_date": "2005-02-13",
       "date_overridden_by_note": true
     },
@@ -503,7 +503,7 @@
       "raw_catalog_id": "A-136",
       "catalog_id": "A-136",
       "entity_key": "tnm:A-136",
-      "start_date": "2005-01-25",
+      "start_date": "2005-02-15",
       "end_date": "2005-03-21",
       "date_overridden_by_note": true
     },
@@ -518,7 +518,7 @@
       "raw_catalog_id": "A-808",
       "catalog_id": "A-808",
       "entity_key": "tnm:A-808",
-      "start_date": "2005-01-25",
+      "start_date": "2005-02-15",
       "end_date": "2005-03-21",
       "date_overridden_by_note": true
     },

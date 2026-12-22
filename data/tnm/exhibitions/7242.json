@@ -186,8 +186,8 @@
       "catalog_id": "I-3119",
       "entity_key": "tnm:I-3119",
       "start_date": "2024-01-02",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -202,8 +202,8 @@
       "entity_key": "ext:個人蔵:色々羅紗地火事頭巾:作者不詳:0",
       "entity_key_hash": "c4f5b818e70d",
       "start_date": "2024-01-02",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",
@@ -218,8 +218,8 @@
       "entity_key": "ext:個人蔵:火事装束(革羽織・革袴) 格子模様:伊達家伝来:0",
       "entity_key_hash": "73f4715f9d42",
       "start_date": "2024-01-02",
-      "end_date": "2023-12-03",
-      "date_overridden_by_note": true
+      "end_date": "2024-02-04",
+      "date_overridden_by_note": false
     },
     {
       "designation": "none",

@@ -1238,6 +1238,21 @@
       "start_date": "2017-12-05",
       "end_date": "2017-12-25",
       "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "特殊扁壺",
+      "count": "1個",
+      "artist": "香川県多度津町奥白方出土",
+      "era": "古墳時代・6世紀",
+      "raw_note": "2017/12/5～12/25、2018/3/6～5/13",
+      "holder": "竹田久太郎氏寄贈",
+      "raw_catalog_id": "J-5820",
+      "catalog_id": "J-5820",
+      "entity_key": "tnm:J-5820",
+      "start_date": "2018-03-06",
+      "end_date": "2018-05-13",
+      "date_overridden_by_note": true
     }
   ]
 }

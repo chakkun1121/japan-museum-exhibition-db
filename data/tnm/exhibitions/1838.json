@@ -36,7 +36,7 @@
       "catalog_id": null,
       "entity_key": "ext:[備品]:日本海海戦図:作者不詳:0",
       "entity_key_hash": "241ed1552c7c",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-06",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -81,7 +81,7 @@
       "raw_catalog_id": "A-6914",
       "catalog_id": "A-6914",
       "entity_key": "tnm:A-6914",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-27",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -96,7 +96,7 @@
       "raw_catalog_id": "A-1599",
       "catalog_id": "A-1599",
       "entity_key": "tnm:A-1599",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-27",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -111,7 +111,7 @@
       "raw_catalog_id": "A-1637",
       "catalog_id": "A-1637",
       "entity_key": "tnm:A-1637",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-27",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -141,7 +141,7 @@
       "raw_catalog_id": "古写真1727",
       "catalog_id": "古写真1727",
       "entity_key": "tnm:古写真1727",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-20",
       "end_date": "2007-04-08",
       "date_overridden_by_note": true
     },
@@ -156,7 +156,7 @@
       "raw_catalog_id": "古写真1728",
       "catalog_id": "古写真1728",
       "entity_key": "tnm:古写真1728",
-      "start_date": "2007-02-27",
+      "start_date": "2007-04-10",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -201,7 +201,7 @@
       "raw_catalog_id": "QB-11432-2",
       "catalog_id": "QB-11432-2",
       "entity_key": "tnm:QB-11432-2",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-27",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -277,7 +277,7 @@
       "raw_catalog_id": "QB-11627",
       "catalog_id": "QB-11627",
       "entity_key": "tnm:QB-11627",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-27",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },
@@ -427,7 +427,7 @@
       "raw_catalog_id": "QB-11430",
       "catalog_id": "QB-11430",
       "entity_key": "tnm:QB-11430",
-      "start_date": "2007-02-27",
+      "start_date": "2007-03-27",
       "end_date": "2007-04-22",
       "date_overridden_by_note": true
     },

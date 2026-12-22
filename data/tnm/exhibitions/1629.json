@@ -696,7 +696,7 @@
       "raw_catalog_id": "J-37467",
       "catalog_id": "J-37467",
       "entity_key": "tnm:J-37467",
-      "start_date": "2004-01-02",
+      "start_date": "2004-03-16",
       "end_date": "2004-05-30",
       "date_overridden_by_note": true
     },
@@ -711,7 +711,7 @@
       "raw_catalog_id": "J-34874",
       "catalog_id": "J-34874",
       "entity_key": "tnm:J-34874",
-      "start_date": "2004-01-02",
+      "start_date": "2004-03-16",
       "end_date": "2004-05-30",
       "date_overridden_by_note": true
     },
@@ -758,7 +758,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:深鉢形土器:神奈川県平塚市 五領ヶ台遺跡出土:0",
       "entity_key_hash": "4567fb447247",
-      "start_date": "2004-01-02",
+      "start_date": "2004-03-16",
       "end_date": "2004-05-30",
       "date_overridden_by_note": true
     },
@@ -1045,7 +1045,7 @@
       "raw_catalog_id": "J-23166",
       "catalog_id": "J-23166",
       "entity_key": "tnm:J-23166",
-      "start_date": "2004-01-02",
+      "start_date": "2004-03-16",
       "end_date": "2004-05-30",
       "date_overridden_by_note": true
     },

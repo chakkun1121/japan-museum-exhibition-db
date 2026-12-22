@@ -26,6 +26,21 @@
     },
     {
       "designation": "none",
+      "title": "能狂言絵巻 （中巻）",
+      "count": "1巻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "6/26～7/22（前期）、7/24～8/19（後期）で巻替え",
+      "holder": null,
+      "raw_catalog_id": "A-10185-2",
+      "catalog_id": "A-10185-2",
+      "entity_key": "tnm:A-10185-2",
+      "start_date": "2012-07-24",
+      "end_date": "2012-08-19",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
       "title": "素襖 茶麻地傘模様",
       "count": "1具",
       "artist": null,

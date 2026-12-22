@@ -67,7 +67,7 @@
       "raw_catalog_id": "A-9243",
       "catalog_id": "A-9243",
       "entity_key": "tnm:A-9243",
-      "start_date": "2006-12-19",
+      "start_date": "2007-01-16",
       "end_date": "2007-02-25",
       "date_overridden_by_note": true
     },
@@ -82,7 +82,7 @@
       "raw_catalog_id": "B-2773",
       "catalog_id": "B-2773",
       "entity_key": "tnm:B-2773",
-      "start_date": "2006-12-19",
+      "start_date": "2007-01-16",
       "end_date": "2007-02-25",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "raw_catalog_id": "A-9723",
       "catalog_id": "A-9723",
       "entity_key": "tnm:A-9723",
-      "start_date": "2006-12-19",
+      "start_date": "2007-02-27",
       "end_date": "2007-03-18",
       "date_overridden_by_note": true
     },
@@ -113,7 +113,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:伊達政宗筆:0",
       "entity_key_hash": "4e78512f7ceb",
-      "start_date": "2006-12-19",
+      "start_date": "2007-02-27",
       "end_date": "2007-03-18",
       "date_overridden_by_note": true
     },
@@ -434,7 +434,7 @@
       "raw_catalog_id": "I-709",
       "catalog_id": "I-709",
       "entity_key": "tnm:I-709",
-      "start_date": "2006-12-19",
+      "start_date": "2007-02-20",
       "end_date": "2007-03-18",
       "date_overridden_by_note": true
     },
@@ -449,7 +449,7 @@
       "raw_catalog_id": "I-1339",
       "catalog_id": "I-1339",
       "entity_key": "tnm:I-1339",
-      "start_date": "2006-12-19",
+      "start_date": "2007-02-20",
       "end_date": "2007-03-18",
       "date_overridden_by_note": true
     },

@@ -21,8 +21,24 @@
       "catalog_id": null,
       "entity_key": "ext:宮内庁蔵:画文帯仏獣鏡:千葉県木更津市祇園字沖535 大塚山古墳出土:0",
       "entity_key_hash": "026352392008",
-      "start_date": "2014-10-21",
+      "start_date": "2014-06-10",
       "end_date": "2014-07-13",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "画文帯仏獣鏡",
+      "count": "1面",
+      "artist": "千葉県木更津市祇園字沖535 大塚山古墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年7月13日、2014年10月21日～",
+      "holder": "宮内庁蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:宮内庁蔵:画文帯仏獣鏡:千葉県木更津市祇園字沖535 大塚山古墳出土:0",
+      "entity_key_hash": "026352392008",
+      "start_date": "2014-10-21",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -562,8 +578,23 @@
       "raw_catalog_id": "J-37191",
       "catalog_id": "J-37191",
       "entity_key": "tnm:J-37191",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "金製方形板",
+      "count": "1個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37191",
+      "catalog_id": "J-37191",
+      "entity_key": "tnm:J-37191",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -608,8 +639,23 @@
       "raw_catalog_id": "J-37197",
       "catalog_id": "J-37197",
       "entity_key": "tnm:J-37197",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "金製指輪",
+      "count": "2個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37197",
+      "catalog_id": "J-37197",
+      "entity_key": "tnm:J-37197",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -639,8 +685,23 @@
       "raw_catalog_id": "J-37198",
       "catalog_id": "J-37198",
       "entity_key": "tnm:J-37198",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "金製指輪",
+      "count": "2個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37198",
+      "catalog_id": "J-37198",
+      "entity_key": "tnm:J-37198",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -670,8 +731,23 @@
       "raw_catalog_id": "J-37199",
       "catalog_id": "J-37199",
       "entity_key": "tnm:J-37199",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "金製指輪",
+      "count": "1個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37199",
+      "catalog_id": "J-37199",
+      "entity_key": "tnm:J-37199",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -701,8 +777,23 @@
       "raw_catalog_id": "J-37200",
       "catalog_id": "J-37200",
       "entity_key": "tnm:J-37200",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "銀製指輪",
+      "count": "1個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37200",
+      "catalog_id": "J-37200",
+      "entity_key": "tnm:J-37200",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -732,8 +823,23 @@
       "raw_catalog_id": "J-37194",
       "catalog_id": "J-37194",
       "entity_key": "tnm:J-37194",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "金製釧",
+      "count": "1個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37194",
+      "catalog_id": "J-37194",
+      "entity_key": "tnm:J-37194",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {
@@ -763,8 +869,23 @@
       "raw_catalog_id": "J-37195",
       "catalog_id": "J-37195",
       "entity_key": "tnm:J-37195",
-      "start_date": "2014-09-17",
+      "start_date": "2014-06-10",
       "end_date": "2014-06-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "銀製釧",
+      "count": "2個",
+      "artist": "奈良県橿原市川西町北ノ脇 新沢千塚126号墳出土",
+      "era": "古墳時代・5世紀",
+      "raw_note": "～2014年6月22日、2014年9月17日～",
+      "holder": null,
+      "raw_catalog_id": "J-37195",
+      "catalog_id": "J-37195",
+      "entity_key": "tnm:J-37195",
+      "start_date": "2014-09-17",
+      "end_date": "2014-12-07",
       "date_overridden_by_note": true
     },
     {

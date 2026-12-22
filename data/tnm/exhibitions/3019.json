@@ -188,6 +188,21 @@
       "start_date": "2012-01-02",
       "end_date": "2012-01-29",
       "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "能狂言絵巻（上巻）《葵上》",
+      "count": "1巻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "1/2～1/29（前期）、1/31～2/26（後期）で巻替え",
+      "holder": null,
+      "raw_catalog_id": "A-10185-1",
+      "catalog_id": "A-10185-1",
+      "entity_key": "tnm:A-10185-1",
+      "start_date": "2012-01-31",
+      "end_date": "2012-02-26",
+      "date_overridden_by_note": true
     }
   ]
 }

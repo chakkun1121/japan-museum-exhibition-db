@@ -110,8 +110,23 @@
       "raw_catalog_id": "J-37003-9",
       "catalog_id": "J-37003-9",
       "entity_key": "tnm:J-37003-9",
-      "start_date": "2012-03-27",
+      "start_date": "2011-12-20",
       "end_date": "2012-03-25",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "貝包丁",
+      "count": "2個",
+      "artist": "神奈川県三浦市南下浦町 毘沙門C洞窟出土",
+      "era": "弥生時代(後期)・1～3世紀",
+      "raw_note": "～2012年3月25日は2個、3月27日～は1個展示",
+      "holder": null,
+      "raw_catalog_id": "J-37003-9",
+      "catalog_id": "J-37003-9",
+      "entity_key": "tnm:J-37003-9",
+      "start_date": "2012-03-27",
+      "end_date": "2012-05-27",
       "date_overridden_by_note": true
     },
     {

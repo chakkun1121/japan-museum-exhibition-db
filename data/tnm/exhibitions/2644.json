@@ -35,7 +35,7 @@
       "raw_catalog_id": "A-8566",
       "catalog_id": "A-8566",
       "entity_key": "tnm:A-8566",
-      "start_date": "2011-01-02",
+      "start_date": "2011-02-15",
       "end_date": "2011-03-27",
       "date_overridden_by_note": true
     },
@@ -50,7 +50,7 @@
       "raw_catalog_id": "H-4370",
       "catalog_id": "H-4370",
       "entity_key": "tnm:H-4370",
-      "start_date": "2011-01-02",
+      "start_date": "2011-03-29",
       "end_date": "2011-04-24",
       "date_overridden_by_note": true
     },
@@ -65,7 +65,7 @@
       "raw_catalog_id": "TH-20",
       "catalog_id": "TH-20",
       "entity_key": "tnm:TH-20",
-      "start_date": "2011-01-02",
+      "start_date": "2011-04-26",
       "end_date": "2011-06-05",
       "date_overridden_by_note": true
     },
@@ -80,7 +80,7 @@
       "raw_catalog_id": "G-5704",
       "catalog_id": "G-5704",
       "entity_key": "tnm:G-5704",
-      "start_date": "2011-01-02",
+      "start_date": "2011-06-07",
       "end_date": "2011-08-28",
       "date_overridden_by_note": true
     },
@@ -95,7 +95,7 @@
       "raw_catalog_id": "J-5656",
       "catalog_id": "J-5656",
       "entity_key": "tnm:J-5656",
-      "start_date": "2011-01-02",
+      "start_date": "2011-08-30",
       "end_date": "2011-11-20",
       "date_overridden_by_note": true
     },
@@ -110,7 +110,7 @@
       "raw_catalog_id": "F-19797-286",
       "catalog_id": "F-19797-286",
       "entity_key": "tnm:F-19797-286",
-      "start_date": "2011-01-02",
+      "start_date": "2011-11-22",
       "end_date": "2011-12-25",
       "date_overridden_by_note": true
     },
@@ -125,7 +125,7 @@
       "raw_catalog_id": "F-15894",
       "catalog_id": "F-15894",
       "entity_key": "tnm:F-15894",
-      "start_date": "2011-01-02",
+      "start_date": "2012-01-02",
       "end_date": "2012-02-12",
       "date_overridden_by_note": true
     },
@@ -140,7 +140,7 @@
       "raw_catalog_id": "I-425",
       "catalog_id": "I-425",
       "entity_key": "tnm:I-425",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -172,7 +172,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:[修理] 繕いに使用する布の染め見本:作者不詳:0",
       "entity_key_hash": "fa3c9bb0778f",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -188,7 +188,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:保護用薄絹布およびポリエステルネットのサンプル:作者不詳:0",
       "entity_key_hash": "1e203f807435",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -204,7 +204,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:大型染織品の展示縮小模型:作者不詳:0",
       "entity_key_hash": "2bd20990c6f8",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -220,7 +220,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:修理用針および糸:作者不詳:0",
       "entity_key_hash": "71de3c958437",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -236,7 +236,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:保存箱および太巻芯:作者不詳:0",
       "entity_key_hash": "f6312dc46eef",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -252,7 +252,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:染織品の変形を修正する装置の見本:作者不詳:0",
       "entity_key_hash": "9d60c1300e35",
-      "start_date": "2011-01-02",
+      "start_date": "2012-02-14",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },
@@ -348,7 +348,7 @@
       "catalog_id": null,
       "entity_key": "ext:所蔵者不明:梱包模型:作者不詳:0",
       "entity_key_hash": "cdd7dd7ea4bf",
-      "start_date": "2011-01-02",
+      "start_date": "2011-11-22",
       "end_date": "2012-03-25",
       "date_overridden_by_note": true
     },

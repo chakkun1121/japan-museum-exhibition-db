@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-9796",
       "catalog_id": "A-9796",
       "entity_key": "tnm:A-9796",
-      "start_date": "2008-03-11",
+      "start_date": "2008-04-15",
       "end_date": "2008-05-25",
       "date_overridden_by_note": true
     },
@@ -81,7 +81,7 @@
       "raw_catalog_id": "B-3257",
       "catalog_id": "B-3257",
       "entity_key": "tnm:B-3257",
-      "start_date": "2008-03-11",
+      "start_date": "2008-04-15",
       "end_date": "2008-05-25",
       "date_overridden_by_note": true
     },
@@ -96,7 +96,7 @@
       "raw_catalog_id": "A-8418",
       "catalog_id": "A-8418",
       "entity_key": "tnm:A-8418",
-      "start_date": "2008-03-11",
+      "start_date": "2008-05-27",
       "end_date": "2008-06-08",
       "date_overridden_by_note": true
     },
@@ -111,7 +111,7 @@
       "raw_catalog_id": "B-1719-1",
       "catalog_id": "B-1719-1",
       "entity_key": "tnm:B-1719-1",
-      "start_date": "2008-03-11",
+      "start_date": "2008-05-27",
       "end_date": "2008-06-08",
       "date_overridden_by_note": true
     },
@@ -434,7 +434,7 @@
       "raw_catalog_id": "I-3605",
       "catalog_id": "I-3605",
       "entity_key": "tnm:I-3605",
-      "start_date": "2008-03-11",
+      "start_date": "2008-04-22",
       "end_date": "2008-06-08",
       "date_overridden_by_note": true
     },
@@ -449,7 +449,7 @@
       "raw_catalog_id": "I-405",
       "catalog_id": "I-405",
       "entity_key": "tnm:I-405",
-      "start_date": "2008-03-11",
+      "start_date": "2008-04-22",
       "end_date": "2008-06-08",
       "date_overridden_by_note": true
     },
@@ -465,7 +465,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:熨斗目 海松色地格子模様しじら(竹雀紋付)(童子用):作者不詳:0",
       "entity_key_hash": "ec2fdee82a31",
-      "start_date": "2008-03-11",
+      "start_date": "2008-04-22",
       "end_date": "2008-06-08",
       "date_overridden_by_note": true
     },

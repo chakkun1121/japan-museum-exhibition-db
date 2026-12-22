@@ -65,7 +65,7 @@
       "raw_catalog_id": "A-9220",
       "catalog_id": "A-9220",
       "entity_key": "tnm:A-9220",
-      "start_date": "2009-03-31",
+      "start_date": "2009-05-12",
       "end_date": "2009-06-14",
       "date_overridden_by_note": true
     },
@@ -81,7 +81,7 @@
       "catalog_id": null,
       "entity_key": "ext:埼玉・陽雲寺蔵:書状:武田信玄筆:0",
       "entity_key_hash": "d6e1d4124eb4",
-      "start_date": "2009-03-31",
+      "start_date": "2009-05-12",
       "end_date": "2009-06-14",
       "date_overridden_by_note": true
     },
@@ -96,7 +96,7 @@
       "raw_catalog_id": "A-9738",
       "catalog_id": "A-9738",
       "entity_key": "tnm:A-9738",
-      "start_date": "2009-03-31",
+      "start_date": "2009-06-16",
       "end_date": "2009-06-28",
       "date_overridden_by_note": true
     },
@@ -112,7 +112,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:織田信長筆:0",
       "entity_key_hash": "98babd9d696e",
-      "start_date": "2009-03-31",
+      "start_date": "2009-06-16",
       "end_date": "2009-06-28",
       "date_overridden_by_note": true
     },
@@ -420,7 +420,7 @@
       "raw_catalog_id": "I-835",
       "catalog_id": "I-835",
       "entity_key": "tnm:I-835",
-      "start_date": "2009-03-31",
+      "start_date": "2009-05-26",
       "end_date": "2009-06-28",
       "date_overridden_by_note": true
     },

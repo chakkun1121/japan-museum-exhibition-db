@@ -140,8 +140,23 @@
       "raw_catalog_id": "A-12070",
       "catalog_id": "A-12070",
       "entity_key": "tnm:A-12070",
-      "start_date": "2012-07-03",
+      "start_date": "2012-06-05",
       "end_date": "2012-07-01",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "春秋山水",
+      "count": "6曲1双",
+      "artist": "野口小蘋筆",
+      "era": "明治時代・20世紀",
+      "raw_note": "右隻：～2012年7月1日 左隻：2012年7月3日～",
+      "holder": null,
+      "raw_catalog_id": "A-12070",
+      "catalog_id": "A-12070",
+      "entity_key": "tnm:A-12070",
+      "start_date": "2012-07-03",
+      "end_date": "2012-07-29",
       "date_overridden_by_note": true
     },
     {
@@ -396,8 +411,23 @@
       "raw_catalog_id": "A-1285",
       "catalog_id": "A-1285",
       "entity_key": "tnm:A-1285",
-      "start_date": "2012-07-03",
+      "start_date": "2012-06-05",
       "end_date": "2012-07-01",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "花鳥図",
+      "count": "2幅",
+      "artist": "清原雪信筆",
+      "era": "江戸時代・17世紀",
+      "raw_note": "右幅：～2012年7月1日 左幅：2012年7月3日～",
+      "holder": null,
+      "raw_catalog_id": "A-1285",
+      "catalog_id": "A-1285",
+      "entity_key": "tnm:A-1285",
+      "start_date": "2012-07-03",
+      "end_date": "2012-07-29",
       "date_overridden_by_note": true
     }
   ]

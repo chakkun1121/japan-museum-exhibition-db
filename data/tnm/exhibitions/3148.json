@@ -158,6 +158,21 @@
       "start_date": "2011-06-14",
       "end_date": "2011-07-10",
       "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "能狂言絵巻（下巻）《土蜘》",
+      "count": "1巻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "3巻のうち、6/14～7/10（前期）、7/12～8/7（後期）で巻替え",
+      "holder": null,
+      "raw_catalog_id": "A-10185-3",
+      "catalog_id": "A-10185-3",
+      "entity_key": "tnm:A-10185-3",
+      "start_date": "2011-07-12",
+      "end_date": "2011-08-07",
+      "date_overridden_by_note": true
     }
   ]
 }

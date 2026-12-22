@@ -50,7 +50,7 @@
       "raw_catalog_id": "J-1546",
       "catalog_id": "J-1546",
       "entity_key": "tnm:J-1546",
-      "start_date": "2008-03-25",
+      "start_date": "2008-05-20",
       "end_date": "2008-08-11",
       "date_overridden_by_note": true
     },
@@ -65,7 +65,7 @@
       "raw_catalog_id": "J-11437",
       "catalog_id": "J-11437",
       "entity_key": "tnm:J-11437",
-      "start_date": "2008-03-25",
+      "start_date": "2008-05-20",
       "end_date": "2008-08-11",
       "date_overridden_by_note": true
     },
@@ -80,7 +80,7 @@
       "raw_catalog_id": "QA-4070",
       "catalog_id": "QA-4070",
       "entity_key": "tnm:QA-4070",
-      "start_date": "2008-03-25",
+      "start_date": "2008-08-12",
       "end_date": "2008-10-05",
       "date_overridden_by_note": true
     },
@@ -95,7 +95,7 @@
       "raw_catalog_id": "QB-10694",
       "catalog_id": "QB-10694",
       "entity_key": "tnm:QB-10694",
-      "start_date": "2008-03-25",
+      "start_date": "2008-08-12",
       "end_date": "2008-10-05",
       "date_overridden_by_note": true
     },
@@ -110,7 +110,7 @@
       "raw_catalog_id": "P-3697",
       "catalog_id": "P-3697",
       "entity_key": "tnm:P-3697",
-      "start_date": "2008-03-25",
+      "start_date": "2008-10-07",
       "end_date": "2008-11-30",
       "date_overridden_by_note": true
     },
@@ -125,7 +125,7 @@
       "raw_catalog_id": "P-3663-1",
       "catalog_id": "P-3663-1",
       "entity_key": "tnm:P-3663-1",
-      "start_date": "2008-03-25",
+      "start_date": "2008-10-07",
       "end_date": "2008-11-30",
       "date_overridden_by_note": true
     },
@@ -140,7 +140,7 @@
       "raw_catalog_id": "P-3663-3",
       "catalog_id": "P-3663-3",
       "entity_key": "tnm:P-3663-3",
-      "start_date": "2008-03-25",
+      "start_date": "2008-10-07",
       "end_date": "2008-11-30",
       "date_overridden_by_note": true
     },
@@ -155,7 +155,7 @@
       "raw_catalog_id": "J-23734",
       "catalog_id": "J-23734",
       "entity_key": "tnm:J-23734",
-      "start_date": "2008-03-25",
+      "start_date": "2008-12-02",
       "end_date": "2009-02-22",
       "date_overridden_by_note": true
     },
@@ -170,7 +170,7 @@
       "raw_catalog_id": "J-4828",
       "catalog_id": "J-4828",
       "entity_key": "tnm:J-4828",
-      "start_date": "2008-03-25",
+      "start_date": "2008-12-02",
       "end_date": "2009-02-22",
       "date_overridden_by_note": true
     },
@@ -185,7 +185,7 @@
       "raw_catalog_id": "QA-863",
       "catalog_id": "QA-863",
       "entity_key": "tnm:QA-863",
-      "start_date": "2008-03-25",
+      "start_date": "2009-02-24",
       "end_date": "2009-03-22",
       "date_overridden_by_note": true
     }

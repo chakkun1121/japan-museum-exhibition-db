@@ -785,8 +785,23 @@
       "raw_catalog_id": "TJ-4341",
       "catalog_id": "TJ-4341",
       "entity_key": "tnm:TJ-4341",
-      "start_date": "2016-10-12",
+      "start_date": "2016-04-19",
       "end_date": "2016-09-25",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "笠形竿頭",
+      "count": "2個",
+      "artist": "朝鮮",
+      "era": "初期鉄器時代～楽浪・前2～前1世紀",
+      "raw_note": "～2016年9月25日、2016年10月12日～",
+      "holder": null,
+      "raw_catalog_id": "TJ-4341",
+      "catalog_id": "TJ-4341",
+      "entity_key": "tnm:TJ-4341",
+      "start_date": "2016-10-12",
+      "end_date": "2016-10-23",
       "date_overridden_by_note": true
     },
     {

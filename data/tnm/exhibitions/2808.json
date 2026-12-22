@@ -65,7 +65,7 @@
       "raw_catalog_id": "H-3694",
       "catalog_id": "H-3694",
       "entity_key": "tnm:H-3694",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -80,7 +80,7 @@
       "raw_catalog_id": "H-3695",
       "catalog_id": "H-3695",
       "entity_key": "tnm:H-3695",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -95,7 +95,7 @@
       "raw_catalog_id": "K-27621",
       "catalog_id": "K-27621",
       "entity_key": "tnm:K-27621",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -140,7 +140,7 @@
       "raw_catalog_id": "K-27882",
       "catalog_id": "K-27882",
       "entity_key": "tnm:K-27882",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -155,7 +155,7 @@
       "raw_catalog_id": "K-38342",
       "catalog_id": "K-38342",
       "entity_key": "tnm:K-38342",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -275,7 +275,7 @@
       "raw_catalog_id": "K-25740",
       "catalog_id": "K-25740",
       "entity_key": "tnm:K-25740",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -290,7 +290,7 @@
       "raw_catalog_id": "K-27854",
       "catalog_id": "K-27854",
       "entity_key": "tnm:K-27854",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -305,7 +305,7 @@
       "raw_catalog_id": "K-28586",
       "catalog_id": "K-28586",
       "entity_key": "tnm:K-28586",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -440,7 +440,7 @@
       "raw_catalog_id": "K-28107",
       "catalog_id": "K-28107",
       "entity_key": "tnm:K-28107",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     },
@@ -607,7 +607,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:オムシャ図:平沢屏山筆:0",
       "entity_key_hash": "e11c28ae57e7",
-      "start_date": "2010-10-05",
+      "start_date": "2010-11-10",
       "end_date": "2010-11-28",
       "date_overridden_by_note": true
     }

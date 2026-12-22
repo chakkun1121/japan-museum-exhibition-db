@@ -230,8 +230,23 @@
       "raw_catalog_id": "N-179",
       "catalog_id": "N-179",
       "entity_key": "tnm:N-179",
-      "start_date": "2011-09-21",
+      "start_date": "2011-05-01",
       "end_date": "2011-06-26",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "観音菩薩立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": "～2011年6月26日、2011年9月21日～",
+      "holder": null,
+      "raw_catalog_id": "N-179",
+      "catalog_id": "N-179",
+      "entity_key": "tnm:N-179",
+      "start_date": "2011-09-21",
+      "end_date": "2012-04-22",
       "date_overridden_by_note": true
     },
     {
@@ -410,8 +425,38 @@
       "raw_catalog_id": "N-143",
       "catalog_id": "N-143",
       "entity_key": "tnm:N-143",
-      "start_date": "2011-08-23",
+      "start_date": "2011-05-01",
       "end_date": "2011-05-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "如来および両脇侍像",
+      "count": "3躯",
+      "artist": null,
+      "era": "朝鮮三国時代・6～7世紀",
+      "raw_note": "～2011年5月22日、2011年8月23日～",
+      "holder": null,
+      "raw_catalog_id": "N-143",
+      "catalog_id": "N-143",
+      "entity_key": "tnm:N-143",
+      "start_date": "2011-08-23",
+      "end_date": "2012-04-22",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "阿弥陀如来および両脇侍像",
+      "count": "1具",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": "～2011年9月20日、2012年1月2日～",
+      "holder": null,
+      "raw_catalog_id": "N-144",
+      "catalog_id": "N-144",
+      "entity_key": "tnm:N-144",
+      "start_date": "2011-05-01",
+      "end_date": "2011-09-20",
       "date_overridden_by_note": true
     },
     {
@@ -426,7 +471,7 @@
       "catalog_id": "N-144",
       "entity_key": "tnm:N-144",
       "start_date": "2012-01-02",
-      "end_date": "2011-09-20",
+      "end_date": "2012-04-22",
       "date_overridden_by_note": true
     },
     {
@@ -500,8 +545,23 @@
       "raw_catalog_id": "N-149",
       "catalog_id": "N-149",
       "entity_key": "tnm:N-149",
-      "start_date": "2012-01-02",
+      "start_date": "2011-05-01",
       "end_date": "2011-09-20",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "如来立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": "～2011年9月20日、2012年1月2日～",
+      "holder": null,
+      "raw_catalog_id": "N-149",
+      "catalog_id": "N-149",
+      "entity_key": "tnm:N-149",
+      "start_date": "2012-01-02",
+      "end_date": "2012-04-22",
       "date_overridden_by_note": true
     },
     {

@@ -158,7 +158,7 @@
       "raw_catalog_id": "J-2260",
       "catalog_id": "J-2260",
       "entity_key": "tnm:J-2260",
-      "start_date": "2004-06-01",
+      "start_date": "2004-09-14",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     },
@@ -446,7 +446,7 @@
       "raw_catalog_id": "J-37177",
       "catalog_id": "J-37177",
       "entity_key": "tnm:J-37177",
-      "start_date": "2004-06-01",
+      "start_date": "2004-09-28",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     },
@@ -492,7 +492,7 @@
       "raw_catalog_id": "J-37181",
       "catalog_id": "J-37181",
       "entity_key": "tnm:J-37181",
-      "start_date": "2004-06-01",
+      "start_date": "2004-09-28",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     },
@@ -522,7 +522,7 @@
       "raw_catalog_id": "J-37173",
       "catalog_id": "J-37173",
       "entity_key": "tnm:J-37173",
-      "start_date": "2004-06-01",
+      "start_date": "2004-09-28",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     },
@@ -537,7 +537,7 @@
       "raw_catalog_id": "J-37175",
       "catalog_id": "J-37175",
       "entity_key": "tnm:J-37175",
-      "start_date": "2004-06-01",
+      "start_date": "2004-09-28",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     },
@@ -720,7 +720,7 @@
       "catalog_id": null,
       "entity_key": "ext:宮内庁蔵:三角縁仏獣鏡:奈良県広陵町 新山古墳出土:0",
       "entity_key_hash": "5b2caa89ba92",
-      "start_date": "2004-06-01",
+      "start_date": "2004-06-17",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     },
@@ -735,7 +735,7 @@
       "raw_catalog_id": "J-9881",
       "catalog_id": "J-9881",
       "entity_key": "tnm:J-9881",
-      "start_date": "2004-06-01",
+      "start_date": "2004-07-23",
       "end_date": "2004-12-19",
       "date_overridden_by_note": true
     }

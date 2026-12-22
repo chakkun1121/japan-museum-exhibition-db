@@ -65,7 +65,7 @@
       "raw_catalog_id": "A-8418",
       "catalog_id": "A-8418",
       "entity_key": "tnm:A-8418",
-      "start_date": "2006-03-14",
+      "start_date": "2006-03-21",
       "end_date": "2006-04-23",
       "date_overridden_by_note": true
     },
@@ -80,7 +80,7 @@
       "raw_catalog_id": "B-2761",
       "catalog_id": "B-2761",
       "entity_key": "tnm:B-2761",
-      "start_date": "2006-03-14",
+      "start_date": "2006-03-21",
       "end_date": "2006-04-23",
       "date_overridden_by_note": true
     },
@@ -95,7 +95,7 @@
       "raw_catalog_id": "A-9774",
       "catalog_id": "A-9774",
       "entity_key": "tnm:A-9774",
-      "start_date": "2006-03-14",
+      "start_date": "2006-04-25",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },
@@ -110,7 +110,7 @@
       "raw_catalog_id": "B-1738",
       "catalog_id": "B-1738",
       "entity_key": "tnm:B-1738",
-      "start_date": "2006-03-14",
+      "start_date": "2006-04-25",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },
@@ -430,7 +430,7 @@
       "raw_catalog_id": "I-414",
       "catalog_id": "I-414",
       "entity_key": "tnm:I-414",
-      "start_date": "2006-03-14",
+      "start_date": "2006-04-25",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },

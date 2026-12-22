@@ -65,7 +65,7 @@
       "raw_catalog_id": "A-9251",
       "catalog_id": "A-9251",
       "entity_key": "tnm:A-9251",
-      "start_date": "2010-06-15",
+      "start_date": "2010-07-13",
       "end_date": "2010-08-22",
       "date_overridden_by_note": true
     },
@@ -81,7 +81,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:足利尊氏御判御教書:作者不詳:0",
       "entity_key_hash": "7f2d371de0b5",
-      "start_date": "2010-06-15",
+      "start_date": "2010-07-13",
       "end_date": "2010-08-22",
       "date_overridden_by_note": true
     },
@@ -96,7 +96,7 @@
       "raw_catalog_id": "A-9233-4",
       "catalog_id": "A-9233-4",
       "entity_key": "tnm:A-9233-4",
-      "start_date": "2010-06-15",
+      "start_date": "2010-08-24",
       "end_date": "2010-08-29",
       "date_overridden_by_note": true
     },
@@ -112,7 +112,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:山名禅高筆:0",
       "entity_key_hash": "5b0a402f626d",
-      "start_date": "2010-06-15",
+      "start_date": "2010-08-24",
       "end_date": "2010-08-29",
       "date_overridden_by_note": true
     },
@@ -415,7 +415,7 @@
       "raw_catalog_id": "I-3692",
       "catalog_id": "I-3692",
       "entity_key": "tnm:I-3692",
-      "start_date": "2010-06-15",
+      "start_date": "2010-07-06",
       "end_date": "2010-08-29",
       "date_overridden_by_note": true
     },
@@ -430,7 +430,7 @@
       "raw_catalog_id": "I-2666",
       "catalog_id": "I-2666",
       "entity_key": "tnm:I-2666",
-      "start_date": "2010-06-15",
+      "start_date": "2010-07-06",
       "end_date": "2010-08-29",
       "date_overridden_by_note": true
     },

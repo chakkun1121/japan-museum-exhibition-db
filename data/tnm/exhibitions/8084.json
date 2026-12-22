@@ -410,8 +410,23 @@
       "raw_catalog_id": "N-143",
       "catalog_id": "N-143",
       "entity_key": "tnm:N-143",
-      "start_date": "2026-01-01",
+      "start_date": "2025-04-22",
       "end_date": "2025-09-07",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "如来および両脇侍立像",
+      "count": "3軀",
+      "artist": "朝鮮半島",
+      "era": "朝鮮・三国時代・6～7世紀",
+      "raw_note": "[展示期間：～2025年9月7日、2026年1月1日～]",
+      "holder": null,
+      "raw_catalog_id": "N-143",
+      "catalog_id": "N-143",
+      "entity_key": "tnm:N-143",
+      "start_date": "2026-01-01",
+      "end_date": "2026-04-19",
       "date_overridden_by_note": true
     },
     {
@@ -635,8 +650,23 @@
       "raw_catalog_id": "N-158",
       "catalog_id": "N-158",
       "entity_key": "tnm:N-158",
-      "start_date": "2026-01-01",
+      "start_date": "2025-04-22",
       "end_date": "2025-09-07",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "菩薩半跏像",
+      "count": "1軀",
+      "artist": "朝鮮半島",
+      "era": "朝鮮・三国時代・6～7世紀",
+      "raw_note": "[展示期間：～2025年9月7日、2026年1月1日～]",
+      "holder": null,
+      "raw_catalog_id": "N-158",
+      "catalog_id": "N-158",
+      "entity_key": "tnm:N-158",
+      "start_date": "2026-01-01",
+      "end_date": "2026-04-19",
       "date_overridden_by_note": true
     },
     {

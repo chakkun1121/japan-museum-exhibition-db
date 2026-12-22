@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-9255",
       "catalog_id": "A-9255",
       "entity_key": "tnm:A-9255",
-      "start_date": "2009-12-15",
+      "start_date": "2010-01-26",
       "end_date": "2010-03-07",
       "date_overridden_by_note": true
     },
@@ -82,7 +82,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:織田信雄筆:0",
       "entity_key_hash": "cc5db683f369",
-      "start_date": "2009-12-15",
+      "start_date": "2010-01-26",
       "end_date": "2010-03-07",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "raw_catalog_id": "B-2762",
       "catalog_id": "B-2762",
       "entity_key": "tnm:B-2762",
-      "start_date": "2009-12-15",
+      "start_date": "2010-03-09",
       "end_date": "2010-03-22",
       "date_overridden_by_note": true
     },
@@ -390,7 +390,7 @@
       "raw_catalog_id": "I-404",
       "catalog_id": "I-404",
       "entity_key": "tnm:I-404",
-      "start_date": "2009-12-15",
+      "start_date": "2010-01-13",
       "end_date": "2010-03-07",
       "date_overridden_by_note": true
     },
@@ -405,7 +405,7 @@
       "raw_catalog_id": "I-3707",
       "catalog_id": "I-3707",
       "entity_key": "tnm:I-3707",
-      "start_date": "2009-12-15",
+      "start_date": "2010-01-13",
       "end_date": "2010-03-07",
       "date_overridden_by_note": true
     },
@@ -420,7 +420,7 @@
       "raw_catalog_id": "I-3714",
       "catalog_id": "I-3714",
       "entity_key": "tnm:I-3714",
-      "start_date": "2009-12-15",
+      "start_date": "2010-03-09",
       "end_date": "2010-03-22",
       "date_overridden_by_note": true
     },

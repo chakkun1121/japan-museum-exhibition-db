@@ -133,7 +133,7 @@
       "catalog_id": null,
       "entity_key": "ext:静岡県教育委員会蔵:木製杵:静岡県浜松市 角江遺跡出土:0",
       "entity_key_hash": "1924e967639a",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -149,7 +149,7 @@
       "catalog_id": null,
       "entity_key": "ext:静岡県教育委員会蔵:木製鍬:静岡市 長崎遺跡出土:0",
       "entity_key_hash": "cd1bb5795940",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -165,7 +165,7 @@
       "catalog_id": null,
       "entity_key": "ext:静岡県教育委員会蔵:田下駄:静岡市 瀬名遺跡出土:0",
       "entity_key_hash": "4f17cb9a94fb",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -461,7 +461,7 @@
       "raw_catalog_id": "J-38724",
       "catalog_id": "J-38724",
       "entity_key": "tnm:J-38724",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -476,7 +476,7 @@
       "raw_catalog_id": "J-38729",
       "catalog_id": "J-38729",
       "entity_key": "tnm:J-38729",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -491,7 +491,7 @@
       "raw_catalog_id": "J-38723",
       "catalog_id": "J-38723",
       "entity_key": "tnm:J-38723",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -506,7 +506,7 @@
       "raw_catalog_id": "J-38743",
       "catalog_id": "J-38743",
       "entity_key": "tnm:J-38743",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -521,7 +521,7 @@
       "raw_catalog_id": "J-38746",
       "catalog_id": "J-38746",
       "entity_key": "tnm:J-38746",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -702,7 +702,7 @@
       "raw_catalog_id": "J-34820",
       "catalog_id": "J-34820",
       "entity_key": "tnm:J-34820",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-29",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -733,7 +733,7 @@
       "raw_catalog_id": "J-38778",
       "catalog_id": "J-38778",
       "entity_key": "tnm:J-38778",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     },
@@ -764,7 +764,7 @@
       "raw_catalog_id": "J-11464",
       "catalog_id": "J-11464",
       "entity_key": "tnm:J-11464",
-      "start_date": "2005-01-02",
+      "start_date": "2005-03-15",
       "end_date": "2005-06-19",
       "date_overridden_by_note": true
     }

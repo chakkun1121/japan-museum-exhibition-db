@@ -26,6 +26,21 @@
     },
     {
       "designation": "none",
+      "title": "浅草文庫書庫",
+      "count": "2枚",
+      "artist": "和田一郎撮影",
+      "era": "明治時代・19世紀",
+      "raw_note": "2013年1月8日～2月3日（前期）、2013年2月5日～3月3日（後期）に分けて展示",
+      "holder": null,
+      "raw_catalog_id": "古写真59",
+      "catalog_id": "古写真59",
+      "entity_key": "tnm:古写真59",
+      "start_date": "2013-02-05",
+      "end_date": "2013-03-03",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
       "title": "画像データベース (レーザーディスク)",
       "count": "1式",
       "artist": null,

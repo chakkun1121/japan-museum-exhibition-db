@@ -386,7 +386,7 @@
       "raw_catalog_id": "J-38390",
       "catalog_id": "J-38390",
       "entity_key": "tnm:J-38390",
-      "start_date": "2008-06-03",
+      "start_date": "2008-09-02",
       "end_date": "2008-11-16",
       "date_overridden_by_note": true
     },
@@ -538,7 +538,7 @@
       "raw_catalog_id": "J-36861",
       "catalog_id": "J-36861",
       "entity_key": "tnm:J-36861",
-      "start_date": "2008-06-03",
+      "start_date": "2008-09-02",
       "end_date": "2008-11-16",
       "date_overridden_by_note": true
     },
@@ -616,7 +616,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:尖底深鉢形土器:千葉県香取市 城ノ台貝塚出土:0",
       "entity_key_hash": "814af022e64b",
-      "start_date": "2008-06-03",
+      "start_date": "2008-07-08",
       "end_date": "2008-11-16",
       "date_overridden_by_note": true
     },

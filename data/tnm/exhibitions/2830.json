@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-9441",
       "catalog_id": "A-9441",
       "entity_key": "tnm:A-9441",
-      "start_date": "2010-11-30",
+      "start_date": "2011-01-02",
       "end_date": "2011-02-06",
       "date_overridden_by_note": true
     },
@@ -82,7 +82,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:小堀遠州筆:0",
       "entity_key_hash": "24562d22404f",
-      "start_date": "2010-11-30",
+      "start_date": "2011-01-02",
       "end_date": "2011-02-06",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "raw_catalog_id": "A-9241",
       "catalog_id": "A-9241",
       "entity_key": "tnm:A-9241",
-      "start_date": "2010-11-30",
+      "start_date": "2011-02-08",
       "end_date": "2011-02-20",
       "date_overridden_by_note": true
     },
@@ -113,7 +113,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:織田有楽筆:0",
       "entity_key_hash": "5a7748c346f5",
-      "start_date": "2010-11-30",
+      "start_date": "2011-02-08",
       "end_date": "2011-02-20",
       "date_overridden_by_note": true
     },
@@ -422,7 +422,7 @@
       "raw_catalog_id": "I-395",
       "catalog_id": "I-395",
       "entity_key": "tnm:I-395",
-      "start_date": "2010-11-30",
+      "start_date": "2010-12-21",
       "end_date": "2011-02-13",
       "date_overridden_by_note": true
     },
@@ -437,7 +437,7 @@
       "raw_catalog_id": "I-4298",
       "catalog_id": "I-4298",
       "entity_key": "tnm:I-4298",
-      "start_date": "2010-11-30",
+      "start_date": "2010-12-21",
       "end_date": "2011-02-13",
       "date_overridden_by_note": true
     },
@@ -452,7 +452,7 @@
       "raw_catalog_id": "I-4125",
       "catalog_id": "I-4125",
       "entity_key": "tnm:I-4125",
-      "start_date": "2010-11-30",
+      "start_date": "2011-02-15",
       "end_date": "2011-02-20",
       "date_overridden_by_note": true
     },
@@ -467,7 +467,7 @@
       "raw_catalog_id": "I-4128",
       "catalog_id": "I-4128",
       "entity_key": "tnm:I-4128",
-      "start_date": "2010-11-30",
+      "start_date": "2011-02-15",
       "end_date": "2011-02-20",
       "date_overridden_by_note": true
     },

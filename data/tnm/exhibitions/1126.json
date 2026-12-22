@@ -67,7 +67,7 @@
       "raw_catalog_id": "A-9232",
       "catalog_id": "A-9232",
       "entity_key": "tnm:A-9232",
-      "start_date": "2005-12-20",
+      "start_date": "2005-12-27",
       "end_date": "2006-02-05",
       "date_overridden_by_note": true
     },
@@ -82,7 +82,7 @@
       "raw_catalog_id": "B-2490",
       "catalog_id": "B-2490",
       "entity_key": "tnm:B-2490",
-      "start_date": "2005-12-20",
+      "start_date": "2005-12-27",
       "end_date": "2006-02-05",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "raw_catalog_id": "A-9796",
       "catalog_id": "A-9796",
       "entity_key": "tnm:A-9796",
-      "start_date": "2005-12-20",
+      "start_date": "2006-02-07",
       "end_date": "2006-03-19",
       "date_overridden_by_note": true
     },
@@ -112,7 +112,7 @@
       "raw_catalog_id": "B-3155",
       "catalog_id": "B-3155",
       "entity_key": "tnm:B-3155",
-      "start_date": "2005-12-20",
+      "start_date": "2006-02-07",
       "end_date": "2006-03-19",
       "date_overridden_by_note": true
     },
@@ -463,7 +463,7 @@
       "raw_catalog_id": "I-3705",
       "catalog_id": "I-3705",
       "entity_key": "tnm:I-3705",
-      "start_date": "2005-12-20",
+      "start_date": "2005-12-27",
       "end_date": "2006-02-26",
       "date_overridden_by_note": true
     },
@@ -478,7 +478,7 @@
       "raw_catalog_id": "I-3707",
       "catalog_id": "I-3707",
       "entity_key": "tnm:I-3707",
-      "start_date": "2005-12-20",
+      "start_date": "2005-12-27",
       "end_date": "2006-02-26",
       "date_overridden_by_note": true
     },
@@ -493,7 +493,7 @@
       "raw_catalog_id": "I-4128",
       "catalog_id": "I-4128",
       "entity_key": "tnm:I-4128",
-      "start_date": "2005-12-20",
+      "start_date": "2006-02-28",
       "end_date": "2006-04-23",
       "date_overridden_by_note": true
     },
@@ -508,7 +508,7 @@
       "raw_catalog_id": "I-182",
       "catalog_id": "I-182",
       "entity_key": "tnm:I-182",
-      "start_date": "2005-12-20",
+      "start_date": "2006-02-28",
       "end_date": "2006-04-23",
       "date_overridden_by_note": true
     },

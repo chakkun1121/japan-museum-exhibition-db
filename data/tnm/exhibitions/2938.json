@@ -203,6 +203,21 @@
       "start_date": "2011-02-15",
       "end_date": "2011-03-13",
       "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "能狂言絵巻（上巻）の内「蘆刈」",
+      "count": "3巻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "2/15～3/13（前期）、3/15～4/17（後期）で巻き替え",
+      "holder": null,
+      "raw_catalog_id": "A-10185",
+      "catalog_id": "A-10185",
+      "entity_key": "tnm:A-10185",
+      "start_date": "2011-03-15",
+      "end_date": "2011-04-17",
+      "date_overridden_by_note": true
     }
   ]
 }

@@ -81,7 +81,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:埴輪 琴をひく男子:伝茨城県桜川市出土:0",
       "entity_key_hash": "d21e1c3d338f",
-      "start_date": "2010-06-01",
+      "start_date": "2010-10-19",
       "end_date": "2010-11-15",
       "date_overridden_by_note": true
     },
@@ -96,7 +96,7 @@
       "raw_catalog_id": "J-9311",
       "catalog_id": "J-9311",
       "entity_key": "tnm:J-9311",
-      "start_date": "2010-06-01",
+      "start_date": "2010-11-16",
       "end_date": "2010-12-05",
       "date_overridden_by_note": true
     },
@@ -127,7 +127,7 @@
       "raw_catalog_id": "J-35627",
       "catalog_id": "J-35627",
       "entity_key": "tnm:J-35627",
-      "start_date": "2010-06-01",
+      "start_date": "2010-08-10",
       "end_date": "2010-12-05",
       "date_overridden_by_note": true
     }

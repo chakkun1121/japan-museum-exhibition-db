@@ -20,7 +20,7 @@
       "raw_catalog_id": "A-1420",
       "catalog_id": "A-1420",
       "entity_key": "tnm:A-1420",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -35,7 +35,7 @@
       "raw_catalog_id": "A-510",
       "catalog_id": "A-510",
       "entity_key": "tnm:A-510",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -51,7 +51,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:富士山図:木村探元筆:0",
       "entity_key_hash": "f41e4c089cee",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-11739",
       "catalog_id": "A-11739",
       "entity_key": "tnm:A-11739",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -81,7 +81,7 @@
       "raw_catalog_id": "A-11817",
       "catalog_id": "A-11817",
       "entity_key": "tnm:A-11817",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:花鳥図:宋紫石筆:0",
       "entity_key_hash": "9dc67d47a11c",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -112,7 +112,7 @@
       "raw_catalog_id": "A-12101",
       "catalog_id": "A-12101",
       "entity_key": "tnm:A-12101",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -127,7 +127,7 @@
       "raw_catalog_id": "A-916",
       "catalog_id": "A-916",
       "entity_key": "tnm:A-916",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -142,7 +142,7 @@
       "raw_catalog_id": "A-279",
       "catalog_id": "A-279",
       "entity_key": "tnm:A-279",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -157,7 +157,7 @@
       "raw_catalog_id": "A-10086-1",
       "catalog_id": "A-10086-1",
       "entity_key": "tnm:A-10086-1",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -172,7 +172,7 @@
       "raw_catalog_id": "A-10086-2",
       "catalog_id": "A-10086-2",
       "entity_key": "tnm:A-10086-2",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -187,7 +187,7 @@
       "raw_catalog_id": "B-2865-1",
       "catalog_id": "B-2865-1",
       "entity_key": "tnm:B-2865-1",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -202,7 +202,7 @@
       "raw_catalog_id": "B-2865-4",
       "catalog_id": "B-2865-4",
       "entity_key": "tnm:B-2865-4",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -217,7 +217,7 @@
       "raw_catalog_id": "B-3009",
       "catalog_id": "B-3009",
       "entity_key": "tnm:B-3009",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -232,7 +232,7 @@
       "raw_catalog_id": "B-1396-1",
       "catalog_id": "B-1396-1",
       "entity_key": "tnm:B-1396-1",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -247,7 +247,7 @@
       "raw_catalog_id": "B-1396-2",
       "catalog_id": "B-1396-2",
       "entity_key": "tnm:B-1396-2",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -262,7 +262,7 @@
       "raw_catalog_id": "B-1396-3",
       "catalog_id": "B-1396-3",
       "entity_key": "tnm:B-1396-3",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -277,7 +277,7 @@
       "raw_catalog_id": "B-1396-4",
       "catalog_id": "B-1396-4",
       "entity_key": "tnm:B-1396-4",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -292,7 +292,7 @@
       "raw_catalog_id": "B-1396-5",
       "catalog_id": "B-1396-5",
       "entity_key": "tnm:B-1396-5",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -307,7 +307,7 @@
       "raw_catalog_id": "B-1396-6",
       "catalog_id": "B-1396-6",
       "entity_key": "tnm:B-1396-6",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -322,7 +322,7 @@
       "raw_catalog_id": "B-1396-7",
       "catalog_id": "B-1396-7",
       "entity_key": "tnm:B-1396-7",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -337,7 +337,7 @@
       "raw_catalog_id": "B-2937",
       "catalog_id": "B-2937",
       "entity_key": "tnm:B-2937",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -352,7 +352,7 @@
       "raw_catalog_id": "B-3127",
       "catalog_id": "B-3127",
       "entity_key": "tnm:B-3127",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -367,7 +367,7 @@
       "raw_catalog_id": "B-1390-2",
       "catalog_id": "B-1390-2",
       "entity_key": "tnm:B-1390-2",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -382,7 +382,7 @@
       "raw_catalog_id": "B-1390-1",
       "catalog_id": "B-1390-1",
       "entity_key": "tnm:B-1390-1",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -397,7 +397,7 @@
       "raw_catalog_id": "B-3137",
       "catalog_id": "B-3137",
       "entity_key": "tnm:B-3137",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -412,7 +412,7 @@
       "raw_catalog_id": "B-3138",
       "catalog_id": "B-3138",
       "entity_key": "tnm:B-3138",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     },
@@ -427,7 +427,7 @@
       "raw_catalog_id": "B-1236",
       "catalog_id": "B-1236",
       "entity_key": "tnm:B-1236",
-      "start_date": "2009-12-15",
+      "start_date": "2009-11-30",
       "end_date": "2010-01-11",
       "date_overridden_by_note": true
     }

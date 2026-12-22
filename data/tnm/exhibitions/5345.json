@@ -790,8 +790,24 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:沈氏研林所載硯:銘=呉昌碩他筆 中国:0",
       "entity_key_hash": "a2e2eea5d7b6",
-      "start_date": "2018-01-30",
+      "start_date": "2018-01-02",
       "end_date": "2018-01-28",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "沈氏研林所載硯",
+      "count": "3面(6面のうち)",
+      "artist": "銘＝呉昌碩他筆 中国",
+      "era": "[呉昌碩銘]清～中華民国時代・19～20世紀",
+      "raw_note": "～1月28日、1月30日～で3面ずつ展示",
+      "holder": "個人蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:個人蔵:沈氏研林所載硯:銘=呉昌碩他筆 中国:0",
+      "entity_key_hash": "a2e2eea5d7b6",
+      "start_date": "2018-01-30",
+      "end_date": "2018-03-04",
       "date_overridden_by_note": true
     },
     {

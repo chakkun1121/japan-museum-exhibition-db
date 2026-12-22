@@ -65,7 +65,7 @@
       "raw_catalog_id": "A-225-1",
       "catalog_id": "A-225-1",
       "entity_key": "tnm:A-225-1",
-      "start_date": "2010-03-16",
+      "start_date": "2010-04-13",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -80,7 +80,7 @@
       "raw_catalog_id": "A-225-3",
       "catalog_id": "A-225-3",
       "entity_key": "tnm:A-225-3",
-      "start_date": "2010-03-16",
+      "start_date": "2010-04-13",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },
@@ -95,7 +95,7 @@
       "raw_catalog_id": "A-225-4",
       "catalog_id": "A-225-4",
       "entity_key": "tnm:A-225-4",
-      "start_date": "2010-03-16",
+      "start_date": "2010-04-13",
       "end_date": "2010-05-09",
       "date_overridden_by_note": true
     },

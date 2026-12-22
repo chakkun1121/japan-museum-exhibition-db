@@ -65,7 +65,7 @@
       "raw_catalog_id": "C-1052",
       "catalog_id": "C-1052",
       "entity_key": "tnm:C-1052",
-      "start_date": "2005-09-06",
+      "start_date": "2005-09-13",
       "end_date": "2005-12-11",
       "date_overridden_by_note": true
     },
@@ -127,7 +127,7 @@
       "catalog_id": null,
       "entity_key": "ext:茨城・徳満寺蔵:金銅板両界曼荼羅:作者不詳:0",
       "entity_key_hash": "87c1ebce70a6",
-      "start_date": "2005-09-06",
+      "start_date": "2005-10-12",
       "end_date": "2005-12-11",
       "date_overridden_by_note": true
     },
@@ -312,7 +312,7 @@
       "raw_catalog_id": "E-19980",
       "catalog_id": "E-19980",
       "entity_key": "tnm:E-19980",
-      "start_date": "2005-09-06",
+      "start_date": "2005-11-08",
       "end_date": "2005-12-11",
       "date_overridden_by_note": true
     }

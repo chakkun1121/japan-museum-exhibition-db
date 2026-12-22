@@ -650,8 +650,23 @@
       "raw_catalog_id": "N-254",
       "catalog_id": "N-254",
       "entity_key": "tnm:N-254",
-      "start_date": "2024-01-02",
-      "end_date": "2024-03-03",
+      "start_date": "2023-04-25",
+      "end_date": "2024-01-01",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "塔鋺",
+      "count": "1合",
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "raw_note": "2024年1月2日～2024年3月3日まで取り下げ",
+      "holder": null,
+      "raw_catalog_id": "N-254",
+      "catalog_id": "N-254",
+      "entity_key": "tnm:N-254",
+      "start_date": "2024-03-04",
+      "end_date": "2024-04-21",
       "date_overridden_by_note": true
     },
     {

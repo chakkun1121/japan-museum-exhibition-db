@@ -399,8 +399,23 @@
       "raw_catalog_id": "TC-767",
       "catalog_id": "TC-767",
       "entity_key": "tnm:TC-767",
-      "start_date": "2013-01-29",
+      "start_date": "2013-01-02",
       "end_date": "2013-01-18",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "阿弥陀三尊仏龕",
+      "count": "1面",
+      "artist": "中国陝西省西安宝慶寺",
+      "era": "唐時代・長安3年(703)",
+      "raw_note": "～2013年1月18日、2013年1月29日～",
+      "holder": null,
+      "raw_catalog_id": "TC-767",
+      "catalog_id": "TC-767",
+      "entity_key": "tnm:TC-767",
+      "start_date": "2013-01-29",
+      "end_date": "2013-03-31",
       "date_overridden_by_note": true
     },
     {

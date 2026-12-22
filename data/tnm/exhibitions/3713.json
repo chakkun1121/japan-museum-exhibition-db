@@ -176,8 +176,23 @@
       "raw_catalog_id": "C-312",
       "catalog_id": "C-312",
       "entity_key": "tnm:C-312",
-      "start_date": "2013-05-08",
+      "start_date": "2013-03-19",
       "end_date": "2013-04-14",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "不動明王立像",
+      "count": "1躯",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "raw_note": "～2013年4月14日、2013年5月8日～",
+      "holder": null,
+      "raw_catalog_id": "C-312",
+      "catalog_id": "C-312",
+      "entity_key": "tnm:C-312",
+      "start_date": "2013-05-08",
+      "end_date": "2013-06-09",
       "date_overridden_by_note": true
     },
     {

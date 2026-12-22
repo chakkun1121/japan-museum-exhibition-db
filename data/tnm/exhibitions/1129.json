@@ -111,7 +111,7 @@
       "raw_catalog_id": "G-4833",
       "catalog_id": "G-4833",
       "entity_key": "tnm:G-4833",
-      "start_date": "2006-09-26",
+      "start_date": "2006-11-21",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },
@@ -126,7 +126,7 @@
       "raw_catalog_id": "TG-301",
       "catalog_id": "TG-301",
       "entity_key": "tnm:TG-301",
-      "start_date": "2006-09-26",
+      "start_date": "2006-11-21",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },
@@ -141,7 +141,7 @@
       "raw_catalog_id": "G-914",
       "catalog_id": "G-914",
       "entity_key": "tnm:G-914",
-      "start_date": "2006-09-26",
+      "start_date": "2006-11-21",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },
@@ -218,7 +218,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:熊野懐紙:藤原定家筆:0",
       "entity_key_hash": "ae410192f68a",
-      "start_date": "2006-09-26",
+      "start_date": "2006-11-21",
       "end_date": "2006-12-06",
       "date_overridden_by_note": true
     },

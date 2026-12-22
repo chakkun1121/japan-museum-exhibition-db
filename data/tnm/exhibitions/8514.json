@@ -755,8 +755,23 @@
       "raw_catalog_id": "N-191",
       "catalog_id": "N-191",
       "entity_key": "tnm:N-191",
-      "start_date": "2026-12-22",
+      "start_date": "2026-04-21",
       "end_date": "2026-10-04",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "摩耶夫人および天人像",
+      "count": "4軀",
+      "artist": null,
+      "era": "飛鳥時代・7世紀",
+      "raw_note": "[展示期間：～2026年10月4日、2026年12月22日～]",
+      "holder": null,
+      "raw_catalog_id": "N-191",
+      "catalog_id": "N-191",
+      "entity_key": "tnm:N-191",
+      "start_date": "2026-12-22",
+      "end_date": "2027-04-18",
       "date_overridden_by_note": true
     },
     {

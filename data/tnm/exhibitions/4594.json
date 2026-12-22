@@ -665,8 +665,23 @@
       "raw_catalog_id": "TJ-5317",
       "catalog_id": "TJ-5317",
       "entity_key": "tnm:TJ-5317",
-      "start_date": "2016-10-12",
+      "start_date": "2016-04-19",
       "end_date": "2016-09-25",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "獣帯鏡",
+      "count": "1面",
+      "artist": "伝韓国慶尚南道出土",
+      "era": "三国時代・6世紀",
+      "raw_note": "～2016年9月25日、2016年10月12日～",
+      "holder": "小倉コレクション保存会寄贈",
+      "raw_catalog_id": "TJ-5317",
+      "catalog_id": "TJ-5317",
+      "entity_key": "tnm:TJ-5317",
+      "start_date": "2016-10-12",
+      "end_date": "2016-10-23",
       "date_overridden_by_note": true
     },
     {

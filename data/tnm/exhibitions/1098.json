@@ -66,7 +66,7 @@
       "raw_catalog_id": "A-9717",
       "catalog_id": "A-9717",
       "entity_key": "tnm:A-9717",
-      "start_date": "2004-12-14",
+      "start_date": "2005-02-01",
       "end_date": "2005-03-13",
       "date_overridden_by_note": true
     },
@@ -97,7 +97,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:書状:徳川家康筆:0",
       "entity_key_hash": "7d7ac4d446e2",
-      "start_date": "2004-12-14",
+      "start_date": "2005-02-01",
       "end_date": "2005-03-13",
       "date_overridden_by_note": true
     },
@@ -339,7 +339,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:火事装束(革羽織・革袴) 格子模様:伊達家伝来:0",
       "entity_key_hash": "73f4715f9d42",
-      "start_date": "2004-12-14",
+      "start_date": "2004-11-02",
       "end_date": "2004-12-26",
       "date_overridden_by_note": true
     },
@@ -354,7 +354,7 @@
       "raw_catalog_id": "I-3946",
       "catalog_id": "I-3946",
       "entity_key": "tnm:I-3946",
-      "start_date": "2004-12-14",
+      "start_date": "2005-01-02",
       "end_date": "2005-02-27",
       "date_overridden_by_note": true
     },
@@ -369,7 +369,7 @@
       "raw_catalog_id": "I-3706",
       "catalog_id": "I-3706",
       "entity_key": "tnm:I-3706",
-      "start_date": "2004-12-14",
+      "start_date": "2005-01-02",
       "end_date": "2005-02-27",
       "date_overridden_by_note": true
     },
@@ -414,7 +414,7 @@
       "raw_catalog_id": "I-3699",
       "catalog_id": "I-3699",
       "entity_key": "tnm:I-3699",
-      "start_date": "2004-12-14",
+      "start_date": "2005-03-01",
       "end_date": "2005-04-24",
       "date_overridden_by_note": true
     },
@@ -444,7 +444,7 @@
       "raw_catalog_id": "I-469",
       "catalog_id": "I-469",
       "entity_key": "tnm:I-469",
-      "start_date": "2004-12-14",
+      "start_date": "2005-03-01",
       "end_date": "2005-04-24",
       "date_overridden_by_note": true
     },

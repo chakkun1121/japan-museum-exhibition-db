@@ -160,6 +160,21 @@
       "start_date": "2025-02-26",
       "end_date": "2025-03-23",
       "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "能狂言絵巻（上巻）の内「海士」",
+      "count": "1巻",
+      "artist": "筆者不詳",
+      "era": "江戸時代・18世紀",
+      "raw_note": "前期（2月26日～3月23日）、後期（3月25日～4月20日）、巻替（3月24日）",
+      "holder": null,
+      "raw_catalog_id": "A-10185",
+      "catalog_id": "A-10185",
+      "entity_key": "tnm:A-10185",
+      "start_date": "2025-03-25",
+      "end_date": "2025-04-20",
+      "date_overridden_by_note": true
     }
   ]
 }

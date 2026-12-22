@@ -96,8 +96,24 @@
       "catalog_id": null,
       "entity_key": "ext:東京・東京都蔵:釈迦如来坐像:旧寛永寺五重塔安置:0",
       "entity_key_hash": "e480eb971310",
-      "start_date": "2013-01-16",
+      "start_date": "2012-12-04",
       "end_date": "2012-12-24",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "釈迦如来坐像",
+      "count": "1躯",
+      "artist": "旧寛永寺五重塔安置",
+      "era": "江戸時代・寛永16年（1639）",
+      "raw_note": "～2012年12月24日、2013年1月16日～",
+      "holder": "東京・東京都蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・東京都蔵:釈迦如来坐像:旧寛永寺五重塔安置:0",
+      "entity_key_hash": "e480eb971310",
+      "start_date": "2013-01-16",
+      "end_date": "2013-03-03",
       "date_overridden_by_note": true
     },
     {
@@ -128,8 +144,24 @@
       "catalog_id": null,
       "entity_key": "ext:東京・寛永寺蔵:釈迦如来坐像:康乗作:0",
       "entity_key_hash": "8563f2c64b57",
-      "start_date": "2013-01-16",
+      "start_date": "2012-12-04",
       "end_date": "2012-12-24",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "釈迦如来坐像",
+      "count": "1躯",
+      "artist": "康乗作",
+      "era": "江戸時代・寛文4年（1664）",
+      "raw_note": "～2012年12月24日、2013年1月16日～",
+      "holder": "東京・寛永寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・寛永寺蔵:釈迦如来坐像:康乗作:0",
+      "entity_key_hash": "8563f2c64b57",
+      "start_date": "2013-01-16",
+      "end_date": "2013-03-03",
       "date_overridden_by_note": true
     },
     {
@@ -159,8 +191,24 @@
       "catalog_id": null,
       "entity_key": "ext:東京・五百羅漢寺蔵:羅漢坐像 第三百六十五号像:松雲元慶作:0",
       "entity_key_hash": "a2113f85249f",
-      "start_date": "2013-01-16",
+      "start_date": "2012-12-04",
       "end_date": "2012-12-24",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "羅漢坐像 第三百六十五号像",
+      "count": "1躯",
+      "artist": "松雲元慶作",
+      "era": "江戸時代・17～18世紀",
+      "raw_note": "～2012年12月24日、2013年1月16日～",
+      "holder": "東京・五百羅漢寺蔵",
+      "raw_catalog_id": null,
+      "catalog_id": null,
+      "entity_key": "ext:東京・五百羅漢寺蔵:羅漢坐像 第三百六十五号像:松雲元慶作:0",
+      "entity_key_hash": "a2113f85249f",
+      "start_date": "2013-01-16",
+      "end_date": "2013-03-03",
       "date_overridden_by_note": true
     },
     {
@@ -190,8 +238,23 @@
       "raw_catalog_id": "C-1827",
       "catalog_id": "C-1827",
       "entity_key": "tnm:C-1827",
-      "start_date": "2013-01-16",
+      "start_date": "2012-12-04",
       "end_date": "2012-12-24",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "如来立像",
+      "count": "1躯",
+      "artist": "円空作 群馬・光性寺旧蔵",
+      "era": "江戸時代・17世紀",
+      "raw_note": "～2012年12月24日、2013年1月16日～",
+      "holder": "鴇田力氏寄贈",
+      "raw_catalog_id": "C-1827",
+      "catalog_id": "C-1827",
+      "entity_key": "tnm:C-1827",
+      "start_date": "2013-01-16",
+      "end_date": "2013-03-03",
       "date_overridden_by_note": true
     },
     {
@@ -220,8 +283,23 @@
       "raw_catalog_id": "C-1825",
       "catalog_id": "C-1825",
       "entity_key": "tnm:C-1825",
-      "start_date": "2013-01-16",
+      "start_date": "2012-12-04",
       "end_date": "2012-12-24",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "none",
+      "title": "自刻像",
+      "count": "1躯",
+      "artist": "木喰作",
+      "era": "江戸時代・享和4年（1804）",
+      "raw_note": "～2012年12月24日、2013年1月16日～",
+      "holder": "吉沢政一郎氏寄贈",
+      "raw_catalog_id": "C-1825",
+      "catalog_id": "C-1825",
+      "entity_key": "tnm:C-1825",
+      "start_date": "2013-01-16",
+      "end_date": "2013-03-03",
       "date_overridden_by_note": true
     },
     {

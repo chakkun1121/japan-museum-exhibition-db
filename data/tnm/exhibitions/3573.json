@@ -260,8 +260,23 @@
       "raw_catalog_id": "N-68",
       "catalog_id": "N-68",
       "entity_key": "tnm:N-68",
-      "start_date": "2014-02-25",
+      "start_date": "2013-04-02",
       "end_date": "2014-01-13",
+      "date_overridden_by_note": true
+    },
+    {
+      "designation": "important-cultural-property",
+      "title": "銅羅",
+      "count": "1口",
+      "artist": null,
+      "era": "鎌倉時代・13～14世紀",
+      "raw_note": "～2014年1月13日、2014年2月25日～",
+      "holder": null,
+      "raw_catalog_id": "N-68",
+      "catalog_id": "N-68",
+      "entity_key": "tnm:N-68",
+      "start_date": "2014-02-25",
+      "end_date": "2014-04-13",
       "date_overridden_by_note": true
     },
     {

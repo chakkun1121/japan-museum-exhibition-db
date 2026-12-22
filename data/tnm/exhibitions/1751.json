@@ -237,7 +237,7 @@
       "raw_catalog_id": "TG-269",
       "catalog_id": "TG-269",
       "entity_key": "tnm:TG-269",
-      "start_date": "2005-12-06",
+      "start_date": "2006-02-07",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },
@@ -685,7 +685,7 @@
       "catalog_id": null,
       "entity_key": "ext:東京大学埋蔵文化財調査室蔵:色絵大皿片(伊万里):東京都文京区 東京大学構内出土:0",
       "entity_key_hash": "31a318dad7a4",
-      "start_date": "2005-12-06",
+      "start_date": "2005-12-27",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },
@@ -701,7 +701,7 @@
       "catalog_id": null,
       "entity_key": "ext:東京大学埋蔵文化財調査室蔵:色絵壺片(景徳鎮窯):東京都文京区 東京大学構内出土:0",
       "entity_key_hash": "2bb3286c89c5",
-      "start_date": "2005-12-06",
+      "start_date": "2005-12-27",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },
@@ -717,7 +717,7 @@
       "catalog_id": null,
       "entity_key": "ext:東京大学埋蔵文化財調査室蔵:染付八角瓢形徳利片(伊万里):東京都文京区 東京大学構内出土:0",
       "entity_key_hash": "2c6108fc8c0f",
-      "start_date": "2005-12-06",
+      "start_date": "2005-12-27",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     },
@@ -733,7 +733,7 @@
       "catalog_id": null,
       "entity_key": "ext:東京大学埋蔵文化財調査室蔵:イズニク陶器片(イズニク窯):東京都文京区 東京大学構内出土:0",
       "entity_key_hash": "ceb055f383f4",
-      "start_date": "2005-12-06",
+      "start_date": "2005-12-27",
       "end_date": "2006-06-04",
       "date_overridden_by_note": true
     }

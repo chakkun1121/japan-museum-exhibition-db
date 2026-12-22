@@ -203,7 +203,7 @@
       "catalog_id": null,
       "entity_key": "ext:個人蔵:被衣 萌黄絽地流水芦模様:作者不詳:0",
       "entity_key_hash": "bef5de1d5257",
-      "start_date": "2005-06-21",
+      "start_date": "2005-07-05",
       "end_date": "2005-09-04",
       "date_overridden_by_note": true
     },
@@ -218,7 +218,7 @@
       "raw_catalog_id": "I-2786",
       "catalog_id": "I-2786",
       "entity_key": "tnm:I-2786",
-      "start_date": "2005-06-21",
+      "start_date": "2005-07-05",
       "end_date": "2005-09-04",
       "date_overridden_by_note": true
     },
@@ -233,7 +233,7 @@
       "raw_catalog_id": "I-1092",
       "catalog_id": "I-1092",
       "entity_key": "tnm:I-1092",
-      "start_date": "2005-06-21",
+      "start_date": "2005-07-05",
       "end_date": "2005-09-04",
       "date_overridden_by_note": true
     },
@@ -248,7 +248,7 @@
       "raw_catalog_id": "I-1196",
       "catalog_id": "I-1196",
       "entity_key": "tnm:I-1196",
-      "start_date": "2005-06-21",
+      "start_date": "2005-07-05",
       "end_date": "2005-09-04",
       "date_overridden_by_note": true
     },
@@ -263,7 +263,7 @@
       "raw_catalog_id": "I-3618",
       "catalog_id": "I-3618",
       "entity_key": "tnm:I-3618",
-      "start_date": "2005-06-21",
+      "start_date": "2005-09-06",
       "end_date": "2005-09-11",
       "date_overridden_by_note": true
     },
@@ -278,7 +278,7 @@
       "raw_catalog_id": "I-2957",
       "catalog_id": "I-2957",
       "entity_key": "tnm:I-2957",
-      "start_date": "2005-06-21",
+      "start_date": "2005-09-06",
       "end_date": "2005-09-11",
       "date_overridden_by_note": true
     },
@@ -293,7 +293,7 @@
       "raw_catalog_id": "I-2927",
       "catalog_id": "I-2927",
       "entity_key": "tnm:I-2927",
-      "start_date": "2005-06-21",
+      "start_date": "2005-09-06",
       "end_date": "2005-09-11",
       "date_overridden_by_note": true
     },
