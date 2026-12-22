@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "institution_code": "senoku",
-  "venue": "泉屋博古館",
+  "institution_code": "moa",
+  "venue": "MOA美術館",
   "exhibition_title": "プロジェクション又兵衛絵巻 重文 浄瑠璃物語絵巻",
   "is_special": false,
   "default_start_date": "2025-09-12",
