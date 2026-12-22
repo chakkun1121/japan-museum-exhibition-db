@@ -1,0 +1,53 @@
+{
+ "holder": "youchiin",
+ "items": {
+  "youchiin:guharishikiamidazou": {
+   "title": "紅頗梨色阿弥陀像",
+   "kana": "ぐはりしきあみだぞう",
+   "kana_source": "inferred",
+   "holder": "桜池院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "youchiin:guharishikiamidazou",
+   "key": "youchiin:guharishikiamidazou"
+  },
+  "youchiin:niwatorizubyoubu": {
+   "title": "鶏図屏風",
+   "kana": "にわとりずびょうぶ",
+   "kana_source": "inferred",
+   "holder": "桜池院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "youchiin:niwatorizubyoubu",
+   "key": "youchiin:niwatorizubyoubu"
+  },
+  "youchiin:kishimonjubosatsuzou": {
+   "title": "騎獅文殊菩薩像",
+   "kana": "きしもんじゅぼさつぞう",
+   "kana_source": "inferred",
+   "holder": "桜池院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "youchiin:kishimonjubosatsuzou",
+   "key": "youchiin:kishimonjubosatsuzou"
+  },
+  "youchiin:kouboudaishishamyoujinzou": {
+   "title": "弘法大師四社明神像",
+   "kana": "こうぼうだいししゃみょうじんぞう",
+   "kana_source": "inferred",
+   "holder": "桜池院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "youchiin:kouboudaishishamyoujinzou",
+   "key": "youchiin:kouboudaishishamyoujinzou"
+  }
+ }
+}

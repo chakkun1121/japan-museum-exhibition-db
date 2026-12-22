@@ -1,0 +1,17 @@
+{
+ "holder": "henmyouin",
+ "items": {
+  "henmyouin:monjubosatsuoyobishishazou": {
+   "title": "文殊菩薩及使者像",
+   "kana": "もんじゅぼさつおよびししゃぞう",
+   "kana_source": "inferred",
+   "holder": "遍明院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "henmyouin:monjubosatsuoyobishishazou",
+   "key": "henmyouin:monjubosatsuoyobishishazou"
+  }
+ }
+}

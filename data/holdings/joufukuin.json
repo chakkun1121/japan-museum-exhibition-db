@@ -1,0 +1,17 @@
+{
+ "holder": "joufukuin",
+ "items": {
+  "joufukuin:amidanyoraizou": {
+   "title": "阿弥陀如来像",
+   "kana": "あみだにょらいぞう",
+   "kana_source": "inferred",
+   "holder": "成福院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "joufukuin:amidanyoraizou",
+   "key": "joufukuin:amidanyoraizou"
+  }
+ }
+}

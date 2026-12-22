@@ -1,0 +1,29 @@
+{
+ "holder": "joukeiin",
+ "items": {
+  "joukeiin:kouyadaishigyoujouzue": {
+   "title": "高野大師行状図画",
+   "kana": "こうやだいしぎょうじょうずえ",
+   "kana_source": "inferred",
+   "holder": "成慶院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "joukeiin:kouyadaishigyoujouzue",
+   "key": "joukeiin:kouyadaishigyoujouzue"
+  },
+  "joukeiin:ryouzuaizenmyououzou": {
+   "title": "両頭愛染明王像",
+   "kana": "りょうずあいぜんみょうおうぞう",
+   "kana_source": "inferred",
+   "holder": "成慶院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "joukeiin:ryouzuaizenmyououzou",
+   "key": "joukeiin:ryouzuaizenmyououzou"
+  }
+ }
+}

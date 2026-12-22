@@ -1,0 +1,29 @@
+{
+ "holder": "houkiin",
+ "items": {
+  "houkiin:juuichimenkannonryuuzou": {
+   "title": "十一面観音立像",
+   "kana": "じゅういちめんかんのんりゅうぞう",
+   "kana_source": "inferred",
+   "holder": "宝亀院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/83/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "houkiin:juuichimenkannonryuuzou",
+   "key": "houkiin:juuichimenkannonryuuzou"
+  },
+  "houkiin:niwatorizu": {
+   "title": "鶏図(春・夏)",
+   "kana": "にわとりず",
+   "kana_source": "inferred",
+   "holder": "宝亀院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "houkiin:niwatorizu",
+   "key": "houkiin:niwatorizu"
+  }
+ }
+}

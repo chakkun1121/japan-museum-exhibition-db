@@ -1,0 +1,17 @@
+{
+ "holder": "fudouin-koyasan",
+ "items": {
+  "fudouin-koyasan:amidasanzonryuuzou": {
+   "title": "阿弥陀如来及両脇侍立像",
+   "kana": "あみださんぞんりゅうぞう",
+   "kana_source": "inferred",
+   "holder": "不動院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/33/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "fudouin-koyasan:amidasanzonryuuzou",
+   "key": "fudouin-koyasan:amidasanzonryuuzou"
+  }
+ }
+}

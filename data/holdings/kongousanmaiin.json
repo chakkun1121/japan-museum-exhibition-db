@@ -1,0 +1,17 @@
+{
+ "holder": "kongousanmaiin",
+ "items": {
+  "kongousanmaiin:kouyabanhangi": {
+   "title": "高野版板木",
+   "kana": "こうやばんはんぎ",
+   "kana_source": "inferred",
+   "holder": "金剛三昧院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/33/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "kongousanmaiin:kouyabanhangi",
+   "key": "kongousanmaiin:kouyabanhangi"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "holder": "shoujoushinin",
+ "items": {
+  "shoujoushinin:kuhonmandarazu": {
+   "title": "九品曼荼羅図(当麻曼荼羅図)",
+   "kana": "くほんまんだらず",
+   "kana_source": "inferred",
+   "holder": "清浄心院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shoujoushinin:kuhonmandarazu",
+   "key": "shoujoushinin:kuhonmandarazu"
+  },
+  "shoujoushinin:kachoumonkei": {
+   "title": "花鳥文磬",
+   "kana": "かちょうもんけい",
+   "kana_source": "inferred",
+   "holder": "清浄心院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shoujoushinin:kachoumonkei",
+   "key": "shoujoushinin:kachoumonkei"
+  }
+ }
+}

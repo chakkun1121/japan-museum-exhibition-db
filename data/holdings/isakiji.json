@@ -1,0 +1,17 @@
+{
+ "holder": "isakiji",
+ "items": {
+  "isakiji:fudoumyououzazou": {
+   "title": "不動明王坐像",
+   "kana": "ふどうみょうおうざぞう",
+   "kana_source": "inferred",
+   "holder": "滋賀・伊崎寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "isakiji:fudoumyououzazou",
+   "key": "isakiji:fudoumyououzazou"
+  }
+ }
+}

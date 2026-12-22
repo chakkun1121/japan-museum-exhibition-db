@@ -1,0 +1,17 @@
+{
+ "holder": "saishouin",
+ "items": {
+  "saishouin:keikaajarizou": {
+   "title": "恵果阿闍梨像",
+   "kana": "けいかあじゃりぞう",
+   "kana_source": "inferred",
+   "holder": "西生院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "saishouin:keikaajarizou",
+   "key": "saishouin:keikaajarizou"
+  }
+ }
+}

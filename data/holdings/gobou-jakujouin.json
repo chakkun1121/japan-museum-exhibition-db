@@ -1,0 +1,17 @@
+{
+ "holder": "gobou-jakujouin",
+ "items": {
+  "gobou-jakujouin:mirokugeshouhensouzu": {
+   "title": "弥勒下生変相図",
+   "kana": "みろくげしょうへんそうず",
+   "kana_source": "inferred",
+   "holder": "五坊寂静院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "gobou-jakujouin:mirokugeshouhensouzu",
+   "key": "gobou-jakujouin:mirokugeshouhensouzu"
+  }
+ }
+}

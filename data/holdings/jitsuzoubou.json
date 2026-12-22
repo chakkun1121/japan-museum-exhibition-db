@@ -1,0 +1,17 @@
+{
+ "holder": "jitsuzoubou",
+ "items": {
+  "jitsuzoubou:bishamontenzou": {
+   "title": "毘沙門天像",
+   "kana": "びしゃもんてんぞう",
+   "kana_source": "inferred",
+   "holder": "延暦寺一山 実蔵坊",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "jitsuzoubou:bishamontenzou",
+   "key": "jitsuzoubou:bishamontenzou"
+  }
+ }
+}

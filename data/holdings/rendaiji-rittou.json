@@ -1,0 +1,17 @@
+{
+ "holder": "rendaiji-rittou",
+ "items": {
+  "rendaiji-rittou:yakushisanzonzou": {
+   "title": "薬師三尊像",
+   "kana": "やくしさんぞんぞう",
+   "kana_source": "inferred",
+   "holder": "栗東市 蓮台寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/04/831ce7c136bff40b62762ab1b663038c.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "rendaiji-rittou:yakushisanzonzou",
+   "key": "rendaiji-rittou:yakushisanzonzou"
+  }
+ }
+}

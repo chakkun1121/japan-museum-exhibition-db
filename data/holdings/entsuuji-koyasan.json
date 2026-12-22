@@ -1,0 +1,53 @@
+{
+ "holder": "entsuuji-koyasan",
+ "items": {
+  "entsuuji-koyasan:fudoumyouounidoujibishamontenzuzou": {
+   "title": "不動明王二童子毘沙門天図像",
+   "kana": "ふどうみょうおうにどうじびしゃもんてんずぞう",
+   "kana_source": "inferred",
+   "holder": "円通寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "entsuuji-koyasan:fudoumyouounidoujibishamontenzuzou",
+   "key": "entsuuji-koyasan:fudoumyouounidoujibishamontenzuzou"
+  },
+  "entsuuji-koyasan:jikkanshou": {
+   "title": "十巻抄",
+   "kana": "じっかんしょう",
+   "kana_source": "inferred",
+   "holder": "円通寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "entsuuji-koyasan:jikkanshou",
+   "key": "entsuuji-koyasan:jikkanshou"
+  },
+  "entsuuji-koyasan:tosotsujoudomandarazu": {
+   "title": "都率浄土曼荼羅図",
+   "kana": "とそつじょうどまんだらず",
+   "kana_source": "inferred",
+   "holder": "円通寺",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "entsuuji-koyasan:tosotsujoudomandarazu",
+   "key": "entsuuji-koyasan:tosotsujoudomandarazu"
+  },
+  "entsuuji-koyasan:kouyasanhounoukogatamokuseigorintou": {
+   "title": "高野山奉納小型木製五輪塔",
+   "kana": "こうやさんほうのうこがたもくせいごりんとう",
+   "kana_source": "inferred",
+   "holder": "円通寺",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "entsuuji-koyasan:kouyasanhounoukogatamokuseigorintou",
+   "key": "entsuuji-koyasan:kouyasanhounoukogatamokuseigorintou"
+  }
+ }
+}

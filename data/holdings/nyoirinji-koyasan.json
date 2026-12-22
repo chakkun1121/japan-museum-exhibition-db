@@ -1,0 +1,17 @@
+{
+ "holder": "nyoirinji-koyasan",
+ "items": {
+  "nyoirinji-koyasan:nyoirinkannonzazou": {
+   "title": "如意輪観音坐像",
+   "kana": "にょいりんかんのんざぞう",
+   "kana_source": "inferred",
+   "holder": "如意輪寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/83/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "nyoirinji-koyasan:nyoirinkannonzazou",
+   "key": "nyoirinji-koyasan:nyoirinkannonzazou"
+  }
+ }
+}

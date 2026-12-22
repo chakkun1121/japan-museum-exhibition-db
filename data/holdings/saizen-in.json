@@ -1,0 +1,29 @@
+{
+ "holder": "saizen-in",
+ "items": {
+  "saizen-in:amidajoudomandarazu": {
+   "title": "阿弥陀浄土曼荼羅図",
+   "kana": "あみだじょうどまんだらず",
+   "kana_source": "inferred",
+   "holder": "西禅院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "saizen-in:amidajoudomandarazu",
+   "key": "saizen-in:amidajoudomandarazu"
+  },
+  "saizen-in:kouyabanmokuseikatsuji": {
+   "title": "高野版木製活字",
+   "kana": "こうやばんもくせいかつじ",
+   "kana_source": "inferred",
+   "holder": "西禅院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "saizen-in:kouyabanmokuseikatsuji",
+   "key": "saizen-in:kouyabanmokuseikatsuji"
+  }
+ }
+}

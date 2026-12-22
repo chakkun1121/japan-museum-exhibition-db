@@ -1,0 +1,17 @@
+{
+ "holder": "rengezanmaiin",
+ "items": {
+  "rengezanmaiin:amidasanzonzou": {
+   "title": "阿弥陀三尊像",
+   "kana": "あみださんぞんぞう",
+   "kana_source": "inferred",
+   "holder": "蓮花三昧院",
+   "designation": "national-treasure",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "rengezanmaiin:amidasanzonzou",
+   "key": "rengezanmaiin:amidasanzonzou"
+  }
+ }
+}

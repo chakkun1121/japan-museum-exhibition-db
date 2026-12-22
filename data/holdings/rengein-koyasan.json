@@ -1,0 +1,17 @@
+{
+ "holder": "rengein-koyasan",
+ "items": {
+  "rengein-koyasan:kujakumonkei": {
+   "title": "孔雀文磬",
+   "kana": "くじゃくもんけい",
+   "kana_source": "inferred",
+   "holder": "蓮花院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "rengein-koyasan:kujakumonkei",
+   "key": "rengein-koyasan:kujakumonkei"
+  }
+ }
+}

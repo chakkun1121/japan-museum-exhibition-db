@@ -1,0 +1,89 @@
+{
+ "holder": "sainanin",
+ "items": {
+  "sainanin:gokomatsutennoushinkanhichoudenjusho": {
+   "title": "後小松天皇宸翰秘調伝授書",
+   "kana": "ごこまつてんのうしんかんひちょうでんじゅしょ",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/83/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:gokomatsutennoushinkanhichoudenjusho",
+   "key": "sainanin:gokomatsutennoushinkanhichoudenjusho"
+  },
+  "sainanin:godaikokuuzoubosatsuzou": {
+   "title": "五大虚空蔵菩薩像",
+   "kana": "ごだいこくうぞうぼさつぞう",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:godaikokuuzoubosatsuzou",
+   "key": "sainanin:godaikokuuzoubosatsuzou"
+  },
+  "sainanin:shirakawajoukoukouyagokouki": {
+   "title": "白河上皇高野御幸記（西南院文書巻第十）",
+   "kana": "しらかわじょうこうこうやごこうき",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:shirakawajoukoukouyagokouki",
+   "key": "sainanin:shirakawajoukoukouyagokouki"
+  },
+  "sainanin:kakuzenshou": {
+   "title": "覚禅鈔",
+   "kana": "かくぜんしょう",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:kakuzenshou",
+   "key": "sainanin:kakuzenshou"
+  },
+  "sainanin:juusanbutsuzou": {
+   "title": "十三仏像",
+   "kana": "じゅうさんぶつぞう",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:juusanbutsuzou",
+   "key": "sainanin:juusanbutsuzou"
+  },
+  "sainanin:kouboudaishizou": {
+   "title": "弘法大師像",
+   "kana": "こうぼうだいしぞう",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:kouboudaishizou",
+   "key": "sainanin:kouboudaishizou"
+  },
+  "sainanin:kouyasanezu": {
+   "title": "高野山絵図（奥之院地区）",
+   "kana": "こうやさんえず",
+   "kana_source": "inferred",
+   "holder": "西南院",
+   "designation": "none",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "sainanin:kouyasanezu",
+   "key": "sainanin:kouyasanezu"
+  }
+ }
+}

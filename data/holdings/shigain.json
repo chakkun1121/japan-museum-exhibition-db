@@ -1,0 +1,41 @@
+{
+ "holder": "shigain",
+ "items": {
+  "shigain:ryoukaimandara": {
+   "title": "両界曼荼羅",
+   "kana": "りょうかいまんだら",
+   "kana_source": "inferred",
+   "holder": "比叡山 滋賀院",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/04/831ce7c136bff40b62762ab1b663038c.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shigain:ryoukaimandara",
+   "key": "shigain:ryoukaimandara"
+  },
+  "shigain:amidahachidaibosatsuzou": {
+   "title": "阿弥陀八大菩薩像",
+   "kana": "あみだはちだいぼさつぞう",
+   "kana_source": "inferred",
+   "holder": "比叡山 滋賀院",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/04/831ce7c136bff40b62762ab1b663038c.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shigain:amidahachidaibosatsuzou",
+   "key": "shigain:amidahachidaibosatsuzou"
+  },
+  "shigain:yakushisanzonoyobijuunishinshouzouzushi": {
+   "title": "薬師三尊及び十二神将像厨子",
+   "kana": "やくしさんぞんおよびじゅうにしんしょうぞうずし",
+   "kana_source": "inferred",
+   "holder": "比叡山 滋賀院",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "shigain:yakushisanzonoyobijuunishinshouzouzushi",
+   "key": "shigain:yakushisanzonoyobijuunishinshouzouzushi"
+  }
+ }
+}

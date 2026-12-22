@@ -1,0 +1,17 @@
+{
+ "holder": "chusonji",
+ "items": {
+  "chusonji:ichijikinrinbucchyouson": {
+   "title": "一字金輪佛頂尊",
+   "kana": "いちじきんりんぶっちょうそん",
+   "kana_source": "inferred",
+   "holder": "中尊寺",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.chusonji.or.jp/event/900th_open/images/900th_open_dl.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "chusonji:ichijikinrinbucchyouson",
+   "key": "chusonji:ichijikinrinbucchyouson"
+  }
+ }
+}

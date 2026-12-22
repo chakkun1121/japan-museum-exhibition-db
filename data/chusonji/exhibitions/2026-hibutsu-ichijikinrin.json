@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "ichijikinrinbucchyouson",
+      "normalized_catalog_id": "ichijikinrinbucchyouson",
       "volume_index": null,
-      "entity_key": "ext:中尊寺:一字金輪佛頂尊:作者不詳:0",
+      "entity_key": "chusonji:ichijikinrinbucchyouson",
       "designation": "important-cultural-property",
       "title": "一字金輪佛頂尊",
       "volume_or_part": null,

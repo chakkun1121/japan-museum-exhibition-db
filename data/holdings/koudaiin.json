@@ -1,0 +1,17 @@
+{
+ "holder": "koudaiin",
+ "items": {
+  "koudaiin:bishamontenzou": {
+   "title": "毘沙門天像",
+   "kana": "びしゃもんてんぞう",
+   "kana_source": "inferred",
+   "holder": "光台院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "koudaiin:bishamontenzou",
+   "key": "koudaiin:bishamontenzou"
+  }
+ }
+}

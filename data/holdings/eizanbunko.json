@@ -1,0 +1,29 @@
+{
+ "holder": "eizanbunko",
+ "items": {
+  "eizanbunko:asabashoubenzaiten": {
+   "title": "阿娑縛抄 弁才天",
+   "kana": "あさばしょうべんざいてん",
+   "kana_source": "inferred",
+   "holder": "叡山文庫 天海蔵",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "eizanbunko:asabashoubenzaiten",
+   "key": "eizanbunko:asabashoubenzaiten"
+  },
+  "eizanbunko:asabashoudaikokuten": {
+   "title": "阿娑縛抄 大黒天",
+   "kana": "あさばしょうだいこくてん",
+   "kana_source": "inferred",
+   "holder": "叡山文庫 浄土院蔵",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "eizanbunko:asabashoudaikokuten",
+   "key": "eizanbunko:asabashoudaikokuten"
+  }
+ }
+}

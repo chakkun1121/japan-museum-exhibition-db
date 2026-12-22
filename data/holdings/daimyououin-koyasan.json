@@ -1,0 +1,17 @@
+{
+ "holder": "daimyououin-koyasan",
+ "items": {
+  "daimyououin-koyasan:kanjo": {
+   "title": "漢書",
+   "kana": "かんじょ",
+   "kana_source": "inferred",
+   "holder": "大明王院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/100/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "daimyououin-koyasan:kanjo",
+   "key": "daimyououin-koyasan:kanjo"
+  }
+ }
+}

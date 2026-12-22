@@ -1,0 +1,17 @@
+{
+ "holder": "amanosha",
+ "items": {
+  "amanosha:komainuzou": {
+   "title": "狛犬像",
+   "kana": "こまいぬぞう",
+   "kana_source": "inferred",
+   "holder": "天野社",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/33/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "amanosha:komainuzou",
+   "key": "amanosha:komainuzou"
+  }
+ }
+}

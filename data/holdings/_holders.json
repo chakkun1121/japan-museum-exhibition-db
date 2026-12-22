@@ -1,6 +1,10 @@
 {
  "note": "所蔵者の識別子と、そのメタデータ。識別子は紐解く絵巻物の holderId に合わせる。name は代表の表記、aliases は所蔵先データでの別表記。",
  "holders": {
+  "amanosha": {
+   "name": "天野社",
+   "works": 1
+  },
   "amanoyamakongoji": {
    "name": "宗教法人天野山金剛寺",
    "works": 1
@@ -75,6 +79,10 @@
    "name": "中宮寺",
    "works": 2
   },
+  "chusonji": {
+   "name": "中尊寺",
+   "works": 1
+  },
   "daichiji": {
    "name": "大智寺",
    "works": 1
@@ -100,9 +108,20 @@
    "name": "大覚寺",
    "works": 2
   },
+  "daimyououin-koyasan": {
+   "name": "大明王院（高野山）",
+   "works": 1
+  },
   "dainenbutsuji": {
    "name": "大念仏寺",
    "works": 1
+  },
+  "dairinin": {
+   "name": "大林院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 大林院"
+   ]
   },
   "daisenin": {
    "name": "大仙院",
@@ -147,6 +166,14 @@
    ],
    "works": 9
   },
+  "eizanbunko": {
+   "name": "叡山文庫",
+   "works": 2,
+   "aliases": [
+    "叡山文庫 天海蔵",
+    "叡山文庫 浄土院蔵"
+   ]
+  },
   "engakuji": {
    "name": "円覚寺",
    "works": 1
@@ -155,6 +182,13 @@
    "name": "遠軽町",
    "works": 1
   },
+  "enichiin": {
+   "name": "恵日院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 恵日院"
+   ]
+  },
   "enjoji": {
    "name": "円成寺",
    "works": 1
@@ -162,6 +196,18 @@
   "enryakuji": {
    "name": "延暦寺",
    "works": 62
+  },
+  "entsuuji-koyasan": {
+   "name": "円通寺（高野山）",
+   "works": 4
+  },
+  "fudouin-koyasan": {
+   "name": "不動院（高野山）",
+   "works": 1
+  },
+  "fugenin": {
+   "name": "普賢院",
+   "works": 1
   },
   "fujii-seikakai": {
    "name": "財団法人藤井斉成会",
@@ -213,6 +259,10 @@
    "url": "https://www.geidai.ac.jp/",
    "works": 2
   },
+  "gobou-jakujouin": {
+   "name": "五坊寂静院",
+   "works": 1
+  },
   "gokokunoji": {
    "name": "護国之寺",
    "works": 1
@@ -226,6 +276,20 @@
    "emakimono_holder_id": "gotoh-museum",
    "url": "https://www.gotoh-museum.or.jp/",
    "works": 6
+  },
+  "guhouji": {
+   "name": "求法寺",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 求法寺"
+   ]
+  },
+  "gyokurenin": {
+   "name": "玉蓮院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 玉蓮院"
+   ]
   },
   "hachinohe": {
    "name": "八戸市",
@@ -246,6 +310,10 @@
   "hayashibara": {
    "name": "財団法人林原美術館",
    "works": 2
+  },
+  "henmyouin": {
+   "name": "遍明院",
+   "works": 1
   },
   "henshoin": {
    "name": "遍照光院",
@@ -337,6 +405,14 @@
    "name": "法性寺",
    "works": 1
   },
+  "houjouin": {
+   "name": "宝城院",
+   "works": 1
+  },
+  "houkiin": {
+   "name": "宝亀院",
+   "works": 2
+  },
   "ichijoji": {
    "name": "一乗寺",
    "works": 1
@@ -357,6 +433,13 @@
    ],
    "emakimono_holder_id": "individual",
    "works": 25
+  },
+  "isakiji": {
+   "name": "伊崎寺",
+   "works": 1,
+   "aliases": [
+    "滋賀・伊崎寺"
+   ]
   },
   "ishibashi": {
    "name": "公益財団法人石橋財団",
@@ -412,9 +495,20 @@
    "name": "慈尊院",
    "works": 1
   },
+  "jitsuzoubou": {
+   "name": "実蔵坊",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 実蔵坊"
+   ]
+  },
   "jizoin": {
    "name": "地蔵院",
-   "works": 3
+   "works": 1
+  },
+  "jizoin-koyasan": {
+   "name": "地蔵院（高野山）",
+   "works": 1
   },
   "jobonrendaiji": {
    "name": "上品蓮台寺",
@@ -432,9 +526,35 @@
    "name": "浄瑠璃寺",
    "works": 2
   },
+  "joufukuin": {
+   "name": "成福院",
+   "works": 1
+  },
+  "joujitsuin": {
+   "name": "乗実院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 乗実院"
+   ]
+  },
+  "joukeiin": {
+   "name": "成慶院",
+   "works": 2
+  },
+  "jourenin": {
+   "name": "成蓮院",
+   "works": 1
+  },
   "jukoin": {
    "name": "聚光院",
    "works": 1
+  },
+  "juryouin": {
+   "name": "寿量院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 寿量院"
+   ]
   },
   "kagawa": {
    "name": "香川県",
@@ -488,6 +608,13 @@
     "香取市"
    ],
    "works": 2
+  },
+  "katsuragawa-myouin": {
+   "name": "葛川明王院",
+   "works": 5,
+   "aliases": [
+    "比叡山 葛川明王院"
+   ]
   },
   "kawabata": {
    "name": "公益財団法人川端康成記念会",
@@ -596,6 +723,10 @@
    "name": "天野山金剛寺",
    "works": 4
   },
+  "kongousanmaiin": {
+   "name": "金剛三昧院",
+   "works": 1
+  },
   "konjikiin": {
    "name": "金色院",
    "works": 2
@@ -616,6 +747,10 @@
   },
   "kotokuin": {
    "name": "高徳院",
+   "works": 1
+  },
+  "koudaiin": {
+   "name": "光台院",
    "works": 1
   },
   "kozanji": {
@@ -757,6 +892,13 @@
    "name": "妙心寺",
    "works": 3
   },
+  "myoutokuin": {
+   "name": "明徳院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 明徳院"
+   ]
+  },
   "nabeshima": {
    "name": "公益財団法人鍋島報效会",
    "works": 1
@@ -816,6 +958,10 @@
    "name": "丹生都比売神社",
    "works": 1
   },
+  "nyoirinji-koyasan": {
+   "name": "如意輪寺（高野山）",
+   "works": 1
+  },
   "okadera": {
    "name": "岡寺",
    "works": 1
@@ -868,9 +1014,32 @@
    "name": "公益財団法人冷泉家時雨亭文庫",
    "works": 5
   },
+  "rendaiji-rittou": {
+   "name": "蓮台寺（栗東市）",
+   "works": 1,
+   "aliases": [
+    "栗東市 蓮台寺",
+    "滋賀・蓮台寺"
+   ]
+  },
+  "rengein-koyasan": {
+   "name": "蓮花院（高野山）",
+   "works": 1
+  },
+  "rengezanmaiin": {
+   "name": "蓮花三昧院",
+   "works": 1
+  },
   "rinnoji": {
    "name": "輪王寺",
    "works": 1
+  },
+  "ritsuin": {
+   "name": "律院",
+   "works": 1,
+   "aliases": [
+    "延暦寺一山 律院"
+   ]
   },
   "rokuharamitsuji": {
    "name": "六波羅蜜寺",
@@ -900,12 +1069,24 @@
    "name": "西光寺",
    "works": 1
   },
+  "sainanin": {
+   "name": "西南院",
+   "works": 7
+  },
   "saineji": {
    "name": "宗教法人斉年寺",
    "works": 1
   },
+  "saishouin": {
+   "name": "西生院",
+   "works": 1
+  },
   "saitama-pref": {
    "name": "埼玉県",
+   "works": 2
+  },
+  "saizen-in": {
+   "name": "西禅院",
    "works": 2
   },
   "sanboin": {
@@ -974,6 +1155,13 @@
   "sgholdings": {
    "name": "SGホールディングス株式会社",
    "works": 1
+  },
+  "shigain": {
+   "name": "滋賀院",
+   "works": 3,
+   "aliases": [
+    "比叡山 滋賀院"
+   ]
   },
   "shigisan": {
    "name": "朝護孫子寺",
@@ -1049,6 +1237,10 @@
   "shoshurajuji": {
    "name": "聖衆来迎寺",
    "works": 1
+  },
+  "shoujoushinin": {
+   "name": "清浄心院",
+   "works": 2
   },
   "shukokan": {
    "name": "大倉集古館",
@@ -1257,6 +1449,10 @@
    "name": "吉野水分神社",
    "works": 1
   },
+  "youchiin": {
+   "name": "桜池院",
+   "works": 4
+  },
   "yushihachiman": {
    "name": "有志八幡講",
    "works": 2
@@ -1264,6 +1460,10 @@
   "zenrinji": {
    "name": "禅林寺",
    "works": 2
+  },
+  "zenshuuin": {
+   "name": "善集院",
+   "works": 1
   },
   "zentsuji": {
    "name": "善通寺",

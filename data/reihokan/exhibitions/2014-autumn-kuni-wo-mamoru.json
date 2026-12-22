@@ -29,10 +29,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "godairikibosatsuzou",
+      "normalized_catalog_id": "godairikibosatsuzou",
       "volume_index": null,
-      "entity_key": "ext:普賢院:五大力菩薩像のうち無畏十力吼菩薩像:作者不詳:0",
+      "entity_key": "fugenin:godairikibosatsuzou",
       "designation": "important-cultural-property",
       "title": "五大力菩薩像のうち無畏十力吼菩薩像",
       "volume_or_part": null,

@@ -97,10 +97,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "benzaitenzu",
+      "normalized_catalog_id": "benzaitenzu",
       "volume_index": null,
-      "entity_key": "ext:宝城院:弁才天図:作者不詳:0",
+      "entity_key": "houjouin:benzaitenzu",
       "designation": "important-cultural-property",
       "title": "弁才天図",
       "volume_or_part": null,

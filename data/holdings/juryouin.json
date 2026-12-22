@@ -1,0 +1,17 @@
+{
+ "holder": "juryouin",
+ "items": {
+  "juryouin:amidanyoraizazou": {
+   "title": "阿弥陀如来坐像",
+   "kana": "あみだにょらいざぞう",
+   "kana_source": "inferred",
+   "holder": "延暦寺一山 寿量院",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/04/831ce7c136bff40b62762ab1b663038c.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "juryouin:amidanyoraizazou",
+   "key": "juryouin:amidanyoraizazou"
+  }
+ }
+}

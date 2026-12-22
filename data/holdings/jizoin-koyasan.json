@@ -1,0 +1,17 @@
+{
+ "holder": "jizoin-koyasan",
+ "items": {
+  "jizoin-koyasan:kouyadaishigyoujouzue": {
+   "title": "高野大師行状図画巻第四（高野尋入）",
+   "kana": "こうやだいしぎょうじょうずえ",
+   "kana_source": "inferred",
+   "holder": "地蔵院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "jizoin-koyasan:kouyadaishigyoujouzue",
+   "key": "jizoin-koyasan:kouyadaishigyoujouzue"
+  }
+ }
+}

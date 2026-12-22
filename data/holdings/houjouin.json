@@ -1,0 +1,17 @@
+{
+ "holder": "houjouin",
+ "items": {
+  "houjouin:benzaitenzu": {
+   "title": "弁才天図",
+   "kana": "べんざいてんず",
+   "kana_source": "inferred",
+   "holder": "宝城院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/pages/76/",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "houjouin:benzaitenzu",
+   "key": "houjouin:benzaitenzu"
+  }
+ }
+}

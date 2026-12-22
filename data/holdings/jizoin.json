@@ -14,30 +14,6 @@
    "id_note": "未使用。",
    "id": "jizoin:kujakumonkei_377",
    "key": "jizoin:kujakumonkei_377"
-  },
-  "jizoin:kouyadaishigyoujouzue": {
-   "title": "高野大師行状図画巻第四（高野尋入）",
-   "kana": "こうやだいしぎょうじょうずえ",
-   "kana_source": "inferred",
-   "holder": "地蔵院",
-   "designation": "important-cultural-property",
-   "source_url": "https://reihokan.or.jp/pages/76/",
-   "status": "unverified",
-   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
-   "id": "jizoin:kouyadaishigyoujouzue",
-   "key": "jizoin:kouyadaishigyoujouzue"
-  },
-  "jizoin:kouyadaishigyoujouzue_2": {
-   "title": "高野大師行状図画(第一巻補写） 巻第1",
-   "kana": "こうやだいしぎょうじょうずえ",
-   "kana_source": "inferred",
-   "holder": "地蔵院",
-   "designation": "important-cultural-property",
-   "source_url": "https://reihokan.or.jp/files/libs/2590/202509291142078283.pdf",
-   "status": "unverified",
-   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
-   "id": "jizoin:kouyadaishigyoujouzue_2",
-   "key": "jizoin:kouyadaishigyoujouzue_2"
   }
  }
 }

@@ -1,0 +1,65 @@
+{
+ "holder": "katsuragawa-myouin",
+ "items": {
+  "katsuragawa-myouin:fudoumyouounidoujizou": {
+   "title": "不動明王二童子像",
+   "kana": "ふどうみょうおうにどうじぞう",
+   "kana_source": "inferred",
+   "holder": "比叡山 葛川明王院",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/04/831ce7c136bff40b62762ab1b663038c.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "katsuragawa-myouin:fudoumyouounidoujizou",
+   "key": "katsuragawa-myouin:fudoumyouounidoujizou"
+  },
+  "katsuragawa-myouin:senjukannonbishamontenfudoumyououryuuzou": {
+   "title": "千手観音立像 毘沙門天立像 不動明王立像",
+   "kana": "せんじゅかんのんびしゃもんてんふどうみょうおうりゅうぞう",
+   "kana_source": "inferred",
+   "holder": "比叡山 葛川明王院",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "katsuragawa-myouin:senjukannonbishamontenfudoumyououryuuzou",
+   "key": "katsuragawa-myouin:senjukannonbishamontenfudoumyououryuuzou"
+  },
+  "katsuragawa-myouin:senjukannonmandara": {
+   "title": "千手観音曼荼羅",
+   "kana": "せんじゅかんのんまんだら",
+   "kana_source": "inferred",
+   "holder": "比叡山 葛川明王院",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "katsuragawa-myouin:senjukannonmandara",
+   "key": "katsuragawa-myouin:senjukannonmandara"
+  },
+  "katsuragawa-myouin:sekizanmyoujin": {
+   "title": "赤山明神",
+   "kana": "せきざんみょうじん",
+   "kana_source": "inferred",
+   "holder": "比叡山 葛川明王院",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "katsuragawa-myouin:sekizanmyoujin",
+   "key": "katsuragawa-myouin:sekizanmyoujin"
+  },
+  "katsuragawa-myouin:sanjuubanjinzou": {
+   "title": "三十番神像",
+   "kana": "さんじゅうばんじんぞう",
+   "kana_source": "inferred",
+   "holder": "比叡山 葛川明王院",
+   "designation": "none",
+   "source_url": "https://www.hieizan.or.jp/news/_cms/wp-content/uploads/2026/11/28600e418346acc6a3fe0d334867be55.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "katsuragawa-myouin:sanjuubanjinzou",
+   "key": "katsuragawa-myouin:sanjuubanjinzou"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "holder": "jourenin",
+ "items": {
+  "jourenin:jizoubosatsuryuuzouzounainounyuuhin": {
+   "title": "地蔵菩薩立像のうち像内納入品",
+   "kana": "じぞうぼさつりゅうぞうぞうないのうにゅうひん",
+   "kana_source": "inferred",
+   "holder": "成蓮院",
+   "designation": "important-cultural-property",
+   "source_url": "https://reihokan.or.jp/files/libs/2602/202510041110415134.pdf",
+   "status": "unverified",
+   "id_note": "公開の告知・出品一覧で展示を確認した作品。読みは推定。",
+   "id": "jourenin:jizoubosatsuryuuzouzounainounyuuhin",
+   "key": "jourenin:jizoubosatsuryuuzouzounainounyuuhin"
+  }
+ }
+}
