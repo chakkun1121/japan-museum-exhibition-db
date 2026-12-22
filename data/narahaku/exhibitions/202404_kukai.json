@@ -2080,10 +2080,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "hasshyuurondainichinyoraizou",
+      "normalized_catalog_id": "hasshyuurondainichinyoraizou",
       "volume_index": null,
-      "entity_key": "ext:和歌山・善集院:八宗論大日如来像:作者不詳:0",
+      "entity_key": "zenshuuin:hasshyuurondainichinyoraizou",
       "designation": "important-cultural-property",
       "title": "八宗論大日如来像",
       "volume_or_part": "1幅",

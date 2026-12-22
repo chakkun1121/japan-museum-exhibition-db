@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ccma",
+  "venue": "千葉市美術館",
+  "exhibition_title": "開館30周年・千葉開府900年記念「千葉美術散歩」",
+  "is_special": true,
+  "default_start_date": "2025-11-01",
+  "default_end_date": "2026-01-08",
+  "source_url": "https://www.ccma-net.jp/exhibitions/special/25-11-1-26-1-8/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-22T14:51:19+09:00",
+  "list_source_url": "https://www.ccma-net.jp/wp-content/uploads/2025/12/bijutsusanpo_list.pdf",
+  "list_status": "出品リスト（PDF、番号 P-01 〜 VIII-）のうち明治以前の作品は P-01 の 1 件のみ（年代表記を全件で確認）。他は明治以降のため対象外。当該 1 件のみの記録",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:千葉市美術館:『成田名所図会』（成田参詣記）:中路定俊・定得:0",
+      "designation": null,
+      "title": "『成田名所図会』（成田参詣記）",
+      "volume_or_part": "墨摺名所記5冊",
+      "artist": "中路定俊・定得",
+      "era": "安政5年（1858）",
+      "holder": "千葉市美術館",
+      "gallery": null,
+      "start_date": "2025-11-01",
+      "end_date": "2026-01-08",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null,
+      "list_number": "P-01"
+    }
+  ]
+}

@@ -259,11 +259,13 @@
       "holder": "京都・教王護国寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:京都・教王護国寺蔵:東寺学衆方評定引付:作者不詳:0",
-      "entity_key_hash": "b71a4bd3c8ed",
+      "entity_key": "toji:toujigakushuugatahyoujouhikitsuke",
       "start_date": "2011-04-26",
       "end_date": "2011-05-08",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "toujigakushuugatahyoujouhikitsuke",
+      "normalized_catalog_id": "toujigakushuugatahyoujouhikitsuke",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",
