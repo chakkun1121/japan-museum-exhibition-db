@@ -235,6 +235,13 @@ def write_holders(registry: dict[str, dict], bases: dict[str, str], now: str) ->
     write(DIST / "holders" / "index.json", {"updated_at": now, "holders": index})
 
 
+def write_search(rows: list[list]) -> None:
+    """dist/search.json: 作品名から引くための一覧（MCP サーバーなどが使う）。大きいので詰めて書く。"""
+    (DIST / "search.json").write_text(json.dumps(
+        {"columns": ["path", "title", "holder", "artist", "kana", "exhibitions"], "works": rows},
+        ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     if not INPUT_DIR.is_dir():
         print(f"input not found: {INPUT_DIR}", file=sys.stderr)
@@ -306,6 +313,14 @@ def main() -> int:
         shutil.rmtree(DIST)
 
     counts = {"by_id": 0, "by_base_id": 0, "by_ext": 0, "by_alias": 0}
+    search: list[list] = []
+    kana = {}  # (機関, base_catalog_id) -> 読み
+    for key, work in registry.items():
+        ids = ([work["id"]] if "id" in work else []) + list(work.get("volumes", {}).values()) \
+            + list(work.get("unnumbered", [])) or [key]
+        for new_id in ids:
+            inst, _, cid = new_id.partition(":")
+            kana[(inst, bases.get(new_id, cid))] = work.get("kana")
 
     for (inst, cid), entries in by_id.items():
         exhibitions = dedupe_and_sort(entries)
@@ -333,6 +348,10 @@ def main() -> int:
             "exhibitions": exhibitions,
         })
         counts["by_base_id"] += 1
+        artist = next((meta[k]["artist"] for k in (f"{inst}:{base}", f"{inst}:{base}-1")
+                       if meta.get(k, {}).get("artist")), None)
+        search.append([f"by_base_id/{inst}/{base}.json", m["title"], m["holder"], artist,
+                       kana.get((inst, base)), len(exhibitions)])
 
     for entity_key, entries in by_ext.items():
         exhibitions = dedupe_and_sort(entries)
@@ -346,6 +365,8 @@ def main() -> int:
             "exhibitions": exhibitions,
         })
         counts["by_ext"] += 1
+        search.append([f"by_ext/{ext_hash12(entity_key)}.json", m["title"], m["holder"], m["artist"],
+                       None, len(exhibitions)])
 
     # 名寄せ（任意）: mappings/aliases.json があるときだけ生成
     if ALIASES.exists():
@@ -368,6 +389,7 @@ def main() -> int:
             counts["by_alias"] += 1
 
     write_holders(registry, bases, now)
+    write_search(search)
 
     # ルートへのアクセスは GitHub リポジトリへ転送（dist/ は毎回作り直すので、ここで書き出す）
     (DIST / "index.html").write_text(REDIRECT_HTML.format(url=REPO_URL), encoding="utf-8")

@@ -8,14 +8,14 @@
 
 - `GET /by_base_id/{機関コード}/{ID}.json` … 作品（複数巻のセットなら全巻をまとめたもの）の展示履歴
 - `GET /by_id/{機関コード}/{ID}.json` … 1巻（枝番つき）だけの履歴
-- `GET /by_base_id/work/{名前}.json` … 管理番号のない国宝など（寺社蔵・個人蔵を含む）を、読みから決めた名前で引く。例: /by_base_id/work/shigisanengi.json（信貴山縁起絵巻）
+- 機関コードの部分は、管理番号を持つ館（`tnm` など）か所蔵者（`shigisan` など）。例: /by_base_id/shigisan/000439.json（信貴山縁起絵巻 尼公巻）
 - `GET /by_ext/{hash12}.json` … 上のどれでもない作品。hash12 は entity_key の SHA-256 の先頭12桁（README に計算方法）
 
 レスポンスは `{lookup_key, title, holder, updated_at, exhibitions: [...]}`。`exhibitions` は新しい順で、各要素に会場（venue）、展示室（gallery）、展覧会名（exhibition_title）、特別展か（is_special）、巻（volume_or_part）、会期（start_date, end_date）、出典 URL（source_url）が入る。
 
 ## 作品の ID を探すには
 
-この API に検索の入口はない（ID が分かっているものだけ引ける）。ID は次で探す。
+作品名から探すには /search.json（全作品の path・題名・所蔵者・作者・読み・展示件数の配列。約 8 MB。検索は利用側で行う）を使う。MCP サーバー（リポジトリの mcp_server/server.py）もある。ほかに次の方法がある。
 
 - 所蔵者ごとの作品一覧（ID・作品名・読み・指定。検索は利用側で行う）: /holders/index.json から /holders/{所蔵者}.json をたどる（東博・京博・奈良博・九博などの全作品を含む。tnm.json は約 38 MB）
 - 館の管理番号がある作品（東博の `A-12353` など）は、その番号をそのまま ID にする。全角英数字とハイフン類は半角の `-` にそろえる。

@@ -27,6 +27,7 @@
   - [ID の決め方](#id-の決め方)
   - [レスポンス形式](#レスポンス形式)
   - [利用例](#利用例)
+- [MCP サーバー](#mcp-サーバーai-から聞く)
 - [データの出典](#データの出典)
 - [所蔵先データと ID](#所蔵先データと-id)
 - [dist/ の生成方法](#dist-の生成方法)
@@ -224,6 +225,25 @@ async function fetchExhibitions(normalizedCatalogId) {
 ### 出典
 
 国宝の情報は、「国指定文化財等データベース」（文化庁）（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）を加工して作成しています（[code4heritage/national-treasures-of-fine-arts](https://github.com/code4heritage/national-treasures-of-fine-arts) 経由）。取り込んでいるのは名称・員数・所有者などの事実だけで、解説文や画像は含みません。[文部科学省ウェブサイト利用規約](https://www.mext.go.jp/b_menu/1351168.htm)は、数値データや簡単な表は著作権の対象ではないとしています。出典の表記は残します。
+
+## MCP サーバー（AI から聞く）
+
+AI に「信貴山縁起絵巻の展示履歴は？」のように聞くと答えられるようにする MCP サーバーです。公開している JSON を読むだけで、必要なのは Python 3 だけです（追加のパッケージは不要）。
+
+Claude Code への登録（リポジトリのルートで実行）:
+
+```bash
+claude mcp add --scope user museum-exhibitions -- python3 "$PWD/mcp_server/server.py"
+```
+
+ほかのクライアントでは、`python3 /path/to/mcp_server/server.py` を stdio の MCP サーバーとして登録します。
+
+| ツール | 内容 |
+| --- | --- |
+| `search_works` | 作品名・読み・所蔵者・作者で作品を探す |
+| `get_history` | 作品の展示履歴と展示予定を新しい順に返す |
+
+手元で生成した `dist/` を読ませる場合は、環境変数 `MUSEUM_DB_DIR` にそのパスを指定します。検索は `dist/search.json`（`build_index.py` が生成）を使います。
 
 ## データの出典
 
