@@ -445,10 +445,10 @@
    "holder": "出光美術館",
    "gallery": null,
    "start_date": "2017-07-11",
-   "end_date": "2017-07-31",
-   "date_overridden_by_note": false,
+   "end_date": "2017-07-23",
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.II-138／展示替え予定（●の週）：7/11(〜7/23)",
+   "raw_note": "目録No.II-138／展示替え予定（●の週）：7/11（〜7/23）",
    "list_number": "II-138"
   },
   {
@@ -464,11 +464,11 @@
    "era": null,
    "holder": "出光美術館",
    "gallery": null,
-   "start_date": "2017-07-11",
+   "start_date": "2017-07-25",
    "end_date": "2017-08-07",
-   "date_overridden_by_note": false,
+   "date_overridden_by_note": true,
    "scene_note": null,
-   "raw_note": "目録No.II-139／展示替え予定（●の週）：7/11(7/25〜)・8/1",
+   "raw_note": "目録No.II-139／展示替え予定（●の週）：7/25〜・8/1",
    "list_number": "II-139"
   },
   {
