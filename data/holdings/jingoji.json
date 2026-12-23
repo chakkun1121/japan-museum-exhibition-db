@@ -25,7 +25,7 @@
    "designation_id": "201/00011002",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011002",
    "status": "unverified",
-   "id_note": "絹本著色伝藤原光能像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色伝藤原光能像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?freetext=神護寺 の1〜3ページ、および作品名での検索）に神護寺所蔵の該当作品は見当たらず。東博の模本（伝源頼朝像（模本） 473806、伝平重盛像（模本） 513742）は別作品の模本のため採用しない。ID は確認できず仮のまま（status: unverified）。",
    "id": "jingoji:denfujiwaramitsuyoshizou",
    "key": "jingoji:denfujiwaramitsuyoshizou"
   },
@@ -39,7 +39,7 @@
    "designation_id": "201/00011001",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011001",
    "status": "unverified",
-   "id_note": "絹本著色伝平重盛像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色伝平重盛像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?freetext=神護寺 の1〜3ページ、および作品名での検索）に神護寺所蔵の該当作品は見当たらず。東博の模本（伝源頼朝像（模本） 473806、伝平重盛像（模本） 513742）は別作品の模本のため採用しない。ID は確認できず仮のまま（status: unverified）。",
    "id": "jingoji:dentairanoshigemorizou",
    "key": "jingoji:dentairanoshigemorizou"
   },
@@ -67,7 +67,7 @@
    "designation_id": "201/14",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/14",
    "status": "unverified",
-   "id_note": "絹本著色伝源頼朝像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色伝源頼朝像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?freetext=神護寺 の1〜3ページ、および作品名での検索）に神護寺所蔵の該当作品は見当たらず。東博の模本（伝源頼朝像（模本） 473806、伝平重盛像（模本） 513742）は別作品の模本のため採用しない。ID は確認できず仮のまま（status: unverified）。",
    "id": "jingoji:minamotonoyoritomozou",
    "key": "jingoji:minamotonoyoritomozou"
   },
@@ -109,7 +109,7 @@
    "designation_id": "201/820",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/820",
    "status": "unverified",
-   "id_note": "文覚四十五箇条起請文〈藤原忠親筆／〉（1巻）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "文覚四十五箇条起請文〈藤原忠親筆／〉（1巻）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?freetext=神護寺 の1〜3ページ、および作品名での検索）に神護寺所蔵の該当作品は見当たらず。東博の模本（伝源頼朝像（模本） 473806、伝平重盛像（模本） 513742）は別作品の模本のため採用しない。ID は確認できず仮のまま（status: unverified）。",
    "id": "jingoji:mongakushijuugokajoukishoumon",
    "key": "jingoji:mongakushijuugokajoukishoumon"
   },
@@ -151,7 +151,7 @@
    "designation_id": "201/50",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/50",
    "status": "unverified",
-   "id_note": "絹本著色釈迦如来像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色釈迦如来像（1幅）、所蔵者 神護寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?freetext=神護寺 の1〜3ページ、および作品名での検索）に神護寺所蔵の該当作品は見当たらず。東博の模本（伝源頼朝像（模本） 473806、伝平重盛像（模本） 513742）は別作品の模本のため採用しない。ID は確認できず仮のまま（status: unverified）。",
    "id": "jingoji:shakanyoraizou",
    "key": "jingoji:shakanyoraizou"
   }
