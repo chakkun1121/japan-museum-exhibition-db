@@ -11,7 +11,7 @@
    "designation_id": "201/776",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/776",
    "status": "unverified",
-   "id_note": "後撰和歌集〈藤原定家筆／〉（1帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "後撰和歌集〈藤原定家筆／〉（1帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/204089）で所蔵者・員数・国宝指定を確認（2026-12-23）。 同サイトの記録番号は 204089。奈良国立博物館 画像データベース（2026-12-18）には該当なし。 展示データのキー（reizei:gosenwakashuu）は変更せず、status は unverified のまま（公開DBの作品IDそのものは未取得）。",
    "id": "reizei:gosenwakashuu",
    "key": "reizei:gosenwakashuu"
   },
@@ -25,7 +25,7 @@
    "designation_id": "201/775",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/775",
    "status": "unverified",
-   "id_note": "古今和歌集〈藤原定家筆／〉（1帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "古今和歌集〈藤原定家筆／〉（1帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/148858）で所蔵者・員数・国宝指定を確認（2026-12-23）。 同サイトの記録番号は 148858。奈良国立博物館 画像データベース（2026-12-18）には該当なし。 展示データのキー（reizei:kokinwakashuu_775）は変更せず、status は unverified のまま（公開DBの作品IDそのものは未取得）。",
    "id": "reizei:kokinwakashuu_775",
    "key": "reizei:kokinwakashuu_775"
   },
@@ -39,7 +39,7 @@
    "designation_id": "201/774",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/774",
    "status": "unverified",
-   "id_note": "古来風躰抄〈上下（初撰本）／自筆本〉（2帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "古来風躰抄〈上下（初撰本）／自筆本〉（2帖）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/126167）で所蔵者・員数・国宝指定を確認（2026-12-23）。 同サイトの記録番号は 126167。奈良国立博物館 画像データベース（2026-12-18）には該当なし。 展示データのキー（reizei:koraifuuteishou）は変更せず、status は unverified のまま（公開DBの作品IDそのものは未取得）。",
    "id": "reizei:koraifuuteishou",
    "key": "reizei:koraifuuteishou"
   },
@@ -53,7 +53,7 @@
    "designation_id": "201/9062",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9062",
    "status": "unverified",
-   "id_note": "明月記〈自筆本／〉（58巻、1幅）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "明月記〈自筆本／〉（58巻、1幅）、所蔵者 公益財団法人冷泉家時雨亭文庫。展示データで使用。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/201223）で所蔵者・員数・国宝指定を確認（2026-12-23）。 同サイトの記録番号は 201223。奈良国立博物館 画像データベース（2026-12-18）には該当なし。 展示データのキー（reizei:meigetsuki）は変更せず、status は unverified のまま（公開DBの作品IDそのものは未取得）。",
    "id": "reizei:meigetsuki",
    "key": "reizei:meigetsuki"
   },
