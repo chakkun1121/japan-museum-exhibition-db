@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "mitsui",
+  "venue": "三井記念美術館",
+  "exhibition_title": "特別展 岐阜県現代陶芸美術館コレクション ティーカップ・メリーゴーラウンド",
+  "is_special": true,
+  "default_start_date": "2026-04-18",
+  "default_end_date": "2026-06-21",
+  "source_url": "https://www.mitsui-museum.jp/exhibition/list.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T12:00:00+09:00",
+  "list_source_url": "https://www.mitsui-museum.jp/exhibition/images/260418/catalog260418.pdf",
+  "list_status": "出品目録（PDF）取得・明治以前の1件のみ収録（目録全128件のうち）",
+  "status_note": "目録は西洋陶磁128件（マイセン・セーヴル・ロイヤル・コペンハーゲン等）で、ほぼ明治以降。制作年が西暦1867年（慶応3年）と明記された1件（No.81）のみ収録。No.1・3・4・5・50 等は制作年が「19世紀後半」、No.72 は「1866‒75年」で明治以降にまたがるため除外。展示室の記載がないため gallery は null。全作品が岐阜県現代陶芸美術館蔵と目録に明記。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:岐阜県現代陶芸美術館:幾何学文カップ＆ソーサー:クリストファー・ドレッサー:0",
+      "designation": null,
+      "title": "幾何学文カップ＆ソーサー",
+      "volume_or_part": null,
+      "artist": "クリストファー・ドレッサー（Christopher Dresser, 1834‒1904）",
+      "era": "1867年（慶応3年）",
+      "holder": "岐阜県現代陶芸美術館",
+      "gallery": null,
+      "start_date": "2026-04-18",
+      "end_date": "2026-06-21",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品目録番号 81／窯名 Minton（英国）／Cup and saucer with geometric design",
+      "list_number": "81"
+    }
+  ]
+}
