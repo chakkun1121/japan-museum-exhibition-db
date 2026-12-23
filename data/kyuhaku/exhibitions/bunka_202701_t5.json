@@ -7,7 +7,8 @@
   "default_start_date": "2027-01-01",
   "default_end_date": "2027-02-28",
   "source_url": "https://collection.kyuhaku.jp/exhibition/202701.html",
-  "scraped_at": "2026-12-10T19:53:47+09:00",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T16:32:45+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -2317,9 +2318,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": null,
@@ -2334,9 +2335,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG112",
@@ -2521,9 +2522,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG54",
@@ -2657,9 +2658,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": null,
@@ -2674,9 +2675,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG63",
@@ -2708,9 +2709,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG60",
@@ -2793,9 +2794,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": null,
@@ -2810,9 +2811,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG126",
@@ -2836,26 +2837,9 @@
       "base_catalog_id": null,
       "normalized_catalog_id": null,
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
-      "designation": "none",
-      "title": "江戸幕府老中書状",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "東京国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-12-15",
-      "end_date": "2027-02-07",
-      "raw_note": "展示期間（予定）: ~2/7"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
-      "designation": "none",
-      "title": "江戸幕府老中書状",
+      "entity_key": "ext:東京国立博物館:琉球国王尚益書状:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "琉球国王尚益書状",
       "volume_or_part": null,
       "artist": null,
       "era": null,
@@ -2887,9 +2871,26 @@
       "base_catalog_id": null,
       "normalized_catalog_id": null,
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:琉球国王尚益書状:作者不詳:0",
-      "designation": "important-cultural-property",
-      "title": "琉球国王尚益書状",
+      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
+      "designation": "none",
+      "title": "江戸幕府老中書状",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "東京国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-12-15",
+      "end_date": "2027-02-07",
+      "raw_note": "展示期間（予定）: ~2/7"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
+      "designation": "none",
+      "title": "江戸幕府老中書状",
       "volume_or_part": null,
       "artist": null,
       "era": null,
@@ -2929,9 +2930,9 @@
       "era": null,
       "holder": "長崎・聖福禅寺",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-09-08",
       "end_date": "2027-02-07",
-      "raw_note": "展示期間（予定）: ~2/7 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "展示期間（予定）: ~2/7"
     },
     {
       "raw_catalog_id": null,

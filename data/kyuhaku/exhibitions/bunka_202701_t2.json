@@ -7,7 +7,8 @@
   "default_start_date": "2027-01-01",
   "default_end_date": "2027-02-28",
   "source_url": "https://collection.kyuhaku.jp/exhibition/202701.html",
-  "scraped_at": "2026-12-10T19:53:47+09:00",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T16:32:45+09:00",
   "items": [
     {
       "raw_catalog_id": "J511",
@@ -180,21 +181,21 @@
       "raw_note": "出土地・制作地等: 中国 / 展示期間（予定）: ~4/18"
     },
     {
-      "raw_catalog_id": "J238",
-      "base_catalog_id": "J238",
-      "normalized_catalog_id": "J238",
+      "raw_catalog_id": "YJ15",
+      "base_catalog_id": "YJ15",
+      "normalized_catalog_id": "YJ15",
       "volume_index": null,
-      "entity_key": "kyuhaku:J238",
+      "entity_key": "kyuhaku:YJ15",
       "designation": "none",
-      "title": "広形銅矛",
+      "title": "鉄鋌",
       "volume_or_part": null,
       "artist": null,
-      "era": "弥生時代 1世紀",
-      "holder": "九州国立博物館",
+      "era": "古墳時代 5世紀",
+      "holder": "九州国立博物館(福岡県立アジア文化交流センター)",
       "gallery": "文化交流展示室 C室",
       "start_date": "2026-12-22",
       "end_date": "2027-04-18",
-      "raw_note": "出土地・制作地等: 不明 / 展示期間（予定）: ~4/18"
+      "raw_note": "出土地・制作地等: 福岡県花聳2号墳出土 / 展示期間（予定）: ~4/18"
     },
     {
       "raw_catalog_id": "J433",
@@ -435,6 +436,23 @@
       "raw_note": "出土地・制作地等: 伝香川県善通寺市出土 / 展示期間（予定）: ~4/18"
     },
     {
+      "raw_catalog_id": "J238",
+      "base_catalog_id": "J238",
+      "normalized_catalog_id": "J238",
+      "volume_index": null,
+      "entity_key": "kyuhaku:J238",
+      "designation": "none",
+      "title": "広形銅矛",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "弥生時代 1世紀",
+      "holder": "九州国立博物館",
+      "gallery": "文化交流展示室 C室",
+      "start_date": "2026-12-22",
+      "end_date": "2027-04-18",
+      "raw_note": "出土地・制作地等: 不明 / 展示期間（予定）: ~4/18"
+    },
+    {
       "raw_catalog_id": null,
       "base_catalog_id": null,
       "normalized_catalog_id": null,
@@ -537,40 +555,6 @@
       "raw_note": "出土地・制作地等: 中国 / 展示期間（予定）: ~4/18"
     },
     {
-      "raw_catalog_id": "YJ15",
-      "base_catalog_id": "YJ15",
-      "normalized_catalog_id": "YJ15",
-      "volume_index": null,
-      "entity_key": "kyuhaku:YJ15",
-      "designation": "none",
-      "title": "鉄鋌",
-      "volume_or_part": null,
-      "artist": null,
-      "era": "古墳時代 5世紀",
-      "holder": "九州国立博物館(福岡県立アジア文化交流センター)",
-      "gallery": "文化交流展示室 C室",
-      "start_date": "2026-12-22",
-      "end_date": "2027-04-18",
-      "raw_note": "出土地・制作地等: 福岡県花聳2号墳出土 / 展示期間（予定）: ~4/18"
-    },
-    {
-      "raw_catalog_id": "J909",
-      "base_catalog_id": "J909",
-      "normalized_catalog_id": "J909",
-      "volume_index": null,
-      "entity_key": "kyuhaku:J909",
-      "designation": "none",
-      "title": "「春風花発」銘塼",
-      "volume_or_part": null,
-      "artist": null,
-      "era": "朝鮮半島・帯方 3~4世紀",
-      "holder": "九州国立博物館",
-      "gallery": "文化交流展示室 C室",
-      "start_date": "2026-12-22",
-      "end_date": "2027-04-18",
-      "raw_note": "出土地・制作地等: 朝鮮半島 / 展示期間（予定）: ~4/18"
-    },
-    {
       "raw_catalog_id": null,
       "base_catalog_id": null,
       "normalized_catalog_id": null,
@@ -620,6 +604,23 @@
       "start_date": "2026-12-22",
       "end_date": "2027-04-18",
       "raw_note": "出土地・制作地等: 福岡県雀居遺跡出土 / 展示期間（予定）: ~4/18"
+    },
+    {
+      "raw_catalog_id": "J909",
+      "base_catalog_id": "J909",
+      "normalized_catalog_id": "J909",
+      "volume_index": null,
+      "entity_key": "kyuhaku:J909",
+      "designation": "none",
+      "title": "「春風花発」銘塼",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "朝鮮半島・帯方 3~4世紀",
+      "holder": "九州国立博物館",
+      "gallery": "文化交流展示室 C室",
+      "start_date": "2026-12-22",
+      "end_date": "2027-04-18",
+      "raw_note": "出土地・制作地等: 朝鮮半島 / 展示期間（予定）: ~4/18"
     },
     {
       "raw_catalog_id": "J271",
@@ -1025,9 +1026,9 @@
       "era": null,
       "holder": "福岡・久留米市教育委員会",
       "gallery": "文化交流展示室 D室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-04-01",
       "end_date": "2027-03-31",
-      "raw_note": "指定: 地方指定 / 出土地・制作地等: 福岡県岩戸山古墳出土 / 展示期間（予定）: ~3/31 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "指定: 地方指定 / 出土地・制作地等: 福岡県岩戸山古墳出土 / 展示期間（予定）: ~3/31"
     },
     {
       "raw_catalog_id": null,
@@ -2176,23 +2177,6 @@
       "entity_key": "ext:福岡・嘉麻市教育委員会:舌:福岡県原田遺跡出土:0",
       "designation": "none",
       "title": "舌",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "福岡・嘉麻市教育委員会",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-25",
-      "end_date": "2027-02-14",
-      "raw_note": "指定: 地方指定 / 出土地・制作地等: 福岡県原田遺跡出土 / 展示期間（予定）: ~2/14"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:福岡・嘉麻市教育委員会:鉄刀:福岡県原田遺跡出土:0",
-      "designation": "none",
-      "title": "鉄刀",
       "volume_or_part": null,
       "artist": null,
       "era": null,

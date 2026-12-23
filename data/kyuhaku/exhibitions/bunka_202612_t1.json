@@ -6,8 +6,9 @@
   "is_special": false,
   "default_start_date": "2026-12-01",
   "default_end_date": "2027-01-31",
-  "source_url": "https://collection.kyuhaku.jp/exhibition/",
-  "scraped_at": "2026-12-10T19:53:42+09:00",
+  "source_url": "https://collection.kyuhaku.jp/exhibition/202612.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T16:32:41+09:00",
   "items": [
     {
       "raw_catalog_id": "J20",
@@ -515,9 +516,9 @@
       "era": null,
       "holder": "鹿児島県立埋蔵文化財センター",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-04-01",
       "end_date": "2027-03-31",
-      "raw_note": "出土地・制作地等: 鹿児島県桐木耳取遺跡出土 / 展示期間（予定）: ~3/31 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 鹿児島県桐木耳取遺跡出土 / 展示期間（予定）: ~3/31"
     },
     {
       "raw_catalog_id": "J566",

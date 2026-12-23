@@ -6,8 +6,9 @@
   "is_special": false,
   "default_start_date": "2026-12-01",
   "default_end_date": "2027-01-31",
-  "source_url": "https://collection.kyuhaku.jp/exhibition/",
-  "scraped_at": "2026-12-10T19:53:42+09:00",
+  "source_url": "https://collection.kyuhaku.jp/exhibition/202612.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T16:32:41+09:00",
   "items": [
     {
       "raw_catalog_id": "G82",
@@ -56,9 +57,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -73,9 +74,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -90,9 +91,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -107,9 +108,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -566,9 +567,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 鍋島 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -583,9 +584,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -600,9 +601,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -617,9 +618,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": "G94",
@@ -685,9 +686,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -702,9 +703,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -719,9 +720,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -736,9 +737,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -753,9 +754,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -770,9 +771,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -787,9 +788,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 須恵 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 須恵 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -804,9 +805,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -821,9 +822,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -838,9 +839,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": null,
@@ -855,9 +856,9 @@
       "era": null,
       "holder": "田中丸コレクション",
       "gallery": "文化交流展示室 K室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-14",
       "end_date": "2026-12-23",
-      "raw_note": "出土地・制作地等: 鍋島藩窯 / 展示期間（予定）: ~12/23 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 鍋島藩窯 / 展示期間（予定）: ~12/23"
     },
     {
       "raw_catalog_id": "G63",
@@ -2232,9 +2233,9 @@
       "era": null,
       "holder": "長崎県長崎市 出島復元整備室",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2249,9 +2250,9 @@
       "era": null,
       "holder": "長崎県長崎市 出島復元整備室",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2266,9 +2267,9 @@
       "era": null,
       "holder": "長崎県長崎市 出島復元整備室",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2283,9 +2284,9 @@
       "era": null,
       "holder": "長崎県長崎市 出島復元整備室",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2300,9 +2301,9 @@
       "era": null,
       "holder": "長崎県長崎市 出島復元整備室",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2317,9 +2318,9 @@
       "era": null,
       "holder": "長崎市教育委員会",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2334,9 +2335,9 @@
       "era": null,
       "holder": "長崎市教育委員会",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2351,9 +2352,9 @@
       "era": null,
       "holder": "長崎県長崎市 出島復元整備室",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県出島和蘭商館跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2368,9 +2369,9 @@
       "era": null,
       "holder": "長崎市教育委員会",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2385,9 +2386,9 @@
       "era": null,
       "holder": "長崎市教育委員会",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2402,9 +2403,9 @@
       "era": null,
       "holder": "長崎市教育委員会",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-08-18",
       "end_date": "2026-12-06",
-      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 長崎県唐人屋敷遺跡出土 / 展示期間（予定）: ~12/6"
     },
     {
       "raw_catalog_id": null,
@@ -2674,9 +2675,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": null,
@@ -2691,9 +2692,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG112",
@@ -2878,9 +2879,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG54",
@@ -3014,9 +3015,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) 柿右衛門窯 / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": null,
@@ -3031,9 +3032,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG63",
@@ -3065,9 +3066,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG60",
@@ -3150,9 +3151,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": null,
@@ -3167,9 +3168,9 @@
       "era": null,
       "holder": "小郡C.C.コレクション",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-03-31",
       "end_date": "2027-03-28",
-      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "出土地・制作地等: 伊万里(有田) / 展示期間（予定）: ~3/28"
     },
     {
       "raw_catalog_id": "YG126",
@@ -3201,145 +3202,9 @@
       "era": null,
       "holder": "東京国立博物館",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-27",
       "end_date": "2026-12-13",
-      "raw_note": "展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
-      "designation": "none",
-      "title": "江戸幕府老中書状",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "東京国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-12-15",
-      "end_date": "2027-02-07",
-      "raw_note": "展示期間（予定）: 12/15~2/7"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
-      "designation": "none",
-      "title": "江戸幕府老中書状",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "東京国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-12-15",
-      "end_date": "2027-02-07",
-      "raw_note": "展示期間（予定）: 12/15~2/7"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:奈良国立博物館:煙草入れ:北海道:0",
-      "designation": "none",
-      "title": "煙草入れ",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "奈良国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-13",
-      "raw_note": "出土地・制作地等: 北海道 / 展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:奈良国立博物館:マキリ(小刀):作者不詳:0",
-      "designation": "none",
-      "title": "マキリ(小刀)",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "奈良国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-13",
-      "raw_note": "展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:東京国立博物館:アイヌ鍬先:北海道桜山出土:0",
-      "designation": "none",
-      "title": "アイヌ鍬先",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "東京国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-13",
-      "raw_note": "出土地・制作地等: 北海道桜山出土 / 展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:北海道・国立アイヌ民族博物館:イクパスイ:北海道:0",
-      "designation": "none",
-      "title": "イクパスイ",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "北海道・国立アイヌ民族博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-13",
-      "raw_note": "出土地・制作地等: 北海道 / 展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:東京国立博物館:椀:作者不詳:0",
-      "designation": "none",
-      "title": "椀",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "東京国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-13",
-      "raw_note": "展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:東京国立博物館:盃台:作者不詳:0",
-      "designation": "none",
-      "title": "盃台",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": "東京国立博物館",
-      "gallery": "基本展示室",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-13",
-      "raw_note": "展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "展示期間（予定）: ~12/13"
     },
     {
       "raw_catalog_id": null,
@@ -3363,6 +3228,142 @@
       "base_catalog_id": null,
       "normalized_catalog_id": null,
       "volume_index": null,
+      "entity_key": "ext:奈良国立博物館:煙草入れ:北海道:0",
+      "designation": "none",
+      "title": "煙草入れ",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "奈良国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-13",
+      "raw_note": "出土地・制作地等: 北海道 / 展示期間（予定）: ~12/13"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:奈良国立博物館:マキリ(小刀):作者不詳:0",
+      "designation": "none",
+      "title": "マキリ(小刀)",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "奈良国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-13",
+      "raw_note": "展示期間（予定）: ~12/13"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京国立博物館:アイヌ鍬先:北海道桜山出土:0",
+      "designation": "none",
+      "title": "アイヌ鍬先",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "東京国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-13",
+      "raw_note": "出土地・制作地等: 北海道桜山出土 / 展示期間（予定）: ~12/13"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:北海道・国立アイヌ民族博物館:イクパスイ:北海道:0",
+      "designation": "none",
+      "title": "イクパスイ",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "北海道・国立アイヌ民族博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-13",
+      "raw_note": "出土地・制作地等: 北海道 / 展示期間（予定）: ~12/13"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京国立博物館:椀:作者不詳:0",
+      "designation": "none",
+      "title": "椀",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "東京国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-13",
+      "raw_note": "展示期間（予定）: ~12/13"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京国立博物館:盃台:作者不詳:0",
+      "designation": "none",
+      "title": "盃台",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "東京国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-13",
+      "raw_note": "展示期間（予定）: ~12/13"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
+      "designation": "none",
+      "title": "江戸幕府老中書状",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "東京国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-12-15",
+      "end_date": "2027-02-07",
+      "raw_note": "展示期間（予定）: 12/15~2/7"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:東京国立博物館:江戸幕府老中書状:作者不詳:0",
+      "designation": "none",
+      "title": "江戸幕府老中書状",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": "東京国立博物館",
+      "gallery": "基本展示室",
+      "start_date": "2026-12-15",
+      "end_date": "2027-02-07",
+      "raw_note": "展示期間（予定）: 12/15~2/7"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
       "entity_key": "ext:長崎・聖福禅寺:銅鐘:安山大隅大掾實豊作:0",
       "designation": "none",
       "title": "銅鐘",
@@ -3371,9 +3372,9 @@
       "era": null,
       "holder": "長崎・聖福禅寺",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-09-08",
       "end_date": "2027-02-07",
-      "raw_note": "展示期間（予定）: ~2/7 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "展示期間（予定）: ~2/7"
     },
     {
       "raw_catalog_id": "P14079",
@@ -3405,9 +3406,9 @@
       "era": null,
       "holder": "九州国立博物館",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-27",
       "end_date": "2026-12-13",
-      "raw_note": "展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "展示期間（予定）: ~12/13"
     },
     {
       "raw_catalog_id": null,
@@ -3422,9 +3423,9 @@
       "era": null,
       "holder": "九州国立博物館",
       "gallery": "基本展示室",
-      "start_date": "2026-11-01",
+      "start_date": "2026-10-27",
       "end_date": "2026-12-13",
-      "raw_note": "展示期間（予定）: ~12/13 / 開始日不明（一覧に記載なし。初めて一覧で見た月の1日を仮置き）"
+      "raw_note": "展示期間（予定）: ~12/13"
     },
     {
       "raw_catalog_id": "P14984",
