@@ -346,7 +346,7 @@ python3 scripts/validate_schemas.py
 
 | ワークフロー | 内容 |
 | --- | --- |
-| `weekly.yml` | 週次の親ワークフロー（水曜 12:00）。下の各ワークフローを呼び出す |
+| `weekly.yml` | 週次の親ワークフロー（水曜 12:00）。下の各ワークフローを呼び出し、最後に `dist/` を再生成して GitHub Pages にデプロイする。`main` への push だけでは公開されない |
 | `update_tnm.yml` | 東博の展示一覧を取得して `data/` をコミット |
 | `update_narahaku.yml` | 奈良博 名品展の展示品一覧を取得 |
 | `update_kyuhaku.yml` | 九博 文化交流展示の展示作品一覧を取得 |
@@ -355,7 +355,6 @@ python3 scripts/validate_schemas.py
 | `update_tokugawa.yml` | 徳川美術館 名品コレクション展示室（常設）の出品リストを取得 |
 | `update_ccma.yml` | 千葉市美術館 コレクション選（常設）の出品リストを取得 |
 | `check_special.yml` | 未収録の展覧会を GitHub issue（`missing-exhibition`）にする |
-| `publish_pages.yml` | `dist/` を再生成して GitHub Pages にデプロイ（`weekly.yml` の最後と `main` への `data/` push 時） |
 
 特別展の出品リストは自動では取得しません（目録の体裁が展覧会ごとに違うため）。`check_special.yml` は各館の展覧会一覧を調べ、会期（開始日・終了日）が一致するデータがないものを issue にします。データが追加されると issue は自動で閉じます。対象は、東博・奈良博・京博・九博の特別展、三の丸尚蔵館の展覧会と、根津・徳川・静嘉堂・永青文庫・大和文華館・泉屋博古館・MOA・大倉集古館・京都文化博物館・細見・龍谷ミュージアム・大阪市立美術館・石川県立美術館の展覧会です（国立以外の一覧の読み方は `scripts/special/listers.py`）。収録対象外（近現代・外国美術）の展覧会も issue になるので、不要なものは閉じてください（閉じた issue は作り直しません）。
 
