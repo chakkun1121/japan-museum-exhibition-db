@@ -28,6 +28,28 @@
       "date_overridden_by_note": false,
       "scene_note": null,
       "raw_note": "展示会場の後半に特別展示（前巻）。個別の展示期間は未確認"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "SZK002967",
+      "normalized_catalog_id": "SZK002967",
+      "volume_index": null,
+      "entity_key": "shozokan:SZK002967",
+      "designation": "important-cultural-property",
+      "title": "萬国絵図屏風",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "安土桃山～江戸時代(17世紀)",
+      "holder": "皇居三の丸尚蔵館",
+      "gallery": null,
+      "start_date": "2025-09-14",
+      "end_date": "2025-10-19",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式の主な出品作品（長崎県美術館ページ、プレスリリース）。出品目録の全件は未確認"
     }
-  ]
+  ],
+  "list_status": "partial",
+  "list_source_url": "https://www.nagasaki-museum.jp/archives/exhibition_post/21831",
+  "status_note": "公式の「主な出品作品」8点のうち明治以前の作品を収録（蒙古襲来絵詞、萬国絵図屏風）。出品目録（全件）は未公開で未確認。《てつはう》（松浦市教育委員会、参考資料）と明治以降の作品6点は未収録。"
 }
