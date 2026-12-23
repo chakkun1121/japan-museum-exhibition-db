@@ -248,9 +248,49 @@
       "scene_note": null,
       "raw_note": "museum.or.jp の展覧会紹介文（美の祝典Ⅱ）（WebFetch の要約で読んだ。原典の表記と未照合）に掲載された作品",
       "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:出光美術館:十二ヵ月離合山水図屏風:池大雅:0",
+      "designation": "important-cultural-property",
+      "title": "十二ヵ月離合山水図屏風",
+      "volume_or_part": null,
+      "artist": "池大雅",
+      "era": "江戸時代",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-12",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "museum.or.jp 開館50周年記念 美の祝典（event/86197）の第二部紹介文に時代表記あり",
+      "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:出光美術館:梅花書屋図:田能村竹田:0",
+      "designation": "important-cultural-property",
+      "title": "梅花書屋図",
+      "volume_or_part": null,
+      "artist": "田能村竹田",
+      "era": "江戸時代",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-12",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "museum.or.jp 開館50周年記念 美の祝典（event/86197）の第二部紹介文に時代表記あり",
+      "list_number": null
     }
   ],
   "list_status": "partial",
   "list_source_url": "https://www.museum.or.jp/modules/topics/?action=view&id=821",
-  "status_note": "美の祝典Ⅱは出品35件とされるが、紹介文に挙がった作品のみ収録（全件の目録ではない）。"
+  "status_note": "美の祝典Ⅱは出品35件とされるが、紹介文に挙がった作品のみ収録（全件の目録ではない）。 2026-12-23 追記: museum.or.jp event/86197 の時代表記のある2件（池大雅・田能村竹田）を追加。全件の出品目録は未確認。"
 }
