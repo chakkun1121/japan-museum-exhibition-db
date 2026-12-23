@@ -108,16 +108,37 @@ def parse_range(text: str) -> tuple[dt.date, dt.date] | None:
 
 # ---------- 展覧会ページ ----------
 
-def page_links(index_html: str) -> list[str]:
-    rel = re.findall(r'href="((?:back_r\d+|next\d+)\.html)', index_html)
-    return [urljoin(INDEX_URL, h) for h in dict.fromkeys(rel)]
+LIST_LINK = re.compile(r'href="((?:back|next)[^"#?]*\.html)(?:\?[^"#]*)?"')
+
+
+def page_links(page_html: str, base: str) -> list[str]:
+    """展示案内のページから、展覧会一覧ページへのリンクを読む（back_r08.html?ccv… のようなクエリ付きも可）。"""
+    return [urljoin(base, h) for h in dict.fromkeys(LIST_LINK.findall(page_html))]
+
+
+def all_list_pages() -> dict[str, str]:
+    """展示案内から出発し、一覧ページ（back_*.html・next*.html）を辿って全部集める。
+    「これまでの展示案内」（back_r08）からは平成年度の back_h*.html と令和の back_r*.html に行ける。
+    戻り値は URL → HTML。取得は common_http 経由（間隔と robots.txt はそちらで守る）。"""
+    index_html = fetch_text(INDEX_URL)
+    queue = page_links(index_html, INDEX_URL)
+    pages: dict[str, str] = {}
+    while queue:
+        url = queue.pop(0)
+        if url in pages:
+            continue
+        html = fetch_text(url)
+        pages[url] = html
+        queue += [u for u in page_links(html, url) if u not in pages and u not in queue]
+    return pages
 
 
 def blocks(page_html: str):
-    """コメントを外してから、展覧会ごとのブロック（type01ArticleStyle から次のブロックまで）に分ける。"""
+    """コメントを外してから、展覧会ごとのブロック（type01ArticleStyle から次のブロックまで）に分ける。
+    平成年度のページは class="type01ArticleStyle"（clear なし）、令和は "type01ArticleStyle clear" の両方がある。"""
     body = re.sub(r"(?s)<!--.*?-->", "", page_html)
-    return [s for s in re.split(r'(?=<div class="type01ArticleStyle clear">)', body)
-            if s.startswith('<div class="type01ArticleStyle clear">')]
+    return [s for s in re.split(r'(?=<div class="type01ArticleStyle)', body)
+            if s.startswith('<div class="type01ArticleStyle')]
 
 
 def parse_block(seg: str, page_url: str) -> dict | None:
@@ -132,7 +153,7 @@ def parse_block(seg: str, page_url: str) -> dict | None:
     title = clean(" ".join(strip_tags(x) for x in re.split(r"<br\s*/?>", h3.group(1)))) if h3 else None
     dd = re.search(r"<dt>(?:(?!</dt>).)*会場</dt>\s*<dd>(.*?)</dd>", seg, re.S)
     room = clean(strip_tags(dd.group(1))) if dd else None
-    pdf = re.search(r'<a href="([^"]+\.pdf)[^"]*"[^>]*>\s*出品リスト', seg)
+    pdf = re.search(r'<a href="([^"]+\.pdf)[^"]*"[^>]*>\s*(?:出品リスト|展示の資料リスト|資料リスト)', seg)
     return {
         "period_text": clean(h2_text),
         "title": title,
@@ -350,13 +371,16 @@ def main() -> int:
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    pages = args.page or page_links(fetch_text(INDEX_URL))
+    if args.page:
+        pages = {u: fetch_text(u) for u in args.page}
+    else:
+        pages = all_list_pages()
     if not pages:
-        raise RuntimeError("展示案内に今年度・今後の展示ページへのリンクがありません")
+        raise RuntimeError("展示案内に展覧会一覧ページへのリンクがありません")
     done = set() if args.no_skip else recorded_keys(OUT_DIR)
     written = 0
-    for page in pages:
-        blist = [b for b in (parse_block(s, page) for s in blocks(fetch_text(page))) if b]
+    for page, page_html in pages.items():
+        blist = [b for b in (parse_block(s, page) for s in blocks(page_html)) if b]
         print(f"{page}: {len(blist)} 展覧会")
         for b in blist:
             if not b["pdf_url"]:
