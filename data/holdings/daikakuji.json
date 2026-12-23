@@ -11,7 +11,7 @@
    "designation_id": "201/713",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/713",
    "status": "unverified",
-   "id_note": "後宇多天皇宸翰弘法大師伝（絹本）（1幅）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "後宇多天皇宸翰弘法大師伝（絹本）（1幅）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/126107、検索 2026-12-23）で、題名・所蔵者 大覚寺・国宝・1幅・鎌倉・指定番号 201/713 が一致することを確認。文化遺産オンラインの数値ID（126107）は所蔵館の作品IDではないため、キーは変更していない（仮の slug のまま）。ColBase は未確認（動的描画で取得不可）。",
    "id": "daikakuji:goudatennoushinkankouboudaishiden",
    "key": "daikakuji:goudatennoushinkankouboudaishiden"
   },
@@ -25,7 +25,7 @@
    "designation_id": "201/824",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/824",
    "status": "unverified",
-   "id_note": "後宇多天皇宸翰御手印遺告（1巻）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "後宇多天皇宸翰御手印遺告（1巻）、所蔵者 大覚寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/126217、検索 2026-12-23）で、題名・所蔵者 大覚寺・国宝・1巻・鎌倉・指定番号 201/824 が一致することを確認。文化遺産オンラインの数値ID（126217）は所蔵館の作品IDではないため、キーは変更していない（仮の slug のまま）。ColBase は未確認（動的描画で取得不可）。",
    "id": "daikakuji:goudatennoushinkanoteinyuigou",
    "key": "daikakuji:goudatennoushinkanoteinyuigou"
   }
