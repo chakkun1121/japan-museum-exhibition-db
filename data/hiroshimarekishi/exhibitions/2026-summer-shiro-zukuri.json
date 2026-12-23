@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "hiroshimarekishi",
+  "venue": "広島県立歴史博物館",
+  "exhibition_title": "令和8年度夏の企画展「見て楽しい！日本の城づくり」",
+  "is_special": true,
+  "status": "held",
+  "default_start_date": "2026-07-17",
+  "default_end_date": "2026-09-06",
+  "source_url": "https://www.pref.hiroshima.lg.jp/site/rekishih/kikakuten-r08.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T12:00:00+09:00",
+  "list_source_url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/671872.pdf",
+  "list_status": "partial",
+  "status_note": "展示資料一覧PDFは未掲載。収録元はフライヤー（主要出品11件 A〜K）で、そのうち時代を明治以前と確認できたのは H「丸亀城木図」の1件のみ。時代は報道記事（Yahoo!ニュース経由、中国放送RCC）の「江戸時代につくられたもの」による。残り10件（A〜G・I〜K）は時代の記載がないため未収録。全73点の出品目録は未確認",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:丸亀市立資料館:丸亀城木図:作者不詳:0#1",
+      "designation": "none",
+      "title": "丸亀城木図",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代",
+      "holder": "丸亀市立資料館",
+      "gallery": null,
+      "start_date": "2026-07-17",
+      "end_date": "2026-09-06",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "フライヤー H「丸亀城木図◦／丸亀市立資料館蔵・画像提供」（◦は市指定文化財）。時代は報道記事の「江戸時代につくられたもの」による"
+    }
+  ]
+}

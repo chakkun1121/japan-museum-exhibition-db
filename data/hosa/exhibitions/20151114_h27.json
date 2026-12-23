@@ -136,6 +136,26 @@
       "base_catalog_id": null,
       "normalized_catalog_id": null,
       "volume_index": null,
+      "entity_key": "ext:所蔵者不明:源氏物語 三条西家本 (青表紙本系):作者不詳:0",
+      "designation": null,
+      "title": "源氏物語 三条西家本 (青表紙本系)",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "室町 天文2年<1533>",
+      "holder": null,
+      "gallery": "蓬左文庫展示室",
+      "start_date": "2015-11-14",
+      "end_date": "2015-12-13",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "附 桐蒔絵重箱型本箱 五十六帖の内 本寿院於福(尾張家3代綱誠側室)所用",
+      "list_number": "7"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
       "entity_key": "ext:所蔵者不明:源氏物語 (青表紙本系):作者不詳:0",
       "designation": null,
       "title": "源氏物語 (青表紙本系)",
@@ -991,5 +1011,6 @@
       "raw_note": null,
       "list_number": "50"
     }
-  ]
+  ],
+  "list_status": "出品リスト（PDF、pdf/2015_1114.pdf）から明治以前の作品のみ収録。No.40 投扇興（大正〜昭和）は対象外。追加（白描源氏物語色紙画帖）を含む"
 }
