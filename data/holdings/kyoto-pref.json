@@ -12,7 +12,7 @@
    "designation_id": "201/831",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/831",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（東寺百合文書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（東寺百合文書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。文化遺産オンライン https://online.bunka.go.jp/db/heritages/detail/126024 で題名・所蔵先（京都府立京都学・歴彩館）・国宝指定日（1997-06-30）の一致を確認。ただし同ページの ID は 126024 で、展示データのキー kyoto-pref:toujihyakugoumonjo とは別の番号。キーは変更していないため status は unverified のまま。",
    "id": "kyoto-pref:toujihyakugoumonjo",
    "key": "kyoto-pref:toujihyakugoumonjo"
   }
