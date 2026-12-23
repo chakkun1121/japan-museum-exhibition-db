@@ -346,7 +346,7 @@ python3 scripts/validate_schemas.py
 
 | ワークフロー | 内容 |
 | --- | --- |
-| `weekly.yml` | 週次の親ワークフロー（水曜 12:00）。下の各ワークフローを呼び出し、最後に `dist/` を再生成して GitHub Pages にデプロイする。`main` への push だけでは公開されない |
+| `weekly.yml` | 週次の親ワークフロー（水曜 12:00）。下の各ワークフローを呼び出し、最後に `build_publish.yml` で `dist/` を再生成して GitHub Pages にデプロイする。`main` への push だけでは公開されない |
 | `update_tnm.yml` | 東博の展示一覧を取得して `data/` をコミット |
 | `update_narahaku.yml` | 奈良博 名品展の展示品一覧を取得 |
 | `update_kyuhaku.yml` | 九博 文化交流展示の展示作品一覧を取得 |

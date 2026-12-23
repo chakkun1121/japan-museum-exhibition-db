@@ -26,7 +26,8 @@ museum-exhibition-db/
 ├── .github/workflows/
 │   ├── update_{tnm,narahaku,kyuhaku,kyohaku,fujita}.yml  # 週1回の館ごとのデータ更新
 │   ├── check_special.yml           # 未収録の特別展を issue にする
-│   └── weekly.yml                  # 定期実行。更新→特別展チェック→dist/ の生成＆Pages公開
+│   └── weekly.yml                  # 定期実行。更新→特別展チェック→公開
+│   ├── build_publish.yml           # dist/ の生成＆Pages公開（weekly.yml から呼び出す）
 └── dist/                           # 【自動生成専用・手動編集禁止】CDN/Pages配信用JSON
     ├── by_id/tnm/
     │   └── A-11871-1.json          # 枝番統一後の1巻（1アイテム）単位の展示履歴
@@ -64,8 +65,8 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 
 
 3. **定期実行スケジュール（`.github/workflows/`）:**
-* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に親ワークフロー `weekly.yml` から定期実行する（各館の `update_*.yml` を `workflow_call` で呼び、続けて `check_special.yml` と公開ジョブ（`build` / `deploy`）。個別の `workflow_dispatch` も有効）。ビルド時間の制限を避けるため、ワークフローは館・役割ごとに分ける。
-* 差分がある場合のみ自動コミット＆プッシュし、完了後に `weekly.yml` の `build` / `deploy` ジョブが `build_index.py` を実行して公開する。
+* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に親ワークフロー `weekly.yml` から定期実行する（各館の `update_*.yml` を `workflow_call` で呼び、続けて `check_special.yml` と`build_publish.yml`。個別の `workflow_dispatch` も有効）。ビルド時間の制限を避けるため、ワークフローは館・役割ごとに分ける。
+* 差分がある場合のみ自動コミット＆プッシュし、完了後に `weekly.yml` から呼び出す `build_publish.yml` が `build_index.py` を実行して公開する。
 
 ### 起動の仕組みは勝手に変えない（2026-12-23 ユーザー指示）
 

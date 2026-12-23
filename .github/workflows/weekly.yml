@@ -100,41 +100,7 @@ jobs:
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/check_special.yml
 
-  # data/ から dist/ を作り直して GitHub Pages に配信する。
-  # 事前に リポジトリ Settings > Pages > Build and deployment > Source を「GitHub Actions」にしておくこと。
-  build:
+  publish:
     needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma]
     if: ${{ !cancelled() }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Build dist/ from data/
-        run: python3 scripts/build_index.py
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-  deploy:
-    needs: build
-    # 取得ジョブが一部失敗しても、ビルドできていれば公開する
-    if: ${{ !cancelled() && needs.build.result == 'success' }}
-    runs-on: ubuntu-latest
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+    uses: ./.github/workflows/build_publish.yml
