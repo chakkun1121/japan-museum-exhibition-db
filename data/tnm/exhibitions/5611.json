@@ -202,7 +202,8 @@
       "entity_key": "tnm:F-20188",
       "start_date": "2018-09-19",
       "end_date": "2018-10-28",
-      "date_overridden_by_note": true
+      "date_overridden_by_note": true,
+      "base_catalog_id": "F-20188"
     },
     {
       "designation": "important-cultural-property",

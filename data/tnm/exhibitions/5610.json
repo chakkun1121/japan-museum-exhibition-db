@@ -112,7 +112,8 @@
       "entity_key": "tnm:F-20188",
       "start_date": "2018-07-10",
       "end_date": "2018-09-17",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "F-20188"
     },
     {
       "designation": "national-treasure",

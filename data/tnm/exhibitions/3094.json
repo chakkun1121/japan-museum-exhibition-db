@@ -278,7 +278,8 @@
       "entity_key": "tnm:F-20188",
       "start_date": "2011-08-30",
       "end_date": "2011-11-20",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "F-20188"
     },
     {
       "designation": "none",

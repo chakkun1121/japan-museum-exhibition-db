@@ -1004,7 +1004,7 @@
    "designation_id": "201/9625",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9625",
    "status": "unverified",
-   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。",
+   "id_note": "ColBase 全作品一覧 TSV（data/tnm/metadata.json）に「袈裟襷文銅鐸」が J-8618・J-9903 の2件あるが、どちらも文化財指定が空欄で、伝讃岐国出土・国宝との対応を確認できなかった。ColBase 検索 API（colbaseapi/v2）は x-api-key が無いため 403 で拒否された（2026-12-23）。以後 colbase.nich.go.jp へは取得していない。",
    "id": "tnm:kesadasukimondoutakudensanukikokushutsudo",
    "key": "tnm:kesadasukimondoutakudensanukikokushutsudo"
   },
@@ -1019,7 +1019,7 @@
    "designation_id": "201/857",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/857",
    "status": "unverified",
-   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。",
+   "id_note": "ColBase の作品は1点ごとに別ID（E-14254〜E-14290、E-4303〜E-6040 など）で、一括（201/857）に当たる単一の作品IDが無いため確認できなかった。ColBase 検索 API（colbaseapi/v2）は x-api-key が無いため 403 で拒否された（2026-12-23）。以後 colbase.nich.go.jp へは取得していない。",
    "id": "tnm:koufukujikondouchindangu",
    "key": "tnm:koufukujikondouchindangu"
   },
@@ -1037,36 +1037,6 @@
    "id_note": "未使用。",
    "id": "tnm:narakentoudaijiyamakofunshutsudohin",
    "key": "tnm:narakentoudaijiyamakofunshutsudohin"
-  },
-  "tnm:tachimeibizennokunitomonarizou": {
-   "title": "太刀〈銘備前国友成造／〉",
-   "kana": "たち〈めいびぜんのくにともなりぞう〉",
-   "kana_source": "kunishitei",
-   "holder": "独立行政法人国立文化財機構",
-   "storage": "東京国立博物館",
-   "designation": "national-treasure",
-   "quantity": "1口",
-   "designation_id": "201/332",
-   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/332",
-   "status": "unverified",
-   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。",
-   "id": "tnm:tachimeibizennokunitomonarizou",
-   "key": "tnm:tachimeibizennokunitomonarizou"
-  },
-  "tnm:tachimeiraikunimitsukaryakuninennigatsuhi": {
-   "title": "太刀〈銘来国光嘉暦二年二月日／〉",
-   "kana": "たち〈めいらいくにみつかりゃくにねんにがつひ〉",
-   "kana_source": "kunishitei",
-   "holder": "独立行政法人国立文化財機構",
-   "storage": "東京国立博物館",
-   "designation": "national-treasure",
-   "quantity": "1口",
-   "designation_id": "201/352",
-   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/352",
-   "status": "unverified",
-   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。",
-   "id": "tnm:tachimeiraikunimitsukaryakuninennigatsuhi",
-   "key": "tnm:tachimeiraikunimitsukaryakuninennigatsuhi"
   },
   "tnm:tachimeiyoshifusa": {
    "title": "太刀〈銘吉房／〉",
@@ -1097,6 +1067,38 @@
    "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
    "id": "tnm:tachimeiyoshifusa-512",
    "key": "tnm:tachimeiyoshifusa-512"
+  },
+  "tnm:F-20188": {
+   "title": "太刀〈銘備前国友成造／〉",
+   "kana": "たち〈めいびぜんのくにともなりぞう〉",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/332",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/332",
+   "status": "verified",
+   "id": "tnm:F-20188",
+   "key": "tnm:F-20188",
+   "id_source": "https://colbase.nich.go.jp/collection_items/tnm/F-20188（ColBase 全作品一覧 TSV（data/tnm/metadata.json、2026-12-03取得）の同ID行で、国宝・1口・銘「備前国友成造」が一致。ColBase の詳細ページは画面が JavaScript で描画されるため HTML からは確認できなかった）",
+   "id_note": "ColBase 作品ID F-20188（太刀、国宝、1口、銘 備前国友成造、所蔵 東京国立博物館、寄贈 山本達郎氏）。"
+  },
+  "tnm:F-21": {
+   "title": "太刀〈銘来国光嘉暦二年二月日／〉",
+   "kana": "たち〈めいらいくにみつかりゃくにねんにがつひ〉",
+   "kana_source": "kunishitei",
+   "holder": "独立行政法人国立文化財機構",
+   "storage": "東京国立博物館",
+   "designation": "national-treasure",
+   "quantity": "1口",
+   "designation_id": "201/352",
+   "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/352",
+   "status": "verified",
+   "id": "tnm:F-21",
+   "key": "tnm:F-21",
+   "id_source": "https://colbase.nich.go.jp/collection_items/tnm/F-21（ColBase 全作品一覧 TSV（data/tnm/metadata.json、2026-12-03取得）の同ID行で、国宝・1口・銘「来国光 嘉暦二年二月日」が一致。ColBase の詳細ページは画面が JavaScript で描画されるため HTML からは確認できなかった）",
+   "id_note": "ColBase 作品ID F-21（太刀、国宝、1口、銘 来国光 嘉暦二年二月日、所蔵 東京国立博物館）。"
   }
  }
 }

@@ -22,7 +22,8 @@
       "entity_key": "tnm:F-20188",
       "start_date": "2005-06-14",
       "end_date": "2005-09-11",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "F-20188"
     },
     {
       "designation": "none",
