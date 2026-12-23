@@ -81,7 +81,7 @@
    "designation_id": "201/66",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/66",
    "status": "unverified",
-   "id_note": "絹本著色十二天像（12幅）、所蔵者 西大寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色十二天像（12幅）、所蔵者 西大寺。展示データで使用（キーは変更していない）。奈良国立博物館 画像データベース（確認 2026-12-23）で、名称「十二天」・所蔵者「西大寺」の検索（https://imagedb.narahaku.go.jp/search.php?searchName=%E5%8D%81%E4%BA%8C%E5%A4%A9&searchShozosya=%E8%A5%BF%E5%A4%A7%E5%AF%BA ）は12件ヒット。1幅ごとに作品IDがある: 001206-001-000（帝釈天像）〜001206-012-000（月天像）。001206-001-000 の詳細（https://imagedb.narahaku.go.jp/001206-001-000.html ）で国宝・西大寺・1幅・備考「全12幅」を確認。002〜012 は検索結果の一覧（国宝・西大寺・平安時代）で確認し、詳細は未開。前回の「該当なし」は誤り。公開DBの親ID候補は 001206（AGENT.md 4.2.1）。展示データ側のキー（saidaiji:juunitenzou_66）は変更しない。",
    "id": "saidaiji:juunitenzou_66",
    "key": "saidaiji:juunitenzou_66"
   },
@@ -123,7 +123,7 @@
    "designation_id": "201/428",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/428",
    "status": "unverified",
-   "id_note": "金銅透彫舎利塔（1基）、所蔵者 西大寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "金銅透彫舎利塔（1基）、所蔵者 西大寺。展示データで使用（キーは変更していない）。奈良国立博物館 画像データベース（確認 2026-12-23）の作品ID 002452-000-000「舎利容器（金銅透彫）」（国宝・1基・鎌倉時代13世紀・西大寺・大安寺(奈良)伝来・指定台帳番号134）が同一物の候補。名称が異なるため確定ではない。一致した点: 員数1基、時代（鎌倉）、国宝、所蔵者 西大寺、高さ37.0cm（国指定文化財等データベース 201/428 の総高37.0cmとも一致）。検索 https://imagedb.narahaku.go.jp/search.php?searchName=%E9%80%8F%E5%BD%AB&searchShozosya=%E8%A5%BF%E5%A4%A7%E5%AF%BA は1件のみ。詳細 https://imagedb.narahaku.go.jp/002452-000-000.html 。国指定DB（201/428）の所蔵者欄は未確認。「舎利塔」での検索は該当なし。親ID候補は 002452（AGENT.md 4.2.1）。展示データ側のキーは変更しない。",
    "id": "saidaiji:kondousukashiborisharitou",
    "key": "saidaiji:kondousukashiborisharitou"
   },
