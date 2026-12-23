@@ -30,6 +30,93 @@
    "id_note": "奈良博画像DBを検索（絹本著色秋野牧牛図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
    "id": "senoku:shuuyabokugyuuzu",
    "key": "senoku:shuuyabokugyuuzu"
+  },
+  "senoku:chashakuikkatsu": {
+   "title": "茶杓 銘 一喝",
+   "kana": "ちゃしゃくいっかつ",
+   "kana_source": "題名から作成（未確認）",
+   "holder": "泉屋博古館東京",
+   "storage": "泉屋博古館東京",
+   "designation": "none",
+   "source_url": "https://sen-oku.or.jp/program/202703_bambooart/",
+   "status": "unverified",
+   "id_source": "https://sen-oku.or.jp/program/202703_bambooart/（企画展「竹と美術」の公式ページ。公開DBの作品IDは未確認）",
+   "id_note": "展示データ（2027-03 竹と美術）で使用。千宗旦作。公開DBでの作品IDは未確認のため題名の読みからの slug。",
+   "id": "senoku:chashakuikkatsu",
+   "key": "senoku:chashakuikkatsu"
+  },
+  "senoku:takehitoegirikakebanaireshigure": {
+   "title": "竹一重切掛花入 銘しぐれ",
+   "kana": "たけひとえぎりかけばないれしぐれ",
+   "kana_source": "題名から作成（未確認）",
+   "holder": "泉屋博古館東京",
+   "storage": "泉屋博古館東京",
+   "designation": "none",
+   "source_url": "https://sen-oku.or.jp/program/202703_bambooart/",
+   "status": "unverified",
+   "id_source": "https://sen-oku.or.jp/program/202703_bambooart/（企画展「竹と美術」の公式ページ。公開DBの作品IDは未確認）",
+   "id_note": "展示データ（2027-03 竹と美術）で使用。千宗旦作。公開DBでの作品IDは未確認のため題名の読みからの slug。",
+   "id": "senoku:takehitoegirikakebanaireshigure",
+   "key": "senoku:takehitoegirikakebanaireshigure"
+  },
+  "senoku:chikuganrohozu": {
+   "title": "竹岸蘆浦図巻",
+   "kana": "ちくがんろほず",
+   "kana_source": "題名から作成（未確認）",
+   "holder": "公益財団法人泉屋博古館",
+   "storage": "公益財団法人泉屋博古館",
+   "designation": "none",
+   "source_url": "https://sen-oku.or.jp/program/202703_bambooart/",
+   "status": "unverified",
+   "id_source": "https://sen-oku.or.jp/program/202703_bambooart/（企画展「竹と美術」の公式ページ。公開DBの作品IDは未確認）",
+   "id_note": "展示データ（2027-03 竹と美術）で使用。漸江筆、順治9年（1652）。公開DBでの作品IDは未確認のため題名の読みからの slug。",
+   "id": "senoku:chikuganrohozu",
+   "key": "senoku:chikuganrohozu"
+  },
+  "senoku:chikurizu": {
+   "title": "竹狸図",
+   "kana": "ちくりず",
+   "kana_source": "題名から作成（未確認）",
+   "holder": "公益財団法人泉屋博古館",
+   "storage": "公益財団法人泉屋博古館",
+   "designation": "none",
+   "source_url": "https://sen-oku.or.jp/program/202703_bambooart/",
+   "status": "unverified",
+   "id_source": "https://sen-oku.or.jp/program/202703_bambooart/（企画展「竹と美術」の公式ページ。公開DBの作品IDは未確認）",
+   "id_note": "展示データ（2027-03 竹と美術）で使用。森徹山筆。読みは未確認のため仮の slug。公開DBでの作品IDは未確認。",
+   "id": "senoku:chikurizu",
+   "key": "senoku:chikurizu"
+  },
+  "senoku:taketorimonogatariemaki-1": {
+   "title": "竹取物語絵巻",
+   "kana": "たけとりものがたりえまき",
+   "kana_source": "題名から作成（未確認）",
+   "holder": "公益財団法人泉屋博古館",
+   "storage": "公益財団法人泉屋博古館",
+   "designation": "none",
+   "source_url": "https://sen-oku.or.jp/program/202703_bambooart/",
+   "status": "unverified",
+   "id_source": "https://sen-oku.or.jp/program/202703_bambooart/（企画展「竹と美術」の公式ページ。公開DBの作品IDは未確認）",
+   "id_note": "展示データ（2027-03 竹と美術）で《竹取物語絵巻》上巻として使用。巻ごとの公開DB IDは未確認のため仮の巻番号つき slug（上巻=1）。下巻の所在は未確認。",
+   "id": "senoku:taketorimonogatariemaki-1",
+   "key": "senoku:taketorimonogatariemaki-1",
+   "volumes": {
+    "1": "senoku:taketorimonogatariemaki-1"
+   }
+  },
+  "senoku:chikusekizu": {
+   "title": "竹石図",
+   "kana": "ちくせきず",
+   "kana_source": "題名から作成（未確認）",
+   "holder": "公益財団法人泉屋博古館",
+   "storage": "公益財団法人泉屋博古館",
+   "designation": "none",
+   "source_url": "https://sen-oku.or.jp/program/202703_bambooart/",
+   "status": "unverified",
+   "id_source": "https://sen-oku.or.jp/program/202703_bambooart/（企画展「竹と美術」の公式ページ。公開DBの作品IDは未確認）",
+   "id_note": "展示データ（2027-03 竹と美術）で使用。馮可宗筆、崇禎13年（1640）。公開DBでの作品IDは未確認のため題名の読みからの slug。",
+   "id": "senoku:chikusekizu",
+   "key": "senoku:chikusekizu"
   }
  }
 }
