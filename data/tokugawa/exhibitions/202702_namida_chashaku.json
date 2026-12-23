@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "tokugawa",
+  "venue": "徳川美術館",
+  "exhibition_title": "特別公開 千利休 泪の茶杓",
+  "is_special": true,
+  "default_start_date": "2027-02-20",
+  "default_end_date": "2027-03-02",
+  "source_url": "https://www.tokugawa-art-museum.jp/exhibitions/%e3%80%90%e7%89%b9%e5%88%a5%e5%85%ac%e9%96%8b%e3%80%91%e5%8d%83%e5%88%a9%e4%bc%91%e3%80%80%e6%b3%aa%e3%81%ae%e8%8c%b6%e6%9d%93/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-24T12:00:00+09:00",
+  "list_source_url": "https://www.tokugawa-art-museum.jp/exhibitions/%e3%80%90%e7%89%b9%e5%88%a5%e5%85%ac%e9%96%8b%e3%80%91%e5%8d%83%e5%88%a9%e4%bc%91%e3%80%80%e6%b3%aa%e3%81%ae%e8%8c%b6%e6%9d%93/",
+  "list_status": "partial",
+  "status_note": "公式の展覧会ページ「主な展示作品」欄の1件（竹茶杓 銘 泪 大名物）から作成。出品目録は公開されていない。時代は同ページの説明（千利休が豊臣秀吉から切腹を命ぜられた頃、自ら削って最後の茶会に用いたとされる茶杓）から桃山時代 16世紀とした。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:徳川美術館:千利休竹茶杓 銘泪:作者不詳:0",
+      "designation": "none",
+      "title": "千利休竹茶杓 銘泪",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "桃山時代 16世紀",
+      "holder": "徳川美術館",
+      "gallery": "名品コレクション展示室",
+      "start_date": "2027-02-20",
+      "end_date": "2027-03-02",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "特別公開（利休忌の前後の約1週間。筒とともに公開）",
+      "list_number": null
+    }
+  ]
+}
