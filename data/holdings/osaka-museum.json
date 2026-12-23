@@ -15,6 +15,52 @@
    "id_note": "展示データ未使用のため公開DBは確認せず、読みから作った slug を使用。",
    "id": "osaka-museum:monogatarishitaeryoushikonkoumyoukyoukandaini",
    "key": "osaka-museum:monogatarishitaeryoushikonkoumyoukyoukandaini"
+  },
+  "osaka-museum:yashokurodaizu": {
+   "title": "夜色楼台図",
+   "kana": "やしょくろうだいず",
+   "kana_source": "manual",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "national-treasure",
+   "quantity": "1幅",
+   "source_url": "https://www.osaka-art-museum.jp/special_exhibition/muto",
+   "status": "unverified",
+   "id_note": "2027年 大阪市立美術館 特別展「復活！武藤山治コレクション」の主な展示作品（公式ページ掲載）として登録。公開DB（画像DB・文化遺産オンライン等）でのID・員数は未確認のため、読みから作った slug を使い status は unverified のまま。",
+   "id": "osaka-museum:yashokurodaizu",
+   "key": "osaka-museum:yashokurodaizu",
+   "artist": "与謝蕪村",
+   "era": "江戸時代・18世紀"
+  },
+  "osaka-museum:kunoujikyouyakusouyuhon": {
+   "title": "法華経（久能寺経）薬草喩品第五",
+   "kana": "ほけきょうくのうじきょうやくそうゆほんだいご",
+   "kana_source": "manual",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "national-treasure",
+   "quantity": "4巻のうち1巻",
+   "source_url": "https://www.osaka-art-museum.jp/special_exhibition/muto",
+   "status": "unverified",
+   "id_note": "2027年 大阪市立美術館 特別展「復活！武藤山治コレクション」の主な展示作品（公式ページ掲載）として登録。公開DB（画像DB・文化遺産オンライン等）でのID・員数は未確認のため、読みから作った slug を使い status は unverified のまま。",
+   "id": "osaka-museum:kunoujikyouyakusouyuhon",
+   "key": "osaka-museum:kunoujikyouyakusouyuhon",
+   "era": "平安時代・12世紀"
+  },
+  "osaka-museum:gohimitsuzou": {
+   "title": "五秘密像",
+   "kana": "ごひみつぞう",
+   "kana_source": "manual",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "important-cultural-property",
+   "quantity": "1幅",
+   "source_url": "https://www.osaka-art-museum.jp/special_exhibition/muto",
+   "status": "unverified",
+   "id_note": "2027年 大阪市立美術館 特別展「復活！武藤山治コレクション」の主な展示作品（公式ページ掲載）として登録。公開DB（画像DB・文化遺産オンライン等）でのID・員数は未確認のため、読みから作った slug を使い status は unverified のまま。",
+   "id": "osaka-museum:gohimitsuzou",
+   "key": "osaka-museum:gohimitsuzou",
+   "era": "鎌倉時代・13世紀"
   }
  }
 }
