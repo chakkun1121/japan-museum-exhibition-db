@@ -96,7 +96,7 @@
    "designation_id": "201/293",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/293",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（太刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DB 検索（searchName=太刀、2026-12-23）: 27件に永青文庫所蔵の記録なし。展示データで使用中のためIDは変更せず。文化遺産オンライン（検索URL形式を試したが絞り込みが効かず確認できず）。",
    "id": "eisei:tachi_293",
    "key": "eisei:tachi_293"
   },
@@ -111,7 +111,7 @@
    "designation_id": "201/358",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/358",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DB 検索（searchName=短刀、2026-12-23）: 12件に永青文庫所蔵の記録なし。展示データで使用中のためIDは変更せず。文化遺産オンライン（検索URL形式を試したが絞り込みが効かず確認できず）。",
    "id": "eisei:tantou_358",
    "key": "eisei:tantou_358"
   },
