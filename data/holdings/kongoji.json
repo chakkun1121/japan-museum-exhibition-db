@@ -25,7 +25,7 @@
    "designation_id": "201/675",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/675",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（延喜式神名帳）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "2026-12-23確認。奈良博画像DB 検索「延喜式神名帳」「延喜式」のいずれも該当なし（「延喜式」は東博の2件のみ）。国指定DB 201/675（延喜式神名帳 1巻、指定番号 00146、国宝指定 1952.02.22、所有者 天野山金剛寺、所在都道府県 大阪府）でも奈良博所蔵の記載なし。奈良博未収録と判断。ID（kongoji:engishikijinmyouchou）は展示データで使用中のため変更せず、status は unverified のまま。展示データで使用あり。",
    "id": "kongoji:engishikijinmyouchou",
    "key": "kongoji:engishikijinmyouchou"
   },
@@ -40,7 +40,7 @@
    "designation_id": "201/400",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/400",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（剣）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "2026-12-23確認。奈良博画像DB 検索「剣」で 004655-000-000（国宝 剣(三鈷柄) 1口、所蔵者 金剛寺、指定台帳番号 107、国宝指定 S28.3.31、https://imagedb.narahaku.go.jp/004655-000-000.html）が該当。国指定DB 201/400（指定番号 00107、国宝指定 1953.03.31、所在都道府県 京都府）と指定番号・指定年月日・所蔵者が一致し、同一物の可能性が高い。ただし題名は一致せず（奈良博「三鈷柄」／国指定「無銘」）。ID（kongoji:ken_400）は展示データで使用中のため変更せず、status は unverified のまま。展示データで使用あり。",
    "id": "kongoji:ken_400",
    "key": "kongoji:ken_400"
   },
