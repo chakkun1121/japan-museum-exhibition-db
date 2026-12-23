@@ -11,7 +11,7 @@
    "designation_id": "201/145",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/145",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（絹本著色六道絵）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（絹本著色六道絵）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。2回目の検索（六道絵）では、所蔵者・聖衆来迎寺・国宝・鎌倉時代の「○○(六道絵のうち)」の個別記録（No.9〜15 など）が出たが、セット全体の単独記録は確認できず、記録の ID（リンク先）は取得できなかった。キーは展示データ（data/tnm/special_exhibitions/2096.json）で使用中のため変更していない。",
    "id": "shoshurajuji:rokudoue",
    "key": "shoshurajuji:rokudoue"
   }
