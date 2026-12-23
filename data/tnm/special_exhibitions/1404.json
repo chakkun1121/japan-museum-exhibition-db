@@ -6,7 +6,7 @@
  "exhibition_title": "法然上人800回忌・親鸞聖人750回忌　特別展「法然と親鸞　ゆかりの名宝」",
  "is_special": true,
  "default_start_date": "2011-10-25",
- "default_end_date": "2011-11-13",
+ "default_end_date": "2011-12-04",
  "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1404",
  "list_source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1426",
  "list_status": "complete",
@@ -28,7 +28,7 @@
    "holder": "當麻寺奥院",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -63,9 +63,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "金戒光明寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -99,9 +99,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -135,9 +135,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "十輪寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -171,9 +171,9 @@
    "era": "鎌倉時代・元久元年(1204)",
    "holder": "當麻寺奥院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -190,7 +190,7 @@
    "holder": "法然院",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -207,9 +207,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "大谷大学博物館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -226,7 +226,7 @@
    "holder": "醍醐寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -261,9 +261,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "興善寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -297,9 +297,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "香雪美術館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -315,9 +315,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "清凉寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -352,7 +352,7 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -370,7 +370,7 @@
    "holder": "常敬寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -387,9 +387,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -405,9 +405,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "東本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -514,8 +514,8 @@
    "holder": "東本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "第一、二冊(～11/6)、第三、四冊(11/8～11/20)、第五、六冊(11/22～)"
   },
   {
@@ -549,9 +549,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -586,7 +586,7 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-11-08",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": true,
    "raw_note": "11/8～"
   },
@@ -639,9 +639,9 @@
    "era": "鎌倉時代・康元2年(1257)",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -657,9 +657,9 @@
    "era": "鎌倉時代・康元2年(1257)",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -694,8 +694,8 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/6)、三、四(11/8～11/20)、五、六(11/22～)"
   },
   {
@@ -712,8 +712,8 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/6)、三、四(11/8～11/20)、五、六(11/22～)"
   },
   {
@@ -730,8 +730,8 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/6)、三、四(11/8～11/20)、五、六(11/22～)"
   },
   {
@@ -748,8 +748,8 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/6)、三、四(11/8～11/20)、五、六(11/22～)"
   },
   {
@@ -766,8 +766,8 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/6)、三、四(11/8～11/20)、五、六(11/22～)"
   },
   {
@@ -784,8 +784,8 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/6)、三、四(11/8～11/20)、五、六(11/22～)"
   },
   {
@@ -802,8 +802,8 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "上巻(～11/13)、下巻(11/15～)"
   },
   {
@@ -855,9 +855,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -873,9 +873,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -891,9 +891,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -909,9 +909,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -945,9 +945,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -963,9 +963,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -981,9 +981,9 @@
    "era": "室町時代・15世紀",
    "holder": "當麻寺奥院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -999,9 +999,9 @@
    "era": "室町時代・15世紀",
    "holder": "當麻寺奥院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -1053,9 +1053,9 @@
    "era": "室町時代・15世紀",
    "holder": "當麻寺奥院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -1072,8 +1072,8 @@
    "holder": "善導寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "十五～十七段(～11/13)、四～五段(11/15～)"
   },
   {
@@ -1090,8 +1090,8 @@
    "holder": "妙定院",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "巻第七(～11/13)、巻第一(11/15～)"
   },
   {
@@ -1125,9 +1125,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "東京国立博物館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1161,9 +1161,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1180,8 +1180,8 @@
    "holder": "常福寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "巻第五(～11/13)、巻第六(11/15～)"
   },
   {
@@ -1197,9 +1197,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "東京国立博物館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1216,8 +1216,8 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "上巻(～11/13)、下巻(11/15～)"
   },
   {
@@ -1233,9 +1233,9 @@
    "era": "鎌倉時代・永仁3年(1295)",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1252,8 +1252,8 @@
    "holder": "東本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "巻三(～11/6)、巻二(11/8～11/20)、巻一、四(11/22～)"
   },
   {
@@ -1270,8 +1270,8 @@
    "holder": "東本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "巻三(～11/6)、巻一、四(11/8～11/20)、巻二(11/22～)"
   },
   {
@@ -1341,9 +1341,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "妙源寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -1359,9 +1359,9 @@
    "era": "室町時代・15世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1413,9 +1413,9 @@
    "era": "南北朝時代・建武5年(1338)",
    "holder": "光照寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -1431,9 +1431,9 @@
    "era": "南北朝時代・建武5年(1338)",
    "holder": "光照寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -1449,9 +1449,9 @@
    "era": "室町時代・15世紀",
    "holder": "満性寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -1467,9 +1467,9 @@
    "era": "江戸時代・寛文3年(1663)",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -1485,9 +1485,9 @@
    "era": "江戸時代・17世紀",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -1557,9 +1557,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "清凉寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1593,9 +1593,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "清凉寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1630,7 +1630,7 @@
    "holder": "浄土宗",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1647,9 +1647,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "興善寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1666,7 +1666,7 @@
    "holder": "興善寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1701,9 +1701,9 @@
    "era": "室町時代・15～16世紀",
    "holder": "禅林寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1720,8 +1720,8 @@
    "holder": "浄橋寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "巻第二(～11/13)、巻第一(11/15～)"
   },
   {
@@ -1738,7 +1738,7 @@
    "holder": "大念寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1774,7 +1774,7 @@
    "holder": "大念寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1792,7 +1792,7 @@
    "holder": "大念寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1810,7 +1810,7 @@
    "holder": "善導寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1828,7 +1828,7 @@
    "holder": "光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -1899,9 +1899,9 @@
    "era": "室町時代・天文10年(1541)",
    "holder": "願得寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1917,9 +1917,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1935,9 +1935,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -1971,9 +1971,9 @@
    "era": "鎌倉時代・正元元年(1259)",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2007,9 +2007,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -2061,9 +2061,9 @@
    "era": "室町～江戸時代・16～17世紀",
    "holder": "龍谷大学図書館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2097,9 +2097,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2115,9 +2115,9 @@
    "era": "鎌倉時代・元弘2年(1332年)",
    "holder": "龍谷大学図書館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2151,9 +2151,9 @@
    "era": "鎌倉時代・正応4年(1291)",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2206,8 +2206,8 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "巻第四(～11/6)、巻第五(11/8～11/20)、巻第六(11/22～)"
   },
   {
@@ -2224,7 +2224,7 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2259,9 +2259,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "明照寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2278,7 +2278,7 @@
    "holder": "宝福寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2296,7 +2296,7 @@
    "holder": "西念寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2314,7 +2314,7 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2332,7 +2332,7 @@
    "holder": "太子寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2350,7 +2350,7 @@
    "holder": "善福寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-11-08",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": true,
    "raw_note": "11/8～"
   },
@@ -2386,7 +2386,7 @@
    "holder": "圓光寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2403,9 +2403,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "寶田院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2439,9 +2439,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "奈良国立博物館",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2493,9 +2493,9 @@
    "era": "南北朝時代・建武4年(1337)",
    "holder": "妙楽寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -2511,9 +2511,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "寶田院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-08",
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "11/8～11/20"
   },
   {
@@ -2529,9 +2529,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "光照寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -2547,9 +2547,9 @@
    "era": "室町時代・応永8年(1401)",
    "holder": "教音院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -2565,9 +2565,9 @@
    "era": "室町時代・15世紀",
    "holder": "光明寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-22",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/22～"
   },
   {
@@ -2583,9 +2583,9 @@
    "era": "南宋時代・13世紀",
    "holder": "二尊院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2601,9 +2601,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "知恩寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2638,7 +2638,7 @@
    "holder": "光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2656,7 +2656,7 @@
    "holder": "光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2674,7 +2674,7 @@
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2710,7 +2710,7 @@
    "holder": "善導寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2727,9 +2727,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "立政寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2746,7 +2746,7 @@
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2763,9 +2763,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "清凉寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2871,9 +2871,9 @@
    "era": "元～明時代・14～15世紀",
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -2890,7 +2890,7 @@
    "holder": "浄光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2908,7 +2908,7 @@
    "holder": "浄光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2926,7 +2926,7 @@
    "holder": "浄光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2944,7 +2944,7 @@
    "holder": "浄光明寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2962,7 +2962,7 @@
    "holder": "称名寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2980,7 +2980,7 @@
    "holder": "称名寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -2998,7 +2998,7 @@
    "holder": "称名寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3016,7 +3016,7 @@
    "holder": "知恩寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-11-08",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": true,
    "raw_note": "11/8～"
   },
@@ -3033,9 +3033,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "禅林寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3105,9 +3105,9 @@
    "era": "鎌倉～南北朝時代・14世紀",
    "holder": "禅林寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3123,9 +3123,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "善光寺大本願",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3141,9 +3141,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "知恩寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3160,7 +3160,7 @@
    "holder": "知恩院",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3178,7 +3178,7 @@
    "holder": "誓願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3231,9 +3231,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3267,9 +3267,9 @@
    "era": "鎌倉時代・13世紀",
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3285,9 +3285,9 @@
    "era": "鎌倉時代・14世紀",
    "holder": "東福寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3304,7 +3304,7 @@
    "holder": "浄福寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3322,7 +3322,7 @@
    "holder": "光照寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3340,7 +3340,7 @@
    "holder": "圓福寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3358,7 +3358,7 @@
    "holder": "常敬寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3394,7 +3394,7 @@
    "holder": "東本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3429,9 +3429,9 @@
    "era": "鎌倉時代・建長7年(1255)",
    "holder": "東本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3448,7 +3448,7 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3484,8 +3484,8 @@
    "holder": "妙安寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "一、二(～11/13)、三、四(11/15～)"
   },
   {
@@ -3501,9 +3501,9 @@
    "era": "南北朝時代・14世紀",
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
-   "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "start_date": "2011-11-15",
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "11/15～"
   },
   {
@@ -3520,7 +3520,7 @@
    "holder": "専修寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3556,7 +3556,7 @@
    "holder": "善重寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   },
@@ -3592,8 +3592,8 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "～11/20"
   },
   {
@@ -3610,8 +3610,8 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-12-04",
+   "date_overridden_by_note": true,
    "raw_note": "素性(～11/6)、重之(11/8～11/20)、能宣下(11/22～)"
   },
   {
@@ -3646,8 +3646,8 @@
    "holder": "錦織寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
-   "date_overridden_by_note": false,
+   "end_date": "2011-11-20",
+   "date_overridden_by_note": true,
    "raw_note": "～11/20"
   },
   {
@@ -3664,7 +3664,7 @@
    "holder": "西本願寺",
    "gallery": "平成館 特別展示室",
    "start_date": "2011-10-25",
-   "end_date": "2011-11-13",
+   "end_date": "2011-12-04",
    "date_overridden_by_note": false,
    "raw_note": null
   }

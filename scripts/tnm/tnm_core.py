@@ -246,21 +246,49 @@ def parse_default_period(info_text: str) -> tuple[dt.date | None, dt.date | None
     return None, None
 
 
+def parse_free_page_period(page: str) -> tuple[dt.date | None, dt.date | None]:
+    """特別展の紹介ページ（r_free_page）の会期。
+
+    ページ内には作品ごとの「[展示期間：2011年10月25日(火)～11月13日(日)]」も出てくるため、
+    最初に見つかった日付範囲を会期にすると誤る（法然と親鸞展 id=1404 は作品の期間を会期にしていた）。
+    会期欄の「会期」の直後の日付を優先する。会期欄が無ければ (None, None)。
+    """
+    text = _squash(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S)))
+    m = re.search(r"会\s*期[\s:：]*(\d.{0,40})", text)
+    if not m:
+        return None, None
+    return parse_default_period(m.group(1))
+
+
 # 備考内の日付。年は省略可能（省略時は基準日に最も近い年を採用する）。曜日の括弧は読み飛ばす。
 _D = r"(?:(?<!\d)(\d{4})[年/]\s*)?(?<!\d)(\d{1,2})(?:月|/)\s*(\d{1,2})日?(?:\s*\([月火水木金土日祝・]+\))?"
-_INTERVAL_RE = re.compile(rf"(?:{_D})?\s*[～〜~]\s*(?:{_D})?")
+# 終了日は月を省くこともある（「8/4～23」「7/22～26」＝同じ月の日）。その場合は 7番目のグループに日が入る。
+_INTERVAL_RE = re.compile(rf"(?:{_D})?\s*[～〜~]\s*(?:{_D}|(\d{{1,2}})(?![\d/月年]))?")
 # 直後にこれが続く期間は、展示していない期間（貸与・取り下げ・パネル展示への差し替え）
 _NOT_SHOWN_RE = re.compile(
     r"\s*(?:まで|の間|は)?[、\s]*(?:一時)?(?:貸与|取り下げ|展示(?:しておりません|していません|されません)|パネル)")
 
 
-def _resolve(year: str | None, month: str, day: str, ref: dt.date) -> dt.date | None:
+def _resolve(
+    year: str | None,
+    month: str,
+    day: str,
+    ref: dt.date,
+    lo: dt.date | None = None,
+    hi: dt.date | None = None,
+) -> dt.date | None:
     m, d = int(month), int(day)
     try:
         if year:
             return dt.date(int(year), m, d)
-        # 年省略: 基準日の前後1年のうち最も近い日付を採用（年またぎの補正も兼ねる）
+        # 年省略: 基準日の前後1年の候補から選ぶ（年またぎの補正も兼ねる）。
+        # 会期（lo〜hi）の中に入る候補があれば、それを優先する。
+        # 例: 会期 2019-04-02〜2020-04-05 の「11/26～」は 2019-11-26（2018-11-26 は会期前）。
         candidates = [dt.date(ref.year + k, m, d) for k in (-1, 0, 1)]
+        if lo and hi:
+            inside = [c for c in candidates if lo <= c <= hi]
+            if inside:
+                candidates = inside
         return min(candidates, key=lambda c: abs((c - ref).days))
     except ValueError:
         return None
@@ -290,8 +318,16 @@ def note_periods(
     for m in _INTERVAL_RE.finditer(note):
         if not (m.group(2) or m.group(5)):
             continue
-        start = _resolve(m.group(1), m.group(2), m.group(3), ref_start) if m.group(2) else default_start
-        end = _resolve(m.group(4), m.group(5), m.group(6), ref_end) if m.group(5) else default_end
+        start = (
+            _resolve(m.group(1), m.group(2), m.group(3), ref_start, default_start, default_end)
+            if m.group(2) else default_start
+        )
+        if m.group(5):
+            end = _resolve(m.group(4), m.group(5), m.group(6), ref_end, default_start, default_end)
+        elif m.group(7) and m.group(2):
+            end = _resolve(None, m.group(2), m.group(7), ref_end, default_start, default_end)
+        else:
+            end = default_end
         if not start or not end:
             continue
         if end < start and m.group(2) and m.group(5):

@@ -10,7 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from tnm_core import note_periods
+from tnm_core import note_periods, parse_free_page_period
 
 
 def periods(note: str, start: str, end: str) -> list[tuple[str, str]]:
@@ -48,6 +48,38 @@ class NotePeriodsTest(unittest.TestCase):
     def test_adjacent_and_circled(self) -> None:
         self.assertEqual(periods("11/8～、12/2～頁替あり ①～④", "2011-11-01", "2011-12-25"),
                          [("2011-11-08", "2011-12-25")])
+
+    def test_open_start_inside_window(self) -> None:
+        # 法隆寺宝物館 id=5728: 「11/26～」は会期（2019-04-02〜2020-04-05）内の 2019-11-26。2018年にしない
+        self.assertEqual(periods("～10/6、11/26～", "2019-04-02", "2020-04-05"),
+                         [("2019-04-02", "2019-10-06"), ("2019-11-26", "2020-04-05")])
+
+    def test_day_only_end_in_same_month(self) -> None:
+        # 三井文庫 伊勢参詣曼荼羅 id=603 の「8/4～23」は 8/23 まで（会期末 9/6 ではない）
+        self.assertEqual(periods("8/4～23", "2009-07-14", "2009-09-06"), [("2009-08-04", "2009-08-23")])
+        self.assertEqual(periods("7/22～26", "2009-07-14", "2009-09-06"), [("2009-07-22", "2009-07-26")])
+        # 「8/11～23(8/18巻替)」の後ろの括弧は日付として読まない
+        self.assertEqual(periods("8/11～23(8/18巻替)", "2009-07-14", "2009-09-06"), [("2009-08-11", "2009-08-23")])
+
+    def test_late_period_within_long_run(self) -> None:
+        # 法然と親鸞展 id=1404: 会期は 2011-10-25〜2011-12-04。「11/15～」は 12/04 まで
+        self.assertEqual(periods("11/15～", "2011-10-25", "2011-12-04"), [("2011-11-15", "2011-12-04")])
+        self.assertEqual(periods("～11/13", "2011-10-25", "2011-12-04"), [("2011-10-25", "2011-11-13")])
+        self.assertEqual(periods("11/22～", "2011-10-25", "2011-12-04"), [("2011-11-22", "2011-12-04")])
+
+
+class FreePagePeriodTest(unittest.TestCase):
+    def test_kaikan_wins_over_work_period(self) -> None:
+        # 作品ごとの [展示期間：…] が先に出てきても、会期欄を使う（id=1404 の不具合）
+        page = ('<p>[展示期間：2011年10月25日(火)～11月13日(日)]</p>'
+                '<table><tr><th>会&nbsp;&nbsp;期</th><td>2011年10月25日（火）～12月4日（日）</td></tr></table>')
+        self.assertEqual(parse_free_page_period(page),
+                         (dt.date(2011, 10, 25), dt.date(2011, 12, 4)))
+
+    def test_year_omitted_end_and_no_label(self) -> None:
+        page = '<td>会 期</td><td>2009年7月14日(火)～9月6日(日)</td>'
+        self.assertEqual(parse_free_page_period(page), (dt.date(2009, 7, 14), dt.date(2009, 9, 6)))
+        self.assertEqual(parse_free_page_period("<p>[展示期間：2009年8月4日(火)～8月23日(日)]</p>"), (None, None))
 
 
 if __name__ == "__main__":
