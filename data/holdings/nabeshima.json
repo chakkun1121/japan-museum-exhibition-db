@@ -12,7 +12,7 @@
    "designation_id": "201/659",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/659",
    "status": "unverified",
-   "id_note": "催馬楽譜（1冊）、所蔵者 公益財団法人鍋島報效会。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "催馬楽譜（1冊）、所蔵者 公益財団法人鍋島報效会。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 ColBase は未確認（対象外）。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/224059）に同一作品のページあり（名称・所蔵・国宝・平安時代後期・1冊 を確認）。同ページの番号 224059 は文化遺産オンライン内部の詳細ページ番号で、作品ID（所蔵者の識別子に続く形式）としては未採用。展示データで使用中の ID はそのまま維持。 鍋島報效会 徴古館の収蔵品ページ（https://nabeshima.or.jp/collection/index.php?mode=display_itemdetail&id=13 等）には作品ID は記載なし（内部の番号のみ）。",
    "id": "nabeshima:saibarafu",
    "key": "nabeshima:saibarafu"
   }
