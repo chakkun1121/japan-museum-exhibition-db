@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "opam",
+  "venue": "大分県立美術館（OPAM）",
+  "exhibition_title": "2026年 コレクション展 I 【特集展示】時松辰夫／暮らし・自然へのまなざし",
+  "is_special": false,
+  "default_start_date": "2026-04-04",
+  "default_end_date": "2026-05-31",
+  "source_url": "https://www.opam.jp/exhibitions/detail/504e5211-4a4d-4c1e-9509-1ad26446c737",
+  "list_source_url": "https://www.opam.jp/files/Exhibitions/05a3bb72-c692-4521-ac75-ced51f7c14c9/出品目録_後期.pdf",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T11:52:25+09:00",
+  "status_note": "出品目録（後期）の作品のみ収録。会期は展覧会全体の期間で、目録ごとの展示期間は未確認。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:大分県立美術館:竹田帖(亀齢軒集帖):田能村竹田:0#504e5211-後期-45",
+      "designation": null,
+      "title": "竹田帖(亀齢軒集帖)",
+      "volume_or_part": null,
+      "artist": "田能村竹田",
+      "era": "江戸時代",
+      "holder": "大分県立美術館",
+      "gallery": "コレクション展示室",
+      "start_date": "2026-04-04",
+      "end_date": "2026-05-31",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "後期No.45／所蔵欄なし・*印なしを美術館蔵とみなす／制作年：1832",
+      "list_number": 45
+    }
+  ]
+}
