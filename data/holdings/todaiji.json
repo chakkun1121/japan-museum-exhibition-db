@@ -41,7 +41,7 @@
    "designation_id": "201/372",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/372",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（葡萄唐草文染韋）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 003693-000-000（染韋(葡萄唐草文)、員数1枚、所蔵者 東大寺、国宝、奈良時代）を確認（https://imagedb.narahaku.go.jp/003693-000-000.html。検索 https://imagedb.narahaku.go.jp/search.php?searchName=葡萄唐草 で1件のみ該当）。対応ID候補: 003693-000-000。",
    "id": "todaiji:budoukarakusamonsomekawa",
    "key": "todaiji:budoukarakusamonsomekawa"
   },
@@ -154,7 +154,7 @@
    "designation_id": "201/144",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/144",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（紙本著色華厳五十五所絵巻）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 000446-000-000（華厳五十五所絵巻、紙本著色、員数1巻、所蔵者 東大寺、国宝、平安時代12世紀）を確認（https://imagedb.narahaku.go.jp/000446-000-000.html）。検索は「華厳五十五所」で該当。対応ID候補: 000446-000-000。",
    "id": "todaiji:kegongojuugoshoemaki",
    "key": "todaiji:kegongojuugoshoemaki"
   },
@@ -168,7 +168,7 @@
    "designation_id": "201/594",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/594",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（賢愚経巻第十五）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 000461-000-000（賢愚経(巻第十五)(大聖武)、員数1巻、所蔵者 東大寺、国宝、奈良時代）を確認（https://imagedb.narahaku.go.jp/000461-000-000.html。検索 https://imagedb.narahaku.go.jp/search.php?searchName=賢愚経 で該当1件）。ただし奈良博側の題名に「四百四十二行」の記載はなく、同一性の最終確認は未了。対応ID候補: 000461-000-000。",
    "id": "todaiji:kengukyoukandaijuugo",
    "key": "todaiji:kengukyoukandaijuugo"
   },
