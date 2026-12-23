@@ -1690,26 +1690,6 @@
       "scene_note": null,
       "raw_note": "徳川光友所用 建中寺瑞龍院殿墓所発掘品",
       "list_number": "86"
-    },
-    {
-      "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
-      "volume_index": null,
-      "entity_key": "ext:所蔵者不明:香木:作者不詳:0",
-      "designation": null,
-      "title": "香木",
-      "volume_or_part": null,
-      "artist": null,
-      "era": null,
-      "holder": null,
-      "gallery": "蓬左文庫展示室",
-      "start_date": "2014-07-16",
-      "end_date": "2014-08-31",
-      "date_overridden_by_note": false,
-      "scene_note": null,
-      "raw_note": "P|建中寺瑞龍院殿墓所発掘品 徳川光友所用",
-      "list_number": "87"
     }
   ]
 }
