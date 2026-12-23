@@ -12,7 +12,7 @@
    "collection": "まほろばコレクション",
    "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y20/kaijusenji_engi/limes/kaijusenji_engi_A.html",
    "status": "unverified",
-   "id_note": "海住山寺縁起絵巻（2巻）、所蔵者 海住山寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "海住山寺縁起絵巻（2巻）、所蔵者 海住山寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 文化遺産オンライン: 作品ページ・作品IDを確認できず（検索 GET は 404/405 で、検索フォームは POST のみ。Web検索でも海住山寺縁起絵巻の個別ページは見つからず）。日本遺産ポータル（海住山寺）は本絵巻に触れていない。海住山寺公式サイト（kaijyusenji.jp）は TLS エラーのため以後アクセスせず。ColBase は対象外のため未確認。",
    "volumes": {
     "1": "kaijusenji:kaijusenjiengiemaki-1",
     "2": "kaijusenji:kaijusenjiengiemaki-2"
