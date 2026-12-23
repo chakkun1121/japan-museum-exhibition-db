@@ -7,7 +7,7 @@
   "default_start_date": "2026-06-30",
   "default_end_date": "2026-09-27",
   "source_url": "https://www.city.sendai.jp/museum/tenji/tokubetsuten/nendo/nendobetsu-r08.html",
-  "archived_from_wayback": false,
+  "archived_from_wayback": true,
   "scraped_at": "2026-12-22T12:40:00+09:00",
   "items": [
     {
@@ -47,7 +47,26 @@
       "date_overridden_by_note": true,
       "scene_note": null,
       "raw_note": "重要文化財　銀伊予札白糸威胴丸具足　豊臣秀吉所用　伊達政宗拝領／展示期間：令和8年7月7日（火曜日）～8月2日（日曜日）。時代の記載なし（豊臣秀吉所用。秀吉の没年は1598年）。"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:仙台市博物館:安政四年正月三日御野初之節片倉小十郎父子孫三人之行列:作者不詳:0",
+      "designation": null,
+      "title": "安政四年正月三日御野初之節片倉小十郎父子孫三人之行列",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "安政4年（1857）",
+      "holder": "仙台市博物館",
+      "gallery": null,
+      "start_date": "2026-06-30",
+      "end_date": "2026-12-06",
+      "date_overridden_by_note": true,
+      "scene_note": null,
+      "raw_note": "安政四年正月三日御野初之節片倉小十郎父子孫三人之行列／展示期間：令和8年12月6日（日曜日）まで。開始日の記載なし（夏の常設展の開始日 令和8年6月30日を用いた）。時代は資料名の安政四年（1857年）から判断。"
     }
   ],
-  "status_note": "夏の常設展の資料一覧は公式サイトになく、年間スケジュールの「主な収蔵資料の展示予定」に展示期間つきで掲載された資料のみ収録。"
+  "status_note": "夏の常設展の資料一覧は公式サイトになく、年間スケジュールの「主な収蔵資料の展示予定」に展示期間つきで掲載された資料のみ収録。加えて、公式ページの過去版（Wayback Machine、20260920123116 保存。夏の常設展の掲載内容）から、時代を資料名で確認できた1件（安政四年の行列図）を追加。時代の記載がない他の資料は収録していない。"
 }
