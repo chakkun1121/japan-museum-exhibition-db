@@ -11,7 +11,7 @@
    "designation_id": "201/122",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/122",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（紙本著色当麻曼荼羅縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DB（https://imagedb.narahaku.go.jp/）で確認。検索「紙本著色当麻曼荼羅縁起」は該当なし、検索「当麻曼荼羅縁起」で上巻・下巻が該当。公開DBの作品ID は 003497-001-000（上巻）と 003497-002-000（下巻）。どちらも国宝、紙本 著色 巻子、員数1巻、所蔵者 光明寺、鎌倉時代。単独の1件（2巻まとめ）の記録ではなく巻ごとの2件。展示データで使用中の key は変更していない（status は unverified のまま）。",
    "id": "komyoji:taimamandaraengi",
    "key": "komyoji:taimamandaraengi"
   }
