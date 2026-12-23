@@ -26,7 +26,7 @@
    "designation_id": "201/381",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/381",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（海獣葡萄鏡）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBで公開されている作品IDは 001903-000-000（国宝・海獣葡萄鏡・所蔵者 香取神宮・唐時代 7〜8世紀。確認: https://imagedb.narahaku.go.jp/001903-000-000.html）。展示データで使用中のキー katori:kaijuubudoukyou は変更していない（展示データで使われているため）。",
    "id": "katori:kaijuubudoukyou",
    "key": "katori:kaijuubudoukyou"
   }
