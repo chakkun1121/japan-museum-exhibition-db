@@ -327,6 +327,71 @@
    "id_note": "未使用。",
    "id": "todaiji:toudaijimonjo",
    "key": "todaiji:toudaijimonjo"
+  },
+  "todaiji:nigatsudoengi": {
+    "title": "二月堂縁起 上巻（部分）",
+    "kana": "にがつどうえんぎ",
+    "kana_source": "inferred",
+    "holder": "東大寺",
+    "designation": null,
+    "quantity": "1巻",
+    "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202702_omizutori/",
+    "status": "unverified",
+    "id_note": "公式サイト（展覧会ページの主な展示品）と公式プレスリリースで展示を確認。公開DBの作品IDは未確認。読みは推定。",
+    "id": "todaiji:nigatsudoengi",
+    "key": "todaiji:nigatsudoengi"
+  },
+  "todaiji:nigatsudomandara": {
+    "title": "二月堂曼荼羅",
+    "kana": "にがつどうまんだら",
+    "kana_source": "inferred",
+    "holder": "東大寺",
+    "designation": null,
+    "quantity": "1幅",
+    "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202702_omizutori/",
+    "status": "unverified",
+    "id_note": "公式サイト（展覧会ページの主な展示品）と公式プレスリリースで展示を確認。公開DBの作品IDは未確認。読みは推定。",
+    "id": "todaiji:nigatsudomandara",
+    "key": "todaiji:nigatsudomandara"
+  },
+  "todaiji:sankonyou": {
+    "title": "三鈷鐃（堂司鈴）",
+    "kana": "さんこにょう",
+    "kana_source": "inferred",
+    "holder": "東大寺",
+    "designation": "important-cultural-property",
+    "quantity": "1口",
+    "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202702_omizutori/",
+    "status": "unverified",
+    "id_note": "公式サイト（展覧会ページの主な展示品）と公式プレスリリースで展示を確認。公開DBの作品IDは未確認。読みは推定。",
+    "id": "todaiji:sankonyou",
+    "key": "todaiji:sankonyou"
+  },
+  "todaiji:rengyoushuban": {
+    "title": "二月堂練行衆盤",
+    "kana": "にがつどうれんぎょうしゅばん",
+    "kana_source": "inferred",
+    "holder": "東大寺",
+    "designation": "important-cultural-property",
+    "quantity": "1枚",
+    "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202702_omizutori/",
+    "status": "unverified",
+    "id_note": "公式サイト（展覧会ページの主な展示品）と公式プレスリリースで展示を確認。公開DBの作品IDは未確認。読みは推定。",
+    "id": "todaiji:rengyoushuban",
+    "key": "todaiji:rengyoushuban"
+  },
+  "todaiji:kousuishaku": {
+    "title": "香水杓",
+    "kana": "こうずいしゃく",
+    "kana_source": "inferred",
+    "holder": "東大寺",
+    "designation": "important-cultural-property",
+    "quantity": "2口",
+    "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202702_omizutori/",
+    "status": "unverified",
+    "id_note": "公式サイト（展覧会ページの主な展示品）と公式プレスリリースで展示を確認。公開DBの作品IDは未確認。読みは推定。",
+    "id": "todaiji:kousuishaku",
+    "key": "todaiji:kousuishaku"
   }
  }
 }

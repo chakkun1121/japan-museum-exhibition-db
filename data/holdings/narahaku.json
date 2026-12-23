@@ -143,6 +143,19 @@
    "quantity": "10巻",
    "designation_id": "201/643",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/643"
+  },
+  "narahaku:nigatsudoukegonkyou": {
+    "title": "華厳経（二月堂焼経）",
+    "kana": "けごんきょう（にがつどうやけきょう）",
+    "kana_source": "inferred",
+    "holder": "奈良国立博物館",
+    "designation": null,
+    "quantity": "60巻本",
+    "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202702_omizutori/",
+    "status": "unverified",
+    "id_note": "公式サイト（展覧会ページの主な展示品）と公式プレスリリースで展示を確認。公開DBの作品IDは未確認。読みは推定。",
+    "id": "narahaku:nigatsudoukegonkyou",
+    "key": "narahaku:nigatsudoukegonkyou"
   }
  }
 }
