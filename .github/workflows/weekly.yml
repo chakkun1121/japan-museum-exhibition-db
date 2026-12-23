@@ -76,13 +76,16 @@ jobs:
   reihokan:
     uses: ./.github/workflows/update_reihokan.yml
 
+  fukuyama:
+    uses: ./.github/workflows/update_fukuyama.yml
+
   # 1館が失敗しても残りは続ける（!cancelled()）。更新後のデータを見て未収録の特別展を判定する。
   check_special:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/check_special.yml
 
   publish:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/publish_pages.yml
