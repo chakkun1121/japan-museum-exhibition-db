@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kumamoto",
+  "venue": "熊本県立美術館",
+  "exhibition_title": "［2027年1月8日～3月14日］令和8年度細川・美術館コレクション4（細川・美術館コレクション展 第2展示室）",
+  "is_special": true,
+  "default_start_date": "2027-01-08",
+  "default_end_date": "2027-03-14",
+  "source_url": "https://www.pref.kumamoto.jp/site/museum/263525.html",
+  "archived_from_wayback": false,
+  "list_source_url": null,
+  "list_status": "partial",
+  "status_note": "出品目録は未公開（公式ページ更新日 2026年12月18日時点で「決まり次第公開」）。公式ページの「展示作品の一部」の記載から、明治以前の作品1件のみ収録（部分収録）。菱田春草《黒き猫》《落葉》（明治43年・42年）と小林古径《孔雀》（昭和9年）は明治以降のため除外。第1室の常設細川コレクション・第3室の熊本の近現代絵画は作品の掲載がないため未収録。展示期間や展示室は作品ごとに記載がないため会期全体・空欄とした。目録が公開されたら全件を再確認する。",
+  "scraped_at": "2026-12-23T20:45:00+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:熊本県立美術館:群鳥図:森徹山:0",
+      "designation": null,
+      "title": "群鳥図",
+      "volume_or_part": null,
+      "artist": "森徹山",
+      "era": "江戸時代後期（19世紀）",
+      "holder": "熊本県立美術館",
+      "gallery": null,
+      "start_date": "2027-01-08",
+      "end_date": "2027-03-14",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式ページの展覧会概要に「森徹山《群鳥図》江戸時代後期（19世紀） 熊本県立美術館所蔵」と記載。展示期間・展示室の記載なし。会期全体とした。",
+      "list_number": null
+    }
+  ]
+}
