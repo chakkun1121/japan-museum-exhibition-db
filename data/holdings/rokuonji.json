@@ -1,0 +1,17 @@
+{
+ "holder": "rokuonji",
+ "items": {
+  "rokuonji:chikukozu": {
+   "title": "竹虎図",
+   "kana": "ちくこず",
+   "kana_source": "self-reading-unverified",
+   "holder": "鹿苑寺",
+   "quantity": "1幅",
+   "source_url": "https://www.shokoku-ji.jp/wp-content/themes/shokokuji/assets/img/museum/exhibition/2610/pressKouhou.pdf",
+   "status": "unverified",
+   "id_note": "展示データ（相国寺承天閣美術館「円山応挙と伊藤若冲」広報用画像一覧）から。賛は梅荘顕常。読みは仮の slug（公開DBでのID未確認）。",
+   "id": "rokuonji:chikukozu",
+   "key": "rokuonji:chikukozu"
+  }
+ }
+}

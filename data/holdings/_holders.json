@@ -1213,7 +1213,7 @@
   },
   "shokokuji": {
    "name": "相国寺",
-   "works": 2
+   "works": 3
   },
   "shomyoji": {
    "name": "称名寺",
@@ -1468,6 +1468,10 @@
   "zentsuji": {
    "name": "善通寺",
    "works": 2
+  },
+  "rokuonji": {
+   "name": "鹿苑寺",
+   "works": 1
   }
  }
 }

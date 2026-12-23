@@ -27,6 +27,18 @@
    "id_note": "玳玻天目茶碗（1口）、所蔵者 相国寺。展示データ未使用。",
    "id": "shokokuji:taihitenmokuchawan",
    "key": "shokokuji:taihitenmokuchawan"
+  },
+  "shokokuji:gunkeisosaioshiebaribyoubu": {
+   "title": "群鶏蔬菜図押絵貼屏風",
+   "kana": "ぐんけいそさいおしえばりびょうぶ",
+   "kana_source": "self-reading-unverified",
+   "holder": "相国寺",
+   "quantity": "六曲一双",
+   "source_url": "https://www.shokoku-ji.jp/wp-content/themes/shokokuji/assets/img/museum/exhibition/2610/pressKouhou.pdf",
+   "status": "unverified",
+   "id_note": "展示データ（相国寺承天閣美術館「円山応挙と伊藤若冲」広報用画像一覧）から。読みは仮の slug（公開DBでのID未確認）。",
+   "id": "shokokuji:gunkeisosaioshiebaribyoubu",
+   "key": "shokokuji:gunkeisosaioshiebaribyoubu"
   }
  }
 }
