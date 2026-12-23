@@ -129,6 +129,17 @@
    "id_note": "未使用。",
    "id": "eisei:tantou_412",
    "key": "eisei:tantou_412"
+  },
+  "eisei:roukakujinbutsuradenryoukagadajikirou": {
+   "title": "楼閣人物螺鈿稜花形食籠",
+   "holder": "永青文庫",
+   "storage": "永青文庫",
+   "designation": "important-cultural-property",
+   "source_url": "https://www.eiseibunko.com/exhibition.html#2027natsu",
+   "status": "unverified",
+   "id_note": "2027年夏季展「漆、きらり」の公式ページ（主な展示作品）に「重要文化財 楼閣人物螺鈿稜花形食籠 中国 南宋～元時代（13世紀） 永青文庫蔵」とあるもの。公開DBの作品IDは未確認。読みから作った slug。",
+   "id": "eisei:roukakujinbutsuradenryoukagadajikirou",
+   "key": "eisei:roukakujinbutsuradenryoukagadajikirou"
   }
  }
 }

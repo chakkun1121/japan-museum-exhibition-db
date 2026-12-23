@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "eisei",
+  "venue": "永青文庫",
+  "exhibition_title": "夏季展「漆、きらり―永青文庫の漆芸コレクション―（仮）」",
+  "is_special": false,
+  "default_start_date": "2027-07-24",
+  "default_end_date": "2027-09-20",
+  "source_url": "https://www.eiseibunko.com/exhibition.html#2027natsu",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-24T12:00:00+09:00",
+  "list_source_url": "https://www.eiseibunko.com/exhibition.html#2027natsu",
+  "list_status": "出品目録（PDF）は未公開（2026-12-24確認）。公式ページの「主な展示作品」に載った1件のみ収録。公式ページと artpr 2027 年度スケジュールの両方に同じ1件のみ記載",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "roukakujinbutsuradenryoukagadajikirou",
+      "normalized_catalog_id": "roukakujinbutsuradenryoukagadajikirou",
+      "volume_index": null,
+      "entity_key": "eisei:roukakujinbutsuradenryoukagadajikirou",
+      "designation": "important-cultural-property",
+      "title": "楼閣人物螺鈿稜花形食籠",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "南宋～元時代（13世紀）",
+      "holder": "永青文庫",
+      "gallery": null,
+      "start_date": "2027-07-24",
+      "end_date": "2027-09-20",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null,
+      "list_number": null
+    }
+  ]
+}
