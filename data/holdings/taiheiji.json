@@ -11,7 +11,7 @@
    "designation_id": "201/758",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/758",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（大般若経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（大般若経）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。（2026-12-23 再確認: https://imagedb.narahaku.go.jp/search.php?searchName=大般若経 に所蔵者「太平寺」の記録が1件（国宝・大般若経(巻第三百四十八)(長屋王願経・和銅経)・1帖・作品ID 005535-348-000。詳細 https://imagedb.narahaku.go.jp/005535-348-000.html で、備考「和銅経 142帖所蔵のうち 長屋王発願」、指定台帳番号247）。これは142帖の一部の巻の記録で、作品全体の ID ではないため、key は変更せず unverified のまま。）",
    "id": "taiheiji:daihannyakyou_758",
    "key": "taiheiji:daihannyakyou_758"
   }
