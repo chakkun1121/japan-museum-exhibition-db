@@ -42,7 +42,7 @@
    "designation_id": "201/521",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/521",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（志野茶碗）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（志野・志野茶碗）したが、題名・所蔵者が一致する記録なし。文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?freetext=志野茶碗、12件）にも三井記念美術館の志野茶碗は見当たらず。展示データで使用あり（キー shinochawan は変更せず据え置き）。",
    "id": "mitsui-bunko:shinochawan",
    "key": "mitsui-bunko:shinochawan"
   },
@@ -57,7 +57,7 @@
    "designation_id": "201/356",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/356",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（短刀）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（短刀・正宗）したが、題名・所蔵者が一致する記録なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/149941）で、題名「短刀〈無銘正宗（名物日向正宗）／〉」・所蔵者「三井記念美術館／公益財団法人三井文庫」・1口の一致を確認（公開DBのID 149941）。展示データで使用あり（キー tantou_356 は変更せず据え置き）。",
    "id": "mitsui-bunko:tantou_356",
    "key": "mitsui-bunko:tantou_356"
   },
