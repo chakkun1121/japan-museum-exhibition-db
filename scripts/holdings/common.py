@@ -243,7 +243,7 @@ def base_ids(items: dict[str, dict]) -> dict[str, str]:
         for new_id, is_vol in pairs:
             key = new_id.partition(":")[2]
             base = key
-            if re.fullmatch(r"\d{6}-\d{3}-\d{3}", key):
+            if re.fullmatch(r"\d{6}(?:-\d{3}){2,3}", key):
                 base = key[:6]
             elif is_vol and item.get("status") == "unverified":
                 base = re.sub(r"-\d+$", "", key)

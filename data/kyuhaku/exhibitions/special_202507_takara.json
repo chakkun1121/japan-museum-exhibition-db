@@ -657,10 +657,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "saibarafu",
-      "normalized_catalog_id": "saibarafu",
+      "base_catalog_id": "224059",
+      "normalized_catalog_id": "224059",
       "volume_index": null,
-      "entity_key": "nabeshima:saibarafu",
+      "entity_key": "nabeshima:224059",
       "designation": "national-treasure",
       "title": "催馬楽譜",
       "volume_or_part": null,

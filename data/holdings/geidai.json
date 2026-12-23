@@ -1,7 +1,7 @@
 {
  "holder": "geidai",
  "items": {
-  "geidai:eingakyou_113": {
+  "geidai:149701": {
    "title": "紙本著色絵因果経〈巻第四下／〉",
    "kana": "えいんがきょう",
    "kana_source": "source",
@@ -11,10 +11,11 @@
    "quantity": "1巻",
    "designation_id": "201/113",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/113",
-   "status": "unverified",
-   "id_note": "紙本著色絵因果経〈巻第四下／〉（1巻）、所蔵者 国立大学法人東京芸術大学。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数1巻。展示データは -0 のため unnumbered の1件として扱う。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/149701、検索 2026-12-23 で「因果経」から特定）に「紙本著色絵因果経〈巻第四下／〉」・1巻・奈良時代・国宝・所蔵「国立大学法人東京芸術大学」・東京都台東区上野公園12-8 として掲載。国指定番号 201/113 と一致。同ページの番号 149701 は文化遺産オンラインの詳細ページID（作品IDではない）。東京藝術大学大学美術館の収蔵品ページは未確認（作品名検索で該当ページが見つからず）。展示データのキーは変更していない。",
-   "id": "geidai:eingakyou_113",
-   "key": "geidai:eingakyou_113"
+   "status": "verified",
+   "id_note": "紙本著色絵因果経〈巻第四下／〉（1巻）、所蔵者 国立大学法人東京芸術大学。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数1巻。展示データは -0 のため unnumbered の1件として扱う。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/149701、検索 2026-12-23 で「因果経」から特定）に「紙本著色絵因果経〈巻第四下／〉」・1巻・奈良時代・国宝・所蔵「国立大学法人東京芸術大学」・東京都台東区上野公園12-8 として掲載。国指定番号 201/113 と一致。同ページの番号 149701 は文化遺産オンラインの詳細ページID（作品IDではない）。東京藝術大学大学美術館の収蔵品ページは未確認（作品名検索で該当ページが見つからず）。展示データのキーは変更していない。 2026-12-24: ID を geidai:eingakyou_113 から公開DBの geidai:149701 に切り替えた。",
+   "id": "geidai:149701",
+   "key": "geidai:149701",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/149701（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "geidai:kanzeonjishizaichou": {
    "title": "観世音寺資財帳",

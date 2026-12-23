@@ -18,13 +18,13 @@
       "raw_note": null,
       "holder": "京都・来迎院蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "raigoin:denkyoudaishidoenannarabinisougouchou",
+      "catalog_id": "008309-000-000",
+      "entity_key": "raigoin:008309-000-000",
       "start_date": "2018-08-07",
       "end_date": "2018-09-02",
       "date_overridden_by_note": false,
-      "base_catalog_id": "denkyoudaishidoenannarabinisougouchou",
-      "normalized_catalog_id": "denkyoudaishidoenannarabinisougouchou",
+      "base_catalog_id": "008309",
+      "normalized_catalog_id": "008309-000-000",
       "volume_index": null
     }
   ]

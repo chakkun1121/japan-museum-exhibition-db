@@ -30,7 +30,7 @@
    "id": "todaiji:bonshou_315",
    "key": "todaiji:bonshou_315"
   },
-  "todaiji:budoukarakusamonsomekawa": {
+  "todaiji:003693-000-000": {
    "title": "葡萄唐草文染韋",
    "kana": "ぶどうからくさもんそめかわ",
    "kana_source": "kunishitei",
@@ -40,10 +40,11 @@
    "quantity": "1枚",
    "designation_id": "201/372",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/372",
-   "status": "unverified",
-   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 003693-000-000（染韋(葡萄唐草文)、員数1枚、所蔵者 東大寺、国宝、奈良時代）を確認（https://imagedb.narahaku.go.jp/003693-000-000.html。検索 https://imagedb.narahaku.go.jp/search.php?searchName=葡萄唐草 で1件のみ該当）。対応ID候補: 003693-000-000。",
-   "id": "todaiji:budoukarakusamonsomekawa",
-   "key": "todaiji:budoukarakusamonsomekawa"
+   "status": "verified",
+   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 003693-000-000（染韋(葡萄唐草文)、員数1枚、所蔵者 東大寺、国宝、奈良時代）を確認（https://imagedb.narahaku.go.jp/003693-000-000.html。検索 https://imagedb.narahaku.go.jp/search.php?searchName=葡萄唐草 で1件のみ該当）。対応ID候補: 003693-000-000。 2026-12-24: ID を todaiji:budoukarakusamonsomekawa から公開DBの todaiji:003693-000-000 に切り替えた。",
+   "id": "todaiji:003693-000-000",
+   "key": "todaiji:003693-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/003693-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "todaiji:douzoukanjouban": {
    "title": "銅造灌仏盤",
@@ -144,7 +145,7 @@
    "id": "todaiji:kanshitsushitennouryuuzou",
    "key": "todaiji:kanshitsushitennouryuuzou"
   },
-  "todaiji:kegongojuugoshoemaki": {
+  "todaiji:000446-000-000": {
    "title": "紙本著色華厳五十五所絵巻",
    "kana": "けごんごじゅうごしょえまき",
    "kana_source": "source",
@@ -153,10 +154,11 @@
    "quantity": "1巻",
    "designation_id": "201/144",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/144",
-   "status": "unverified",
-   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 000446-000-000（華厳五十五所絵巻、紙本著色、員数1巻、所蔵者 東大寺、国宝、平安時代12世紀）を確認（https://imagedb.narahaku.go.jp/000446-000-000.html）。検索は「華厳五十五所」で該当。対応ID候補: 000446-000-000。",
-   "id": "todaiji:kegongojuugoshoemaki",
-   "key": "todaiji:kegongojuugoshoemaki"
+   "status": "verified",
+   "id_note": "展示データで使用中のためキーは変更しない。奈良博画像DB 作品ID 000446-000-000（華厳五十五所絵巻、紙本著色、員数1巻、所蔵者 東大寺、国宝、平安時代12世紀）を確認（https://imagedb.narahaku.go.jp/000446-000-000.html）。検索は「華厳五十五所」で該当。対応ID候補: 000446-000-000。 2026-12-24: ID を todaiji:kegongojuugoshoemaki から公開DBの todaiji:000446-000-000 に切り替えた。",
+   "id": "todaiji:000446-000-000",
+   "key": "todaiji:000446-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/000446-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "todaiji:kengukyoukandaijuugo": {
    "title": "賢愚経巻第十五（四百四十二行）",

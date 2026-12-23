@@ -1,7 +1,7 @@
 {
  "holder": "raigoin",
  "items": {
-  "raigoin:denkyoudaishidoenannarabinisougouchou": {
+  "raigoin:008309-000-000": {
    "title": "伝教大師度縁案並僧綱牒（三通）",
    "kana": "でんきょうだいしどえんあんならびにそうごうちょう",
    "kana_source": "kunishitei",
@@ -10,10 +10,11 @@
    "quantity": "1巻",
    "designation_id": "201/803",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/803",
-   "status": "unverified",
-   "id_note": "奈良博画像DB（https://imagedb.narahaku.go.jp/008309-000-000.html）で、公開DBの作品ID 008309-000-000（国宝・伝教大師度縁案并僧綱牒・1巻・来迎院・平安時代 8～9世紀）を確認。展示データで使用中のキーは変更せず、status も unverified のまま（公開ID への付け替えは要判断）。",
-   "id": "raigoin:denkyoudaishidoenannarabinisougouchou",
-   "key": "raigoin:denkyoudaishidoenannarabinisougouchou"
+   "status": "verified",
+   "id_note": "奈良博画像DB（https://imagedb.narahaku.go.jp/008309-000-000.html）で、公開DBの作品ID 008309-000-000（国宝・伝教大師度縁案并僧綱牒・1巻・来迎院・平安時代 8～9世紀）を確認。展示データで使用中のキーは変更せず、status も unverified のまま（公開ID への付け替えは要判断）。 2026-12-24: ID を raigoin:denkyoudaishidoenannarabinisougouchou から公開DBの raigoin:008309-000-000 に切り替えた。",
+   "id": "raigoin:008309-000-000",
+   "key": "raigoin:008309-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/008309-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "raigoin:nihonryouiki": {
    "title": "日本霊異記〈中下／〉",

@@ -776,10 +776,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "zougashouningyougoukiemaki",
-      "normalized_catalog_id": "zougashouningyougoukiemaki",
+      "base_catalog_id": "006134",
+      "normalized_catalog_id": "006134-002-000",
       "volume_index": null,
-      "entity_key": "tanzanjinja:zougashouningyougoukiemaki",
+      "entity_key": "tanzanjinja:006134-002-000",
       "designation": "none",
       "title": "増賀上人行業記 下巻",
       "volume_or_part": "1巻",

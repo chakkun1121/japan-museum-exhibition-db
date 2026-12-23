@@ -1038,7 +1038,7 @@
    "id": "tnm:narakentoudaijiyamakofunshutsudohin",
    "key": "tnm:narakentoudaijiyamakofunshutsudohin"
   },
-  "tnm:tachimeibizennokunitomonarizou": {
+  "tnm:F-20188": {
    "title": "太刀〈銘備前国友成造／〉",
    "kana": "たち〈めいびぜんのくにともなりぞう〉",
    "kana_source": "kunishitei",
@@ -1048,12 +1048,13 @@
    "quantity": "1口",
    "designation_id": "201/332",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/332",
-   "status": "unverified",
-   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。",
-   "id": "tnm:tachimeibizennokunitomonarizou",
-   "key": "tnm:tachimeibizennokunitomonarizou"
+   "status": "verified",
+   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。 2026-12-24: ID を tnm:tachimeibizennokunitomonarizou から公開DBの tnm:F-20188 に切り替えた。",
+   "id": "tnm:F-20188",
+   "key": "tnm:F-20188",
+   "id_source": "https://colbase.nich.go.jp/collection_items/tnm/F-20188（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
-  "tnm:tachimeiraikunimitsukaryakuninennigatsuhi": {
+  "tnm:F-21": {
    "title": "太刀〈銘来国光嘉暦二年二月日／〉",
    "kana": "たち〈めいらいくにみつかりゃくにねんにがつひ〉",
    "kana_source": "kunishitei",
@@ -1063,10 +1064,11 @@
    "quantity": "1口",
    "designation_id": "201/352",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/352",
-   "status": "unverified",
-   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。",
-   "id": "tnm:tachimeiraikunimitsukaryakuninennigatsuhi",
-   "key": "tnm:tachimeiraikunimitsukaryakuninennigatsuhi"
+   "status": "verified",
+   "id_note": "東京国立博物館の ColBase は画面が JavaScript で描画され、検索結果から作品IDを取得できなかった（興福寺金堂鎮壇具で1回試行、2026-12-18）。他の東博の作品は未検索。 2026-12-24: ID を tnm:tachimeiraikunimitsukaryakuninennigatsuhi から公開DBの tnm:F-21 に切り替えた。",
+   "id": "tnm:F-21",
+   "key": "tnm:F-21",
+   "id_source": "https://colbase.nich.go.jp/collection_items/tnm/F-21（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "tnm:tachimeiyoshifusa": {
    "title": "太刀〈銘吉房／〉",

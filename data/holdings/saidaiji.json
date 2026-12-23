@@ -71,7 +71,7 @@
    "id": "saidaiji:daibirushanajoubutsujinpenkajikyou",
    "key": "saidaiji:daibirushanajoubutsujinpenkajikyou"
   },
-  "saidaiji:juunitenzou_66": {
+  "saidaiji:001206": {
    "title": "絹本著色十二天像",
    "kana": "けんぽんちゃくしょくじゅうにてんぞう",
    "kana_source": "kunishitei",
@@ -80,10 +80,24 @@
    "quantity": "12幅",
    "designation_id": "201/66",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/66",
-   "status": "unverified",
-   "id_note": "絹本著色十二天像（12幅）、所蔵者 西大寺。展示データで使用（キーは変更していない）。奈良国立博物館 画像データベース（確認 2026-12-23）で、名称「十二天」・所蔵者「西大寺」の検索（https://imagedb.narahaku.go.jp/search.php?searchName=%E5%8D%81%E4%BA%8C%E5%A4%A9&searchShozosya=%E8%A5%BF%E5%A4%A7%E5%AF%BA ）は12件ヒット。1幅ごとに作品IDがある: 001206-001-000（帝釈天像）〜001206-012-000（月天像）。001206-001-000 の詳細（https://imagedb.narahaku.go.jp/001206-001-000.html ）で国宝・西大寺・1幅・備考「全12幅」を確認。002〜012 は検索結果の一覧（国宝・西大寺・平安時代）で確認し、詳細は未開。前回の「該当なし」は誤り。公開DBの親ID候補は 001206（AGENT.md 4.2.1）。展示データ側のキー（saidaiji:juunitenzou_66）は変更しない。",
-   "id": "saidaiji:juunitenzou_66",
-   "key": "saidaiji:juunitenzou_66"
+   "status": "verified",
+   "id_note": "絹本著色十二天像（12幅）、所蔵者 西大寺。展示データで使用（キーは変更していない）。奈良国立博物館 画像データベース（確認 2026-12-23）で、名称「十二天」・所蔵者「西大寺」の検索（https://imagedb.narahaku.go.jp/search.php?searchName=%E5%8D%81%E4%BA%8C%E5%A4%A9&searchShozosya=%E8%A5%BF%E5%A4%A7%E5%AF%BA ）は12件ヒット。1幅ごとに作品IDがある: 001206-001-000（帝釈天像）〜001206-012-000（月天像）。001206-001-000 の詳細（https://imagedb.narahaku.go.jp/001206-001-000.html ）で国宝・西大寺・1幅・備考「全12幅」を確認。002〜012 は検索結果の一覧（国宝・西大寺・平安時代）で確認し、詳細は未開。前回の「該当なし」は誤り。公開DBの親ID候補は 001206（AGENT.md 4.2.1）。展示データ側のキー（saidaiji:juunitenzou_66）は変更しない。 2026-12-24: 公開DBが1点ごとに ID を付けているので分けて登録した。",
+   "key": "saidaiji:001206",
+   "unnumbered": [
+    "saidaiji:001206-001-000",
+    "saidaiji:001206-002-000",
+    "saidaiji:001206-003-000",
+    "saidaiji:001206-004-000",
+    "saidaiji:001206-005-000",
+    "saidaiji:001206-006-000",
+    "saidaiji:001206-007-000",
+    "saidaiji:001206-008-000",
+    "saidaiji:001206-009-000",
+    "saidaiji:001206-010-000",
+    "saidaiji:001206-011-000",
+    "saidaiji:001206-012-000"
+   ],
+   "id_source": "https://imagedb.narahaku.go.jp/001206-001-000.html（奈良国立博物館 画像データベース。1点ごとの作品ID。確認 2026-12-24 まで）"
   },
   "saidaiji:kondouhoujugatasharitou": {
    "title": "一、金銅宝珠形舎利塔",

@@ -288,10 +288,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "fugenbosatsuzou",
-      "normalized_catalog_id": "fugenbosatsuzou",
+      "base_catalog_id": "188606",
+      "normalized_catalog_id": "188606",
       "volume_index": null,
-      "entity_key": "hojoji:fugenbosatsuzou",
+      "entity_key": "hojoji:188606",
       "designation": "national-treasure",
       "title": "普賢菩薩像",
       "volume_or_part": null,

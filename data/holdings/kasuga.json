@@ -155,7 +155,7 @@
    "id": "kasuga:kinsoukaouchirashihyougogusaritachi",
    "key": "kasuga:kinsoukaouchirashihyougogusaritachi"
   },
-  "kasuga:kurokawaodoshidoumarukabutooosodetsuki": {
+  "kasuga:367017": {
    "title": "黒韋威胴丸〈兜、大袖付／〉",
    "kana": "くろかわおどしどうまる かぶと、おおそでつき",
    "kana_source": "kunishitei",
@@ -164,10 +164,11 @@
    "quantity": "1領",
    "designation_id": "201/00011716",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011716",
-   "status": "unverified",
-   "id_note": "黒韋威胴丸〈兜、大袖付／〉（1領）、所蔵者 宗教法人 春日大社。展示データで使用（key は変更せず仮 slug のまま）。奈良国立博物館 画像データベース（検索 2026-12-18、所蔵者 春日大社の一覧 2,444行を確認）に該当なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/367017 、フリーワード検索 2026-12-23）に、題名・所蔵者 宗教法人 春日大社・員数 1領・国宝指定 2016-08-17 が一致する記録あり（同サイトの作品ID 367017。文化庁の国指定データ由来）。ColBase は未確認。",
-   "id": "kasuga:kurokawaodoshidoumarukabutooosodetsuki",
-   "key": "kasuga:kurokawaodoshidoumarukabutooosodetsuki"
+   "status": "verified",
+   "id_note": "黒韋威胴丸〈兜、大袖付／〉（1領）、所蔵者 宗教法人 春日大社。展示データで使用（key は変更せず仮 slug のまま）。奈良国立博物館 画像データベース（検索 2026-12-18、所蔵者 春日大社の一覧 2,444行を確認）に該当なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/367017 、フリーワード検索 2026-12-23）に、題名・所蔵者 宗教法人 春日大社・員数 1領・国宝指定 2016-08-17 が一致する記録あり（同サイトの作品ID 367017。文化庁の国指定データ由来）。ColBase は未確認。 2026-12-24: ID を kasuga:kurokawaodoshidoumarukabutooosodetsuki から公開DBの kasuga:367017 に切り替えた。",
+   "id": "kasuga:367017",
+   "key": "kasuga:367017",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/367017（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "kasuga:kurokawaodoshiyahazuzanedoumaru": {
    "title": "黒韋威矢筈札胴丸〈兜、大袖付／〉",

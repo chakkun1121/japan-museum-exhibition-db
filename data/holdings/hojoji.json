@@ -1,7 +1,7 @@
 {
  "holder": "hojoji",
  "items": {
-  "hojoji:fugenbosatsuzou": {
+  "hojoji:188606": {
    "title": "絹本著色普賢菩薩像",
    "kana": "けんぽんちゃくしょくふげんぼさつぞう",
    "kana_source": "kunishitei",
@@ -10,10 +10,11 @@
    "quantity": "1幀",
    "designation_id": "201/68",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/68",
-   "status": "unverified",
-   "id_note": "絹本著色普賢菩薩像（1幀）、所蔵者 豊乗寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 追記（2026-12-23 確認）: 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/188606 に、絹本著色普賢菩薩像・所蔵 豊乗寺・平安・1幀・国宝（国宝指定 1952.11.22）の記載あり（同名の別作品 127724・192233 は別所蔵者のため除外）。国指定文化財等データベース（指定番号 00065、所在 鳥取県、所有者 豊乗寺）も同一作品。文化遺産オンラインの ID 188606 は作品ID（管理番号）としての確認根拠がないため、展示データの key（hojoji:fugenbosatsuzou）は変更せず保留。 豊乗寺のフリーワード検索（freetext=豊乗寺）は0件。",
-   "id": "hojoji:fugenbosatsuzou",
-   "key": "hojoji:fugenbosatsuzou"
+   "status": "verified",
+   "id_note": "絹本著色普賢菩薩像（1幀）、所蔵者 豊乗寺。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 追記（2026-12-23 確認）: 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/188606 に、絹本著色普賢菩薩像・所蔵 豊乗寺・平安・1幀・国宝（国宝指定 1952.11.22）の記載あり（同名の別作品 127724・192233 は別所蔵者のため除外）。国指定文化財等データベース（指定番号 00065、所在 鳥取県、所有者 豊乗寺）も同一作品。文化遺産オンラインの ID 188606 は作品ID（管理番号）としての確認根拠がないため、展示データの key（hojoji:fugenbosatsuzou）は変更せず保留。 豊乗寺のフリーワード検索（freetext=豊乗寺）は0件。 2026-12-24: ID を hojoji:fugenbosatsuzou から公開DBの hojoji:188606 に切り替えた。",
+   "id": "hojoji:188606",
+   "key": "hojoji:188606",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/188606（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "holder": "kokawadera",
  "items": {
-  "kokawadera:kokawaderaengi": {
+  "kokawadera:003496-000-000": {
    "title": "紙本著色粉河寺縁起",
    "kana": "こかわでらえんぎ",
    "kana_source": "source",
@@ -10,10 +10,11 @@
    "quantity": "1巻",
    "designation_id": "201/83",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/83",
-   "status": "unverified",
-   "id_note": "奈良博画像DBを検索（紙本著色粉河寺縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。（追記・確認済み）奈良博画像DB（検索語「粉河寺」）で作品ID 003496-000-000 を確認: 名称「粉河寺縁起絵巻」・国宝・1巻・所蔵者 粉河寺・指定台帳番号 80（https://imagedb.narahaku.go.jp/viewer.php?requestArtCd=6743&requestPicNo=0&requestPicTotal=999）。国指定DB（201/83）は「紙本著色粉河寺縁起」・国宝・指定番号 00080 で一致。公開DBの ID は 003496-000-000 だが、展示データで使用中のキー kokawadera:kokawaderaengi は変更していないため status は unverified のまま。",
-   "id": "kokawadera:kokawaderaengi",
-   "key": "kokawadera:kokawaderaengi"
+   "status": "verified",
+   "id_note": "奈良博画像DBを検索（紙本著色粉河寺縁起）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。（追記・確認済み）奈良博画像DB（検索語「粉河寺」）で作品ID 003496-000-000 を確認: 名称「粉河寺縁起絵巻」・国宝・1巻・所蔵者 粉河寺・指定台帳番号 80（https://imagedb.narahaku.go.jp/viewer.php?requestArtCd=6743&requestPicNo=0&requestPicTotal=999）。国指定DB（201/83）は「紙本著色粉河寺縁起」・国宝・指定番号 00080 で一致。公開DBの ID は 003496-000-000 だが、展示データで使用中のキー kokawadera:kokawaderaengi は変更していないため status は unverified のまま。 2026-12-24: ID を kokawadera:kokawaderaengi から公開DBの kokawadera:003496-000-000 に切り替えた。",
+   "id": "kokawadera:003496-000-000",
+   "key": "kokawadera:003496-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/003496-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   }
  }
 }

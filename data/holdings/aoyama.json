@@ -1,7 +1,7 @@
 {
  "holder": "aoyama",
  "items": {
-  "aoyama:tosanikki_8898": {
+  "aoyama:212149": {
    "title": "土左日記",
    "kana": "とさにっき",
    "kana_source": "kunishitei",
@@ -11,10 +11,11 @@
    "quantity": "1帖",
    "designation_id": "201/8898",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/8898",
-   "status": "unverified",
-   "id_note": "土左日記（1帖）、所蔵者 学校法人大阪青山学園。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/212149 を取得して確認（題名・員数・所在地・所有者・国宝指定日 1999-06-07 が一致）。文化遺産オンラインの番号は 212149 だが、所蔵者の作品IDとしては採用していない（キーは変更せず）。",
-   "id": "aoyama:tosanikki_8898",
-   "key": "aoyama:tosanikki_8898"
+   "status": "verified",
+   "id_note": "土左日記（1帖）、所蔵者 学校法人大阪青山学園。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/212149 を取得して確認（題名・員数・所在地・所有者・国宝指定日 1999-06-07 が一致）。文化遺産オンラインの番号は 212149 だが、所蔵者の作品IDとしては採用していない（キーは変更せず）。 2026-12-24: ID を aoyama:tosanikki_8898 から公開DBの aoyama:212149 に切り替えた。",
+   "id": "aoyama:212149",
+   "key": "aoyama:212149",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/212149（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   }
  }
 }

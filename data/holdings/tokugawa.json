@@ -97,7 +97,7 @@
    "id": "tokugawa:519",
    "key": "tokugawa:519"
   },
-  "tokugawa:genjimonogatariemaki": {
+  "tokugawa:40": {
    "title": "紙本著色源氏物語絵巻（絵十五段、詞十六段）",
    "kana": "げんじものがたりえまき",
    "kana_source": "source",
@@ -107,11 +107,11 @@
    "quantity": "15巻",
    "designation_id": "201/35",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/35",
-   "status": "unverified",
-   "id_source": "https://kunishitei.bunka.go.jp/heritage/detail/201/35（文化遺産オンライン。所蔵先のDBではない）",
-   "id_note": "紙本著色源氏物語絵巻（絵十五段、詞十六段）（15巻）。公開DBの国宝「源氏物語絵巻」の作品ページは https://www.tokugawa-art-museum.jp/?p=40（確認 2026-12-23。国宝、数量15巻、平安12世紀、紙本著色・紙本彩牋墨書）で、ページは1件。帖ごとの別ページ（例 関屋 ?p=1203）は帖単位で、巻への対応が未確認のため使わない。割り当て済みの slug（tokugawa:genjimonogatariemaki）は展示データ約85件で使われており変えないので、status は unverified のまま。?p=40 の ID（tokugawa:40）に切り替えるなら展示データの entity_key の付け替えが必要。issue 51 参照。",
-   "id": "tokugawa:genjimonogatariemaki",
-   "key": "tokugawa:genjimonogatariemaki"
+   "status": "verified",
+   "id_source": "https://www.tokugawa-art-museum.jp/?p=40（確認 2026-12-24 までに題名・所蔵者等の一致を確認）",
+   "id_note": "紙本著色源氏物語絵巻（絵十五段、詞十六段）（15巻）。公開DBの国宝「源氏物語絵巻」の作品ページは https://www.tokugawa-art-museum.jp/?p=40（確認 2026-12-23。国宝、数量15巻、平安12世紀、紙本著色・紙本彩牋墨書）で、ページは1件。帖ごとの別ページ（例 関屋 ?p=1203）は帖単位で、巻への対応が未確認のため使わない。割り当て済みの slug（tokugawa:genjimonogatariemaki）は展示データ約85件で使われており変えないので、status は unverified のまま。?p=40 の ID（tokugawa:40）に切り替えるなら展示データの entity_key の付け替えが必要。issue 51 参照。 2026-12-24: ID を tokugawa:genjimonogatariemaki から公開DBの tokugawa:40 に切り替えた。",
+   "id": "tokugawa:40",
+   "key": "tokugawa:40"
   },
   "tokugawa:konreichoudoruitokugawamitsutomofujinchiyohimeshoyou": {
    "title": "婚礼調度類〈（徳川光友夫人千代姫所用）／〉",

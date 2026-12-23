@@ -46,7 +46,7 @@
    "id": "daigoji:eingakyou_22",
    "key": "daigoji:eingakyou_22"
   },
-  "daigoji:enmatenzou": {
+  "daigoji:003046-000-000": {
    "title": "絹本著色閻魔天像",
    "kana": "けんぽんちゃくしょくえんまてんぞう",
    "kana_source": "kunishitei",
@@ -55,12 +55,13 @@
    "quantity": "1幅",
    "designation_id": "201/136",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/136",
-   "status": "unverified",
-   "id_note": "奈良博画像DB 作品ID 003046-000-000（閻魔天像、所蔵者 醍醐寺、国宝、1幅、絹本 著色 掛幅、平安時代）で確認。根拠: https://imagedb.narahaku.go.jp/003046-000-000.html （題名は「閻魔天像」、材質欄に絹本著色。所蔵者・指定区分・員数が一致）。",
-   "id": "daigoji:enmatenzou",
-   "key": "daigoji:enmatenzou"
+   "status": "verified",
+   "id_note": "奈良博画像DB 作品ID 003046-000-000（閻魔天像、所蔵者 醍醐寺、国宝、1幅、絹本 著色 掛幅、平安時代）で確認。根拠: https://imagedb.narahaku.go.jp/003046-000-000.html （題名は「閻魔天像」、材質欄に絹本著色。所蔵者・指定区分・員数が一致）。 2026-12-24: ID を daigoji:enmatenzou から公開DBの daigoji:003046-000-000 に切り替えた。",
+   "id": "daigoji:003046-000-000",
+   "key": "daigoji:003046-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/003046-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
-  "daigoji:godaigotennoushinkantenchouinjin": {
+  "daigoji:008034-000-000": {
    "title": "後醍醐天皇宸翰天長印信（〓牋）",
    "kana": "ごだいごてんのうしんかんてんちょういんじん",
    "kana_source": "kunishitei",
@@ -69,10 +70,11 @@
    "quantity": "1巻",
    "designation_id": "201/813",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/813",
-   "status": "unverified",
-   "id_note": "奈良博画像DB 作品ID 008034-000-000（天長印信(後醍醐天皇筆)、所蔵者 醍醐寺、国宝、1巻、紙本 蝋牋 墨書 巻子、南北朝時代）で確認。根拠: https://imagedb.narahaku.go.jp/008034-000-000.html （DB の題名は「宸翰」ではなく「後醍醐天皇筆」。員数・材質（蝋牋）・所蔵者・指定区分が一致）。",
-   "id": "daigoji:godaigotennoushinkantenchouinjin",
-   "key": "daigoji:godaigotennoushinkantenchouinjin"
+   "status": "verified",
+   "id_note": "奈良博画像DB 作品ID 008034-000-000（天長印信(後醍醐天皇筆)、所蔵者 醍醐寺、国宝、1巻、紙本 蝋牋 墨書 巻子、南北朝時代）で確認。根拠: https://imagedb.narahaku.go.jp/008034-000-000.html （DB の題名は「宸翰」ではなく「後醍醐天皇筆」。員数・材質（蝋牋）・所蔵者・指定区分が一致）。 2026-12-24: ID を daigoji:godaigotennoushinkantenchouinjin から公開DBの daigoji:008034-000-000 に切り替えた。",
+   "id": "daigoji:008034-000-000",
+   "key": "daigoji:008034-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/008034-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "daigoji:godaisonzou_114": {
    "title": "絹本著色五大尊像",
@@ -83,10 +85,18 @@
    "quantity": "5幅",
    "designation_id": "201/114",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/114",
-   "status": "unverified",
-   "id_note": "奈良博画像DB 作品ID 003975-001-000、003975-002-000、003975-003-000、003975-004-000、003975-005-000 の5件（各「(五大尊像のうち)」：不動明王・降三世明王・軍荼利明王・大威徳明王・金剛夜叉明王、所蔵者 醍醐寺、国宝、各1幅、絹本 著色 截金 裏箔 掛幅、鎌倉時代）で確認。根拠: https://imagedb.narahaku.go.jp/003975-001-000.html ～ 003975-005-000.html。5幅の各幅が1件ずつの記録（親ID 003975）。",
+   "status": "verified",
+   "id_note": "奈良博画像DB 作品ID 003975-001-000、003975-002-000、003975-003-000、003975-004-000、003975-005-000 の5件（各「(五大尊像のうち)」：不動明王・降三世明王・軍荼利明王・大威徳明王・金剛夜叉明王、所蔵者 醍醐寺、国宝、各1幅、絹本 著色 截金 裏箔 掛幅、鎌倉時代）で確認。根拠: https://imagedb.narahaku.go.jp/003975-001-000.html ～ 003975-005-000.html。5幅の各幅が1件ずつの記録（親ID 003975）。 2026-12-24: 公開DBが1点ごとに ID を付けているので分けて登録した。出品の内訳が分からない展示は、まとまりの ID（daigoji:godaisonzou_114）のまま。",
+   "key": "daigoji:godaisonzou_114",
+   "unnumbered": [
+    "daigoji:003975-001-000",
+    "daigoji:003975-002-000",
+    "daigoji:003975-003-000",
+    "daigoji:003975-004-000",
+    "daigoji:003975-005-000"
+   ],
    "id": "daigoji:godaisonzou_114",
-   "key": "daigoji:godaisonzou_114"
+   "id_source": "https://imagedb.narahaku.go.jp/003975-001-000.html（奈良国立博物館 画像データベース。1点ごとの作品ID。確認 2026-12-24 まで）"
   },
   "daigoji:gojuunotoushojuuhekiga": {
    "title": "五重塔初重壁画（板絵著色）",
@@ -158,7 +168,7 @@
    "id": "daigoji:mokuzouyakushinyoraioyobiryoukyoujizou_239",
    "key": "daigoji:mokuzouyakushinyoraioyobiryoukyoujizou_239"
   },
-  "daigoji:monjutokaizu": {
+  "daigoji:003487-000-000": {
    "title": "絹本著色文殊渡海図",
    "kana": "けんぽんちゃくしょくもんじゅとかいず",
    "kana_source": "kunishitei",
@@ -167,10 +177,11 @@
    "quantity": "1幀",
    "designation_id": "201/127",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/127",
-   "status": "unverified",
-   "id_note": "奈良博画像DB 作品ID 003487-000-000（文殊渡海図、所蔵者 醍醐寺、国宝、1面、絹本 著色 額装、鎌倉時代）で確認。根拠: https://imagedb.narahaku.go.jp/003487-000-000.html （DB の題名は「絹本著色」を含まず、材質欄に絹本著色。所蔵者は「醍醐寺」。「報恩院旧蔵」の注記は DB になし）。",
-   "id": "daigoji:monjutokaizu",
-   "key": "daigoji:monjutokaizu"
+   "status": "verified",
+   "id_note": "奈良博画像DB 作品ID 003487-000-000（文殊渡海図、所蔵者 醍醐寺、国宝、1面、絹本 著色 額装、鎌倉時代）で確認。根拠: https://imagedb.narahaku.go.jp/003487-000-000.html （DB の題名は「絹本著色」を含まず、材質欄に絹本著色。所蔵者は「醍醐寺」。「報恩院旧蔵」の注記は DB になし）。 2026-12-24: ID を daigoji:monjutokaizu から公開DBの daigoji:003487-000-000 に切り替えた。",
+   "id": "daigoji:003487-000-000",
+   "key": "daigoji:003487-000-000",
+   "id_source": "https://imagedb.narahaku.go.jp/003487-000-000.html（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "daigoji:rigendaishihitsushobunjou": {
    "title": "理源大師筆処分状",

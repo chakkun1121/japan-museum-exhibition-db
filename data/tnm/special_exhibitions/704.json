@@ -1042,10 +1042,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": "budoukarakusamonsomekawa",
-   "normalized_catalog_id": "budoukarakusamonsomekawa",
+   "base_catalog_id": "003693",
+   "normalized_catalog_id": "003693-000-000",
    "volume_index": null,
-   "entity_key": "todaiji:budoukarakusamonsomekawa",
+   "entity_key": "todaiji:003693-000-000",
    "designation": "national-treasure",
    "title": "葡萄唐草文染韋",
    "volume_or_part": null,

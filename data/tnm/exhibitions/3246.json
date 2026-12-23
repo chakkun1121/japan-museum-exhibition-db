@@ -18,13 +18,13 @@
       "raw_note": null,
       "holder": "鳥取・豊乗寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "hojoji:fugenbosatsuzou",
+      "catalog_id": "188606",
+      "entity_key": "hojoji:188606",
       "start_date": "2012-11-27",
       "end_date": "2012-12-24",
       "date_overridden_by_note": false,
-      "base_catalog_id": "fugenbosatsuzou",
-      "normalized_catalog_id": "fugenbosatsuzou",
+      "base_catalog_id": "188606",
+      "normalized_catalog_id": "188606",
       "volume_index": null
     }
   ]

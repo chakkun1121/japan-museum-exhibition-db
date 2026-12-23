@@ -119,7 +119,7 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 - 所蔵者の識別子は紐解く絵巻物（`src/content/museum/`、`src/content/emakimono/`）の holderId に合わせた英字（無ければ romaji）。
 - キーは、公開DBが実際に付けている ID を取得して確認できたもの（`status: verified`。確認したページを `id_source` に書く）だけを使う。確認できなければ読みから作った slug にして（`status: unverified`）、issue に残す。
 - 巻ごとの ID は `volumes`、巻が特定できない複数巻は `unnumbered`、巻を区別しない作品は `id` に書く。親 ID（by_base_id のキー）は、公開DBの作品ID `NNNNNN-VVV-SSS` なら先頭6桁、仮の巻番号つき `slug-N` なら枝番を除いたもの。
-- 派生元との結び付けは行わない（ID を決めるだけ）。割り当て済みの ID は変えない。
+- 派生元との結び付けは行わない（ID を決めるだけ）。割り当て済みの ID は原則変えないが、仮の slug の作品に公開DBの ID が確認できたら、分かり次第その ID に切り替える（2026-12-24 ユーザー指示）。展示データの `entity_key`・`base_catalog_id`・`normalized_catalog_id` と `data/holdings/` を一緒に書き換える。公開DBが幅・巻ごとに ID を持つ作品は1点ずつ分けて登録し、出品の内訳が分からない展示はまとまりの ID のまま残す（推測で全点に展開しない）。文化遺産オンラインの詳細ページ番号も公開IDとして使う。候補どまり（題名が違う・同一と断定できない）のものは切り替えない。
 - データを追加・取得した後は `python3 scripts/holdings/apply_ids.py` を実行して仮 ID を置き換える。新しい作品は所蔵者のファイルに項目を足す。
 - 公開用の一覧 `dist/holders/{所蔵者}.json`（と `index.json`）は `build_index.py` が `data/holdings/` と各館の `metadata.json` から作る。
 

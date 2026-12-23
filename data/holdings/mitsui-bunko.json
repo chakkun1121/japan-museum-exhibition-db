@@ -46,7 +46,7 @@
    "id": "mitsui-bunko:shinochawan",
    "key": "mitsui-bunko:shinochawan"
   },
-  "mitsui-bunko:tantou_356": {
+  "mitsui-bunko:149941": {
    "title": "短刀〈無銘正宗（名物日向正宗）／〉",
    "kana": "たんとう〈むめいまさむね（めいぶつひゅうがまさむね）〉",
    "kana_source": "kunishitei",
@@ -56,10 +56,11 @@
    "quantity": "1口",
    "designation_id": "201/356",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/356",
-   "status": "unverified",
-   "id_note": "奈良博画像DBを検索（短刀・正宗）したが、題名・所蔵者が一致する記録なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/149941）で、題名「短刀〈無銘正宗（名物日向正宗）／〉」・所蔵者「三井記念美術館／公益財団法人三井文庫」・1口の一致を確認（公開DBのID 149941）。展示データで使用あり（キー tantou_356 は変更せず据え置き）。",
-   "id": "mitsui-bunko:tantou_356",
-   "key": "mitsui-bunko:tantou_356"
+   "status": "verified",
+   "id_note": "奈良博画像DBを検索（短刀・正宗）したが、題名・所蔵者が一致する記録なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/149941）で、題名「短刀〈無銘正宗（名物日向正宗）／〉」・所蔵者「三井記念美術館／公益財団法人三井文庫」・1口の一致を確認（公開DBのID 149941）。展示データで使用あり（キー tantou_356 は変更せず据え置き）。 2026-12-24: ID を mitsui-bunko:tantou_356 から公開DBの mitsui-bunko:149941 に切り替えた。",
+   "id": "mitsui-bunko:149941",
+   "key": "mitsui-bunko:149941",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/149941（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "mitsui-bunko:tantou_357": {
    "title": "短刀〈無銘貞宗（名物徳善院貞宗）／〉",

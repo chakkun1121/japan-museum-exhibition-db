@@ -80,13 +80,13 @@
       "raw_note": null,
       "holder": "奈良・西大寺蔵",
       "raw_catalog_id": null,
-      "catalog_id": null,
-      "entity_key": "saidaiji:juunitenzou_66",
+      "catalog_id": "001206-004-000",
+      "entity_key": "saidaiji:001206-004-000",
       "start_date": "2015-12-08",
       "end_date": "2016-01-17",
       "date_overridden_by_note": false,
-      "base_catalog_id": "juunitenzou_66",
-      "normalized_catalog_id": "juunitenzou_66",
+      "base_catalog_id": "001206",
+      "normalized_catalog_id": "001206-004-000",
       "volume_index": null
     },
     {

@@ -25,10 +25,31 @@
    "quantity": "18巻",
    "designation_id": "201/00012020",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00012020",
-   "status": "unverified",
-   "id_note": "奈良博画像DB（https://imagedb.narahaku.go.jp/search.php?searchName=金峯山経塚出土紺紙金字経）で確認。同題の国宝記録は23件。所蔵者「金峯山寺」が18件（道長経9件・師通経9件）で、18巻の数と一致。その公開ID（作品ID形式）は 011176-001-001-002〜010、011176-001-002、011176-002-001-001〜010（親 011176）。所蔵者「金峯神社」は5件（005489 系）。18件はいずれも巻ごとの別記録で、18巻一括の単独IDは無い。展示データ（data/tnm/exhibitions/7903.json）で使用中のため、この項目のキーは変更せず、status は unverified のまま。",
+   "status": "verified",
+   "id_note": "奈良博画像DB（https://imagedb.narahaku.go.jp/search.php?searchName=金峯山経塚出土紺紙金字経）で確認。同題の国宝記録は23件。所蔵者「金峯山寺」が18件（道長経9件・師通経9件）で、18巻の数と一致。その公開ID（作品ID形式）は 011176-001-001-002〜010、011176-001-002、011176-002-001-001〜010（親 011176）。所蔵者「金峯神社」は5件（005489 系）。18件はいずれも巻ごとの別記録で、18巻一括の単独IDは無い。展示データ（data/tnm/exhibitions/7903.json）で使用中のため、この項目のキーは変更せず、status は unverified のまま。 2026-12-24: 公開DBが1点ごとに ID を付けているので分けて登録した。出品の内訳が分からない展示は、まとまりの ID（kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020）のまま。",
+   "key": "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020",
+   "unnumbered": [
+    "kinpusenji:011176-001-001-002",
+    "kinpusenji:011176-001-001-003",
+    "kinpusenji:011176-001-001-005",
+    "kinpusenji:011176-001-001-006",
+    "kinpusenji:011176-001-001-007",
+    "kinpusenji:011176-001-001-008",
+    "kinpusenji:011176-001-001-009",
+    "kinpusenji:011176-001-001-010",
+    "kinpusenji:011176-001-002",
+    "kinpusenji:011176-002-001-001",
+    "kinpusenji:011176-002-001-002",
+    "kinpusenji:011176-002-001-003",
+    "kinpusenji:011176-002-001-005",
+    "kinpusenji:011176-002-001-006",
+    "kinpusenji:011176-002-001-007",
+    "kinpusenji:011176-002-001-008",
+    "kinpusenji:011176-002-001-009",
+    "kinpusenji:011176-002-001-010"
+   ],
    "id": "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020",
-   "key": "kinpusenji:kinpusenkyouzukashutsudokonshikinjikyou_12020"
+   "id_source": "https://imagedb.narahaku.go.jp/011176-001-001-002.html（奈良国立博物館 画像データベース。1点ごとの作品ID。確認 2026-12-24 まで）"
   }
  }
 }

@@ -94,7 +94,9 @@ def load_exhibitions(input_dir: Path) -> list[dict]:
             namespace = entity_key.partition(":")[0]
             records.append({
                 "institution": None if namespace == "ext" else namespace,
-                "base_catalog_id": item.get("base_catalog_id") if namespace == "work" else None,
+                # 所蔵者:キー形式の ID は記録側の親 ID を使う（公開DBの NNNNNN-VVV-SSS を枝番と取り違えない）
+                "base_catalog_id": (item.get("base_catalog_id")
+                                    if namespace == "work" or namespace != INSTITUTION_CODE else None),
                 "volume_index": item.get("volume_index"),
                 "source_url": data.get("source"),
                 "gallery": location.get("room"),

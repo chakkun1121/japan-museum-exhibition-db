@@ -97,7 +97,8 @@
       "entity_key": "tnm:F-21",
       "start_date": "2021-08-17",
       "end_date": "2021-11-07",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "F-21"
     },
     {
       "designation": "important-cultural-property",

@@ -37,7 +37,8 @@
       "entity_key": "tnm:F-20188",
       "start_date": "2021-05-25",
       "end_date": "2021-08-15",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "F-20188"
     },
     {
       "designation": "important-cultural-property",

@@ -812,10 +812,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "juubenzu",
-      "normalized_catalog_id": "juubenzu",
+      "base_catalog_id": "192343",
+      "normalized_catalog_id": "192343",
       "volume_index": null,
-      "entity_key": "kawabata:juubenzu",
+      "entity_key": "kawabata:192343",
       "designation": "national-treasure",
       "title": "十便十宜図",
       "volume_or_part": "十便帖",

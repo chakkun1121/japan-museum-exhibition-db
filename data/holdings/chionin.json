@@ -16,7 +16,7 @@
    "id": "chionin:000329-000-000",
    "key": "chionin:000329-000-000"
   },
-  "chionin:amidanijuugobosatsuraigouzu": {
+  "chionin:188656": {
    "title": "絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉",
    "kana": "けんぽんちゃくしょくあみだにじゅうごぼさつらいごうず",
    "kana_source": "kunishitei",
@@ -25,10 +25,11 @@
    "quantity": "1幅",
    "designation_id": "201/119",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/119",
-   "status": "unverified",
-   "id_note": "絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉（1幅）、所蔵者 宗教法人知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追記: 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/188656 で、題名「絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉」、1幅、所蔵者 宗教法人知恩院、国宝の一致を確認。文化遺産オンラインの数値 ID は 188656 で、作品ID（NNNNNN-VVV-SSS 形式）ではない。ID は変更していない。",
-   "id": "chionin:amidanijuugobosatsuraigouzu",
-   "key": "chionin:amidanijuugobosatsuraigouzu"
+   "status": "verified",
+   "id_note": "絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉（1幅）、所蔵者 宗教法人知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追記: 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/188656 で、題名「絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉」、1幅、所蔵者 宗教法人知恩院、国宝の一致を確認。文化遺産オンラインの数値 ID は 188656 で、作品ID（NNNNNN-VVV-SSS 形式）ではない。ID は変更していない。 2026-12-24: ID を chionin:amidanijuugobosatsuraigouzu から公開DBの chionin:188656 に切り替えた。",
+   "id": "chionin:188656",
+   "key": "chionin:188656",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/188656（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "chionin:bosatsushotaikyou": {
    "title": "菩薩処胎経",

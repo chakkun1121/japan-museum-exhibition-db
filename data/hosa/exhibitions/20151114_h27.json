@@ -333,10 +333,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjimonogatariemaki",
-      "normalized_catalog_id": "genjimonogatariemaki",
+      "base_catalog_id": "40",
+      "normalized_catalog_id": "40",
       "volume_index": null,
-      "entity_key": "tokugawa:genjimonogatariemaki",
+      "entity_key": "tokugawa:40",
       "designation": "important-cultural-property",
       "title": "源氏物語絵詞",
       "volume_or_part": null,

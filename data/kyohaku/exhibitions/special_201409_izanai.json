@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kokawaderaengi",
-      "normalized_catalog_id": "kokawaderaengi",
+      "base_catalog_id": "003496",
+      "normalized_catalog_id": "003496-000-000",
       "volume_index": null,
-      "entity_key": "kokawadera:kokawaderaengi",
+      "entity_key": "kokawadera:003496-000-000",
       "designation": "national-treasure",
       "title": "粉河寺縁起絵巻",
       "volume_or_part": "1巻",
@@ -3295,10 +3295,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "amidanijuugobosatsuraigouzu",
-      "normalized_catalog_id": "amidanijuugobosatsuraigouzu",
+      "base_catalog_id": "188656",
+      "normalized_catalog_id": "188656",
       "volume_index": null,
-      "entity_key": "chionin:amidanijuugobosatsuraigouzu",
+      "entity_key": "chionin:188656",
       "designation": "national-treasure",
       "title": "阿弥陀二十五菩薩来迎図（早来迎）",
       "volume_or_part": "1幅",

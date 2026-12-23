@@ -2071,10 +2071,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "kaijuubudoukyou",
-      "normalized_catalog_id": "kaijuubudoukyou",
+      "base_catalog_id": "001903",
+      "normalized_catalog_id": "001903-000-000",
       "volume_index": null,
-      "entity_key": "katori:kaijuubudoukyou",
+      "entity_key": "katori:001903-000-000",
       "designation": "national-treasure",
       "title": "海獣葡萄鏡",
       "volume_or_part": null,

@@ -68,7 +68,8 @@
       "entity_key": "tnm:F-21",
       "start_date": "2007-01-02",
       "end_date": "2007-04-01",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "F-21"
     },
     {
       "designation": "none",

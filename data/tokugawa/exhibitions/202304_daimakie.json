@@ -11,10 +11,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjimonogatariemaki",
-      "normalized_catalog_id": "genjimonogatariemaki",
+      "base_catalog_id": "40",
+      "normalized_catalog_id": "40",
       "volume_index": null,
-      "entity_key": "tokugawa:genjimonogatariemaki",
+      "entity_key": "tokugawa:40",
       "designation": "national-treasure",
       "title": "源氏物語絵巻",
       "volume_or_part": "柏木（一）",
@@ -31,10 +31,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "genjimonogatariemaki",
-      "normalized_catalog_id": "genjimonogatariemaki",
+      "base_catalog_id": "40",
+      "normalized_catalog_id": "40",
       "volume_index": null,
-      "entity_key": "tokugawa:genjimonogatariemaki",
+      "entity_key": "tokugawa:40",
       "designation": "national-treasure",
       "title": "源氏物語絵巻",
       "volume_or_part": "宿木（一）",

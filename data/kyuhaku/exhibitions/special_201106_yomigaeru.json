@@ -1112,10 +1112,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "toujihyakugoumonjo",
-      "normalized_catalog_id": "toujihyakugoumonjo",
+      "base_catalog_id": "126024",
+      "normalized_catalog_id": "126024",
       "volume_index": null,
-      "entity_key": "kyoto-pref:toujihyakugoumonjo",
+      "entity_key": "kyoto-pref:126024",
       "designation": "national-treasure",
       "title": "東寺百合文書",
       "volume_or_part": null,

@@ -1322,10 +1322,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "tachimeiraikunimitsukaryakuninennigatsuhi",
-      "normalized_catalog_id": "tachimeiraikunimitsukaryakuninennigatsuhi",
+      "base_catalog_id": "F-21",
+      "normalized_catalog_id": "F-21",
       "volume_index": null,
-      "entity_key": "tnm:tachimeiraikunimitsukaryakuninennigatsuhi",
+      "entity_key": "tnm:F-21",
       "designation": "national-treasure",
       "title": "太刀 銘来国光 嘉暦二年二月日",
       "volume_or_part": null,

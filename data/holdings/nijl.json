@@ -31,7 +31,7 @@
    "id": "nijl:kakudenjigarannarabinijourizu",
    "key": "nijl:kakudenjigarannarabinijourizu"
   },
-  "nijl:souhangokanjo": {
+  "nijl:159791": {
    "title": "宋版後漢書（慶元刊本）",
    "kana": "そうはんごかんじょ",
    "kana_source": "kunishitei",
@@ -41,10 +41,11 @@
    "quantity": "60冊",
    "designation_id": "201/10288",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10288",
-   "status": "unverified",
-   "id_note": "奈良博画像DBを検索（宋版後漢書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。 公開DB確認（2026-12-23）: 国書DB（https://kokusho.nijl.ac.jp/api/biblioSimpleSearch?keyword=後漢書）は57件中に宋版・慶元刊本の記録なし。文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?title=後漢書）の結果は「宋版後漢書（慶元刊本）」→ https://online.bunka.go.jp/heritages/detail/159791（国指定 201/10288 を参照。国指定文化財等データベースへのリンクあり）。文化遺産オンラインの数値ID 159791 を公開DBの識別子として確認。展示データで使用中のキー nijl:souhangokanjo は変更せず（status も unverified のまま）。",
-   "id": "nijl:souhangokanjo",
-   "key": "nijl:souhangokanjo"
+   "status": "verified",
+   "id_note": "奈良博画像DBを検索（宋版後漢書）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。 公開DB確認（2026-12-23）: 国書DB（https://kokusho.nijl.ac.jp/api/biblioSimpleSearch?keyword=後漢書）は57件中に宋版・慶元刊本の記録なし。文化遺産オンライン（https://bunka.nii.ac.jp/heritages/search/result?title=後漢書）の結果は「宋版後漢書（慶元刊本）」→ https://online.bunka.go.jp/heritages/detail/159791（国指定 201/10288 を参照。国指定文化財等データベースへのリンクあり）。文化遺産オンラインの数値ID 159791 を公開DBの識別子として確認。展示データで使用中のキー nijl:souhangokanjo は変更せず（status も unverified のまま）。 2026-12-24: ID を nijl:souhangokanjo から公開DBの nijl:159791 に切り替えた。",
+   "id": "nijl:159791",
+   "key": "nijl:159791",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/159791（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "nijl:souhankanjo": {
    "title": "宋版漢書（慶元刊本）",

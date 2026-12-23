@@ -1,7 +1,7 @@
 {
  "holder": "kawabata",
  "items": {
-  "kawabata:juubenzu": {
+  "kawabata:192343": {
    "title": "紙本淡彩十便図〈池大雅筆／〉",
    "kana": "じゅうべんず",
    "kana_source": "source",
@@ -10,10 +10,11 @@
    "quantity": "1帖",
    "designation_id": "201/115",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/115",
-   "status": "unverified",
-   "id_note": "奈良博画像DBを検索（紙本淡彩十便図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。2026-12-23 追記: 奈良博画像DB（検索「紙本淡彩十便図」「十便図」）は該当なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/192343）に「紙本淡彩十便図〈池大雅筆／〉」（池大雅、江戸／1771、1帖、国宝、所蔵 公益財団法人川端康成記念会）の記録を確認。同サイトの作品番号は 192343 で、本キーの形式（所蔵者:slug）とは別。展示データで使用中のため kawabata:juubenzu は変更せず、status は unverified のまま。",
-   "id": "kawabata:juubenzu",
-   "key": "kawabata:juubenzu"
+   "status": "verified",
+   "id_note": "奈良博画像DBを検索（紙本淡彩十便図）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。2026-12-23 追記: 奈良博画像DB（検索「紙本淡彩十便図」「十便図」）は該当なし。文化遺産オンライン（https://online.bunka.go.jp/heritages/detail/192343）に「紙本淡彩十便図〈池大雅筆／〉」（池大雅、江戸／1771、1帖、国宝、所蔵 公益財団法人川端康成記念会）の記録を確認。同サイトの作品番号は 192343 で、本キーの形式（所蔵者:slug）とは別。展示データで使用中のため kawabata:juubenzu は変更せず、status は unverified のまま。 2026-12-24: ID を kawabata:juubenzu から公開DBの kawabata:192343 に切り替えた。",
+   "id": "kawabata:192343",
+   "key": "kawabata:192343",
+   "id_source": "https://online.bunka.go.jp/heritages/detail/192343（確認 2026-12-24 までに題名・所蔵者等の一致を確認）"
   },
   "kawabata:juugizu": {
    "title": "紙本淡彩十宜図〈与謝蕪村筆／〉",
