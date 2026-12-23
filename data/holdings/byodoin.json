@@ -83,7 +83,7 @@
    "designation_id": "201/259",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/259",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（木造雲中供養菩薩像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（木造雲中供養菩薩像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。奈良博画像DBを検索（雲中供養菩薩）したところ、平等院所蔵の国宝「雲中供養菩薩像（南一号・南二号・南三号）」の個別記録（requestArtCd=8700, 8701, 8702）はあるが、52躯の一括記録（木造雲中供養菩薩像・所在鳳凰堂）は無く、一致の確認はできず。status は unverified のまま。",
    "id": "byodoin:mokuzouunchuukuyoubosatsuzou",
    "key": "byodoin:mokuzouunchuukuyoubosatsuzou"
   }
