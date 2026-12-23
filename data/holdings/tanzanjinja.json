@@ -42,7 +42,7 @@
    "collection": "まほろばコレクション",
    "source_url": "https://www.nara-wu.ac.jp/aic/gdb/mahoroba/y06/zoga/htmls/ZougaShounin_A.html",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（増賀上人行業記絵巻）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DB（https://imagedb.narahaku.go.jp/search.php で「増賀上人行業記絵巻」は0件、「増賀上人」は3件。2026-12-23確認）で、談山神社所蔵の「増賀上人行業記(上巻)」が作品ID 006134-001-000、「増賀上人行業記(下巻)」が 006134-002-000 として登録されていた（いずれも1巻、全2巻、狩野永納筆、江戸時代17世紀）。詳細ページ https://imagedb.narahaku.go.jp/006134-001-000.html と https://imagedb.narahaku.go.jp/006134-002-000.html で確認。本項目は2巻まとめた1ID（展示データで使用中のため据え置き）で、公開DBは巻ごとに別ID。展示データで使用あり。",
    "id": "tanzanjinja:zougashouningyougoukiemaki",
    "key": "tanzanjinja:zougashouningyougoukiemaki"
   }
