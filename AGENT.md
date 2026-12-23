@@ -64,7 +64,7 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 
 
 3. **定期実行スケジュール（`.github/workflows/`）:**
-* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に親ワークフロー `weekly.yml` から定期実行する（各館の `update_*.yml` を `workflow_call` で呼び、続けて `check_special.yml` と `publish_pages.yml`。個別の `workflow_dispatch` も有効）。ビルド時間の制限を避けるため、ワークフローは館・役割ごとに分ける。
+* 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に親ワークフロー `weekly.yml` から定期実行する（各館の `update_*.yml` を `workflow_call` で呼び、続けて `check_special.yml` と公開ジョブ（`build` / `deploy`）。個別の `workflow_dispatch` も有効）。ビルド時間の制限を避けるため、ワークフローは館・役割ごとに分ける。
 * 差分がある場合のみ自動コミット＆プッシュし、完了後に `weekly.yml` の `build` / `deploy` ジョブが `build_index.py` を実行して公開する。
 
 ### 起動の仕組みは勝手に変えない（2026-12-23 ユーザー指示）
