@@ -21,20 +21,29 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      - name: Check whether this week is due
+        id: due
+        run: python3 scripts/due.py reihokan >> "$GITHUB_OUTPUT"
+
       - uses: actions/setup-python@v5
+        if: steps.due.outputs.due == 'true'
         with:
           python-version: "3.12"
 
       - name: Install poppler-utils (pdftotext)
+        if: steps.due.outputs.due == 'true'
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: Update 高野山霊宝館 exhibition lists
+        if: steps.due.outputs.due == 'true'
         run: python3 scripts/reihokan/scrape_reihokan.py
 
       - name: Replace temporary IDs with registered work IDs
+        if: steps.due.outputs.due == 'true'
         run: python3 scripts/holdings/apply_ids.py
 
       - name: Commit and push data changes
+        if: steps.due.outputs.due == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
