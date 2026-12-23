@@ -1,5 +1,6 @@
 {
   "_comment": "週次ワークフローで各館を「今週取るか」の設定。ここに無い館は毎週。season=直近3年の会期の始まる4週前から2週後までは毎週、ほかは8週ごと(data/<館>/ の会期から計算)。season にするのは、寺院など作品の情報が年に数回しか出ない所だけ(2026-12-23 ユーザー指示)。",
   "ishiyamadera": "season",
-  "reihokan": "season"
+  "reihokan": "season",
+  "shigisan": "season"
 }
