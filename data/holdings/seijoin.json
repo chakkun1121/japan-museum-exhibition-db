@@ -11,7 +11,7 @@
    "designation_id": "201/1363",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/1363",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（絹本著色阿弥陀三尊像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（絹本著色阿弥陀三尊像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。（2026-12-23 再確認: https://imagedb.narahaku.go.jp/search.php?searchName=絹本著色阿弥陀三尊像 および https://imagedb.narahaku.go.jp/search.php?searchName=清浄華院 の2件とも「該当するものはありません」。ID は変更せず unverified のまま。）",
    "id": "seijoin:amidasanzonzou_1363",
    "key": "seijoin:amidasanzonzou_1363"
   }
