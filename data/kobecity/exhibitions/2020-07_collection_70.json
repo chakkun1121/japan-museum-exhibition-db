@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kobecity",
+  "venue": "神戸市立博物館",
+  "exhibition_title": "プレスガラスⅠ 欧米のプレスガラス",
+  "is_special": false,
+  "default_start_date": "2020-07-04",
+  "default_end_date": "2020-08-16",
+  "source_url": "https://www.kobecitymuseum.jp/gallery/collection/detail?id=70",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T11:19:37+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:神戸市立博物館:プレスプリンス・オブ・ウェールズ紋章文ガラス皿:作者不詳:0",
+      "designation": null,
+      "title": "プレスプリンス・オブ・ウェールズ紋章文ガラス皿",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "1842年頃",
+      "holder": "神戸市立博物館",
+      "gallery": "コレクション展示室（びいどろ・ぎやまん・ガラス）",
+      "start_date": "2020-07-04",
+      "end_date": "2020-08-16",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式「展示作品リスト」の記載: プレスプリンス・オブ・ウェールズ紋章文ガラス皿　イギリス製ヵ　1枚　1842年頃　当館蔵（びいどろ史料庫コレクション）",
+      "list_number": null
+    }
+  ]
+}

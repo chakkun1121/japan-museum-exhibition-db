@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kobecity",
+  "venue": "神戸市立博物館",
+  "exhibition_title": "投影するガラス",
+  "is_special": false,
+  "default_start_date": "2022-11-29",
+  "default_end_date": "2023-02-12",
+  "source_url": "https://www.kobecitymuseum.jp/gallery/collection/detail?id=133",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T11:19:37+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:神戸市立博物館:幻灯機（ガラス種板24枚付）:作者不詳:0",
+      "designation": null,
+      "title": "幻灯機（ガラス種板24枚付）",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代,18-19世紀",
+      "holder": "神戸市立博物館",
+      "gallery": "コレクション展示室（びいどろ・ぎやまん・ガラス）",
+      "start_date": "2022-11-29",
+      "end_date": "2023-02-12",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式「展示作品リスト」の記載: 幻灯機（ガラス種板24枚付）　江戸時代,18-19世紀　1件　当館蔵（びいどろ史料庫コレクション）",
+      "list_number": null
+    }
+  ]
+}

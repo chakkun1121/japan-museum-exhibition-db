@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kobecity",
+  "venue": "神戸市立博物館",
+  "exhibition_title": "池長美術館recollection―美への想いがつなぐもの―",
+  "is_special": false,
+  "default_start_date": "2023-07-22",
+  "default_end_date": "2023-09-10",
+  "source_url": "https://www.kobecitymuseum.jp/gallery/collection/detail?id=140",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T11:19:37+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:神戸市立博物館:司馬江漢:作者不詳:0",
+      "designation": null,
+      "title": "司馬江漢",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "寛政6年（1794）",
+      "holder": "神戸市立博物館",
+      "gallery": "コレクション展示室（美術）",
+      "start_date": "2023-07-22",
+      "end_date": "2023-09-10",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式「展示作品リスト」の記載: 司馬江漢　西遊旅譚　寛政6年（1794）　木版・紙　当館蔵（池長孟コレクション）",
+      "list_number": null
+    }
+  ]
+}

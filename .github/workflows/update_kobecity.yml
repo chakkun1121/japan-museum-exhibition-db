@@ -1,0 +1,50 @@
+name: Update Kobe City Museum (kobecity) collection exhibition data
+
+# 毎週水曜: 神戸市立博物館「コレクション展示」の今後・これまでの展示一覧から、
+# 未収録の展示の作品リスト（詳細ページの「展示作品リスト」）を取り込む。
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: write  # データ更新のコミット＆push に必要
+
+concurrency:
+  group: update_kobecity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update 神戸市立博物館 collection exhibition list
+        run: python3 scripts/kobecity/scrape_kobecity_collection.py
+
+      - name: Commit and push data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "Update Kobe City Museum (kobecity) exhibition data (automated)
+
+          Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>"
+            # 他館のジョブと同時に push することがあるので、取り込み直して再試行する
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              git rebase --abort || true
+              sleep $((i * 10))
+            done
+            exit 1
+          fi
