@@ -26,7 +26,7 @@
    "designation_id": "201/119",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/119",
    "status": "unverified",
-   "id_note": "絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉（1幅）、所蔵者 宗教法人知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉（1幅）、所蔵者 宗教法人知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追記: 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/188656 で、題名「絹本著色阿弥陀二十五菩薩来迎図〈／（早来迎）〉」、1幅、所蔵者 宗教法人知恩院、国宝の一致を確認。文化遺産オンラインの数値 ID は 188656 で、作品ID（NNNNNN-VVV-SSS 形式）ではない。ID は変更していない。",
    "id": "chionin:amidanijuugobosatsuraigouzu",
    "key": "chionin:amidanijuugobosatsuraigouzu"
   },
@@ -68,7 +68,7 @@
    "designation_id": "201/118",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/118",
    "status": "unverified",
-   "id_note": "紙本著色法然上人絵伝〈／詞伏見天皇外 七筆〉（48巻）、所蔵者 知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "紙本著色法然上人絵伝〈／詞伏見天皇外 七筆〉（48巻）、所蔵者 知恩院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追記: 文化遺産オンライン https://online.bunka.go.jp/heritages/detail/159045 で、題名「紙本著色法然上人絵伝〈／詞伏見天皇外　七筆〉」、48巻、所蔵者 知恩院、国宝の一致を確認。同ページには巻ごとの ID がなく（48巻で1レコード）、巻別 ID（-1〜-48）は未確認。ID は変更していない。",
    "volumes": {
     "1": "chionin:hounenshounineden-1",
     "2": "chionin:hounenshounineden-2",
