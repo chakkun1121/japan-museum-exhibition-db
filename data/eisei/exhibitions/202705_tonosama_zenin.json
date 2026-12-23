@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "eisei",
+  "venue": "永青文庫",
+  "exhibition_title": "初夏展「殿さま全員集合！肖像画でたどる細川家の歴史」",
+  "is_special": true,
+  "status": "held",
+  "default_start_date": "2027-05-01",
+  "default_end_date": "2027-06-27",
+  "source_url": "https://www.eiseibunko.com/exhibition.html#2027shoka",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-24T06:53:46+09:00",
+  "list_source_url": "https://www.eiseibunko.com/exhibition.html#2027shoka",
+  "list_status": "partial",
+  "status_note": "出品目録（PDF）は未公開。公式ページの「主な展示作品」に載る1件のみ収録。全件の目録が公開されたら差し替える。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:永青文庫:細川忠興像:作者不詳:0",
+      "designation": null,
+      "title": "細川忠興像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代（17世紀）",
+      "holder": "永青文庫",
+      "gallery": null,
+      "start_date": "2027-05-01",
+      "end_date": "2027-06-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": null
+    }
+  ]
+}
