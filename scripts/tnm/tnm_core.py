@@ -408,6 +408,39 @@ def normalize_designation(raw: str | None) -> str:
 
 OWNER_HEADER = "所蔵者・寄贈者・列品番号"
 
+# ケースC（AGENT.md 4.1）: 親番号のみで複数巻がまとめて展示される表記。
+# 「巻上・巻中」「上・中・下」（巻の字は省略可）と「全3巻」「全3巻のうち」を扱う。
+_VOLUME_ORDER = {"上": 1, "中": 2, "下": 3}
+_VOLUME_LIST = re.compile(r"(?:巻)?(上|中|下)(?:\s*[・･,、/]\s*(?:巻)?(上|中|下))+")
+_VOLUME_ALL = re.compile(r"全\s*(\d+)\s*巻")
+_PARENT_ONLY = re.compile(r"[A-Z]{1,3}-\d+")
+
+
+def strip_volume_phrase(cell_text: str) -> str:
+    """セルから巻の指定の語（「巻上・巻中」「全3巻」）を取り除く。"""
+    t = unicodedata.normalize("NFKC", _squash(cell_text))
+    t = _VOLUME_LIST.sub(" ", t)
+    return _VOLUME_ALL.sub(" ", t)
+
+
+def volume_plan(cell_text: str) -> list[tuple[int, str | None]] | None:
+    """セル内の巻指定から (巻番号, 巻の表記) の一覧を返す。判定できなければ None。
+
+    「巻上・巻中」→ [(1, "巻上"), (2, "巻中")]、「全3巻」→ [(1, None), (2, None), (3, None)]。
+    1巻だけの指定や巻の表記がないものは None（ケースB/Dとして従来どおり扱う）。
+    """
+    t = unicodedata.normalize("NFKC", _squash(cell_text))
+    m = _VOLUME_LIST.search(t)
+    if m:
+        marks = sorted({_VOLUME_ORDER[x] for x in re.findall(r"上|中|下", m.group())})
+        if len(marks) >= 2:
+            names = {1: "巻上", 2: "巻中", 3: "巻下"}
+            return [(i, names[i]) for i in marks]
+    m = _VOLUME_ALL.search(t)
+    if m and int(m.group(1)) >= 2:
+        return [(i, None) for i in range(1, int(m.group(1)) + 1)]
+    return None
+
 
 def _head_key(text: str) -> str:
     """見出しの比較用。空白を除く（「所蔵者・寄贈者・ 列品番号」のような表記ゆれに備える）。"""
@@ -438,11 +471,19 @@ def parse_items(item_html: str) -> list[dict]:
                 continue
             base: dict = {}
             holder, raw_cat, cat_ids = None, None, []
+            owner_text = ""
             for head, cell in zip(headers, row):
                 if head == _head_key(OWNER_HEADER):
-                    holder, raw_cat, cat_ids = split_owner_catalog(cell["text"])
+                    owner_text = cell["text"]
+                    holder, raw_cat, cat_ids = split_owner_catalog(owner_text)
                 elif head == _head_key("指定"):
-                    base["designation"] = normalize_designation(cell["text"])
+                    try:
+                        base["designation"] = normalize_designation(cell["text"])
+                    except ValueError:
+                        # 未知の表記で run 全体を止めない。値は null にし、表記を警告に残して確認できるようにする
+                        print(f"warn: 未知の指定表記のため designation を null にしました: {cell['text']!r}",
+                              file=sys.stderr)
+                        base["designation"] = None
                 elif head in _HEADER_MAP:
                     base[_HEADER_MAP[head]] = cell["text"] or None
                 # 先頭列（おすすめ）と未知の列は出力しない
@@ -450,6 +491,17 @@ def parse_items(item_html: str) -> list[dict]:
                 continue
             base["holder"] = holder
             base["raw_catalog_id"] = raw_cat
+            # ケースC: 親番号のみ＋複数巻の指定は巻数分のレコードに展開する（枝番 -1, -2, ...）
+            plan = volume_plan(owner_text) if owner_text else None
+            if plan and cat_ids and len(cat_ids) == 1 and _PARENT_ONLY.fullmatch(cat_ids[0]):
+                # 巻の指定の語は所蔵者（holder）に残さない
+                holder, raw_cat, cat_ids = split_owner_catalog(strip_volume_phrase(owner_text))
+                base["holder"], base["raw_catalog_id"] = holder, raw_cat
+                for idx, label in plan:
+                    cid = f"{cat_ids[0]}-{idx}"
+                    works.append({**base, "catalog_id": cid, "entity_key": f"tnm:{cid}",
+                                  "volume_index": idx, "volume_or_part": label})
+                continue
             # 複数番号は1番号ずつ別レコードに展開する（同名作品が複数になるのは仕様）
             if cat_ids:
                 for cid in cat_ids:

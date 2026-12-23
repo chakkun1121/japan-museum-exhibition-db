@@ -24,18 +24,14 @@ import json
 import re
 import subprocess
 import sys
-import time
 import unicodedata
-import urllib.request
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import common_http  # noqa: E402  取得は共通ヘルパ（UA・robots.txt・5秒間隔・403/429/503 を返したホストは停止）
 import listers  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-USER_AGENT = ("Mozilla/5.0 (compatible; museum-exhibition-db/0.1; "
-              "+https://github.com/chakkun1121/japan-museum-exhibition-db)")
-REQUEST_INTERVAL_SEC = 5.0
 JST = dt.timezone(dt.timedelta(hours=9))
 LABEL = "missing-exhibition"
 
@@ -63,11 +59,11 @@ def parse_period(fragment: str) -> tuple[str, str] | None:
             dt.date(year2, int(m2), int(d2)).isoformat())
 
 
-def fetch(url: str, ua: str = USER_AGENT) -> str:
-    time.sleep(REQUEST_INTERVAL_SEC)
-    req = urllib.request.Request(url, headers={"User-Agent": ua})
-    with urllib.request.urlopen(req, timeout=60) as res:
-        return res.read().decode("utf-8", errors="replace")
+def fetch(url: str) -> str:
+    """403 / 429 / 503 を返したホストは common_http が以後の取得を止める。"""
+    res = common_http.get(url)
+    res.raise_for_status()
+    return res.text
 
 
 def entry(title: str, period: tuple[str, str] | None, url: str) -> dict:
@@ -91,8 +87,7 @@ def list_tnm() -> list[dict]:
 
 def list_narahaku() -> list[dict]:
     url = "https://www.narahaku.go.jp/exhibition_cat/special/"
-    # 奈良博は UA に Chrome/ などが無いと 403 を返すので足す（scrape_narahaku_usual.py と同じ）
-    page = fetch(url, USER_AGENT + " Chrome/130.0")
+    page = fetch(url)
     out = []
     for block in page.split('class="wp-block-columns exhibition-box"')[1:]:
         # 特集展示（thematic_exhibition）は名品展の一部なので対象外

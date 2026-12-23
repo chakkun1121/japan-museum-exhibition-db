@@ -6,6 +6,8 @@
   場合は制限なしとみなす）。
 - リクエスト間隔は REQUEST_INTERVAL_SEC（5秒）以上あける（AGENT.md 2.3）。
 - 403 などで拒否された場合はリトライや回避を行わず、例外で止める。認証・ログインは行わない。
+- 403 / 429 / 503 が1回でも返ったホストには、そのプロセスでは以後の取得（robots.txt 含む）をしない。
+  以後の呼び出しは HTTP を送らずに Blocked（Forbidden の子クラス）を投げる。ほかのホストは取得できる。
 """
 
 from __future__ import annotations
@@ -34,8 +36,33 @@ _last_request = 0.0
 _robots: dict[str, _Robots | None] = {}
 
 
+BLOCK_STATUSES = frozenset({403, 429, 503})
+
 class Forbidden(RuntimeError):
     """サイトが 403 などで拒否した。リトライせず呼び出し側で止める。"""
+
+
+class Blocked(Forbidden):
+    """403 / 429 / 503 を受けた後の取得要求。HTTP は送らず即座に投げる（以後1回もリクエストしない）。"""
+
+
+_blocked: dict[str, int] = {}  # 拒否されたホスト -> 最初の HTTP ステータス
+
+
+def _host(url: str) -> str:
+    return urllib.parse.urlsplit(url).netloc.lower()
+
+
+def _check_not_blocked(url: str) -> None:
+    status = _blocked.get(_host(url))
+    if status is not None:
+        raise Blocked(f"HTTP {status} で拒否済みのホストなので取得しません: {url}")
+
+
+def _note_status(url: str, status: int) -> None:
+    """拒否ステータスなら、そのホストの以後の取得を止める（最初の1回だけ記録する）。"""
+    if status in BLOCK_STATUSES:
+        _blocked.setdefault(_host(url), status)
 
 
 def _throttle() -> None:
@@ -84,12 +111,15 @@ def _robots_for(url: str) -> _Robots | None:
     parts = urllib.parse.urlsplit(url)
     origin = f"{parts.scheme}://{parts.netloc}"
     if origin not in _robots:
+        _check_not_blocked(origin + "/robots.txt")
         try:
             _throttle()
             req = urllib.request.Request(origin + "/robots.txt", headers=BROWSER_HEADERS)
             with urllib.request.urlopen(req, timeout=TIMEOUT_SEC) as res:
                 _robots[origin] = _Robots(res.read().decode("utf-8", errors="replace"))
         except urllib.error.HTTPError as e:
+            _note_status(origin, e.code)
+            _check_not_blocked(origin + "/robots.txt")
             # 404 は「robots.txt 無し」＝制限なし。それ以外は確認できなかったことを警告して進める。
             if e.code != 404:
                 print(f"warn: robots.txt を取得できませんでした（HTTP {e.code}）: {origin}")
@@ -107,6 +137,7 @@ def allowed_by_robots(url: str, agent: str = "*") -> bool:
 
 def fetch_bytes(url: str, accept: str | None = None) -> bytes:
     """URL を取得してバイト列を返す。robots.txt で禁止された URL は Forbidden。"""
+    _check_not_blocked(url)
     if not allowed_by_robots(url):
         raise Forbidden(f"robots.txt で禁止されています: {url}")
     headers = dict(BROWSER_HEADERS)
@@ -118,8 +149,11 @@ def fetch_bytes(url: str, accept: str | None = None) -> bytes:
         with urllib.request.urlopen(req, timeout=TIMEOUT_SEC) as res:
             return res.read()
     except urllib.error.HTTPError as e:
+        _note_status(url, e.code)
         if e.code == 403:
             raise Forbidden(f"403 で拒否されました: {url}") from e
+        if e.code in BLOCK_STATUSES:
+            raise Blocked(f"HTTP {e.code} で拒否されました: {url}") from e
         raise
 
 
@@ -180,6 +214,7 @@ def get(url: str, *, referer: str | None = None) -> Response:
     robots.txt で禁止された URL は Forbidden。403 などは例外にせず status_code で返すので、
     呼び出し側が raise_for_status() で判断する。リトライや UA の変更による回避はしない。
     """
+    _check_not_blocked(url)
     if not allowed_by_robots(url):
         raise Forbidden(f"robots.txt で禁止されています: {url}")
     headers = dict(BROWSER_HEADERS)
@@ -193,5 +228,6 @@ def get(url: str, *, referer: str | None = None) -> Response:
             status, resp_headers, raw = res.status, dict(res.headers.items()), res.read()
     except urllib.error.HTTPError as e:
         status, resp_headers, raw = e.code, dict(e.headers.items()), e.read()
+    _note_status(url, status)  # 403/429/503 を返したホストは以後の取得を止める（呼び出し側の raise_for_status で判断）
     encoding = _header(resp_headers, "Content-Encoding").lower()
     return Response(url, status, resp_headers, _decode_body(raw, encoding))
