@@ -7,7 +7,7 @@
   "default_start_date": "2027-02-09",
   "default_end_date": "2027-03-22",
   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/",
-  "scraped_at": "2026-12-12T21:34:53+09:00",
+  "scraped_at": "2026-12-23T16:32:41+09:00",
   "items": [
     {
       "raw_catalog_id": null,
@@ -100,7 +100,7 @@
       "normalized_catalog_id": null,
       "volume_index": null,
       "entity_key": "ext:京都国立博物館:九段錦図冊:沈周筆:0",
-      "designation": "none",
+      "designation": "important-art-object",
       "title": "九段錦図冊",
       "volume_or_part": "1帖",
       "artist": "沈周筆",
