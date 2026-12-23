@@ -29,7 +29,27 @@
       "scene_note": null,
       "raw_note": "京都市観光Navi の記載「国宝『醍醐寺文書聖教』の一部を公開」。所蔵先データの同名項目と一致。出品の範囲・点数は未確認。",
       "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "senmensanzubyoubu",
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "daigoji:senmensanzubyoubu",
+      "designation": "important-cultural-property",
+      "title": "扇面散図屏風",
+      "volume_or_part": null,
+      "artist": "俵屋宗達筆",
+      "era": "江戸時代",
+      "holder": "醍醐寺",
+      "gallery": null,
+      "start_date": "2026-10-17",
+      "end_date": "2026-12-06",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "秋期特別展チラシ（ja.kyoto.travel の 2137-pdf.pdf）の図版キャプション「重要文化財 扇面散図屏風 俵屋宗達筆 江戸時代」。会期中の展示替えは未確認。所蔵者は醍醐寺と記載なし（チラシ発行元の醍醐寺の展示と判断）。",
+      "list_number": null
     }
   ],
-  "status_note": "京都市観光Navi の告知による。公式サイトの告知は未発見。他の出品は未確認。"
+  "status_note": "京都市観光Navi の告知と秋期特別展チラシ（醍醐寺発行、ja.kyoto.travel）による。国宝『醍醐寺文書聖教』の一部と重要文化財『扇面散図屏風』の2件。出品の全件は未確認。"
 }

@@ -217,6 +217,22 @@
     "1": "daigoji:souhanissaikyou-1"
    },
    "key": "daigoji:souhanissaikyou-1"
+  },
+  "daigoji:senmensanzubyoubu": {
+   "title": "扇面散図屏風",
+   "kana": "せんめんさんずびょうぶ",
+   "kana_source": "manual",
+   "holder": "醍醐寺",
+   "storage": "醍醐寺",
+   "designation": "important-cultural-property",
+   "quantity": null,
+   "designation_id": null,
+   "source_url": "https://ja.kyoto.travel/resource/event/2137-pdf.pdf",
+   "status": "unverified",
+   "id_source": "https://ja.kyoto.travel/resource/event/2137-pdf.pdf（秋期特別展チラシの図版キャプション。公開DBは未確認）",
+   "id_note": "秋期特別展（2026）のチラシで「重要文化財 扇面散図屏風 俵屋宗達筆 江戸時代」と確認。員数・双数、所蔵者の公開DBは未確認のため、読みの slug のまま。",
+   "id": "daigoji:senmensanzubyoubu",
+   "key": "daigoji:senmensanzubyoubu"
   }
  }
 }
