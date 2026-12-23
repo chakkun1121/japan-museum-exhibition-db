@@ -11,7 +11,7 @@
    "designation_id": "201/108",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/108",
    "status": "unverified",
-   "id_note": "絹本著色勤操僧正像（1幅）、所蔵者 普門院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "絹本著色勤操僧正像（1幅）、所蔵者 普門院。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 文化遺産オンライン（タイトル検索「勤操僧正像」0件、フリーワード「勤操」で該当なし）に該当なし。 ジャパンサーチは検索結果を取得できず未確認。国指定文化財等データベース（kunishitei.bunka.go.jp/heritage/detail/201/108）で一致を確認（指定番号 00105、所有者 普門院、所在 和歌山県）。ただし作品ID は示されていないため、slug のまま。奈良博 2025年 特別展「超国宝」出品目録（No.21 勤操僧正像 1幅 平安時代（12世紀） 和歌山・普門院）で展示を確認。ColBase は今回アクセスせず未確認。",
    "id": "fumonin:gonsousoujouzou",
    "key": "fumonin:gonsousoujouzou"
   },
