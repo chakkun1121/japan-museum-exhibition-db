@@ -2158,10 +2158,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "unban",
+   "normalized_catalog_id": "unban",
    "volume_index": null,
-   "entity_key": "ext:瑞巌寺:雲版:作者不詳:0",
+   "entity_key": "zuiganji:unban",
    "designation": "important-cultural-property",
    "title": "雲版",
    "volume_or_part": null,

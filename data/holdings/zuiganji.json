@@ -1,0 +1,33 @@
+{
+ "holder": "zuiganji",
+ "items": {
+  "zuiganji:unban": {
+   "title": "雲版",
+   "kana": "くもばん",
+   "kana_source": "inferred",
+   "holder": "瑞巌寺",
+   "designation": "important-cultural-property",
+   "quantity": "1面",
+   "era": "鎌倉時代・嘉暦元年（1326）",
+   "source_url": "https://www.zuiganji.or.jp/museum/",
+   "status": "unverified",
+   "id_note": "瑞巌寺 宝物館の「主な収蔵品」（重要文化財）に掲載。公開DBでの作品ID未確認のため読みから作った slug。",
+   "id": "zuiganji:unban",
+   "key": "zuiganji:unban"
+  },
+  "zuiganji:mokuzougodaimyououzou": {
+   "title": "木造五大明王像",
+   "kana": "もくぞうごだいみょうおうぞう",
+   "kana_source": "inferred",
+   "holder": "瑞巌寺",
+   "designation": "important-cultural-property",
+   "quantity": "5躯",
+   "era": "平安時代",
+   "source_url": "https://www.zuiganji.or.jp/museum/",
+   "status": "unverified",
+   "id_note": "瑞巌寺 宝物館の「主な収蔵品」（重要文化財）に掲載。5躯を1項目にまとめた。公開DBでの作品ID未確認のため読みから作った slug。",
+   "id": "zuiganji:mokuzougodaimyououzou",
+   "key": "zuiganji:mokuzougodaimyououzou"
+  }
+ }
+}

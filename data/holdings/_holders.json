@@ -1469,6 +1469,14 @@
    "name": "善通寺",
    "works": 2
   },
+  "zuiganji": {
+   "name": "瑞巌寺",
+   "aliases": [
+    "宮城・瑞巌寺"
+   ],
+   "url": "https://www.zuiganji.or.jp/",
+   "works": 2
+  },
   "rokuonji": {
    "name": "鹿苑寺",
    "works": 1
