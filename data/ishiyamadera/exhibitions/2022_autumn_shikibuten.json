@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "ishiyamadera",
+  "venue": "石山寺 豊浄殿",
+  "exhibition_title": "2022年 秋季 石山寺と紫式部展 「源氏の世界 ―鎌倉殿と多宝塔―」",
+  "is_special": true,
+  "default_start_date": "2022-09-01",
+  "default_end_date": "2022-11-30",
+  "source_url": "https://www.ishiyamadera.or.jp/guide/event/shikibuten/shikibuten-2022-autumn",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T17:04:43+09:00",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:観世音菩薩立像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "観世音菩薩立像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "白鳳時代",
+      "holder": null,
+      "gallery": null,
+      "start_date": "2022-09-01",
+      "end_date": "2022-11-30",
+      "raw_note": "公式サイト「主な展示品」欄（図版キャプション）の記載: 観世音菩薩立像（白鳳時代）（全点の出品目録ではない）"
+    }
+  ]
+}

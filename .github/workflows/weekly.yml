@@ -97,13 +97,16 @@ jobs:
   nagasaki:
     uses: ./.github/workflows/update_nagasaki.yml
 
+  ishiyamadera:
+    uses: ./.github/workflows/update_ishiyamadera.yml
+
   # 1館が失敗しても残りは続ける（!cancelled()）。更新後のデータを見て未収録の特別展を判定する。
   check_special:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma, nagasaki]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma, nagasaki, ishiyamadera]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/check_special.yml
 
   publish:
-    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma, nagasaki]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma, nagasaki, ishiyamadera]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/build_publish.yml
