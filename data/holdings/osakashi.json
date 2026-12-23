@@ -12,7 +12,7 @@
    "designation_id": "201/339",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/339",
    "status": "unverified",
-   "id_note": "飛青磁花生（1口）、所蔵者 大阪市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "飛青磁花生（1口）、所蔵者 大阪市。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。 大阪市立東洋陶磁美術館収蔵品画像オープンデータ（https://jmapps.ne.jp/mocoor_o/det.html?data_id=9938、確認 2026-12-23）に掲載。ページ表示は「［ID:9938］」、登録番号 05738、重要文化財、寄贈（匿名氏）。公開DBの作品IDは 9938（登録番号 05738）。展示データのキー osakashi:tobiseijihanaike は変更せず、slug のまま（status は unverified のまま）。",
    "id": "osakashi:tobiseijihanaike",
    "key": "osakashi:tobiseijihanaike"
   },
