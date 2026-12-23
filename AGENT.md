@@ -24,7 +24,7 @@ museum-exhibition-db/
 │   ├── tnm/                        # 東博展示リストのクローラー＆パーサー（scrape_tnm.py, tnm_core.py ほか）
 │   └── build_index.py              # data/ + aliases から dist/ を生成する集計スクリプト
 ├── .github/workflows/
-│   ├── update_{tnm,kyuhaku,kyohaku}.yml ほか  # 週1回の館ごとのデータ更新
+│   ├── update_{tnm,narahaku,kyuhaku,kyohaku,fujita}.yml  # 週1回の館ごとのデータ更新
 │   ├── check_special.yml           # 未収録の特別展を issue にする
 │   └── publish_pages.yml           # dist/ の生成＆Pages公開
 └── dist/                           # 【自動生成専用・手動編集禁止】CDN/Pages配信用JSON
@@ -65,8 +65,6 @@ HTML内の「作品解説文」「見どころ」「学芸員コメント」等�
 
 3. **定期実行スケジュール（`.github/workflows/`）:**
 * 東博は原則月曜休館・火曜展示替えのため、**毎週水曜 12:00 JST（`cron: '0 3 * * 3'`）** に親ワークフロー `weekly.yml` から定期実行する（各館の `update_*.yml` を `workflow_call` で呼び、続けて `check_special.yml` と `publish_pages.yml`。個別の `workflow_dispatch` も有効）。ビルド時間の制限を避けるため、ワークフローは館・役割ごとに分ける。
-* 奈良国立博物館と藤田美術館は GitHub Actions からのアクセスが 403 で拒否されるため週次に含めない。VM から手動で `scripts/run_weekly.sh --commit narahaku fujita` を実行する。
-* 使わなくなったワークフローはファイルごと削除する（2026-12-23 ユーザー指示）。
 * 差分がある場合のみ自動コミット＆プッシュし、完了後に `publish_pages.yml` が `build_index.py` を実行して公開する。
 
 ### 起動の仕組みは勝手に変えない（2026-12-23 ユーザー指示）

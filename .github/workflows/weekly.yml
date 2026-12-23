@@ -17,10 +17,15 @@ permissions:
 jobs:
   tnm:
     uses: ./.github/workflows/update_tnm.yml
+  narahaku:
+    uses: ./.github/workflows/update_narahaku.yml
   kyohaku:
     uses: ./.github/workflows/update_kyohaku.yml
   kyuhaku:
     uses: ./.github/workflows/update_kyuhaku.yml
+  fujita:
+    uses: ./.github/workflows/update_fujita.yml
+
   tokugawa:
     uses: ./.github/workflows/update_tokugawa.yml
   ccma:
@@ -91,11 +96,11 @@ jobs:
 
   # 1館が失敗しても残りは続ける（!cancelled()）。更新後のデータを見て未収録の特別展を判定する。
   check_special:
-    needs: [tnm, kyohaku, kyuhaku, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/check_special.yml
 
   publish:
-    needs: [tnm, kyohaku, kyuhaku, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma]
+    needs: [tnm, narahaku, kyohaku, kyuhaku, fujita, tokugawa, ccma, hosa, ishikawa, moco, fujibi, kanazawabunko, moa, nagano, gotoh, senoku, kokugakuin, ryukoku, eisei, bunpaku, reihokan, fukuyama, kobecity, nabunken, opam, fukuda, gunma]
     if: ${{ !cancelled() }}
     uses: ./.github/workflows/publish_pages.yml

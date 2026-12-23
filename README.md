@@ -342,14 +342,16 @@ python3 scripts/validate_schemas.py
 
 ## データの更新タイミング
 
-毎週水曜 12:00（JST）に `weekly.yml` が、各館の更新 → 特別展チェック → サイト公開の順に1回で実行します。各ワークフローは単独でも手動実行できます。奈良博と藤田美術館は GitHub Actions から取得できない（403）ため、`scripts/run_weekly.sh --commit narahaku fujita` で手動取得します。
+毎週水曜 12:00（JST）に `weekly.yml` が、各館の更新 → 特別展チェック → サイト公開の順に1回で実行します。各ワークフローは単独でも手動実行できます。
 
 | ワークフロー | 内容 |
 | --- | --- |
 | `weekly.yml` | 週次の親ワークフロー（水曜 12:00）。下の各ワークフローを呼び出す |
 | `update_tnm.yml` | 東博の展示一覧を取得して `data/` をコミット |
+| `update_narahaku.yml` | 奈良博 名品展の展示品一覧を取得 |
 | `update_kyuhaku.yml` | 九博 文化交流展示の展示作品一覧を取得 |
 | `update_kyohaku.yml` | 京博 名品ギャラリーの展示作品一覧を取得 |
+| `update_fujita.yml` | 藤田美術館の展示一覧を取得 |
 | `update_tokugawa.yml` | 徳川美術館 名品コレクション展示室（常設）の出品リストを取得 |
 | `update_ccma.yml` | 千葉市美術館 コレクション選（常設）の出品リストを取得 |
 | `check_special.yml` | 未収録の展覧会を GitHub issue（`missing-exhibition`）にする |
