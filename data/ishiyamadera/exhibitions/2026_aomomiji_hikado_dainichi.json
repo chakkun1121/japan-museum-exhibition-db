@@ -8,7 +8,9 @@
   "default_end_date": "2026-05-17",
   "source_url": "https://www.ishiyamadera.or.jp/guide/event/aomomiji",
   "archived_from_wayback": false,
-  "scraped_at": "2026-12-22T12:00:00+09:00",
+  "scraped_at": "2026-12-23T12:00:00+09:00",
+  "list_status": "partial",
+  "status_note": "公式告知（同ページ）に光堂特別公開の出品として挙がる3体のうち、大日如来坐像（重文）と如意輪観音半跏像（旧御前立・重文）の2件のみ収録。阿弥陀如来坐像（鎌倉時代）は告知に指定（国宝・重文）の記載がなく、公式サイト・国指定文化財等データベースの検索でも確認できなかったため未収録。",
   "items": [
     {
       "raw_catalog_id": null,
@@ -26,6 +28,23 @@
       "start_date": "2026-04-25",
       "end_date": "2026-05-17",
       "raw_note": "開催期間 2026年4月25日（土）〜5月17日（日）。光堂特別公開。告知本文に「旧多宝塔の本尊と伝わる大日如来坐像（平安時代・重文）」。"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "nyoirinkannonhankazou",
+      "normalized_catalog_id": "nyoirinkannonhankazou",
+      "volume_index": null,
+      "entity_key": "ishiyamadera:nyoirinkannonhankazou",
+      "designation": "important-cultural-property",
+      "title": "如意輪観音半跏像（旧御前立）",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "桃山時代",
+      "holder": "石山寺",
+      "gallery": "光堂",
+      "start_date": "2026-04-25",
+      "end_date": "2026-05-17",
+      "raw_note": "開催期間 2026年4月25日（土）〜5月17日（日）。光堂特別公開。告知本文に「淀殿寄進による如意輪観音半跏像（桃山時代）」、出品説明に「本堂の旧御前立像。淀殿の寄進により、慶長年間（1596～1615）に造像された」。指定（重文）は 2021年の本堂内陣特別拝観ページ（yuimakojizou-2021）の「重要文化財 維摩居士像・如意輪観音半跏像」による。2021年分は時代を平安時代としているが、今回の告知は桃山時代としている。"
     }
   ]
 }
