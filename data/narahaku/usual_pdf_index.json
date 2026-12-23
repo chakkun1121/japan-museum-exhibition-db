@@ -1,4 +1,8 @@
 {
+  "https://www.narahaku.go.jp/wordpress/wp-content/uploads/2026/12/0330_butsuzo_selection_list_1223-2.pdf": {
+    "file": "usual_20270330_202609_butsuzo_selection.json",
+    "end_date": "2027-06-27"
+  },
   "https://www.narahaku.go.jp/wordpress/wp-content/uploads/2026/12/1208_butsuzo_selection_list-2.pdf": {
     "file": "usual_20261208_202609_butsuzo_selection.json",
     "end_date": "2027-03-28"
@@ -6,5 +10,13 @@
   "https://www.narahaku.go.jp/wordpress/wp-content/uploads/2026/12/202612_shin-shitei_list_1209.pdf": {
     "file": "usual_20261212_bukkyo.json",
     "end_date": "2027-01-17"
+  },
+  "https://www.narahaku.go.jp/wordpress/wp-content/uploads/2026/12/202612_shin-shitei_list_1218.pdf": {
+    "file": "usual_20261212_bukkyo.json",
+    "end_date": "2027-01-17"
+  },
+  "https://www.narahaku.go.jp/wordpress/wp-content/uploads/2026/12/202702_shin-shuzohin_list_1223.pdf": {
+    "file": "usual_20270206_bukkyo.json",
+    "end_date": "2027-03-14"
   }
 }
