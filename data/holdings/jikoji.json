@@ -24,7 +24,7 @@
    "designation_id": "201/158",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/158",
    "status": "unverified",
-   "id_note": "奈良博画像DBを検索（絹本著色普賢延命像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。",
+   "id_note": "奈良博画像DBを検索（絹本著色普賢延命像）したが、題名・所蔵者が一致する単独の記録なし。展示データで使用あり。再確認（検索語「普賢延命」）: 画像DB 名称「普賢延命像」・所蔵者「持光寺」・指定「国宝」・時代「平安時代」の記録が1件あり（No.1、リンク先 002101-000-000.html）。題名の「絹本著色」は画像DB側に無い。同一作品と見られるが未確定のため status は unverified のまま。展示データで使用中のためキーは変更しない。",
    "id": "jikoji:fugenenmeizou_158",
    "key": "jikoji:fugenenmeizou_158"
   },
