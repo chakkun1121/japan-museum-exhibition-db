@@ -1473,5 +1473,11 @@
    "name": "鹿苑寺",
    "works": 1
   }
+,
+  "shizuokakenbijutsukan": {
+   "name": "静岡県立美術館",
+   "url": "https://spmoa.shizuoka.shizuoka.jp/",
+   "works": 2
+  }
  }
 }

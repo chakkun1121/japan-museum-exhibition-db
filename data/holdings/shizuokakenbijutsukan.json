@@ -1,0 +1,33 @@
+{
+  "holder": "shizuokakenbijutsukan",
+  "items": {
+    "shizuokakenbijutsukan:kenteizubyoubu": {
+      "title": "賢帝図屏風",
+      "kana": "けんていずびょうぶ",
+      "kana_source": "flyer_reading_unconfirmed",
+      "holder": "静岡県立美術館",
+      "designation": null,
+      "quantity": "1隻（右隻部分）",
+      "designation_id": null,
+      "source_url": "https://spmoa.shizuoka.shizuoka.jp/pdf/202610/okagesama-202701-flyer.pdf",
+      "status": "unverified",
+      "id_note": "チラシ（A4、静岡県立美術館、テキスト抽出で確認）に掲載。チラシは精選の一部で、出品目録ではない。 公開DB（ColBase 等）は未確認。読みは作品名から作った slug。寄贈者: 静岡県立美術館友の会。",
+      "id": "shizuokakenbijutsukan:kenteizubyoubu",
+      "key": "shizuokakenbijutsukan:kenteizubyoubu"
+    },
+    "shizuokakenbijutsukan:fujimihonomatsubarazubyoubu": {
+      "title": "富士三保松原図屏風",
+      "kana": "ふじみほのまつばらずびょうぶ",
+      "kana_source": "flyer_reading_unconfirmed",
+      "holder": "静岡県立美術館",
+      "designation": null,
+      "quantity": "1隻（右隻）",
+      "designation_id": null,
+      "source_url": "https://spmoa.shizuoka.shizuoka.jp/pdf/202610/okagesama-202701-flyer.pdf",
+      "status": "unverified",
+      "id_note": "チラシ（A4、静岡県立美術館、テキスト抽出で確認）に掲載。チラシは精選の一部で、出品目録ではない。 公開DB（ColBase 等）は未確認。読みは作品名から作った slug。寄贈者: はごろもフーズ株式会社。",
+      "id": "shizuokakenbijutsukan:fujimihonomatsubarazubyoubu",
+      "key": "shizuokakenbijutsukan:fujimihonomatsubarazubyoubu"
+    }
+  }
+}
