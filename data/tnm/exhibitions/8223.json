@@ -189,11 +189,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 狐蛇:作者不詳:0",
-      "entity_key_hash": "9474e59d6cb1",
+      "entity_key": "negoroji:nomen-kitsune-hebi",
       "start_date": "2025-08-26",
       "end_date": "2025-11-09",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-kitsune-hebi",
+      "normalized_catalog_id": "nomen-kitsune-hebi",
+      "volume_index": null
     },
     {
       "designation": "none",

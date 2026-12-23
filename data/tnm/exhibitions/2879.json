@@ -19,11 +19,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 平太:作者不詳:0",
-      "entity_key_hash": "9b5c94e7c448",
+      "entity_key": "negoroji:nomen-heita",
       "start_date": "2011-04-19",
       "end_date": "2011-06-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-heita",
+      "normalized_catalog_id": "nomen-heita",
+      "volume_index": null
     },
     {
       "designation": "none",

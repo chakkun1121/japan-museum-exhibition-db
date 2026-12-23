@@ -28,10 +28,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "tobatennozo",
+      "normalized_catalog_id": "tobatennozo",
       "volume_index": null,
-      "entity_key": "ext:和歌山・根来寺:鳥羽天皇像:作者不詳:0",
+      "entity_key": "negoroji:tobatennozo",
       "designation": "important-cultural-property",
       "title": "鳥羽天皇像",
       "volume_or_part": "1幅",

@@ -261,11 +261,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 近江女:「天下一河内」焼印:0",
-      "entity_key_hash": "03c9d7e5d9c6",
+      "entity_key": "negoroji:nomen-oumi-onna",
       "start_date": "2023-01-02",
       "end_date": "2023-02-26",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-oumi-onna",
+      "normalized_catalog_id": "nomen-oumi-onna",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",

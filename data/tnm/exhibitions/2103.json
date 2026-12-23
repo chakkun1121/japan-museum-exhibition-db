@@ -395,11 +395,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 阿古父尉:「天下一友閑」焼印:0",
-      "entity_key_hash": "e0ac343b487f",
+      "entity_key": "negoroji:nomen-akogijo-yukan",
       "start_date": "2008-09-17",
       "end_date": "2008-10-26",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-akogijo-yukan",
+      "normalized_catalog_id": "nomen-akogijo-yukan",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -411,11 +413,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 小喝食:作者不詳:0",
-      "entity_key_hash": "198f3abff94e",
+      "entity_key": "negoroji:nomen-ko-kasshiki",
       "start_date": "2008-09-17",
       "end_date": "2008-10-26",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-ko-kasshiki",
+      "normalized_catalog_id": "nomen-ko-kasshiki",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -443,11 +447,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 蛇:作者不詳:0",
-      "entity_key_hash": "852818b0a909",
+      "entity_key": "negoroji:nomen-hebi",
       "start_date": "2008-09-17",
       "end_date": "2008-10-26",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-hebi",
+      "normalized_catalog_id": "nomen-hebi",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -459,11 +465,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 猿べし見:作者不詳:0",
-      "entity_key_hash": "1c8095234a73",
+      "entity_key": "negoroji:nomen-saru-beshimi",
       "start_date": "2008-09-17",
       "end_date": "2008-10-26",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-saru-beshimi",
+      "normalized_catalog_id": "nomen-saru-beshimi",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -475,11 +483,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 中べし見:作者不詳:0",
-      "entity_key_hash": "3493a3e35db6",
+      "entity_key": "negoroji:nomen-naka-beshimi",
       "start_date": "2008-09-17",
       "end_date": "2008-10-26",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-naka-beshimi",
+      "normalized_catalog_id": "nomen-naka-beshimi",
+      "volume_index": null
     },
     {
       "designation": "none",

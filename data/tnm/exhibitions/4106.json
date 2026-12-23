@@ -260,11 +260,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 小癋見:作者不詳:0",
-      "entity_key_hash": "3d195264a413",
+      "entity_key": "negoroji:nomen-ko-bejimi",
       "start_date": "2014-11-05",
       "end_date": "2015-01-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-ko-bejimi",
+      "normalized_catalog_id": "nomen-ko-bejimi",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -411,11 +413,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 猿癋見:作者不詳:0",
-      "entity_key_hash": "963f2f76f3c0",
+      "entity_key": "negoroji:nomen-saru-bejimi",
       "start_date": "2014-11-05",
       "end_date": "2015-01-12",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-saru-bejimi",
+      "normalized_catalog_id": "nomen-saru-bejimi",
+      "volume_index": null
     }
   ]
 }

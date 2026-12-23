@@ -1480,12 +1480,21 @@
   "rokuonji": {
    "name": "鹿苑寺",
    "works": 1
-  }
-,
+  },
   "shizuokakenbijutsukan": {
    "name": "静岡県立美術館",
    "url": "https://spmoa.shizuoka.shizuoka.jp/",
    "works": 2
+  },
+  "negoroji": {
+   "name": "根來寺",
+   "aliases": [
+    "根来寺",
+    "和歌山・根来寺",
+    "和歌山・根来寺蔵"
+   ],
+   "url": "https://www.negoroji.org/",
+   "works": 17
   }
  }
 }

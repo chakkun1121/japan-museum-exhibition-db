@@ -65,11 +65,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 阿古父尉:「天下一友閑」焼印:0",
-      "entity_key_hash": "e0ac343b487f",
+      "entity_key": "negoroji:nomen-akogijo-yukan",
       "start_date": "2020-08-25",
       "end_date": "2020-10-04",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-akogijo-yukan",
+      "normalized_catalog_id": "nomen-akogijo-yukan",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -218,11 +220,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 眉顰:「出目満永」朱書:0",
-      "entity_key_hash": "59d656c73bea",
+      "entity_key": "negoroji:nomen-mayuwazumi",
       "start_date": "2020-08-25",
       "end_date": "2020-10-04",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-mayuwazumi",
+      "normalized_catalog_id": "nomen-mayuwazumi",
+      "volume_index": null
     },
     {
       "designation": "none",
@@ -234,11 +238,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:能面 孫次郎:「出目満長(花押)」:0",
-      "entity_key_hash": "86cd2e7ec0eb",
+      "entity_key": "negoroji:nomen-magojiro",
       "start_date": "2020-08-25",
       "end_date": "2020-10-04",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "nomen-magojiro",
+      "normalized_catalog_id": "nomen-magojiro",
+      "volume_index": null
     },
     {
       "designation": "none",

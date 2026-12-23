@@ -19,11 +19,13 @@
       "holder": "和歌山・根来寺蔵",
       "raw_catalog_id": null,
       "catalog_id": null,
-      "entity_key": "ext:和歌山・根来寺蔵:絹本著色鳥羽天皇像:作者不詳:0",
-      "entity_key_hash": "04d48263bf5f",
+      "entity_key": "negoroji:tobatennozo",
       "start_date": "2015-04-21",
       "end_date": "2015-05-10",
-      "date_overridden_by_note": false
+      "date_overridden_by_note": false,
+      "base_catalog_id": "tobatennozo",
+      "normalized_catalog_id": "tobatennozo",
+      "volume_index": null
     },
     {
       "designation": "important-cultural-property",
