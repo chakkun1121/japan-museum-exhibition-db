@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "kenchoji",
+  "venue": "建長寺",
+  "exhibition_title": "宝物風入展（令和5年）",
+  "is_special": true,
+  "default_start_date": "2023-11-03",
+  "default_end_date": "2023-11-05",
+  "source_url": "https://www.kenchoji.com/news/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-23T21:00:00+09:00",
+  "list_source_url": "https://www.kenchoji.com/news/",
+  "list_status": "partial: 出品目録は未公開。2023年の告知チラシ（画像）に挙げられた作品のうち、明治以前と確認できる1件のみ収録。蘭溪道隆（大覚禅師）像はチラシに時代の記載がないため未収録。2024年（令和6年）の告知には作品名の記載がない。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "hojotokiyorizazo",
+      "normalized_catalog_id": "hojotokiyorizazo",
+      "volume_index": null,
+      "entity_key": "kenchoji:hojotokiyorizazo",
+      "designation": null,
+      "title": "北条時頼坐像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "十三世紀後半期（推定）",
+      "holder": "建長寺",
+      "gallery": "応真閣得月楼",
+      "start_date": "2023-11-03",
+      "end_date": "2023-11-05",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "チラシ記載: 「宝物風入展 建長寺 令和5年11月3日（金）～5日（日） 会場 応真閣得月楼 開場時間 午前9時～午後4時 特別公開（無料）」。作品説明「建長寺開基像。鎌倉幕府五代執権。…没後間もない十三世紀後半期の作と推定される」。"
+    }
+  ]
+}

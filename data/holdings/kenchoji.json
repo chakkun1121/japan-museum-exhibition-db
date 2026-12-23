@@ -45,6 +45,20 @@
    "id_note": "絹本淡彩蘭溪道隆像（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
    "id": "kenchoji:kenpontansairankeidouryuuzou",
    "key": "kenchoji:kenpontansairankeidouryuuzou"
+  },
+  "kenchoji:hojotokiyorizazo": {
+   "title": "北条時頼坐像",
+   "kana": "ほうじょうときよりざぞう",
+   "kana_source": "flyer-reading",
+   "holder": "建長寺",
+   "designation": "important-cultural-property",
+   "quantity": "1躯",
+   "source_url": "https://www.kenchoji.com/news/",
+   "status": "unverified",
+   "id_source": "https://www.kenchoji.com/news/（2023.10.04 宝物風入展のお知らせ。チラシ掲載）",
+   "id_note": "宝物風入展 2023 チラシに「北条時頼坐像」と記載。公開データで ID を確認できず slug のまま。",
+   "id": "kenchoji:hojotokiyorizazo",
+   "key": "kenchoji:hojotokiyorizazo"
   }
  }
 }
