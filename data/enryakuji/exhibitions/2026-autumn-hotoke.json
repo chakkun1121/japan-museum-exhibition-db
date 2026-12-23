@@ -811,6 +811,23 @@
     },
     {
       "raw_catalog_id": null,
+      "base_catalog_id": "daikyoushichikousouzoukeio",
+      "normalized_catalog_id": "daikyoushichikousouzoukeio",
+      "volume_index": null,
+      "entity_key": "enryakuji:daikyoushichikousouzoukeio",
+      "designation": "none",
+      "title": "台教七高僧像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代 慶應4年（1868）",
+      "holder": "延暦寺一山寺院",
+      "gallery": "第二展示室",
+      "start_date": "2026-10-10",
+      "end_date": "2026-11-05",
+      "raw_note": "公式出品リスト 番号32；指定 未指定；員数 1幅；材質技法 絹本着色；展示時期 前期；展示欄 第二展示室；所蔵先欄 延暦寺一山寺院"
+    },
+    {
+      "raw_catalog_id": null,
       "base_catalog_id": "kousouzuzou",
       "normalized_catalog_id": "kousouzuzou",
       "volume_index": null,
