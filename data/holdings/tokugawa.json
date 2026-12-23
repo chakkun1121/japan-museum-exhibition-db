@@ -143,6 +143,21 @@
    "id_note": "太刀〈銘長光（名物遠江長光）／〉（1口）。展示データで未使用のため Web 確認なし（slug のまま）。",
    "id": "tokugawa:tachimeinagamitsumeibutsutootouminagamitsu",
    "key": "tokugawa:tachimeinagamitsumeibutsutootouminagamitsu"
+  },
+  "tokugawa:genjimonogatariemakigenjoumosha": {
+   "title": "源氏物語絵巻 現状模写",
+   "kana": "げんじものがたりえまきげんじょうもしゃ",
+   "kana_source": "source",
+   "holder": "公益財団法人徳川黎明会",
+   "storage": "徳川美術館",
+   "designation": null,
+   "quantity": "二巻の内",
+   "source_url": "https://web.archive.org/web/2015id_/http://www.tokugawa-art-museum.jp/exhibits/special/items/2015-genji-list.pdf",
+   "status": "unverified",
+   "id_source": "https://web.archive.org/web/2015id_/http://www.tokugawa-art-museum.jp/exhibits/special/items/2015-genji-list.pdf（2015年の展示作品リスト。作者は住吉広行筆、時代は江戸 18-19世紀）",
+   "id_note": "2015年の出品リストの「模写の系譜」の表から。公開DBの作品ページは未確認のため、読みから作った slug を使う。",
+   "id": "tokugawa:genjimonogatariemakigenjoumosha",
+   "key": "tokugawa:genjimonogatariemakigenjoumosha"
   }
  }
 }
