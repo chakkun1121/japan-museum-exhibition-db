@@ -128,6 +128,66 @@
    "id_note": "紙本墨画禅機図断簡〈因陀羅筆／（布袋図）〉（1幅）。展示データで未使用のため Web 確認なし（slug のまま）。",
    "id": "nezu:zenkizudankan",
    "key": "nezu:zenkizudankan"
+  },
+  "nezu:bosatsuryuuzou": {
+   "title": "菩薩立像",
+   "kana": "ぼさつりゅうぞう",
+   "kana_source": "inferred",
+   "holder": "根津美術館",
+   "storage": "根津美術館",
+   "designation": null,
+   "quantity": null,
+   "source_url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
+   "status": "unverified",
+   "id_source": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/（根津美術館の公式ページ。所蔵先のDBではない）",
+   "id_note": "根津美術館の次の展覧会ページ（企画展「みほとけ三昧」の展示作品・同時開催展）で展示が示された作品。出品目録は未公開で、公開DBの作品ID（detail.php?id）は未確認のため slug のまま。",
+   "id": "nezu:bosatsuryuuzou",
+   "key": "nezu:bosatsuryuuzou"
+  },
+  "nezu:bishamontenryuuzou": {
+   "title": "毘沙門天立像",
+   "kana": "びしゃもんてんりゅうぞう",
+   "kana_source": "inferred",
+   "holder": "根津美術館",
+   "storage": "根津美術館",
+   "designation": null,
+   "quantity": null,
+   "source_url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
+   "status": "unverified",
+   "id_source": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/（根津美術館の公式ページ。所蔵先のDBではない）",
+   "id_note": "根津美術館の次の展覧会ページ（企画展「みほとけ三昧」の展示作品・同時開催展）で展示が示された作品。出品目録は未公開で、公開DBの作品ID（detail.php?id）は未確認のため slug のまま。",
+   "id": "nezu:bishamontenryuuzou",
+   "key": "nezu:bishamontenryuuzou"
+  },
+  "nezu:jizoubosatsuzazou": {
+   "title": "地蔵菩薩坐像",
+   "kana": "じぞうぼさつざぞう",
+   "kana_source": "inferred",
+   "holder": "根津美術館",
+   "storage": "根津美術館",
+   "designation": null,
+   "quantity": null,
+   "source_url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
+   "status": "unverified",
+   "id_source": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/（根津美術館の公式ページ。所蔵先のDBではない）",
+   "id_note": "根津美術館の次の展覧会ページ（企画展「みほとけ三昧」の展示作品・同時開催展）で展示が示された作品。出品目録は未公開で、公開DBの作品ID（detail.php?id）は未確認のため slug のまま。",
+   "id": "nezu:jizoubosatsuzazou",
+   "key": "nezu:jizoubosatsuzazou"
+  },
+  "nezu:aizenmyououzazou": {
+   "title": "愛染明王坐像",
+   "kana": "あいぜんみょうおうざぞう",
+   "kana_source": "inferred",
+   "holder": "根津美術館",
+   "storage": "根津美術館",
+   "designation": null,
+   "quantity": "1軀",
+   "source_url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
+   "status": "unverified",
+   "id_source": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/（根津美術館の公式ページ。所蔵先のDBではない）",
+   "id_note": "根津美術館の次の展覧会ページ（企画展「みほとけ三昧」の展示作品・同時開催展）で展示が示された作品。出品目録は未公開で、公開DBの作品ID（detail.php?id）は未確認のため slug のまま。",
+   "id": "nezu:aizenmyououzazou",
+   "key": "nezu:aizenmyououzazou"
   }
  }
 }
