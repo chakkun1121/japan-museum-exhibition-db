@@ -32,6 +32,9 @@ jobs:
     uses: ./.github/workflows/update_ccma.yml
 
   hosa:
+    # 共催展を除くため、徳川美術館の更新後に動かす
+    needs: [tokugawa]
+    if: ${{ !cancelled() }}
     uses: ./.github/workflows/update_hosa.yml
 
   ishikawa:

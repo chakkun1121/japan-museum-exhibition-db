@@ -650,6 +650,46 @@
       "scene_note": null,
       "raw_note": null,
       "list_number": "66"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:徳川美術館:木曽川通絵図:作者不詳:0",
+      "designation": null,
+      "title": "木曽川通絵図",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸享保12年",
+      "holder": "徳川美術館",
+      "gallery": "蓬左文庫展示室",
+      "start_date": "2023-11-11",
+      "end_date": "2023-12-15",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品リストの記載: 巻一・四四巻のうち片野温写(原本:神谷勘右衛門筆) 原本:",
+      "list_number": "9"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:徳川美術館:木曽山材木伐出之図:作者不詳:0",
+      "designation": null,
+      "title": "木曽山材木伐出之図",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸天保9年",
+      "holder": "徳川美術館",
+      "gallery": "蓬左文庫展示室",
+      "start_date": "2023-11-11",
+      "end_date": "2023-12-15",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "出品リストの記載: 原本:",
+      "list_number": "19"
     }
   ]
 }

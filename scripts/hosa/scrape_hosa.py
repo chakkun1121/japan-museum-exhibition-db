@@ -328,6 +328,19 @@ def build_items(text: str, room: str | None, start: str, end: str) -> tuple[list
 
 # ---------- 本体 ----------
 
+def joint_with_tokugawa(start: str, end: str, items: list[dict]) -> bool:
+    """徳川美術館との共催展（同じ会期で作品名の半分以上が一致）は徳川側に収録する。"""
+    def key(t: str) -> str:
+        return re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t))
+    names: list[str] = []
+    for f in (ROOT / "data" / "tokugawa" / "exhibitions").glob("*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if (d.get("default_start_date"), d.get("default_end_date")) == (start, end):
+            names += [key(i["title"]) for i in d["items"]]
+    hit = sum(1 for i in items if any(key(i["title"]) in n for n in names))
+    return bool(items) and hit * 2 >= len(items)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--page", action="append", help="見るページ URL（省略時は展示案内から探す）")
@@ -367,6 +380,9 @@ def main() -> int:
                 print(f"参考品は未収録: {b['title']}: {ref}")
             if not info_items:
                 print(f"明治以前の作品なし: {b['title']} ({start}〜{end})")
+                continue
+            if not args.no_skip and joint_with_tokugawa(start, end, info_items):
+                print(f"徳川美術館との共催（徳川側に収録）: {b['title']} ({start}〜{end})")
                 continue
             code = re.search(r"/(r\d+)/", b["pdf_url"])
             stem = f"{start.replace('-', '')}_{code.group(1) if code else 'hosa'}"

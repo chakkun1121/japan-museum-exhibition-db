@@ -299,7 +299,7 @@ claude mcp add --scope user museum-exhibitions -- python3 "$PWD/mcp_server/serve
 | `ishikawa` | 石川県立美術館 | 展覧会 | [ishibi.pref.ishikawa.jp](https://www.ishibi.pref.ishikawa.jp/) | |
 | `geidai` | 東京藝術大学大学美術館 | 展覧会（巡回・共催展を含む） | [museum.geidai.ac.jp](https://museum.geidai.ac.jp/) | 収録は順次拡充中 |
 | `ccma` | 千葉市美術館 | コレクション選（常設展示室） | [ccma-net.jp](https://www.ccma-net.jp/)（会期ページ、出品リスト PDF） | 2020年7月以降。明治以前と確認できた作品のみ。週次で自動取得 |
-| `hosa` | 名古屋市蓬左文庫 | 展覧会（出品リスト） | [housa.city.nagoya.jp](https://housa.city.nagoya.jp/)（出品リスト PDF） | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/108)）。徳川美術館の会期と重なる展示は除く |
+| `hosa` | 名古屋市蓬左文庫 | 展覧会（出品リスト） | [housa.city.nagoya.jp](https://housa.city.nagoya.jp/)（出品リスト PDF） | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/108)）。徳川美術館との共催展は `tokugawa` に収録し、ここには含めない |
 | `fujibi` | 東京富士美術館 | 館蔵品展 | [fujibi.or.jp](https://www.fujibi.or.jp/)（出品リスト PDF） | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/112)） |
 | `kobecity` | 神戸市立博物館 | コレクション展示 | [kobecitymuseum.jp](https://www.kobecitymuseum.jp/) | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/107)） |
 | `sendai` | 仙台市博物館 | 常設展 | [city.sendai.jp/museum](https://www.city.sendai.jp/museum/) | 2026年度の夏・冬のみ（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/106)） |
