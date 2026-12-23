@@ -12,7 +12,7 @@
    "designation_id": "201/5",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5",
    "status": "unverified",
-   "id_note": "紙本著色伴大納言絵詞（3巻）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数3巻。展示データは -0（一括）と -1〜-3 が混在。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "紙本著色伴大納言絵詞（3巻）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数3巻。展示データは -0（一括）と -1〜-3 が混在。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 出光美術館公式の収蔵品ページ（https://idemitsu-museum.or.jp/collection/painting/yamatoe/01.php）に作品IDの表記なし（員数「三巻」）。文化遺産オンライン（作品名検索「伴大納言絵詞」）は京都国立博物館の模写 1件のみで出光所蔵の原本は該当なし。ID は確認できず slug のまま。",
    "volumes": {
     "1": "idemitsu:bandainagonekotoba-1",
     "2": "idemitsu:bandainagonekotoba-2",
@@ -36,7 +36,7 @@
    "designation_id": "201/650",
    "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/650",
    "status": "unverified",
-   "id_note": "手鑑「見ぬ世の友」（二百二十九葉）（2帖）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数2帖。展示データは -0（一括）のため unnumbered で展開。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。",
+   "id_note": "手鑑「見ぬ世の友」（二百二十九葉）（2帖）、所蔵者 公益財団法人出光美術館。展示データで使用。 奈良国立博物館 画像データベース（検索 2026-12-18）に該当なし。員数2帖。展示データは -0（一括）のため unnumbered で展開。 公開DB（ColBase 等）は未確認（ColBase は動的描画で取得不可）。 2026-12-23 追加確認: 出光美術館公式の収蔵品ページ（https://idemitsu-museum.or.jp/collection/calligraphy/kana/01.php）に作品IDの表記なし。公式ページの題名は「古筆手鑑「見努世友」」、員数は「229葉」（2帖とは書かれていない）。文化遺産オンライン（「見ぬ世の友」「見努世友」「出光」で検索）は出光所蔵の該当作品なし（「見ぬ世の友」検索は手鑑「たかまつ」等）。ID は確認できず slug のまま。",
    "volumes": {
     "1": "idemitsu:tekagamiminuyonotomo-1",
     "2": "idemitsu:tekagamiminuyonotomo-2"
