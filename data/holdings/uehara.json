@@ -1,0 +1,16 @@
+{
+ "holder": "uehara",
+ "items": {
+  "uehara:abidatsumakusharon26": {
+   "title": "阿毘達磨倶舎論巻第二十六（中尊寺経）",
+   "kana": "あびだつまくしゃろんまきだいにじゅうろく",
+   "kana_source": "inferred",
+   "holder": "上原美術館",
+   "source_url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M104009/201908059466/_prw_PR1fl_w0uynVVd.pdf",
+   "status": "unverified",
+   "id_note": "所蔵者・題名・巻を確認。公開IDは未確認のため読みから仮キーを付与。",
+   "id": "uehara:abidatsumakusharon26",
+   "key": "uehara:abidatsumakusharon26"
+  }
+ }
+}

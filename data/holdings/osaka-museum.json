@@ -61,6 +61,46 @@
    "id": "osaka-museum:gohimitsuzou",
    "key": "osaka-museum:gohimitsuzou",
    "era": "鎌倉時代・13世紀"
+  },
+  "osaka-museum:koboku-zu": {
+   "title": "枯木図",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "important-cultural-property",
+   "quantity": "2幅",
+   "source_url": "https://jocr.jp/raditopi/2026/10/05/708612/",
+   "status": "unverified",
+   "id_note": "作品IDは未確認。展覧会の出品予定に基づき仮slugを登録。",
+   "id": "osaka-museum:koboku-zu",
+   "key": "osaka-museum:koboku-zu",
+   "era": "中国・元時代 14世紀",
+   "artist": "子庭祖柏"
+  },
+  "osaka-museum:ikokugoubuku-gokikuyou-chuushinan": {
+   "title": "異国降伏御祈供養注進案",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "important-cultural-property",
+   "quantity": "1巻",
+   "source_url": "https://jocr.jp/raditopi/2026/10/05/708612/",
+   "status": "unverified",
+   "id_note": "作品IDは未確認。展覧会の出品予定に基づき仮slugを登録。",
+   "id": "osaka-museum:ikokugoubuku-gokikuyou-chuushinan",
+   "key": "osaka-museum:ikokugoubuku-gokikuyou-chuushinan",
+   "era": "鎌倉時代 13〜14世紀"
+  },
+  "osaka-museum:ganjinwajouzou": {
+   "title": "鑑真和上像",
+   "holder": "地方独立行政法人 大阪市博物館機構",
+   "storage": "大阪市立美術館",
+   "designation": "important-cultural-property",
+   "quantity": "1幅",
+   "source_url": "https://jocr.jp/raditopi/2026/10/05/708612/",
+   "status": "unverified",
+   "id_note": "作品IDは未確認。展覧会の出品予定に基づき仮slugを登録。",
+   "id": "osaka-museum:ganjinwajouzou",
+   "key": "osaka-museum:ganjinwajouzou",
+   "era": "鎌倉時代 13〜14世紀"
   }
  }
 }

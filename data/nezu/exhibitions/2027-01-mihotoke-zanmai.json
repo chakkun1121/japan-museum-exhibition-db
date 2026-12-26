@@ -10,7 +10,7 @@
   "source_url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
   "list_source_url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
   "list_status": "partial",
-  "status_note": "出品目録は未公開。公式ページの展示作品に載った企画展の4件（展示室1・2）と、同時開催展「みほとけ三昧」（展示室2）の1件のみ収録。釈迦多宝二仏並坐像は根津美術館の所蔵品詳細（detail.php?id=20059、確認 2026-12-24）で ID を確認。他4件は公開DBの ID を確認できず slug のまま（data/holdings/nezu.json）。展示は公式ページの掲載に基づく。",
+  "status_note": "出品目録は未公開。公式ページの展示作品に載った企画展の4件（展示室1・2）と、同時開催展「みほとけ三昧」（展示室2）の1件のみ収録。釈迦多宝二仏並坐像は根津美術館の所蔵品詳細（detail.php?id=20059、確認 2026-12-24）で ID を確認。他4件は公開DBの ID を確認できず slug のまま（data/holdings/nezu.json）。展示は公式ページの掲載に基づく。 プレスリリース掲載の菩薩立像（飛鳥時代）を追加。",
   "scraped_at": "2026-12-24T06:50:21+09:00",
   "items": [
     {
@@ -97,6 +97,23 @@
       "start_date": "2027-01-30",
       "end_date": "2027-03-28",
       "raw_note": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "bosatsuryuuzou-asuka",
+      "normalized_catalog_id": "bosatsuryuuzou-asuka",
+      "volume_index": null,
+      "entity_key": "nezu:bosatsuryuuzou-asuka",
+      "designation": null,
+      "title": "菩薩立像",
+      "volume_or_part": "1軀",
+      "artist": null,
+      "era": "日本・飛鳥時代 7世紀",
+      "holder": "根津美術館",
+      "gallery": "展示室1・2",
+      "start_date": "2027-01-30",
+      "end_date": "2027-03-28",
+      "raw_note": "木造漆箔。プレスリリースに掲載。https://www.nezu-muse.or.jp/jp/press/pdf/press_270130_Mihotoke_1.pdf"
     }
   ]
 }

@@ -411,10 +411,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "3605",
+      "normalized_catalog_id": "3605",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:和歌短冊「たつね行」:細川ガラシャ筆:0",
+      "entity_key": "eisei:3605",
       "designation": "none",
       "title": "和歌短冊「たつね行」",
       "volume_or_part": null,

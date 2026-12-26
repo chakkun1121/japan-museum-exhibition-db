@@ -714,10 +714,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "TG-2196",
+      "normalized_catalog_id": "TG-2196",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:唐物文琳茶入 銘 宇治:作者不詳:0",
+      "entity_key": "tnm:TG-2196",
       "designation": "none",
       "title": "唐物文琳茶入 銘 宇治",
       "volume_or_part": "1口",

@@ -5,13 +5,52 @@ from __future__ import annotations
 
 import unittest
 
-from common import Matcher, holder_key, load_registry
+from common import Matcher, ambiguity_keys, holder_key, load_registry
 
 
 class MatcherTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.m = Matcher(load_registry())
+
+    def test_century_conflicts_and_ranges(self) -> None:
+        m = Matcher({"h:x": {"holder": "寺", "title": "像", "era": "13世紀"}})
+        key = "ext:寺:像:作者不詳:0"
+        self.assertIsNone(m.resolve(key, {"era": "14世紀"}))
+        self.assertIsNone(m.resolve(key, {"era": "1350年"}))
+        self.assertEqual(m.resolve(key, {"era": "13〜14世紀"}), ("h:x", None))
+        a = ambiguity_keys([{"holder": "寺", "title": "像", "era": "13世紀"},
+                            {"holder": "寺", "title": "像", "era": "14世紀"}])
+        self.assertIsNone(Matcher(m.items, a).resolve(key))
+
+    def test_registered_facts_reject_conflict(self) -> None:
+        m = Matcher({"holder:work": {"holder": "寺", "title": "肖像", "artist": "甲筆", "era": "1333年"}})
+        key = "ext:寺:肖像:作者不詳:0"
+        self.assertIsNone(m.resolve(key, {"era": "1325年"}))
+        self.assertIsNone(m.resolve(key, {"artist": "乙筆"}))
+        self.assertEqual(m.resolve(key, {"era": "1333年"}), ("holder:work", None))
+        self.assertEqual(m.resolve(key, {"era": "14世紀"}), ("holder:work", None))
+
+    def test_explicit_holder_must_match_key_holder(self) -> None:
+        m = Matcher({"holder:work": {"holder": "高山寺", "title": "肖像"}})
+        key = "ext:京都・高山寺蔵:肖像:作者不詳:0"
+        self.assertIsNone(m.resolve(key, {"holder": "法隆寺"}))
+        self.assertEqual(m.resolve(key, {"holder": "宗教法人高山寺"}), ("holder:work", None))
+        self.assertEqual(m.resolve(key, {"holder": None}), ("holder:work", None))
+        self.assertEqual(m.resolve(key), ("holder:work", None))
+
+    def test_conflicting_exhibitions_block_even_one_registry_entry(self) -> None:
+        records = [{"holder": "寺", "title": "肖像", "era": "1333年"},
+                   {"holder": "寺", "title": "肖像", "era": "1325年"}]
+        m = Matcher({"holder:work": {"holder": "寺", "title": "肖像"}}, ambiguity_keys(records))
+        self.assertIsNone(m.resolve("ext:寺:肖像:作者不詳:0", records[0]))
+        self.assertIsNone(m.resolve("ext:寺:肖像:作者不詳:0", {"holder": "寺", "title": "肖像"}))
+
+    def test_unresolved_registry_collision_never_falls_back_to_short_title(self) -> None:
+        m = Matcher({"a": {"holder": "寺", "title": "作品名(別本)"},
+                     "b": {"holder": "寺", "title": "作品名(別本)"},
+                     "c": {"holder": "寺", "title": "作品名"}})
+        self.assertIsNone(m.resolve("ext:寺:作品名(別本):作者不詳:0"))
 
     def test_series_volumes(self) -> None:
         # 華厳宗祖師絵伝: 義湘絵 巻1〜4 → -1〜-4、元暁絵 巻1〜3 → -5〜-7

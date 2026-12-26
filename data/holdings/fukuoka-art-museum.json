@@ -1,0 +1,29 @@
+{
+ "holder": "fukuoka-art-museum",
+ "items": {
+  "fukuoka-art-museum:4-B-101": {
+   "title": "塩竈松島図屏風",
+   "kana": "しおがままつしまずびょうぶ",
+   "kana_source": "inferred",
+   "holder": "福岡市美術館",
+   "source_url": "https://www.fukuoka-art-museum.jp/uploads/katsudo_2022.pdf",
+   "id_source": "https://www.fukuoka-art-museum.jp/uploads/katsudo_2022.pdf",
+   "status": "verified",
+   "id_note": "福岡市美術館の2022年度貸出実績に所蔵品番号と作品名を確認。",
+   "id": "fukuoka-art-museum:4-B-101",
+   "key": "fukuoka-art-museum:4-B-101"
+  },
+  "fukuoka-art-museum:4-I-4": {
+   "title": "伊達政宗消息",
+   "kana": "だてまさむねしょうそく",
+   "kana_source": "inferred",
+   "holder": "福岡市美術館",
+   "source_url": "https://www.fukuoka-art-museum.jp/uploads/katsudo_2022.pdf",
+   "id_source": "https://www.fukuoka-art-museum.jp/uploads/katsudo_2022.pdf",
+   "status": "verified",
+   "id_note": "福岡市美術館の2022年度貸出実績に所蔵品番号と作品名を確認。",
+   "id": "fukuoka-art-museum:4-I-4",
+   "key": "fukuoka-art-museum:4-I-4"
+  }
+ }
+}

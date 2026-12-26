@@ -288,9 +288,29 @@
       "scene_note": null,
       "raw_note": "museum.or.jp 開館50周年記念 美の祝典（event/86197）の第二部紹介文に時代表記あり",
       "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:出光美術館:天神縁起尊意参内図屏風:作者不詳:0",
+      "designation": "important-art-object",
+      "title": "天神縁起尊意参内図屏風",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "室町時代",
+      "holder": "出光美術館",
+      "gallery": null,
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-12",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "展覧会鑑賞記録に作品名・時代・所蔵を記載。個別の展示期間は未確認。https://salonofvertigo.blogspot.com/2016/05/blog-post_28.html",
+      "list_number": null
     }
   ],
   "list_status": "partial",
   "list_source_url": "https://www.museum.or.jp/modules/topics/?action=view&id=821",
-  "status_note": "美の祝典Ⅱは出品35件とされるが、紹介文に挙がった作品のみ収録（全件の目録ではない）。 2026-12-23 追記: museum.or.jp event/86197 の時代表記のある2件（池大雅・田能村竹田）を追加。全件の出品目録は未確認。"
+  "status_note": "美の祝典Ⅱは出品35件とされるが、紹介文に挙がった作品のみ収録（全件の目録ではない）。 2026-12-23 追記: museum.or.jp event/86197 の時代表記のある2件（池大雅・田能村竹田）を追加。全件の出品目録は未確認。 鑑賞記録に記載された天神縁起尊意参内図屏風を追加。全出品目録は未確認。"
 }

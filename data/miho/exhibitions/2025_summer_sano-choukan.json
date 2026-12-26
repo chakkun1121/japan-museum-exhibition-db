@@ -2314,10 +2314,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "H乙231",
+      "normalized_catalog_id": "H乙231",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:根来写盃:佐野長寛作:0",
+      "entity_key": "kyohaku:H乙231",
       "designation": "none",
       "title": "根来写盃",
       "volume_or_part": null,

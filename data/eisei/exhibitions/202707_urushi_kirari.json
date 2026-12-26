@@ -10,14 +10,14 @@
   "archived_from_wayback": false,
   "scraped_at": "2026-12-24T12:00:00+09:00",
   "list_source_url": "https://www.eiseibunko.com/exhibition.html#2027natsu",
-  "list_status": "出品目録（PDF）は未公開（2026-12-24確認）。公式ページの「主な展示作品」に載った1件のみ収録。公式ページと artpr 2027 年度スケジュールの両方に同じ1件のみ記載",
+  "list_status": "partial: 出品目録（PDF）は未公開（2026-12-24確認）。公式ページの「主な展示作品」に載った1件のみ収録。公式ページと artpr 2027 年度スケジュールの両方に同じ1件のみ記載",
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": "roukakujinbutsuradenryoukagadajikirou",
-      "normalized_catalog_id": "roukakujinbutsuradenryoukagadajikirou",
+      "base_catalog_id": "1443",
+      "normalized_catalog_id": "1443",
       "volume_index": null,
-      "entity_key": "eisei:roukakujinbutsuradenryoukagadajikirou",
+      "entity_key": "eisei:1443",
       "designation": "important-cultural-property",
       "title": "楼閣人物螺鈿稜花形食籠",
       "volume_or_part": null,

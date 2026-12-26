@@ -18,7 +18,7 @@ import json
 import re
 import sys
 
-from common import ROOT, Matcher, base_ids, load_registry, new_ids
+from common import ROOT, Matcher, ambiguity_keys, base_ids, load_registry, new_ids
 
 
 def retarget(item: dict, new_key: str, bases: dict[str, str]) -> dict:
@@ -36,11 +36,19 @@ def retarget(item: dict, new_key: str, bases: dict[str, str]) -> dict:
 def main() -> int:
     dry = "--dry-run" in sys.argv
     registry = load_registry()
-    matcher = Matcher(registry)
+    paths = sorted(ROOT.glob("data/*/*exhibitions/*.json"))
+    records = []
+    for path in paths:
+        if path.name == "index.json":
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            records.extend(item for item in data.get("items", []) if isinstance(item, dict))
+    matcher = Matcher(registry, ambiguity_keys(records))
     bases = base_ids(registry)
     files = items = 0
     keys: dict[str, list[str]] = {}
-    for path in sorted(ROOT.glob("data/*/*exhibitions/*.json")):
+    for path in paths:
         if path.name == "index.json":
             continue
         raw = path.read_text(encoding="utf-8")
@@ -53,7 +61,7 @@ def main() -> int:
                 item["base_catalog_id"] = bases[old]  # 付け替え済みの項目の親 ID を直す
                 changed = True
             new_items.append(item)
-            hit = matcher.resolve(old)
+            hit = matcher.resolve(old, item)
             if not hit:
                 continue
             base, vol = hit

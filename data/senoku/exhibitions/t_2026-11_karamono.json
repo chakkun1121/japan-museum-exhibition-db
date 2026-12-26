@@ -126,10 +126,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲812",
+      "normalized_catalog_id": "A甲812",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:遠浦帰帆図:（伝）牧谿:0",
+      "entity_key": "kyohaku:A甲812",
       "designation": "important-cultural-property",
       "title": "遠浦帰帆図",
       "volume_or_part": null,

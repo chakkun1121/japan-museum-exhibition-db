@@ -1592,10 +1592,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "650-0",
+      "normalized_catalog_id": "650-0",
       "volume_index": null,
-      "entity_key": "ext:奈良国立博物館:阿弥陀浄土曼荼羅:作者不詳:0",
+      "entity_key": "narahaku:650-0",
       "designation": "important-cultural-property",
       "title": "阿弥陀浄土曼荼羅",
       "volume_or_part": "1幅",

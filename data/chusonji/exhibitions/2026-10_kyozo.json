@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "chusonji",
+  "venue": "中尊寺讃衡蔵",
+  "exhibition_title": "特別展示 経蔵と金銀字経の美",
+  "is_special": true,
+  "default_start_date": "2026-10-19",
+  "default_end_date": "2026-11-15",
+  "source_url": "https://www.chusonji.or.jp/news/article.php?p=430",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-26T08:43:35+09:00",
+  "list_status": "partial",
+  "status_note": "公式告知と上原美術館の公表資料により1件のみ収録。中尊寺所蔵の同経典の内訳と出品目録は未確認。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "abidatsumakusharon26",
+      "normalized_catalog_id": "abidatsumakusharon26",
+      "volume_index": null,
+      "entity_key": "uehara:abidatsumakusharon26",
+      "designation": null,
+      "title": "阿毘達磨倶舎論巻第二十六（中尊寺経）",
+      "volume_or_part": "巻第二十六",
+      "artist": null,
+      "era": "平安時代・12世紀",
+      "holder": "上原美術館",
+      "gallery": "讃衡蔵",
+      "start_date": "2026-10-19",
+      "end_date": "2026-11-15",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "中尊寺の告知に阿毘達磨倶舎論第二十六の里帰り展示を明記。上原美術館のプレスリリース（https://cdn.kyodonewsprwire.jp/prwfile/release/M104009/201908059466/_prw_PR1fl_w0uynVVd.pdf）に平安時代12世紀、重要美術品と記載。個別会期は未確認。"
+    }
+  ]
+}

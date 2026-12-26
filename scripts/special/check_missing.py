@@ -158,12 +158,16 @@ MUSEUMS.update(listers.MUSEUMS)
 
 
 def recorded_periods(code: str) -> list[tuple[str, str]]:
-    """data/ にある特別展の会期。"""
+    """data/ にある特別展の会期。明示的に部分収録のものは完了扱いにしない。"""
     periods = []
     for path in (ROOT / "data" / code).glob("*exhibitions/*.json"):
         if path.name == "index.json" or (code == "tnm" and path.parent.name == "exhibitions"):
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
+        status = str(data.get("list_status") or "").lower()
+        if (status.startswith(("partial", "not_found", "部分"))
+                or "出品目録の全件ではない" in status):
+            continue
         if data.get("is_special") or code not in NATIONAL:
             periods.append((data.get("default_start_date"), data.get("default_end_date")))
     return periods
@@ -210,15 +214,15 @@ def sync_issues(code: str, missing: dict[str, list[dict]], done: set[str]) -> No
             continue
         first = items[0]
         lines = "\n".join(f"- {e['title']}\n  {e['url']}" for e in items)
-        body = (f"<!-- exhibition: {key} -->\n{venue}の展覧会の出品リストが data/ にありません。\n\n"
+        body = (f"<!-- exhibition: {key} -->\n{venue}の展覧会の出品リストが data/ に未収録、または部分収録です。\n\n"
                 f"会期: {first['start']}〜{first['end']}\n\n{lines}\n\n"
                 f"出品目録が公開されたら AGENT.md 5.1 の形式で data/{code}/ に追加してください。"
-                "同じ会期のデータが入ると、次回の実行でこの issue は閉じます。")
+                "同じ会期の出品目録を収録すると、次回の実行でこの issue は閉じます。部分収録は未完了として扱います。")
         gh("issue", "create", "--label", LABEL, "--body", body,
            "--title", f"未収録: {venue} {first['title']}（{first['start']}〜{first['end']}）")
     for key, issue in known.items():
         if key in done and issue["state"] == "OPEN":
-            gh("issue", "close", str(issue["number"]), "--comment", "data/ に追加されたので閉じます。")
+            gh("issue", "close", str(issue["number"]), "--comment", "data/ に同じ会期の収録済みデータがあるため閉じます。")
 
 
 def main() -> int:

@@ -2006,10 +2006,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "B甲588",
+      "normalized_catalog_id": "B甲588",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:後醍醐天皇宸翰消息:作者不詳:0",
+      "entity_key": "kyohaku:B甲588",
       "designation": "important-cultural-property",
       "title": "後醍醐天皇宸翰消息",
       "volume_or_part": null,

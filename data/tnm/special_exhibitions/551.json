@@ -3292,10 +3292,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "SZK002947",
+   "normalized_catalog_id": "SZK002947",
    "volume_index": null,
-   "entity_key": "ext:宮内庁三の丸尚蔵館:小野道風像:伝頼寿筆:0",
+   "entity_key": "shozokan:SZK002947",
    "designation": null,
    "title": "小野道風像",
    "volume_or_part": null,

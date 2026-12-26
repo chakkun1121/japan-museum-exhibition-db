@@ -332,10 +332,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲379",
+      "normalized_catalog_id": "A甲379",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:維摩居士像:作者不詳:0#1",
+      "entity_key": "kyohaku:A甲379",
       "designation": "important-cultural-property",
       "title": "維摩居士像",
       "volume_or_part": null,

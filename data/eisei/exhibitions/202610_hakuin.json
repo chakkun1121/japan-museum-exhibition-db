@@ -551,10 +551,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "171",
+      "normalized_catalog_id": "171",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:円相内自画像:白隠慧鶴自画賛:0",
+      "entity_key": "eisei:171",
       "designation": null,
       "title": "円相内自画像",
       "volume_or_part": null,

@@ -35,10 +35,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "1250",
+      "normalized_catalog_id": "1250",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:安南染付寿字茶碗:作者不詳:0",
+      "entity_key": "eisei:1250",
       "designation": null,
       "title": "安南染付寿字茶碗",
       "volume_or_part": null,

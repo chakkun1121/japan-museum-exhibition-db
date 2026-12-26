@@ -451,10 +451,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "H-32",
+      "normalized_catalog_id": "H-32",
       "volume_index": null,
-      "entity_key": "ext:東京国立博物館:扇散蒔絵手箱:作者不詳:0",
+      "entity_key": "tnm:H-32",
       "designation": "important-cultural-property",
       "title": "扇散蒔絵手箱",
       "volume_or_part": null,

@@ -1442,10 +1442,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲364",
+      "normalized_catalog_id": "A甲364",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:鶴下絵三十六歌仙和歌巻:本阿弥光悦筆 俵屋宗達下絵:0",
+      "entity_key": "kyohaku:A甲364",
       "designation": "important-cultural-property",
       "title": "鶴下絵三十六歌仙和歌巻",
       "volume_or_part": null,

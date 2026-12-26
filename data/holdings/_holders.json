@@ -27,7 +27,7 @@
   },
   "arcenciel": {
    "name": "公益財団法人アルカンシェール美術財団",
-   "works": 1
+   "works": 2
   },
   "ashikaga": {
    "name": "足利市",
@@ -104,6 +104,10 @@
    "name": "大報恩寺",
    "works": 1
   },
+  "daijoji": {
+   "name": "大乗寺",
+   "works": 2
+  },
   "daikakuji": {
    "name": "大覚寺",
    "works": 2
@@ -130,6 +134,10 @@
   "daitokuji": {
    "name": "大徳寺",
    "works": 5
+  },
+  "daiunin": {
+   "name": "大雲院",
+   "works": 1
   },
   "dazaifu": {
    "name": "太宰府天満宮",
@@ -164,7 +172,7 @@
    "aliases": [
     "永青文庫"
    ],
-   "works": 9
+   "works": 12
   },
   "eizanbunko": {
    "name": "叡山文庫",
@@ -191,6 +199,10 @@
   },
   "enjoji": {
    "name": "円成寺",
+   "works": 1
+  },
+  "enkoji": {
+   "name": "圓光寺",
    "works": 1
   },
   "enryakuji": {
@@ -225,6 +237,10 @@
    "emakimono_holder_id": "fujita-museum",
    "url": "https://www.fujita-museum.or.jp/",
    "works": 9
+  },
+  "fukuoka-art-museum": {
+   "name": "福岡市美術館",
+   "works": 2
   },
   "fukuokashi": {
    "name": "福岡市",
@@ -412,6 +428,10 @@
   "houkiin": {
    "name": "宝亀院",
    "works": 2
+  },
+  "hyakkoshiryokan": {
+   "name": "一般財団法人武井報效会 百耕資料館",
+   "works": 1
   },
   "ichijoji": {
    "name": "一乗寺",
@@ -790,6 +810,10 @@
    "name": "櫛引八幡宮",
    "works": 2
   },
+  "kushuonin": {
+   "name": "久修園院",
+   "works": 1
+  },
   "kyohaku": {
    "name": "京都国立博物館",
    "emakimono_holder_id": "kyohaku",
@@ -932,6 +956,16 @@
    "name": "公益財団法人日本美術刀剣保存協会",
    "works": 3
   },
+  "negoroji": {
+   "name": "根來寺",
+   "aliases": [
+    "根来寺",
+    "和歌山・根来寺",
+    "和歌山・根来寺蔵"
+   ],
+   "url": "https://www.negoroji.org/",
+   "works": 17
+  },
   "nezu": {
    "name": "根津美術館",
    "aliases": [
@@ -939,7 +973,7 @@
    ],
    "emakimono_holder_id": "nezu",
    "url": "https://www.nezu-muse.or.jp/",
-   "works": 8
+   "works": 57
   },
   "nijl": {
    "name": "国文学研究資料館",
@@ -996,7 +1030,7 @@
   },
   "otaniha": {
    "name": "真宗大谷派",
-   "works": 1
+   "works": 2
   },
   "oyamazumi": {
    "name": "大山祇神社",
@@ -1043,6 +1077,10 @@
   },
   "rokuharamitsuji": {
    "name": "六波羅蜜寺",
+   "works": 1
+  },
+  "rokuonji": {
+   "name": "鹿苑寺",
    "works": 1
   },
   "rozanji": {
@@ -1196,6 +1234,11 @@
   "shitennoji": {
    "name": "四天王寺",
    "works": 5
+  },
+  "shizuokakenbijutsukan": {
+   "name": "静岡県立美術館",
+   "url": "https://spmoa.shizuoka.shizuoka.jp/",
+   "works": 2
   },
   "shochiin": {
    "name": "正智院",
@@ -1407,6 +1450,10 @@
    "name": "劔神社",
    "works": 1
   },
+  "uehara": {
+   "name": "上原美術館",
+   "works": 1
+  },
   "unknown": {
    "name": "京都国立博物館",
    "works": 29
@@ -1422,6 +1469,10 @@
   "waseda": {
    "name": "早稲田大学",
    "works": 2
+  },
+  "yakumohonjin": {
+   "name": "一般財団法人八雲本陣記念財団",
+   "works": 1
   },
   "yakushiji": {
    "name": "薬師寺",
@@ -1476,25 +1527,6 @@
    ],
    "url": "https://www.zuiganji.or.jp/",
    "works": 2
-  },
-  "rokuonji": {
-   "name": "鹿苑寺",
-   "works": 1
-  },
-  "shizuokakenbijutsukan": {
-   "name": "静岡県立美術館",
-   "url": "https://spmoa.shizuoka.shizuoka.jp/",
-   "works": 2
-  },
-  "negoroji": {
-   "name": "根來寺",
-   "aliases": [
-    "根来寺",
-    "和歌山・根来寺",
-    "和歌山・根来寺蔵"
-   ],
-   "url": "https://www.negoroji.org/",
-   "works": 17
   }
  }
 }

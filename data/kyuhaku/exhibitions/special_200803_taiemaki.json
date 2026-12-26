@@ -92,10 +92,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A甲260",
+      "normalized_catalog_id": "A甲260",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:白描絵料紙金光明経巻第三（目無経）:作者不詳:0",
+      "entity_key": "kyohaku:A甲260",
       "designation": "national-treasure",
       "title": "白描絵料紙金光明経巻第三（目無経）",
       "volume_or_part": null,

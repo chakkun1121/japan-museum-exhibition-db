@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "nagano",
+  "venue": "長野県立歴史館",
+  "exhibition_title": "秋季企画展「疫病退散！ 除災祈願の考古学～木製祭祀具にみる古代の祈り～」",
+  "is_special": true,
+  "default_start_date": "2025-10-04",
+  "default_end_date": "2025-11-16",
+  "source_url": "https://www.npmh.net/exhibition/2025/08/post-46.php",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-26T13:33:28+09:00",
+  "list_status": "partial",
+  "status_note": "貸出元の本展紹介に作品・所蔵・時代を確認できた1件のみ収録。全目録・個別会期は未確認。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:奈良文化財研究所:人形 完「右目病作」:作者不詳:0",
+      "designation": null,
+      "title": "人形 完「右目病作」",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "奈良時代・8世紀",
+      "holder": "奈良文化財研究所",
+      "gallery": null,
+      "start_date": "2025-10-04",
+      "end_date": "2025-11-16",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "国立文化財機構文化財活用センターの本展紹介 https://cpcp.nich.go.jp/modules/r_db/index.php?controller=dtl&id=49&t=db_taiyo と記事 https://cpcp.nich.go.jp/modules/rblog/1/2025/10/28/blog199/ に本展出品・平城宮跡出土・8世紀・奈良文化財研究所所蔵と記載。個別会期は未確認。"
+    }
+  ]
+}

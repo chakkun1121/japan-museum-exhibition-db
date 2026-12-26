@@ -1042,10 +1042,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "10051",
+   "normalized_catalog_id": "10051",
    "volume_index": null,
-   "entity_key": "ext:根津美術館:普賢十羅刹女像:作者不詳:0",
+   "entity_key": "nezu:10051",
    "designation": "important-cultural-property",
    "title": "普賢十羅刹女像",
    "volume_or_part": null,

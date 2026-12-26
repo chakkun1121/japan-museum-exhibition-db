@@ -11,7 +11,7 @@
   "list_status": "partial",
   "archived_from_wayback": false,
   "scraped_at": "2026-12-23T20:00:00+09:00",
-  "status_note": "出品目録（全件リスト）は未発見。収録元はチラシ（画像PDF、目視で読んだ）に載る代表作10件のうち、時代が明治以前と書かれた10件。時代欄はチラシの表記のまま。青面金剛立像（年代不詳）と有明山落日（昭和20年、チラシ同時開催欄の別作品）は除外。作品ごとの期間の記載はないため、会期全体。チラシの作品数は全点ではない。",
+  "status_note": "出品目録（全件リスト）は未発見。収録元はチラシ（画像PDF、目視で読んだ）に載る代表作10件のうち、時代が明治以前と書かれた10件。時代欄はチラシの表記のまま。青面金剛立像（年代不詳）と有明山落日（昭和20年、チラシ同時開催欄の別作品）は除外。作品ごとの期間の記載はないため、会期全体。チラシの作品数は全点ではない。 真光寺の公式告知で三尊の出展を確認し、松本市資料で名称と年代を特定した脇侍2躯を追加。",
   "items": [
     {
       "raw_catalog_id": null,
@@ -211,6 +211,46 @@
       "date_overridden_by_note": false,
       "scene_note": null,
       "raw_note": "チラシ裏面の作品キャプション「織田信長朱印状（安曇野市指定文化財）天正10（1582）年 安曇野市文書館蔵」。指定は安曇野市指定（区分は enum に無いため none）",
+      "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:真光寺:勢至菩薩立像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "勢至菩薩立像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "鎌倉時代初期",
+      "holder": "真光寺",
+      "gallery": null,
+      "start_date": "2025-07-05",
+      "end_date": "2025-08-24",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "真光寺公式 https://shinkouji.jp/news/nagano-rekisisiknn-azuminotenn/ に阿弥陀三尊仏の出展を明記。松本市 https://www.city.matsumoto.nagano.jp/soshiki/134/3752.html に両脇侍の名称・年代・重要文化財指定を記載。個別会期は未確認。",
+      "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:真光寺:観音菩薩立像:作者不詳:0",
+      "designation": "important-cultural-property",
+      "title": "観音菩薩立像",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "室町時代・15世紀",
+      "holder": "真光寺",
+      "gallery": null,
+      "start_date": "2025-07-05",
+      "end_date": "2025-08-24",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "真光寺公式 https://shinkouji.jp/news/nagano-rekisisiknn-azuminotenn/ に阿弥陀三尊仏の出展を明記。松本市 https://www.city.matsumoto.nagano.jp/soshiki/134/3752.html に両脇侍の名称・年代・重要文化財指定を記載。個別会期は未確認。",
       "list_number": null
     }
   ]

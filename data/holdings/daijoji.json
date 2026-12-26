@@ -1,0 +1,23 @@
+{
+ "holder": "daijoji",
+ "items": {
+  "daijoji:sansuizufusuma": {
+   "title": "山水図襖",
+   "holder": "大乗寺",
+   "source_url": "https://ocm.osaka/sys/wp-content/uploads/2026/12/%E5%86%86%E5%B1%B1%E5%BF%9C%E6%8C%99%E5%B1%95_%E5%A4%A7%E9%98%AA_%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B91202.pdf",
+   "status": "unverified",
+   "id_note": "大阪展の主催者資料で作品・所蔵者を確認。公開DBのID未確認のため読みから作成した仮ID。",
+   "id": "daijoji:sansuizufusuma",
+   "key": "daijoji:sansuizufusuma"
+  },
+  "daijoji:kakushigizufusuma": {
+   "title": "郭子儀図襖",
+   "holder": "大乗寺",
+   "source_url": "https://ocm.osaka/sys/wp-content/uploads/2026/12/%E5%86%86%E5%B1%B1%E5%BF%9C%E6%8C%99%E5%B1%95_%E5%A4%A7%E9%98%AA_%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B91202.pdf",
+   "status": "unverified",
+   "id_note": "大阪展の主催者資料で作品・所蔵者を確認。公開DBのID未確認のため読みから作成した仮ID。",
+   "id": "daijoji:kakushigizufusuma",
+   "key": "daijoji:kakushigizufusuma"
+  }
+ }
+}

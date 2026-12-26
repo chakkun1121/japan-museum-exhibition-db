@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "nabunken",
+  "venue": "奈良文化財研究所 飛鳥資料館",
+  "exhibition_title": "冬期企画展「飛鳥の考古学2022」",
+  "is_special": true,
+  "default_start_date": "2023-01-20",
+  "default_end_date": "2023-03-12",
+  "source_url": "https://www.nabunken.go.jp/asuka/kikaku/2022.html",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-26T13:22:32+09:00",
+  "list_status": "partial",
+  "status_note": "飛鳥資料館のブログに明記された1点のみ。全出品目録と所蔵者、作品ごとの会期は未確認。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:所蔵者不明:石神遺跡SD1347A出土 漆接ぎの痕跡がある皿蓋:作者不詳:0",
+      "designation": null,
+      "title": "石神遺跡SD1347A出土 漆接ぎの痕跡がある皿蓋",
+      "volume_or_part": null,
+      "artist": null,
+      "era": null,
+      "holder": null,
+      "gallery": null,
+      "start_date": "2023-01-20",
+      "end_date": "2023-03-12",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "飛鳥資料館の展覧会ブログに「石神遺跡SD1347A出土の土器群」のうちの展示品と記載。所蔵者・個別の展示期間は未確認。 https://www.nabunken.go.jp/asuka/info/2023/03/20227.html ブログには7世紀の修理痕とあるが、製作年代の明記はない。"
+    }
+  ]
+}

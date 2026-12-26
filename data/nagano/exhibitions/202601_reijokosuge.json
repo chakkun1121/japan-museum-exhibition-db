@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "nagano",
+  "venue": "長野県立歴史館",
+  "exhibition_title": "冬季企画展「霊場小菅～飯山の遺産と文化～」",
+  "is_special": true,
+  "default_start_date": "2026-01-10",
+  "default_end_date": "2026-03-01",
+  "source_url": "https://www.npmh.net/exhibition/2025/11/post-47.php",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-26T13:32:17+09:00",
+  "list_status": "partial",
+  "status_note": "公式ページのチラシ誤記訂正と過去の出品一覧で確認した1件のみ。全出品目録と個別の展示期間は未確認。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:菩提院（飯山市）:紙本著色地獄絵図:作者不詳:0",
+      "designation": null,
+      "title": "紙本著色地獄絵図",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代",
+      "holder": "菩提院（飯山市）",
+      "gallery": null,
+      "start_date": "2026-01-10",
+      "end_date": "2026-03-01",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "長野県立歴史館の展示案内に菩提院の地獄絵図と訂正して記載。長野市立博物館の2019年出品一覧 https://www.city.nagano.nagano.jp/museum/tokubetsu/images/1909_1911n/list.pdf の番号6-11に同所蔵の地獄絵図、江戸時代、1幅と記載。市指定文化財は涅槃・極楽・地獄絵図の一括指定。個別の展示期間は未確認。"
+    }
+  ]
+}

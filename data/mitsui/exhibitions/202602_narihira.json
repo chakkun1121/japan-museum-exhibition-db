@@ -1334,10 +1334,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "A-11615",
+      "normalized_catalog_id": "A-11615",
       "volume_index": null,
-      "entity_key": "ext:三井記念美術館:見立業平涅槃図:英一蝶:0",
+      "entity_key": "tnm:A-11615",
       "designation": null,
       "title": "見立業平涅槃図",
       "volume_or_part": null,

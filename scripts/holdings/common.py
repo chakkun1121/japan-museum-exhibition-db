@@ -141,9 +141,73 @@ _NOT_SAME = {"ext:京都・仁和寺:孔雀明王像:源證筆:0",
              "ext:静岡県立美術館:富士三保松原図:狩野永岳筆:0"}  # 同上
 
 
+def _year(value: str | None) -> int | None:
+    """明記された単一年だけ比較する。年の範囲・複数年は判断しない。"""
+    text = unicodedata.normalize("NFKC", value or "")
+    years = re.findall(r"(?<![0-9])(?:1[0-9]{3}|20[0-9]{2})(?![0-9])", text)
+    return int(years[0]) if len(years) == 1 else None
+
+
+def _era_interval(value: str | None) -> tuple[int, int] | None:
+    """西暦か世紀が明確な場合のみ比較範囲にする。"""
+    text = unicodedata.normalize("NFKC", value or "")
+    if re.search(r"頃|ごろ|末.*初|以降|以前|または|もしくは|伝", text):
+        return None
+    year = _year(text)
+    if year is not None:
+        return year, year
+    match = re.search(r"(?<![0-9])(\d{1,2})(?:\s*[~〜～-]\s*(\d{1,2}))?世紀", text)
+    if not match:
+        return None
+    first, last = int(match[1]), int(match[2] or match[1])
+    if not (1 <= first <= last <= 21):
+        return None
+    return (first - 1) * 100 + 1, last * 100
+
+
+def _artist(value: str | None) -> str | None:
+    text = unicodedata.normalize("NFKC", value or "").strip()
+    if not text or any(s in text for s in ("不詳", "不明", "伝", "派", "作風", "合作", "等", "か")):
+        return None
+    text = re.sub(r"(?:筆|作|画|書)$", "", text)
+    return re.sub(r"[\s・]", "", text) or None
+
+
+def _conflicts(source: dict, target: dict) -> bool:
+    a, b = _era_interval(source.get("era")), _era_interval(target.get("era"))
+    if a is not None and b is not None and (a[1] < b[0] or b[1] < a[0]):
+        return True
+    a, b = _artist(source.get("artist")), _artist(target.get("artist"))
+    return a is not None and b is not None and a != b
+
+
+def ambiguity_keys(records: list[dict]) -> set[tuple[str, str, bool]]:
+    """展示全体の同じ所蔵者・題名に食い違う制作年または作者があれば保留。"""
+    grouped: dict[tuple[str, str, bool], list[dict]] = {}
+    for record in records:
+        holder, title = record.get("holder"), record.get("title")
+        if not holder or not title:
+            continue
+        title, _ = split_volume(title, "0")
+        keys = title_keys(title)
+        if not keys:
+            continue
+        key = (holder_key(holder), keys[0], bool(_COPY_RE.search(title)))
+        grouped.setdefault(key, []).append(record)
+    ambiguous = set()
+    for key, items in grouped.items():
+        eras = {_era_interval(i.get("era")) for i in items} - {None}
+        artists = {_artist(i.get("artist")) for i in items} - {None}
+        conflicting_eras = bool(eras) and max(a for a, _ in eras) > min(b for _, b in eras)
+        if conflicting_eras or len(artists) > 1:
+            ambiguous.add(key)
+    return ambiguous
+
+
 class Matcher:
-    def __init__(self, items: dict[str, dict]):
+    def __init__(self, items: dict[str, dict], ambiguous: set[tuple[str, str, bool]] | None = None):
         self.items = items
+        self.ambiguous = ambiguous or set()
         self.index: dict[tuple[str, str], set[str]] = {}
         for key, v in items.items():
             if not key.startswith("ext:"):
@@ -152,31 +216,43 @@ class Matcher:
                     for t in title_keys(v["title"]):
                         self.index.setdefault((h, t), set()).add(key)
 
-    def _lookup(self, h: str, keys: list[str], copy: bool) -> str | None:
+    def _lookup(self, h: str, keys: list[str], copy: bool, facts: dict | None = None) -> str | None:
         """所蔵者と題名が一意に一致する登録 ID。模本・写本は模本・写本どうしだけ一致させる。"""
         for t in keys:
             # 登録側は「〈自筆本…／写本…〉」のような併記の括弧の中を見ない（原本の作品名の本体で判定する）
             found = {k for k in self.index.get((h, t), set())
                      if bool(_COPY_RE.search(re.split(r"[〈（(【]", self.items[k]["title"], maxsplit=1)[0])) == copy}
-            if len(found) == 1:
-                return next(iter(found))
+            if found:
+                # 事実が欠ける候補も残す。消去できるのは明白に矛盾する候補のみ。
+                compatible = {k for k in found if not _conflicts(facts or {}, self.items[k])}
+                return next(iter(compatible)) if len(compatible) == 1 else None
         return None
 
-    def resolve(self, entity_key: str) -> tuple[str, int | None] | None:
+    def resolve(self, entity_key: str, facts: dict | None = None) -> tuple[str, int | None] | None:
         """ext: キーに対応する登録IDと巻番号。一意に決まらなければ None。"""
         parts = entity_key.split(":")
         if parts[0] != "ext" or len(parts) < 5:
             return None
         holder, title, artist, vol = parts[1], ":".join(parts[2:-2]), parts[-2], parts[-1]
+        # 旧データでは展示館などが ext キーの所蔵者になっていることがある。
+        # 明示された所蔵者と一致しないキーは別作品を指しうるため保留する。
+        if facts and facts.get("holder") and holder_key(facts["holder"]) != holder_key(holder):
+            return None
         # "#1" などは同名の別作品。自賛以外の「〜賛」は同じ画題の別の一幅。
         if entity_key in _NOT_SAME or "#" in vol or (artist.endswith("賛") and artist != "自賛") or artist.endswith(("著", "模写")):
             return None
+        facts = dict(facts or {})
+        if not facts.get("artist"):
+            facts["artist"] = artist
         copy = bool(_COPY_RE.search(title))
         title, label = split_volume(title, vol)
         # 「法華経 巻第六(色紙)」のように巻が途中に残るものは、巻を落として全体の ID に結び付けない
         if label is None and re.search(r"巻第?[0-9一二三四五六七八九十]+|[上中下]巻", title):
             return None
         h = holder_key(holder)
+        full_keys = title_keys(title)
+        if full_keys and (h, full_keys[0], copy) in self.ambiguous:
+            return None
 
         # 通し番号を持つ作品（_SERIES）: 副題と巻の番号から -N を決める
         for name, subs in _SERIES.items():
@@ -189,7 +265,7 @@ class Matcher:
             n = volume_number(label)
             if not n or n > count:
                 return None
-            key = self._lookup(h, title_keys(name), copy)
+            key = self._lookup(h, title_keys(name), copy, facts)
             return (key, start + n - 1) if key else None
 
         keys = title_keys(title)
@@ -197,7 +273,7 @@ class Matcher:
         # ただし「（自筆本）」は作品そのもの（写本とは別の本）なので、括弧を落とした比較をする。
         if re.search(r"[（(〈【][^（）()〈〉【】]*(?:(?<!承久)(?<!自筆)本|模|模写|曼荼羅)[）)〉】]", title):
             keys = keys[:1]
-        key = self._lookup(h, keys, copy)
+        key = self._lookup(h, keys, copy, facts)
         if key is None:
             return None
         return key, volume_number(label, self.items[key].get("quantity"))

@@ -1208,10 +1208,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "uchikufuchikuzubyoubu",
+      "normalized_catalog_id": "uchikufuchikuzubyoubu",
       "volume_index": null,
-      "entity_key": "ext:圓光寺:雨竹風竹図屏風:円山応挙:0",
+      "entity_key": "enkoji:uchikufuchikuzubyoubu",
       "designation": "important-cultural-property",
       "title": "雨竹風竹図屏風",
       "volume_or_part": null,

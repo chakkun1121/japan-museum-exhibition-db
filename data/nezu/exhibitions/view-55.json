@@ -30,10 +30,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "B甲675",
+      "normalized_catalog_id": "B甲675",
       "volume_index": null,
-      "entity_key": "ext:京都国立博物館:紺紙銀字文殊師利問菩提経:作者不詳:0",
+      "entity_key": "kyohaku:B甲675",
       "designation": "none",
       "title": "紺紙銀字文殊師利問菩提経",
       "volume_or_part": "1帖",

@@ -11,7 +11,7 @@
   "list_status": "partial",
   "archived_from_wayback": false,
   "scraped_at": "2026-12-23T19:40:00+09:00",
-  "status_note": "出品目録（全件リスト）は未発見。収録元はチラシ（画像PDF、目視で読んだ）に載る代表的な作品7件のうち、時代（明治以前）が確認できた6件。伊達政宗像はチラシの説明上「政宗没後」の制作で時代が確認できないため除外。作品ごとの期間はチラシの前期・後期表記に従い、表記のないものは展覧会全期間。holder はチラシの「いずれも仙台市博物館所蔵」の表記による。時代欄は作品の年代ではなくチラシ記載の経歴・関係から推定した上限・範囲。",
+  "status_note": "出品目録（全件リスト）は未発見。収録元はチラシ（画像PDF、目視で読んだ）に載る代表的な作品7件のうち、時代（明治以前）が確認できた6件。伊達政宗像はチラシの説明上「政宗没後」の制作で時代が確認できないため除外。作品ごとの期間はチラシの前期・後期表記に従い、表記のないものは展覧会全期間。holder はチラシの「いずれも仙台市博物館所蔵」の表記による。時代欄は作品の年代ではなくチラシ記載の経歴・関係から推定した上限・範囲。 福岡市美術館の2022年度貸出実績で同館所蔵の2件を追加。",
   "items": [
     {
       "raw_catalog_id": null,
@@ -132,6 +132,44 @@
       "scene_note": null,
       "raw_note": "チラシ記載の展示期間: 後期 11/1～11/27",
       "list_number": null
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "4-B-101",
+      "normalized_catalog_id": "4-B-101",
+      "volume_index": null,
+      "entity_key": "fukuoka-art-museum:4-B-101",
+      "designation": null,
+      "title": "塩竈松島図屏風",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "江戸時代・17～18世紀",
+      "holder": "福岡市美術館",
+      "gallery": null,
+      "start_date": "2022-10-08",
+      "end_date": "2022-11-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "福岡市美術館の2022年度貸出実績で展覧会名・所蔵品番号を確認。個別展示期間は未確認。年代は塩竈市刊行資料 https://shiomo.jp/images/history/history_13.pdf による。"
+    },
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "4-I-4",
+      "normalized_catalog_id": "4-I-4",
+      "volume_index": null,
+      "entity_key": "fukuoka-art-museum:4-I-4",
+      "designation": null,
+      "title": "伊達政宗消息",
+      "volume_or_part": null,
+      "artist": "伊達政宗",
+      "era": "16～17世紀",
+      "holder": "福岡市美術館",
+      "gallery": null,
+      "start_date": "2022-10-08",
+      "end_date": "2022-11-27",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "福岡市美術館の2022年度貸出実績で展覧会名・所蔵品番号を確認。個別展示期間は未確認。年代は作者・伊達政宗の生存期（1567～1636年）に基づく。"
     }
   ]
 }

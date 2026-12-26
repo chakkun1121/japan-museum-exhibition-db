@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "narahaku",
+  "venue": "奈良国立博物館",
+  "exhibition_title": "特別陳列 久修園院の名宝（仮）",
+  "is_special": true,
+  "default_start_date": "2027-04-20",
+  "default_end_date": "2027-05-30",
+  "source_url": "https://www.narahaku.go.jp/exhibition/special/feature_exhibition/202704_kushuon-in/",
+  "archived_from_wayback": false,
+  "scraped_at": "2026-12-26T08:43:15+09:00",
+  "list_status": "partial",
+  "status_note": "公式ページの代表画像に記載された1件のみ。出品目録・個別展示期間は未確認。",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": "ryoukaimandara",
+      "normalized_catalog_id": "ryoukaimandara",
+      "volume_index": null,
+      "entity_key": "kushuonin:ryoukaimandara",
+      "designation": null,
+      "title": "両界曼荼羅",
+      "volume_or_part": "金剛界",
+      "artist": null,
+      "era": null,
+      "holder": "大阪・久修園院",
+      "gallery": "新館",
+      "start_date": "2027-04-20",
+      "end_date": "2027-05-30",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式ページの代表画像キャプション「両界曼荼羅（金剛界） 大阪・久修園院」。個別の展示期間は未確認。"
+    }
+  ]
+}

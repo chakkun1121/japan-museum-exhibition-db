@@ -2545,10 +2545,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "1426-0",
+      "normalized_catalog_id": "1426-0",
       "volume_index": null,
-      "entity_key": "ext:奈良国立博物館:額安寺大塔供養願文:作者不詳:0",
+      "entity_key": "narahaku:1426-0",
       "designation": "none",
       "title": "額安寺大塔供養願文",
       "volume_or_part": "1巻",

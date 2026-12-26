@@ -376,10 +376,10 @@
   },
   {
    "raw_catalog_id": null,
-   "base_catalog_id": null,
-   "normalized_catalog_id": null,
+   "base_catalog_id": "A甲386",
+   "normalized_catalog_id": "A甲386",
    "volume_index": null,
-   "entity_key": "ext:京都国立博物館:春耕図:長谷川等伯（信春）筆:0",
+   "entity_key": "kyohaku:A甲386",
    "designation": null,
    "title": "春耕図",
    "volume_or_part": null,

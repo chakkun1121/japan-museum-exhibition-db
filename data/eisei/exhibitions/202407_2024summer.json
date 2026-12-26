@@ -12,10 +12,10 @@
   "items": [
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "7388",
+      "normalized_catalog_id": "7388",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:軍配団扇:細川綱利所用:0",
+      "entity_key": "eisei:7388",
       "designation": null,
       "title": "軍配団扇",
       "volume_or_part": null,

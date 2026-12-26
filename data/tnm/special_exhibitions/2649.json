@@ -1561,10 +1561,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "10767",
+      "normalized_catalog_id": "10767",
       "volume_index": null,
-      "entity_key": "ext:東京・根津美術館:伝藤原光能像:冷泉為恭筆:0",
+      "entity_key": "nezu:10767",
       "designation": "none",
       "title": "伝藤原光能像",
       "volume_or_part": null,
