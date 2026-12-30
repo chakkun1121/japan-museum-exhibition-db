@@ -2633,10 +2633,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "10138",
+      "normalized_catalog_id": "10138",
       "volume_index": null,
-      "entity_key": "ext:東京・根津美術館:鏡山図:詞 伝藤原家隆筆、絵 伝姉小路長隆筆:0",
+      "entity_key": "nezu:10138",
       "designation": "none",
       "title": "鏡山図",
       "volume_or_part": null,

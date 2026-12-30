@@ -4590,10 +4590,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "40423",
+      "normalized_catalog_id": "40423",
       "volume_index": null,
-      "entity_key": "ext:東京・根津美術館:井戸香炉 銘 此世:作者不詳:0",
+      "entity_key": "nezu:40423",
       "designation": "important-art-object",
       "title": "井戸香炉 銘 此世",
       "volume_or_part": "1口",

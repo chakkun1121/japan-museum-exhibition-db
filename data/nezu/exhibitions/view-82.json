@@ -429,10 +429,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "10376",
+      "normalized_catalog_id": "10376",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:蛙草紙絵巻:伝 土佐光信筆:0",
+      "entity_key": "nezu:10376",
       "designation": "none",
       "title": "蛙草紙絵巻",
       "volume_or_part": "1巻",

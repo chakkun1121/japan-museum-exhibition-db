@@ -130,10 +130,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "10391",
+      "normalized_catalog_id": "10391",
       "volume_index": null,
-      "entity_key": "ext:東京・根津美術館:竹雀図:伝牧谿筆:0",
+      "entity_key": "nezu:10391",
       "designation": "important-cultural-property",
       "title": "竹雀図",
       "volume_or_part": null,

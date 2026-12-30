@@ -371,10 +371,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "2193",
+      "normalized_catalog_id": "2193",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:桔梗折墨紋蒔絵湯桶（伝 加藤清正所用）:作者不詳:0",
+      "entity_key": "eisei:2193",
       "designation": "none",
       "title": "桔梗折墨紋蒔絵湯桶（伝 加藤清正所用）",
       "volume_or_part": null,

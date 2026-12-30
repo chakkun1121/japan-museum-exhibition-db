@@ -885,10 +885,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "40140",
+      "normalized_catalog_id": "40140",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:鼠志野茶碗 銘 山の端:美濃:0",
+      "entity_key": "nezu:40140",
       "designation": "none",
       "title": "鼠志野茶碗 銘 山の端",
       "volume_or_part": "1口",

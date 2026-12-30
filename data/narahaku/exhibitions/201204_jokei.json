@@ -198,10 +198,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "10014",
+      "normalized_catalog_id": "10014",
       "volume_index": null,
-      "entity_key": "ext:根津美術館:法相曼荼羅:作者不詳:0",
+      "entity_key": "nezu:10014",
       "designation": "important-cultural-property",
       "title": "法相曼荼羅",
       "volume_or_part": "1幅",

@@ -2671,10 +2671,10 @@
     },
     {
       "raw_catalog_id": null,
-      "base_catalog_id": null,
-      "normalized_catalog_id": null,
+      "base_catalog_id": "1787",
+      "normalized_catalog_id": "1787",
       "volume_index": null,
-      "entity_key": "ext:永青文庫:刀 銘濃州関住兼定作（号歌仙兼定）:作者不詳:0",
+      "entity_key": "eisei:1787",
       "designation": "none",
       "title": "刀 銘濃州関住兼定作（号歌仙兼定）",
       "volume_or_part": null,
