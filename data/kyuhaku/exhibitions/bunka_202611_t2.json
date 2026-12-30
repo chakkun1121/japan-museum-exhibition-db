@@ -8,7 +8,7 @@
   "default_end_date": "2026-12-31",
   "source_url": "https://collection.kyuhaku.jp/exhibition/202611.html",
   "archived_from_wayback": false,
-  "scraped_at": "2026-12-23T16:32:41+09:00",
+  "scraped_at": "2026-12-30T19:23:22+09:00",
   "items": [
     {
       "raw_catalog_id": "J511",
@@ -247,6 +247,23 @@
       "start_date": "2026-12-22",
       "end_date": "2027-04-18",
       "raw_note": "出土地・制作地等: 福岡県花聳2号墳出土 / 展示期間（予定）: 12/22~4/18"
+    },
+    {
+      "raw_catalog_id": "J697",
+      "base_catalog_id": "J697",
+      "normalized_catalog_id": "J697",
+      "volume_index": null,
+      "entity_key": "kyuhaku:J697",
+      "designation": "none",
+      "title": "銅剣",
+      "volume_or_part": null,
+      "artist": null,
+      "era": "朝鮮半島・初期鉄器時代 前4~前2世紀",
+      "holder": "九州国立博物館",
+      "gallery": "文化交流展示室 C室",
+      "start_date": "2026-12-22",
+      "end_date": "2027-04-18",
+      "raw_note": "出土地・制作地等: 朝鮮半島 / 展示期間（予定）: 12/22~4/18"
     },
     {
       "raw_catalog_id": null,
@@ -582,23 +599,6 @@
       "volume_or_part": null,
       "artist": null,
       "era": "朝鮮半島・初期鉄器時代 前4~前2世紀",
-      "holder": "九州国立博物館",
-      "gallery": "文化交流展示室 C室",
-      "start_date": "2026-12-22",
-      "end_date": "2027-04-18",
-      "raw_note": "出土地・制作地等: 朝鮮半島 / 展示期間（予定）: 12/22~4/18"
-    },
-    {
-      "raw_catalog_id": "J696",
-      "base_catalog_id": "J696",
-      "normalized_catalog_id": "J696",
-      "volume_index": null,
-      "entity_key": "kyuhaku:J696",
-      "designation": "none",
-      "title": "細形銅剣",
-      "volume_or_part": null,
-      "artist": null,
-      "era": "朝鮮半島・初期鉄器時代 前3~前2世紀",
       "holder": "九州国立博物館",
       "gallery": "文化交流展示室 C室",
       "start_date": "2026-12-22",
