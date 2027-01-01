@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "institution_code": "mitsui",
+  "venue": "三井記念美術館",
+  "exhibition_title": "特別展 ワンニャン対決！ 犬と猫の日本美術史",
+  "is_special": true,
+  "default_start_date": "2027-04-13",
+  "default_end_date": "2027-06-20",
+  "source_url": "https://www.mitsui-museum.jp/exhibition/schedule.html",
+  "scraped_at": "2027-01-02T12:00:00+09:00",
+  "archived_from_wayback": false,
+  "list_status": "部分収録：公式サイトの予告に作品名がある分のみ（出品目録は未公開。明治以降を除く）",
+  "items": [
+    {
+      "raw_catalog_id": null,
+      "base_catalog_id": null,
+      "normalized_catalog_id": null,
+      "volume_index": null,
+      "entity_key": "ext:三井記念美術館:雪柳狗子図:円山応挙:0",
+      "designation": null,
+      "title": "雪柳狗子図",
+      "volume_or_part": null,
+      "artist": "円山応挙",
+      "era": "安永7年（1778）",
+      "holder": "個人蔵",
+      "gallery": null,
+      "start_date": "2027-04-13",
+      "end_date": "2027-06-20",
+      "date_overridden_by_note": false,
+      "scene_note": null,
+      "raw_note": "公式サイト「展覧会スケジュール」の掲載画像の作品（出品するとの明記はない）"
+    }
+  ]
+}

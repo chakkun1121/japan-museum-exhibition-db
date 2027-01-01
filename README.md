@@ -303,7 +303,7 @@ claude mcp add --scope user museum-exhibitions -- python3 "$PWD/mcp_server/serve
 | `fujibi` | 東京富士美術館 | 館蔵品展 | [fujibi.or.jp](https://www.fujibi.or.jp/)（出品リスト PDF） | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/112)） |
 | `kobecity` | 神戸市立博物館 | コレクション展示 | [kobecitymuseum.jp](https://www.kobecitymuseum.jp/) | 一部（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/107)） |
 | `sendai` | 仙台市博物館 | 常設展 | [city.sendai.jp/museum](https://www.city.sendai.jp/museum/) | 2026年度の夏・冬のみ（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/106)） |
-| `mitsui` `shokokuji` `hayashibara` `edotokyo` `fukuoka` `kochi` | 三井記念美術館、相国寺承天閣美術館、林原美術館、江戸東京博物館、福岡市博物館、高知城歴史博物館 | 展覧会（2026年度の一部） | 各館の公式サイト（`source_url`） | `mitsui` 以外は一部の作品のみ |
+| `mitsui` `shokokuji` `hayashibara` `edotokyo` `fukuoka` `kochi` | 三井記念美術館、相国寺承天閣美術館、林原美術館、江戸東京博物館、福岡市博物館、高知城歴史博物館 | 展覧会（2026年度の一部。`mitsui` は2022年度以降と予定） | 各館の公式サイト（`source_url`） | `mitsui` 以外は一部の作品のみ。`mitsui` の予定は予告に作品名がある分のみ（開催中の出品目録は週次で取得） |
 | `hokkaido` `izura` `yamanashi` `nagasaki` | 北海道立近代美術館、茨城県天心記念五浦美術館、山梨県立美術館、長崎県美術館 | 他館の所蔵品が巡回した展覧会 | 国立新美術館アートコモンズ、皇居三の丸尚蔵館の「これまでの展覧会」 | 他館の所蔵品が巡回した展覧会。確認できた出品を収録（[調査未了](https://github.com/chakkun1121/japan-museum-exhibition-db/issues/25)） |
 
 過去分のうち、館のサイトに目録が残っていない展覧会は、[国立新美術館アートコモンズ](https://www.nact.jp/artcommons/)（展覧会情報）を出典にし、館の公式ページと一致した範囲で収録しています。出典の信頼度は展覧会ごとに異なります。
