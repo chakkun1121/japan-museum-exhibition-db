@@ -253,7 +253,7 @@ claude mcp add --scope user museum-exhibitions -- python3 "$PWD/mcp_server/serve
 - 検索（GET）: `/api/search?q=信貴山縁起&limit=20`
 - 履歴（GET）: `/api/history?work=by_base_id/shigisan/000439.json&limit=30&offset=0`
 
-ホスト名は Worker の `workers.dev` の URL です（カスタムドメインは未設定）。
+MCP の URL は `https://japan-museum-exhibition-db.chakkun1121.com/mcp`、API は同じホストの `/api/…` です。Cloudflare の Workers Routes（`chakkun1121.com`）で `/mcp` と `/api/*` を Worker に回しています。ほかのパスは静的な公開サイトのままです。
 
 無料プランは CPU 時間が短いので、ビルド時に作る分割索引（`scripts/search_index.py`）を必要な分だけ読みます。データは公開サイトから読むため、データの更新では再デプロイは不要です。該当件数は `total_is_estimate` が付くとき概数です。
 
