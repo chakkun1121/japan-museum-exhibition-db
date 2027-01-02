@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts" / "special"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 from listers import _periods  # noqa: E402
 
 PAGE = "https://www.mitsui-museum.jp/exhibition/index.html"
@@ -173,7 +174,7 @@ def parse(path: str) -> list[dict]:
             if not title or not ERA.search(era):
                 errors.append(f"p{page_no} {a[4]}: 名称={title!r} 時代={era!r}")
                 continue
-            if POST.search(era):
+            if POST.search(era) and not is_copy(title):
                 continue
             room = [r for y, r in rooms if y <= a[1] + 5]
             holder = VENUE

@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://museum.ryukoku.ac.jp"
 LIST_PAGES = [f"{BASE}/exhibition/past.html", f"{BASE}/exhibition/"]
@@ -226,7 +227,7 @@ def build_items(rows, title, start, end, url):
     for r in rows:
         if r.get("bad"):
             continue
-        if r["post"]:
+        if r["post"] and not is_copy(r["name"]):
             continue
         if "複製" in r["name"]:
             continue

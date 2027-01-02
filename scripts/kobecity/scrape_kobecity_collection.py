@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.kobecitymuseum.jp"
 INSTITUTION = "kobecity"
@@ -98,6 +99,8 @@ def classify(fields: list[str]) -> tuple[bool, str]:
     line = " ".join(fields)
     if fields[0].startswith("※"):
         return False, "注記行（作品ではない）"
+    if is_copy(fields[0]) and not re.search(r"複製|レプリカ", line) and len(fields) > 1:
+        return True, next((f for f in fields[1:] if PRE_MEIJI_WORD.search(f) or MEIJI_PLUS.search(f) or YEAR.search(f)), fields[1])
     if re.search(r"複製|レプリカ|模造|復元", line):
         return False, "複製・復元品（原品ではない）"
     if MEIJI_PLUS.search(line):

@@ -38,6 +38,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.bunka.pref.mie.lg.jp"
 LISTING_URLS = [
@@ -406,7 +407,7 @@ def build_items(rows: list[dict], holder_default: str | None, start: str, end: s
             suspicious.append(f"制作年欄に英字（列が混ざっている）: No.{no} {date_raw}")
             continue
         kind = classify(date_raw)
-        if kind != "pre":
+        if kind != "pre" and not is_copy(title):
             reason = "明治以降" if kind == "post" else "年代不明・判断不能"
             excluded.append(f"{reason}（未収録）: {label}")
             continue

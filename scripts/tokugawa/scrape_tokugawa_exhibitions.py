@@ -37,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 SITEMAP_URL = "https://www.tokugawa-art-museum.jp/exhibitions-sitemap.xml"
 EXHIBITIONS_URL = "https://www.tokugawa-art-museum.jp/exhibitions/"
@@ -242,7 +243,7 @@ def build_items(rows: list[dict], start: str, end: str) -> tuple[list[dict], dic
         if not era:
             raise Skip(f"時代が読めません（No.{num} {title}）")
         years = [int(y) for y in re.findall(r"(?<!\d)(\d{4})(?!\d)", era)]
-        if MODERN.search(era) or any(y >= 1868 for y in years):
+        if (MODERN.search(era) or any(y >= 1868 for y in years)) and not is_copy(title):
             modern += 1
             continue
         owner = c.get("owner", "").strip() or None

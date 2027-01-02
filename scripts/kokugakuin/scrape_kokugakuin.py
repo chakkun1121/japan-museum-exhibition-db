@@ -30,6 +30,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 INSTITUTION = "kokugakuin"
 VENUE = "國學院大學博物館"
@@ -298,13 +299,13 @@ def build_items(rows: list[dict], start: str, end: str) -> tuple[list[dict], dic
         if not era:
             raise SkipList(f"時代が読めません（番号 {r['no']}: {title}）")
         kind = classify_era(era)
-        if re.search(r"複製|模造|レプリカ|\[画像\]|［画像］", title):
+        if re.search(r"複製|レプリカ|\[画像\]|［画像］", title):
             replica += 1  # 実物ではないものは除外（既存の収録と同じ扱い）
             continue
-        if kind == "post":
+        if kind == "post" and not is_copy(title):
             modern += 1
             continue
-        if kind == "unknown":
+        if kind == "unknown" and not is_copy(title):
             unknown.append(f"{r['no']} {title} [{era}]")
             continue
         artist = clean(r["artist"], latin=True)

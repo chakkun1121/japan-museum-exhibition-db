@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 SITEMAP_URL = "https://www.ishiyamadera.or.jp/page-sitemap.xml"
 OUT_DIR = ROOT / "data" / "ishiyamadera" / "exhibitions"
@@ -181,7 +182,7 @@ def parse_line(text: str) -> dict:
         parts = era.split("、")
         era = parts[-1].strip()
         quals.append("、".join(parts[:-1]).strip())
-    if MEIJI_LATER.search(era) or not ERA_PAT.search(era):
+    if (MEIJI_LATER.search(era) and not is_copy(t)) or not ERA_PAT.search(era):
         raise Reject(f"時代の対象外（{era}）")
     # 残りの括弧は注記（版・所蔵の注）として raw_note に回す
 

@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 SITE = "https://reihokan.or.jp"
 NOTICE_LIST_URL = f"{SITE}/pages/151?detail=1&b_id=908&view=list&block908_limit=20#block908"
@@ -259,10 +260,10 @@ def build_items(period, rows, errors: list[str], warnings: list[str]) -> list[di
     post_count = 0
     for r in rows:
         status = era_status(r["era"])
-        if status == "post":
+        if status == "post" and not is_copy(r["title"]):
             post_count += 1
             continue
-        if status == "ambiguous":
+        if status == "ambiguous" and not is_copy(r["title"]):
             warnings.append(f"時代が判定できず収録しない: {r['no']} 番 {r['title']}（時代: {r['era']}）")
             continue
         if status == "unknown":

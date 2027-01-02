@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://mmag.pref.gunma.jp"
 CURRENT_URL = f"{BASE}/exhibition"  # 現在・予定の展示
@@ -257,7 +258,7 @@ def items_of(rows: list[dict], page_text: str, start: str, end: str) -> tuple[li
     items, excluded, missing = [], 0, []
     for r in rows:
         n = r["n"]
-        if era_is_modern(r["era"]):
+        if era_is_modern(r["era"]) and not is_copy(r["title"]):
             excluded += 1
             continue
         if not r["era"]:

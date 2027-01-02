@@ -35,6 +35,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.gotoh-museum.or.jp"
 PAGES = [f"{BASE}/event/open/", f"{BASE}/event/next/"]
@@ -338,7 +339,7 @@ def parse_catalog(pdf: bytes, start: str, end: str, title: str, source_url: str,
                 for seg, era, holder in segs:
                     stats["entries"] += 1
                     number, designation, name, notes, period_note, mark = clean_name(seg)
-                    if era_is_post(era):
+                    if era_is_post(era) and not is_copy(name):
                         stats["post"] += 1
                         continue
                     if not name:

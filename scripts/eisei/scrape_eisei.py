@@ -33,6 +33,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.eiseibunko.com"
 HOLDER = "永青文庫"
@@ -280,7 +281,7 @@ def items_of(rows: list[dict], start: str, end: str, periods: dict, has_periods:
     for r in rows:
         n = r["n"]
         if not r["era"] or not ERA_OK.search(r["era"]):
-            if r["era"] and modern(r["era"]):
+            if r["era"] and modern(r["era"]) and not is_copy(r["title"]):
                 excluded += 1
                 continue
             missing.append(n)

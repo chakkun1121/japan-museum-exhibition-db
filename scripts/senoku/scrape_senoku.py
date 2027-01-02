@@ -35,6 +35,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://sen-oku.or.jp"
 LIST_PAGES = [
@@ -201,7 +202,7 @@ def parse_rows(text: str, year: int) -> tuple[list[dict], list[str]]:
         if not title:
             warns.append(f"  作品名が読めない行を除外: {num} {m[2][:60]}")
             continue
-        if MODERN.search(era) or era == "清":
+        if (MODERN.search(era) or era == "清") and not is_copy(title):
             continue  # 明治以降は除外。清は明治にかかるため時代が確定しない
         row_start, row_end = None, None
         if period and period != "通期":

@@ -31,6 +31,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 PAST_URL = "https://www.npmh.net/exhibition/past.php"
 DATA_DIR = ROOT / "data" / "nagano" / "exhibitions"
@@ -248,7 +249,7 @@ def parse_list(pdf: bytes, start: dt.date, end: dt.date):
         if r["seireki"] and r["seireki"] not in era:
             era = f"{era}（{unicodedata.normalize('NFKC', r['seireki'])}）" if era else ""
         kind = era_class(era)
-        if kind != "pre":
+        if kind != "pre" and not is_copy(title):
             reason = "明治以降" if kind == "post" else "時代不明"
             excluded.append(f"{r['number']}（{reason}）")
             continue

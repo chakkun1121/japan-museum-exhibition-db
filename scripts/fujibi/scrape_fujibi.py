@@ -29,6 +29,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 SITE = "https://fujibi.or.jp"
 LISTINGS = ("current-exhibitions", "upcoming-exhibitions", "concluded-exhibitions")
@@ -179,10 +180,10 @@ def parse_worklist(pdf: bytes) -> tuple[list[dict] | None, str, dict]:
             continue
         title, artist, era = fields
         kind = classify(era)
-        if kind == "post":
+        if kind == "post" and not is_copy(title):
             stats["post"] += 1
             continue
-        if kind == "unknown":  # row_fields が pre/post 以外を返さないため通常は到達しない
+        if kind == "unknown" and not is_copy(title):  # row_fields が pre/post 以外を返さないため通常は到達しない
             stats["unknown"] += 1
             continue
         if PARTIAL.search(r["line"]):

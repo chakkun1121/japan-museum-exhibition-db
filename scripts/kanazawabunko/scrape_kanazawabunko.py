@@ -41,6 +41,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.pen-kanagawa.ed.jp"
 ICHIRAN_URL = f"{BASE}/kanazawabunko/tenrankai/ichiran/index.html"
@@ -70,7 +71,7 @@ ERA_TOKEN_RE = re.compile(r"(世紀|時代|年|明治|大正|昭和|平成|令�
 MODERN_RE = re.compile(r"(明治|大正|昭和|平成|令和|近代|現代)")
 PRE_NAME_RE = re.compile(r"(江戸|室町|鎌倉|桃山|安土|平安|奈良|飛鳥|縄文|弥生|古墳|南北朝)")
 # 写真・複製・絵葉書など、古い作品そのものではない記録を除く
-RECORD_RE = re.compile(r"(写真|複製|絵葉書|ポスター|チラシ|模写)")
+RECORD_RE = re.compile(r"(写真|複製|絵葉書|ポスター|チラシ)")
 OWN_FILE_RE = re.compile(r"^\d{8}_\d{8}_")  # この script が作るファイル名（{会期開始}_{会期終了}_{ページ}.json）
 
 
@@ -289,10 +290,10 @@ def parse_table(text: str, detail: dict, warn) -> tuple[list[dict], int]:
             excluded += 1
             continue
         cls = classify(era)
-        if cls == "post":
+        if cls == "post" and not is_copy(name):
             excluded += 1
             continue
-        if cls == "unknown":
+        if cls == "unknown" and not is_copy(name):
             warn(f"制作年代を確認できず（未収録）: {r['raw']}")
             continue
         holder_txt = norm(bare_holder(r["holder"])) or ""

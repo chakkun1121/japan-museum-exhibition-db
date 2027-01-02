@@ -42,6 +42,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 INDEX_URL = "https://housa.city.nagoya.jp/exhibition/"
 OUT_DIR = ROOT / "data" / "hosa" / "exhibitions"
@@ -529,7 +530,7 @@ def build_items(data: bytes, room: str | None, start: str, end: str) -> tuple[li
         if r["era"] is None:
             no_era.append(r["no"])
             continue
-        if era_is_modern(r["era"]):
+        if era_is_modern(r["era"]) and not is_copy(r["title"]):
             modern += 1
             continue
         raw_holder = clean_holder(r["holder"])

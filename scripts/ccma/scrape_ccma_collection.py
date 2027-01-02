@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 TOP_URL = "https://www.ccma-net.jp/"
 OUT_DIR = ROOT / "data" / "ccma" / "exhibitions"
@@ -185,7 +186,7 @@ def scrape(url: str) -> None:
             print(f"年代なし（未収録）: {e['rawline']}", file=sys.stderr)
         for e in entries:
             kind = classify(e["date"])
-            if kind == "pre" and clean(e["title"]):
+            if (kind == "pre" or is_copy(e["title"])) and clean(e["title"]):
                 items.append(item_of(e, room, start, end))
             elif kind != "post":
                 print(f"要確認（未収録）: {e['rawline']}", file=sys.stderr)

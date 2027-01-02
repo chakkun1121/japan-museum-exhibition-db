@@ -36,6 +36,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.bunpaku.or.jp/"
 SCHEDULES = [BASE + "exhi_sogo/schedule/", BASE + "exhi_special/schedule/"]
@@ -374,9 +375,9 @@ def build_items(rows, footnotes, pages_text, start, end, gallery, pdf_url, warni
             warnings.append(f"年代が読めないため未収録（通番 {no}: {title}）")
             continue
         kind = classify(era)
-        if kind == "post":
+        if kind == "post" and not is_copy(title):
             continue
-        if kind == "unknown":
+        if kind == "unknown" and not is_copy(title):
             warnings.append(f"年代が判定できないため未収録（通番 {no}: {title} / 年代: {era}）")
             continue
         front, back = c.get("front", "").strip(), c.get("back", "").strip()

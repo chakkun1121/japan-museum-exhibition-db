@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.city.fukuyama.hiroshima.jp"
 # 一覧ページ（所蔵品展）。特別展は出品リストの体裁が展示ごとに違う（例: 2023年の刀剣目録は時代欄のみで
@@ -303,9 +304,9 @@ def build(detail_url: str, special: bool, out_dir: Path, force: bool, existing: 
             warn(f"表の体裁が疑わしいため書き出さない: {title}: No.{r['no']} 制作年欄 {date!r}")
             return None
         k = classify(date)
-        if k == "post":
+        if k == "post" and not is_copy(r["title"]):
             post += 1
-        elif k == "unknown" or not clean(r["title"]):
+        elif (k == "unknown" and not is_copy(r["title"])) or not clean(r["title"]):
             unknown.append(r["raw"])
         else:
             items.append(item_of(r, s_iso, e_iso, special))

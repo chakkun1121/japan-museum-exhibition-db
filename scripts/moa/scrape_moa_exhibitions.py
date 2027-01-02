@@ -33,6 +33,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 LISTING_URLS = [
     "https://www.moaart.or.jp/exhibitions/current/",   # 開催中
@@ -311,9 +312,9 @@ def parse_list(pdf: bytes) -> dict:
         else:
             holder = holder_raw
         kind = classify(era or "")
-        if kind == "post":
+        if kind == "post" and not is_copy(title):
             continue
-        if kind == "unknown":
+        if kind == "unknown" and not is_copy(title):
             warnings.append(f"要確認（未収録）: No.{e.num} {title} | {artist or ''} | {era or '時代なし'}")
             continue
         items.append({

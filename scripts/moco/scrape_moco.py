@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.moco.or.jp"
 YEAR_URL = f"{BASE}/wp/lib/playback.php"  # 年別一覧（サイトの JS と同じ POST）
@@ -241,7 +242,7 @@ def items_of(rows: list[dict], start: str, end: str) -> tuple[list[dict], int]:
     items, excluded, missing = [], 0, []
     for r in rows:
         n = r["n"]
-        if (not r["era"] and r["modern_artist"]) or MODERN.match(r["era"]):
+        if ((not r["era"] and r["modern_artist"]) or MODERN.match(r["era"])) and not is_copy(r["title"]):
             excluded += 1  # 時代の欄が空でも作者の生年が 1868 年以降なら明治以降の作品
             continue
         if not r["era"]:

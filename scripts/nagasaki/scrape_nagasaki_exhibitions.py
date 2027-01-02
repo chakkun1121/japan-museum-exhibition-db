@@ -33,6 +33,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.nagasaki-museum.jp"
 LISTING_URLS = [
@@ -320,7 +321,7 @@ def scrape_exhibition(url: str, listing: str, today: dt.date) -> int:
             print(f"要確認（未収録）: post{post_id}: {p}", file=sys.stderr)
         for e in entries:
             kind = classify(e["date"])
-            if kind == "pre" and clean(e["title"]):
+            if (kind == "pre" or is_copy(e["title"])) and clean(e["title"]):
                 items.append(item_of(e, room, start, end))
             else:
                 reason = "明治以降" if kind == "post" else "年代不明・判断不能"

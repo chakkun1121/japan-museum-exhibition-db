@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 BASE = "https://www.nabunken.go.jp/asuka/"
 LIST_URL = BASE + "kikaku/pastexhibition.html"  # 過去の展示一覧（今年度の予定も含む）
@@ -257,13 +258,13 @@ def items_of(rows: list[dict], start: str, end: str,
     year = dt.date.fromisoformat(start).year
     for r in rows:
         if not r["era"]:
-            if re.search(r"復原|復元|複製|レプリカ|模造", r["name"]):
+            if re.search(r"復原|復元|複製|レプリカ|模造", r["name"]) and not is_copy(r["name"]):
                 excluded.append(r["name"])  # 現代に作られた複製・復元品は明治以降の作品として除外
                 continue
             missing.append(r["name"])  # 時代が確認できない作品は入れない
             print(f"  warn: {r['name']}: 時代が空のため除外")
             continue
-        if MODERN.match(r["era"]):
+        if MODERN.match(r["era"]) and not is_copy(r["name"]):
             excluded.append(r["name"])
             continue
         holder_base, inner = re.match(r"^([^（]*)(?:（([^）]*）))?", r["holder"]).groups()

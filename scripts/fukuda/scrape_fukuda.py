@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 INDEX_URL = "https://fukuda-art-museum.jp/exhibition/"
 OUT_DIR = ROOT / "data" / "fukuda" / "exhibitions"
@@ -258,7 +259,7 @@ def items_of(rows: list[dict], start: str, end: str, periods: dict, exhibition_i
         eras.setdefault((r["holder"], r["title"], r["artist"]), set()).add(r["era"])
     for r in rows:
         kind = classify(r["era"] or "")
-        if kind != "pre" or not r["title"]:
+        if (kind != "pre" and not is_copy(r["title"])) or not r["title"]:
             excluded["post" if kind == "post" else "unknown"] += 1
             if kind == "unknown":
                 print(f"時代不明（未収録）: {r['rawline']}", file=sys.stderr)

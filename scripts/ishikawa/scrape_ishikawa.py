@@ -35,6 +35,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import common_http  # noqa: E402
+from copies import is_copy  # noqa: E402
 
 TOP_URL = "https://www.ishibi.pref.ishikawa.jp/exhibition/"
 OUT_DIR = ROOT / "data" / "ishikawa" / "exhibitions"
@@ -173,10 +174,10 @@ def parse_list(text: str, page_gallery: str | None, default_holder: str, start: 
             continue
         pre, era, after = merged[:ei], merged[ei], merged[ei + 1:]
         cls = classify(era)
-        if cls == "post":
+        if cls == "post" and not is_copy(*pre):
             post += 1
             continue
-        if cls == "unknown":
+        if cls == "unknown" and not is_copy(*pre):
             warn(f"制作年代を確認できず（未収録）: {raw}")
             continue
         sa = r.get("section_artist")
